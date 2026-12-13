@@ -10,3 +10,7 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 @media(max-width:720px){.introduction{grid-template-columns:1fr;gap:20px}.hero-side{display:block;max-width:430px;justify-self:center;width:100%}.campus-figure{margin:0 6px}.hero-side .editors-note{display:none}.intro-main h1 em{text-underline-offset:9px}.filters{padding:20px 15px;border-bottom:0}.guide{padding:28px 20px;margin-bottom:30px}.masthead{border-top-width:5px}.section-rule{padding-left:12px;padding-right:12px}}
 @media print{nav,.filters,.download,.save-button,.pagination,.introduction,.guide,footer,dialog,.section-rule{display:none!important}.directory{display:block;padding:0}main{padding:0}.table-scroll{overflow:visible}table{font-size:10px}.funding-summary{min-width:0}td,th{padding:10px!important}a{color:black}.masthead{padding:10px 0}.results-heading{margin-top:15px}}
+
+/* Original path-drawn tulip and lettering, shared by the header and favicon. */
+.brand-logo{display:block;width:213px;height:51px}.wordmark span{margin-top:5px}.wordmark{display:block}.wordmark:hover{filter:none}.wordmark:hover .brand-logo{opacity:.85}
+@media(max-width:720px){.brand-logo{width:185px;height:auto}}
