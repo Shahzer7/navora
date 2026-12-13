@@ -6,7 +6,7 @@ const sourceLink = (url,label) => { try { return new URL(url).protocol==='https:
 const shortDate = value => value === '—' ? 'Not offered' : value;
 let colleges = [], page = 1;
 let saved = new Set();
-try { const stored=JSON.parse(localStorage.getItem('atlas-shortlist')||'[]'); if(Array.isArray(stored)) saved=new Set(stored.filter(n=>Number.isInteger(n)&&n>=1&&n<=75)); }
+try { const stored=JSON.parse(localStorage.getItem('atlas-shortlist')||'[]'); if(Array.isArray(stored)) saved=new Set(stored.filter(n=>Number.isInteger(n)&&n>=1&&n<=100)); }
 catch { notice('Browser storage is unavailable. Your shortlist will last for this visit.'); }
 
 function notice(message){$('storage-notice').textContent=message;$('storage-notice').hidden=false;}
@@ -63,7 +63,7 @@ document.querySelector('.download').addEventListener('click',event=>{
   const blob=new Blob([JSON.stringify({saved_colleges:colleges.filter(c=>saved.has(c.rank))},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='my-college-shortlist.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 async function load(){
-  try {const response=await fetch('colleges.json');if(!response.ok)throw new Error('Directory unavailable');colleges=validateCatalog(await response.json());render();}
+  try {const response=await fetch('colleges.json?v=20261213-4');if(!response.ok)throw new Error('Directory unavailable');colleges=validateCatalog(await response.json());render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
 }
 load();
