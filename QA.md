@@ -1,0 +1,16 @@
+# Navora verification
+
+- PASS: Native Node checks cover all 75 records, rank/round/merit/search filters, shortlist logic, empty results, review flags and source URL validation.
+- PASS: JavaScript syntax check.
+- PASS: Browser interaction checks for search, college modal, save/remove, shortlist export, pagination, funding view and reset filters.
+- PASS: Lavender primary theme and Navora title/wordmark verified in rendered page. Custom campus SVG loads and was visually inspected.
+- PASS: Responsive page width checks at 390px and desktop; table scrolling remains contained.
+- Data limitation: Admissions source notes distinguish explicit application-cycle evidence from unversioned official pages. Dates and funding are a research snapshot, not an automated live feed.
+
+Second edition checks: self-hosted fonts loaded in the browser; original logo renders; 390px viewport has no page overflow; Berea search returns one result; college modal opens and closes; reset restores results; console reports no errors. Footer reads Developed by Hasan Nawaz Shahzer · Designed by Rawha. Reduced-motion CSS disables decorative animation and smooth scrolling.
+
+100-college edition: native checks pass for 100 unique records, filters and college-100 shortlist logic. Browser confirms pages 76–100, persistent shortlist for college 100 after reload, and explicit earlier-cycle notes in Meredith’s detail panel. No console errors observed. Glass header, all original graphics and 390px page width checked. Footer credit uses Jannatul Ferdous Rawha’s full name.
+
+Soft botanical refinement: 100-record native checks and JS syntax pass. Browser confirms filter backdrop blur, Berea search, 13 EA II matches, keyboard reset to 100 colleges and no console errors. Mobile width at 390px remains within the viewport. Custom botanical artwork is local.
+
+Latest mobile refinement: checked at 390px and 320px. Filter controls use 16px text, larger touch targets, full-width round/funding inputs and reset action. Search, EA II filter (13 matches) and keyboard reset work; no console errors. Decorative orbits reduced for the narrowest viewport.
