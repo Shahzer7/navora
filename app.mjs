@@ -67,3 +67,9 @@ async function load(){
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
 }
 load();
+
+// Native, once-only entrances; content stays visible if observation is unavailable.
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}},{threshold:.08});
+ document.querySelectorAll('.section-rule,.filters,.guide').forEach(element=>{element.classList.add('reveal-pending');observer.observe(element);});
+}
