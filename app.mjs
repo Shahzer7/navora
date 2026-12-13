@@ -1,4 +1,4 @@
-import {offered, selectColleges, validateCatalog} from './catalog.mjs';
+import {offered, selectColleges, validateCatalog} from './catalog.mjs?v=20261213-4';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
