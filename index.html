@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="preload" href="navora-editorial.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261213-6">
+  <link rel="stylesheet" href="styles.css?v=20261213-7">
   <script type="module" src="app.mjs?v=20261213-6"></script>
 </head>
 <body>
@@ -57,14 +57,22 @@
     <section id="directory" class="directory" aria-labelledby="directory-title">
       <aside class="filters" aria-label="Filter colleges">
         <div class="filter-heading"><img src="navora-tulip-3d.png" width="31" height="31" alt=""><h2>Refine your search</h2></div>
+        <div class="filter-field filter-search">
         <label for="search">College or funding keyword</label>
         <input type="search" id="search" placeholder="Try a college name or scholarship" autocomplete="off">
+        </div>
+        <div class="filter-field filter-round">
         <label for="round">Application round</label>
         <select id="round"><option value="">All application rounds</option><option value="ed_i">Early Decision I</option><option value="ed_ii">Early Decision II</option><option value="ea_i">Early Action I</option><option value="ea_ii">Early Action II</option></select>
+        </div>
+        <div class="filter-field filter-merit">
         <label for="merit">International merit awards</label>
         <select id="merit"><option value="">All funding options</option><option value="Available">Merit scholarships available</option><option value="Not offered (general merit)">No general merit program</option><option value="Individual eligibility not verified">Eligibility needs checking</option></select>
+        </div>
+        <div class="filter-field filter-rank">
         <label for="rank">Ranking range</label>
-        <select id="rank"><option value="">Top 100</option><option value="75">Top 75</option><option value="25">Top 25</option><option value="50">Top 50</option></select>
+        <select id="rank"><option value="">Top 100</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="75">Top 75</option></select>
+        </div>
         <label class="checkbox"><input id="review" type="checkbox"><span>Show colleges with review notes</span></label>
         <button id="reset" class="text-button" type="button">Reset filters</button>
         <div class="filter-footnote"><strong>A note on ranking</strong><p>This list follows Niche’s ranking. Compare subjects, costs and financial aid before making your shortlist.</p><a href="https://www.niche.com/colleges/search/best-liberal-arts-colleges/" target="_blank" rel="noopener noreferrer">Read the Niche ranking</a></div>
