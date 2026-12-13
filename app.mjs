@@ -73,3 +73,5 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
  const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}},{threshold:.08});
  document.querySelectorAll('.section-rule,.filters,.guide').forEach(element=>{element.classList.add('reveal-pending');observer.observe(element);});
 }
+
+document.querySelectorAll('.path-card').forEach(link=>link.addEventListener('click',()=>requestAnimationFrame(()=>$('directory').scrollIntoView({block:'start'}))));
