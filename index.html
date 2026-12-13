@@ -6,11 +6,11 @@
   <meta name="description" content="Compare 100 US liberal arts colleges, application deadlines and international student funding. Find official sources and build your college shortlist.">
   <meta name="theme-color" content="#AD8DD4">
   <title>Navora | Colleges, deadlines & international funding</title>
-  <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-4">
+  <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="preload" href="navora-editorial.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261213-4">
-  <script type="module" src="app.mjs?v=20261213-5"></script>
+  <link rel="stylesheet" href="styles.css?v=20261213-6">
+  <script type="module" src="app.mjs?v=20261213-6"></script>
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -27,8 +27,8 @@
     <section class="introduction" aria-labelledby="page-title">
       <div class="intro-main">
         <p class="edition">The liberal arts college index / Fall 2027</p>
-        <h1 id="page-title">A smaller college.<br><em>A wider world.</em></h1>
-        <p class="lede">Find your place among 100 US liberal arts colleges. Compare application dates, understand international funding, and keep the colleges that matter to you.</p>
+        <h1 id="page-title">Your college search,<br><em>a little clearer.</em></h1>
+        <p class="lede">Explore 100 US liberal arts colleges, compare application deadlines, and check scholarships for international students. Save the colleges you want to return to.</p>
         <a href="#directory" class="browse-link">Browse the college index</a>
       </div>
       <aside class="hero-side">
@@ -36,9 +36,9 @@
           <div class="garden-orbit orbit-one" aria-hidden="true"></div><div class="garden-orbit orbit-two" aria-hidden="true"></div>
           <div class="glass-disc" aria-hidden="true"></div>
           <img class="sculpture" src="navora-tulip-3d.png" width="800" height="761" alt="A sculptural tulip with translucent lavender glass petals" fetchpriority="high">
-          <div class="floating-note note-colleges"><img src="illustration-college.svg" width="54" height="47" alt=""><span><strong>100 possibilities.</strong><small>One place to begin.</small></span></div>
-          <div class="floating-note note-grow"><span class="note-spark" aria-hidden="true">✧</span><span><small>Your next chapter</small><strong>Room to grow.</strong></span></div>
-          <span class="garden-caption">A future, taking shape.</span>
+          <div class="floating-note note-colleges"><img src="illustration-college.svg" width="54" height="47" alt=""><span><strong>100 colleges</strong><small>Deadlines, aid & official links</small></span></div>
+          <div class="floating-note note-grow"><span class="note-spark" aria-hidden="true">✧</span><span><small>Made for your research</small><strong>Keep your favorites.</strong></span></div>
+          <span class="garden-caption">The Navora college guide</span>
         </div>
         <div class="editors-note">
         <p class="note-title">Before you apply</p>
@@ -49,16 +49,16 @@
       </aside>
     </section>
     <section class="explore-path" aria-label="Explore Navora">
-      <a class="path-card" href="#colleges"><img src="illustration-college.svg" width="110" height="94" alt=""><span class="path-copy"><small>01 / DISCOVER</small><strong>Find your place.</strong><span>Explore all 100 colleges.</span></span><span class="path-arrow" aria-hidden="true">↗</span></a>
-      <a class="path-card" href="#deadlines"><img src="illustration-calendar.svg" width="110" height="94" alt=""><span class="path-copy"><small>02 / PLAN</small><strong>Make your next move.</strong><span>Compare every application round.</span></span><span class="path-arrow" aria-hidden="true">↗</span></a>
-      <a class="path-card" href="#funding"><img src="illustration-funding.svg" width="110" height="94" alt=""><span class="path-copy"><small>03 / FUND</small><strong>See what’s possible.</strong><span>Understand scholarships and aid.</span></span><span class="path-arrow" aria-hidden="true">↗</span></a>
+      <a class="path-card" href="#colleges"><img src="illustration-college.svg" width="110" height="94" alt=""><span class="path-copy"><small>01 / DISCOVER</small><strong>Browse colleges</strong><span>Explore all 100 colleges.</span></span><span class="path-arrow" aria-hidden="true">↗</span></a>
+      <a class="path-card" href="#deadlines"><img src="illustration-calendar.svg" width="110" height="94" alt=""><span class="path-copy"><small>02 / PLAN</small><strong>Check deadlines</strong><span>Compare every application round.</span></span><span class="path-arrow" aria-hidden="true">↗</span></a>
+      <a class="path-card" href="#funding"><img src="illustration-funding.svg" width="110" height="94" alt=""><span class="path-copy"><small>03 / FUND</small><strong>Explore funding</strong><span>Understand scholarships and aid.</span></span><span class="path-arrow" aria-hidden="true">↗</span></a>
     </section>
-    <div class="section-rule"><span>Colleges, considered carefully.</span><span>100 institutions · Official sources linked</span></div>
+    <div class="section-rule"><span>The college directory</span><span>100 institutions · Official sources linked</span></div>
     <section id="directory" class="directory" aria-labelledby="directory-title">
       <aside class="filters" aria-label="Filter colleges">
-        <h2>Refine your search</h2>
+        <div class="filter-heading"><img src="navora-tulip-3d.png" width="31" height="31" alt=""><h2>Refine your search</h2></div>
         <label for="search">College or funding keyword</label>
-        <input type="search" id="search" placeholder="Name, scholarship, full need…" autocomplete="off">
+        <input type="search" id="search" placeholder="Try a college name or scholarship" autocomplete="off">
         <label for="round">Application round</label>
         <select id="round"><option value="">All application rounds</option><option value="ed_i">Early Decision I</option><option value="ed_ii">Early Decision II</option><option value="ea_i">Early Action I</option><option value="ea_ii">Early Action II</option></select>
         <label for="merit">International merit awards</label>
@@ -67,7 +67,7 @@
         <select id="rank"><option value="">Top 100</option><option value="75">Top 75</option><option value="25">Top 25</option><option value="50">Top 50</option></select>
         <label class="checkbox"><input id="review" type="checkbox"><span>Show colleges with review notes</span></label>
         <button id="reset" class="text-button" type="button">Reset filters</button>
-        <div class="filter-footnote"><strong>A note on ranking</strong><p>One publisher’s order is a starting point. Funding, subjects and your own priorities matter too.</p><a href="https://www.niche.com/colleges/search/best-liberal-arts-colleges/" target="_blank" rel="noopener noreferrer">Read the Niche ranking</a></div>
+        <div class="filter-footnote"><strong>A note on ranking</strong><p>This list follows Niche’s ranking. Compare subjects, costs and financial aid before making your shortlist.</p><a href="https://www.niche.com/colleges/search/best-liberal-arts-colleges/" target="_blank" rel="noopener noreferrer">Read the Niche ranking</a></div>
       </aside>
       <div class="results-column">
         <div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title">All 100 colleges</h2></div><a class="download" href="colleges.json" download>Download data</a></div>
@@ -77,7 +77,7 @@
         <p id="result-status" class="sr-only" role="status"></p>
       </div>
     </section>
-    <section id="about" class="guide" aria-labelledby="guide-title"><div><p class="section-kicker">Keep the details in context</p><h2 id="guide-title">Read the dates.<br>Check the source.</h2></div><div class="guide-copy"><details><summary>Which year do these deadlines belong to?</summary><p>This guide targets first-year fall 2027 entry. Autumn deadlines generally fall in 2026; winter and spring deadlines in 2027. A date without a year on a college page is shown as posted, not independently confirmed for this cycle. Every detail panel includes the cycle evidence and source-check date.</p></details><details><summary>What is the difference between ED, EA and RD?</summary><p>Early Decision (ED) is binding: apply only if you are ready to enroll under the college’s agreement. Early Action (EA) and Regular Decision (RD) are generally nonbinding. A second round, ED II or EA II, has a separate deadline. Application, document, financial-aid and scholarship deadlines can be different.</p></details><details><summary>Does “full demonstrated need” mean a full scholarship?</summary><p>No. Each college calculates what your family can contribute. Meeting full demonstrated need means covering the remaining calculated need through its aid package, which can include work or loans. Merit awards and need-based aid have different eligibility rules. Full tuition also differs from the full cost of attendance.</p></details><details><summary>How does my shortlist work?</summary><p>Your shortlist is saved on this browser only. It does not create an account or sync across devices. Browser privacy settings or clearing site storage may remove it. You can download your shortlist as JSON from the shortlist view.</p></details><details><summary>Where does this information come from?</summary><p>The college list follows Niche’s 2027 ranking. Admissions dates and funding summaries use college websites linked in every detail panel. The research snapshot was checked December 13, 2026. Some records need further confirmation; this is not a live admissions feed or a substitute for the college’s instructions.</p></details></div></section>
+    <section id="about" class="guide" aria-labelledby="guide-title"><div><p class="section-kicker">A few things to know</p><h2 id="guide-title">Before you apply</h2></div><div class="guide-copy"><details><summary>Which year do these deadlines belong to?</summary><p>This guide targets first-year fall 2027 entry. Autumn deadlines generally fall in 2026; winter and spring deadlines in 2027. A date without a year on a college page is shown as posted, not independently confirmed for this cycle. Every detail panel includes the cycle evidence and source-check date.</p></details><details><summary>What is the difference between ED, EA and RD?</summary><p>Early Decision (ED) is binding: apply only if you are ready to enroll under the college’s agreement. Early Action (EA) and Regular Decision (RD) are generally nonbinding. A second round, ED II or EA II, has a separate deadline. Application, document, financial-aid and scholarship deadlines can be different.</p></details><details><summary>Does “full demonstrated need” mean a full scholarship?</summary><p>No. Each college calculates what your family can contribute. Meeting full demonstrated need means covering the remaining calculated need through its aid package, which can include work or loans. Merit awards and need-based aid have different eligibility rules. Full tuition also differs from the full cost of attendance.</p></details><details><summary>How does my shortlist work?</summary><p>Your shortlist is saved on this browser only. It does not create an account or sync across devices. Browser privacy settings or clearing site storage may remove it. You can download your shortlist as JSON from the shortlist view.</p></details><details><summary>Where does this information come from?</summary><p>The college list follows Niche’s 2027 ranking. Admissions dates and funding summaries use college websites linked in every detail panel. The research snapshot was checked December 13, 2026. Some records need further confirmation; this is not a live admissions feed or a substitute for the college’s instructions.</p></details></div></section>
   </main>
   <footer><a class="footer-name" href="#colleges">Navora</a><p>An independent research guide for international applicants.<span class="developer-credit">Developed by <strong>Hasan Nawaz Shahzer</strong> <span aria-hidden="true">·</span> Designed by <strong>Jannatul Ferdous Rawha</strong></span></p><a href="colleges.json" download>Download the 100-college dataset</a></footer>
   <dialog id="college-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span id="dialog-rank"></span><button id="close-dialog" type="button" aria-label="Close college details">Close</button></div><div id="college-content"></div></dialog>
