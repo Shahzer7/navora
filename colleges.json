@@ -40,7 +40,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.hmc.edu/admission/afford/international-student-financial-aid/so-scholarship/"
-      ]
+      ],
+      "id": "harvey-mudd-college",
+      "ranking_position_only": false
     },
     {
       "rank": 2,
@@ -64,7 +66,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Use the current Paths to Apply page; ED I is posted Nov 8. Aid must be requested at admission.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "pomona-college",
+      "ranking_position_only": false
     },
     {
       "rank": 3,
@@ -88,7 +92,9 @@
       "verification_status": "Review note before publication",
       "notes": "Official sources disagree about whether all merit supporting credentials are due Dec 1 or Jan 10. Use Dec 1 as the conservative priority date and confirm with CMC.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "claremont-mckenna-college",
+      "ranking_position_only": false
     },
     {
       "rank": 4,
@@ -112,7 +118,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Fall 2027 admissions table gives Jan 5 for ED II/RD and Dec 1, 2026 for Johnson; some prose on the same page still refers to 2025.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "washington-and-lee-university",
+      "ranking_position_only": false
     },
     {
       "rank": 5,
@@ -136,7 +144,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "For Class of 2031, international aid applicants other than Canadians submit aid documents only after admission, generally within seven days. Canadians have separate requirements.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "bowdoin-college",
+      "ranking_position_only": false
     },
     {
       "rank": 6,
@@ -160,7 +170,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Swarthmore calls ED I Fall ED and ED II Winter ED.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "swarthmore-college",
+      "ranking_position_only": false
     },
     {
       "rank": 7,
@@ -184,7 +196,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Use the current admissions/aid pages; older catalogs show different RD dates.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "williams-college",
+      "ranking_position_only": false
     },
     {
       "rank": 8,
@@ -208,7 +222,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Aid applications share admission deadlines. Recruited-athlete funding follows separate rules.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "davidson-college",
+      "ranking_position_only": false
     },
     {
       "rank": 9,
@@ -232,7 +248,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Admission deadlines and aid deadlines differ; current page extends ED II aid deadline to Feb 1.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "middlebury-college",
+      "ranking_position_only": false
     },
     {
       "rank": 10,
@@ -256,7 +274,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Dates explicitly identify fall 2027. ED is Nov 9, not the commonly repeated Nov 1.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "amherst-college",
+      "ranking_position_only": false
     },
     {
       "rank": 11,
@@ -280,7 +300,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "RD-to-ED II conversion may be requested by Feb 1; this does not extend the Jan 4 initial application deadline.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "hamilton-college",
+      "ranking_position_only": false
     },
     {
       "rank": 12,
@@ -304,7 +326,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Current site gives Jan 5 ED II; the legacy www1 site still gives Jan 1. Use current admission site.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "wellesley-college",
+      "ranking_position_only": false
     },
     {
       "rank": 13,
@@ -330,7 +354,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.wesleyan.edu/admission/undergraduate-admission/international/freeman-scholars.html"
-      ]
+      ],
+      "id": "wesleyan-university",
+      "ranking_position_only": false
     },
     {
       "rank": 14,
@@ -354,7 +380,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "The linked QuestBridge selection form explicitly lists fall 2027 dates. General applicants should also consult the first-year requirements page.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "vassar-college",
+      "ranking_position_only": false
     },
     {
       "rank": 15,
@@ -378,7 +406,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Barnard has ED and RD only; financial-aid and supporting-material deadlines differ.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "barnard-college",
+      "ranking_position_only": false
     },
     {
       "rank": 16,
@@ -402,7 +432,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Trinity University in San Antonio, Texas; different from Trinity College in Connecticut.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "trinity-university",
+      "ranking_position_only": false
     },
     {
       "rank": 17,
@@ -426,7 +458,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Admission Jan 4 and financial aid Jan 15 are different deadlines.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "colby-college",
+      "ranking_position_only": false
     },
     {
       "rank": 18,
@@ -450,7 +484,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Dec 1 scholarship priority applies regardless of admission round.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "university-of-richmond",
+      "ranking_position_only": false
     },
     {
       "rank": 19,
@@ -474,7 +510,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Application deadlines differ from interview-request deadlines; do not substitute the latter.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "bates-college",
+      "ranking_position_only": false
     },
     {
       "rank": 20,
@@ -498,7 +536,9 @@
       "verification_status": "Review note before publication",
       "notes": "Current first-year checklist gives Nov 1 ED I; an older news article gives Nov 15. Use checklist. RD-to-ED conversion rules are separate.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "colgate-university",
+      "ranking_position_only": false
     },
     {
       "rank": 21,
@@ -522,7 +562,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "International aid eligibility and limited places should be checked before applying ED.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "haverford-college",
+      "ranking_position_only": false
     },
     {
       "rank": 22,
@@ -548,7 +590,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://cdn.carleton.edu/uploads/sites/848/2024/10/Carleton_AcademicCatalog_2024-25_v2.pdf#page=871"
-      ]
+      ],
+      "id": "carleton-college",
+      "ranking_position_only": false
     },
     {
       "rank": 23,
@@ -572,7 +616,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Jan 15 is also the international scholarship priority date. Wabash is a college for men; check admission eligibility.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "wabash-college",
+      "ranking_position_only": false
     },
     {
       "rank": 24,
@@ -596,7 +642,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Amounts are as currently posted and competitive; not guaranteed. Admission application explicitly labeled 2026–27.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "grinnell-college",
+      "ranking_position_only": false
     },
     {
       "rank": 25,
@@ -620,7 +668,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Merit and talent aid are distinct; confirm which talent programs accept international applicants and their supplemental deadlines.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "kenyon-college",
+      "ranking_position_only": false
     },
     {
       "rank": 26,
@@ -646,7 +696,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.holycross.edu/admissions-aid/tuition-financial-aid/scholarships-grants"
-      ]
+      ],
+      "id": "college-of-the-holy-cross",
+      "ranking_position_only": false
     },
     {
       "rank": 27,
@@ -670,7 +722,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Continental Scholarship has geographic selection criteria; review the international applicant page.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "reed-college",
+      "ranking_position_only": false
     },
     {
       "rank": 28,
@@ -694,7 +748,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Admission page explicitly gives Jan 10, 2027 ED II/RD. International aid availability is limited.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "bucknell-university",
+      "ranking_position_only": false
     },
     {
       "rank": 29,
@@ -720,7 +776,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants"
-      ]
+      ],
+      "id": "smith-college",
+      "ranking_position_only": false
     },
     {
       "rank": 30,
@@ -744,7 +802,9 @@
       "verification_status": "Review note before publication",
       "notes": "Current dates page has weekday labels that may be stale; month/day verified but cycle requires reconfirmation.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "macalester-college",
+      "ranking_position_only": false
     },
     {
       "rank": 31,
@@ -768,7 +828,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Feb 1 is a conversion deadline after a timely initial application; ED II application itself is Jan 15.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "lafayette-college",
+      "ranking_position_only": false
     },
     {
       "rank": 32,
@@ -792,7 +854,9 @@
       "verification_status": "Review note before publication",
       "notes": "Official counselor page contains conflicting RD prose, but main application grid gives Jan 15. Confirm before publication.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "furman-university",
+      "ranking_position_only": false
     },
     {
       "rank": 33,
@@ -816,7 +880,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Music/talent scholarship and nursing supplements may have additional requirements.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "st-olaf-college",
+      "ranking_position_only": false
     },
     {
       "rank": 34,
@@ -840,7 +906,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Merit is automatic; need-based assistance requires a separate aid application.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "mount-holyoke-college",
+      "ranking_position_only": false
     },
     {
       "rank": 35,
@@ -864,7 +932,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Rolling admission depends on space. Funding page lists a $5,750 annual student-loan assumption; confirm for 2027.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "thomas-aquinas-college",
+      "ranking_position_only": false
     },
     {
       "rank": 36,
@@ -888,7 +958,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Need assessment uses Whitman International Student Financial Aid Application; request aid when applying.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "whitman-college",
+      "ranking_position_only": false
     },
     {
       "rank": 37,
@@ -912,7 +984,9 @@
       "verification_status": "Review note before publication",
       "notes": "Current first-year page gives Jan 10; older Facts & Figures gives Jan 12. Use current page.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "pitzer-college",
+      "ranking_position_only": false
     },
     {
       "rank": 38,
@@ -936,7 +1010,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Automatic merit consideration; request need-based aid with application.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "denison-university",
+      "ranking_position_only": false
     },
     {
       "rank": 39,
@@ -960,7 +1036,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Do not apply the domestic full-need guarantee to international applicants; international page describes aid as limited.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "occidental-college",
+      "ranking_position_only": false
     },
     {
       "rank": 40,
@@ -984,7 +1062,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Illinois institution, not Wheaton College Massachusetts. Transfer and Conservatory deadlines may differ.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "wheaton-college-illinois",
+      "ranking_position_only": false
     },
     {
       "rank": 41,
@@ -1008,7 +1088,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Use admission deadlines, not later financial-aid document dates.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "rhodes-college",
+      "ranking_position_only": false
     },
     {
       "rank": 42,
@@ -1032,7 +1114,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "International awards do not cover all incidental costs beyond tuition, housing, meals and university fees.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "sewanee-the-university-of-the-south",
+      "ranking_position_only": false
     },
     {
       "rank": 43,
@@ -1056,7 +1140,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "International-specific May 1 deadline supersedes general rolling-admission guidance. Round names are not listed on international page.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "university-of-virginia-s-college-at-wise",
+      "ranking_position_only": false
     },
     {
       "rank": 44,
@@ -1080,7 +1166,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "RD-to-ED II conversion allowed later than initial deadline; do not treat conversion as new-application deadline.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "union-college-new-york",
+      "ranking_position_only": false
     },
     {
       "rank": 45,
@@ -1104,7 +1192,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Arts/portfolio and financial-aid requirements can differ from the main application deadline.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "colorado-college",
+      "ranking_position_only": false
     },
     {
       "rank": 46,
@@ -1131,7 +1221,9 @@
       "additional_official_sources": [
         "https://www.skidmore.edu/financial-aid/faq.php",
         "https://jobs.skidmore.edu/admissions/aid/typesofaid.php"
-      ]
+      ],
+      "id": "skidmore-college",
+      "ranking_position_only": false
     },
     {
       "rank": 47,
@@ -1155,7 +1247,9 @@
       "verification_status": "Review note before publication",
       "notes": "International page does not list ED II, but main first-year page does. Confirm international ED II eligibility and award amount.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "wofford-college",
+      "ranking_position_only": false
     },
     {
       "rank": 48,
@@ -1181,7 +1275,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://hope.edu/admissions/scholarships.html"
-      ]
+      ],
+      "id": "hope-college",
+      "ranking_position_only": false
     },
     {
       "rank": 49,
@@ -1207,7 +1303,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.hsc.edu/admission-and-financial-aid/financial-aid/types-of-aid/scholarship-awards"
-      ]
+      ],
+      "id": "hampden-sydney-college",
+      "ranking_position_only": false
     },
     {
       "rank": 50,
@@ -1233,7 +1331,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.gettysburg.edu/admissions-aid/financial-aid"
-      ]
+      ],
+      "id": "gettysburg-college",
+      "ranking_position_only": false
     },
     {
       "rank": 51,
@@ -1257,7 +1357,9 @@
       "verification_status": "Review note before publication",
       "notes": "International need-based aid is verified; do not promise a named merit scholarship without checking international eligibility.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "trinity-college-connecticut",
+      "ranking_position_only": false
     },
     {
       "rank": 52,
@@ -1281,7 +1383,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "International aid excludes certain mandatory insurance and visa-related expenses. Complete international aid requirements by the chosen round deadline.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "dickinson-college",
+      "ranking_position_only": false
     },
     {
       "rank": 53,
@@ -1305,7 +1409,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Applicants outside the US needing a new F-1 visa are directed to Feb 15; students already in the US on F-1 may follow the ED/EA round dates. Confirm route with admissions.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "lake-forest-college",
+      "ranking_position_only": false
     },
     {
       "rank": 54,
@@ -1329,7 +1435,9 @@
       "verification_status": "Review note before publication",
       "notes": "Jul 31 comes from an older official residential catalog; fall 2027 deadline and ED/EA availability remain unverified. Do not publish as confirmed 2027.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "ouachita-baptist-university",
+      "ranking_position_only": false
     },
     {
       "rank": 55,
@@ -1353,7 +1461,9 @@
       "verification_status": "Review note before publication",
       "notes": "Some admission text still labels an earlier cycle. Month/day is posted currently; reconfirm fall 2027.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "bryn-mawr-college",
+      "ranking_position_only": false
     },
     {
       "rank": 56,
@@ -1377,7 +1487,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Conservatory EA application is Nov 1, not Dec 1; ED II audition route unavailable in the published conservatory schedule.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "lawrence-university",
+      "ranking_position_only": false
     },
     {
       "rank": 57,
@@ -1401,7 +1513,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Premier scholarships require separate applications. International page recommends EA/RD for applicants needing significant funding; typical self-funding remains necessary.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "centre-college",
+      "ranking_position_only": false
     },
     {
       "rank": 58,
@@ -1425,7 +1539,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Main current page gives ED II Feb 1 and RD Mar 1. Older Canadian page gives Feb 2 and should not override it.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "st-lawrence-university",
+      "ranking_position_only": false
     },
     {
       "rank": 59,
@@ -1449,7 +1565,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "International scholarship eligibility is individualized and subject to funding; no fixed universal award amount.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "new-college-of-florida",
+      "ranking_position_only": false
     },
     {
       "rank": 60,
@@ -1473,7 +1591,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Women’s college; check admission eligibility. Gordon Zeto is competitive and is not an automatic full scholarship.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "spelman-college",
+      "ranking_position_only": false
     },
     {
       "rank": 61,
@@ -1497,7 +1617,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Use international application page for February 15 RD; funding promises for Pennsylvania/Ohio domestic residents do not apply automatically.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "allegheny-college",
+      "ranking_position_only": false
     },
     {
       "rank": 62,
@@ -1523,7 +1645,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://morris.umn.edu/admissions/apply"
-      ]
+      ],
+      "id": "university-of-minnesota-morris",
+      "ranking_position_only": false
     },
     {
       "rank": 63,
@@ -1547,7 +1671,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Current 2027–28 page lists EA II Dec 1; older social posts list Dec 15. December 15 is the current notification date.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "earlham-college",
+      "ranking_position_only": false
     },
     {
       "rank": 64,
@@ -1571,7 +1697,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "EA Jan 1 and RD Mar 1 are international-specific. Later applications considered only if space and aid remain.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "luther-college",
+      "ranking_position_only": false
     },
     {
       "rank": 65,
@@ -1595,7 +1723,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Domestic EA I/EA II/RD dates do not apply to international applicants. All international components due Nov 30.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "berea-college",
+      "ranking_position_only": false
     },
     {
       "rank": 66,
@@ -1619,7 +1749,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Fall 2027 explicitly labeled. Need-based aid requires CSS Profile or ISDOF.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "hobart-and-william-smith-colleges",
+      "ranking_position_only": false
     },
     {
       "rank": 67,
@@ -1643,7 +1775,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "International page gives Mar 1 preferred fall deadline; general and international deposit/notification dates differ.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "millsaps-college",
+      "ranking_position_only": false
     },
     {
       "rank": 68,
@@ -1669,7 +1803,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://gustavus.edu/admission-aid/financial-aid/scholarships"
-      ]
+      ],
+      "id": "gustavus-adolphus-college",
+      "ranking_position_only": false
     },
     {
       "rank": 69,
@@ -1693,7 +1829,9 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Expedited RD Jan 5 and standard RD Feb 15 are separate options. Some domestic named scholarships exclude international applicants.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "college-of-wooster",
+      "ranking_position_only": false
     },
     {
       "rank": 70,
@@ -1719,7 +1857,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.oberlin.edu/admissions-and-aid/conservatory/undergraduate-applicants"
-      ]
+      ],
+      "id": "oberlin-college",
+      "ranking_position_only": false
     },
     {
       "rank": 71,
@@ -1743,7 +1883,9 @@
       "verification_status": "Review note before publication",
       "notes": "International deadlines page gives the month/day; general first-year page still says fall 2026. Reconfirm fall 2027 and scholarship amount.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "university-of-puget-sound",
+      "ranking_position_only": false
     },
     {
       "rank": 72,
@@ -1767,7 +1909,9 @@
       "verification_status": "Review note before publication",
       "notes": "Feb 1 is a priority deadline. International institutional aid eligibility remains unresolved; general merit pages are not proof of international eligibility.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "virginia-military-institute",
+      "ranking_position_only": false
     },
     {
       "rank": 73,
@@ -1793,7 +1937,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.fandm.edu/scholarships/"
-      ]
+      ],
+      "id": "franklin-marshall-college",
+      "ranking_position_only": false
     },
     {
       "rank": 74,
@@ -1819,7 +1965,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.conncoll.edu/admission/scholarships-and-grants/"
-      ]
+      ],
+      "id": "connecticut-college",
+      "ranking_position_only": false
     },
     {
       "rank": 75,
@@ -1843,7 +1991,9 @@
       "verification_status": "Review note before publication",
       "notes": "International page gives Nov 15 EA; older/general pages show Nov 1. Use international page. RD Apr 1 is international fall deadline.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "augustana-college-illinois",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 1",
@@ -1869,7 +2019,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.depauw.edu/admission-aid/scholarships-aid/apply-for-aid/prospective-students/"
-      ]
+      ],
+      "id": "depauw-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Oct 31",
@@ -1893,7 +2045,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Dates and funding are transcribed from the linked official pages. Reconfirm the fall 2027 cycle and international eligibility before applying.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "transylvania-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -1919,7 +2073,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.hendrix.edu/financialaid/default.aspx?id=240"
-      ]
+      ],
+      "id": "hendrix-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -1945,7 +2101,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.westmont.edu/pre-go-live-resources/_migration/2026-08-21/admissions/international-students.html"
-      ]
+      ],
+      "id": "westmont-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -1969,7 +2127,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Use the Manchester undergraduate deadlines, not UNH graduate or Durham deadlines. Do not apply graduate-only Innovation Award amounts to this listing.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "university-of-new-hampshire-at-manchester",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -1993,7 +2153,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Rolling admissions have no strict application deadline. Leave time for financial certification, I-20 issuance and the visa process. Confirm scholarship values for the entering class.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "st-norbert-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 16",
@@ -2019,7 +2181,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.muhlenberg.edu/wp-content/uploads/early-decision-agreement.pdf"
-      ]
+      ],
+      "id": "muhlenberg-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Dec 15",
@@ -2045,7 +2209,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/"
-      ]
+      ],
+      "id": "washington-jefferson-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Not applicable",
@@ -2072,7 +2238,9 @@
       "additional_official_sources": [
         "https://www.linfield.edu/admission/apply/dates-and-deadlines.html",
         "https://www.linfield.edu/admission/visit/visit-weekend/rules.html"
-      ]
+      ],
+      "id": "linfield-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 1",
@@ -2099,7 +2267,9 @@
       "additional_official_sources": [
         "https://willamette.edu/admissions/international/",
         "https://willamette.edu/admissions/apply/undergrad/"
-      ]
+      ],
+      "id": "willamette-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 15",
@@ -2125,7 +2295,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.scrippscollege.edu/admission/apply/international-applicants"
-      ]
+      ],
+      "id": "scripps-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 15",
@@ -2149,7 +2321,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Dates and funding are transcribed from the linked official pages. Reconfirm the fall 2027 cycle and international eligibility before applying.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "juniata-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "1st Tue in Nov",
@@ -2175,7 +2349,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.southwestern.edu/scholarships-financial-aid/scholarships/"
-      ]
+      ],
+      "id": "southwestern-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -2199,7 +2375,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "These two institutions share an admission timeline and international application resources. Confirm your institution selection and current award terms.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "saint-john-s-university-minnesota",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 15",
@@ -2225,7 +2403,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.washcoll.edu/admissions/admitted/available-scholarships.php"
-      ]
+      ],
+      "id": "washington-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 15",
@@ -2249,7 +2429,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Scholarship amounts do not equal the full cost of attendance. Confirm the Global Leadership Scholarship process, remaining family contribution and the current entering-year award levels.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "kalamazoo-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 1",
@@ -2273,7 +2455,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Dates and funding are transcribed from the linked official pages. Reconfirm the fall 2027 cycle and international eligibility before applying.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "drew-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Not listed",
@@ -2299,7 +2483,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.claflin.edu/admissions-aid/scholarships-and-grants"
-      ]
+      ],
+      "id": "claflin-university",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Not verified",
@@ -2323,7 +2509,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "The older official catalog gives ED Oct 30, EA Dec 1 and RD priority Feb 15. The available institutional aid form refers to the prior academic cycle. These have not been promoted to confirmed fall 2027 dates.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "meredith-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -2347,7 +2535,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "These two institutions share an admission timeline and international application resources. Confirm your institution selection and current award terms.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "college-of-saint-benedict",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 1",
@@ -2371,7 +2561,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Admissions determines international merit awards. Confirm current award values and remaining costs; no full-need commitment is stated.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "st-mary-s-college-of-maryland",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Not verified",
@@ -2398,7 +2590,9 @@
       "additional_official_sources": [
         "https://www.anselm.edu/admission/apply",
         "https://www.anselm.edu/admission/tuition-aid/new-students"
-      ]
+      ],
+      "id": "saint-anselm-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -2422,7 +2616,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "General admissions dates are shown; confirm the earlier visa-processing deadline for international applicants. Posted scholarship values explicitly belong to 2026–27 and may change.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "maryville-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "—",
@@ -2448,7 +2644,9 @@
       "checked_date": "2026-12-13",
       "additional_official_sources": [
         "https://www.austincollege.edu/admission/scholarships"
-      ]
+      ],
+      "id": "austin-college",
+      "ranking_position_only": false
     },
     {
       "ed_i": "Nov 1",
@@ -2472,7 +2670,9 @@
       "verification_status": "Review: cycle, eligibility or source notes require confirmation",
       "notes": "Application deadline is 11:59 p.m. Pacific Time. Use the college’s international aid application; CSS Profile is not accepted in its place. This is the final listing on Niche’s positions 76–100 page; that listing has no visible numeric badge.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": []
+      "additional_official_sources": [],
+      "id": "lewis-clark-college",
+      "ranking_position_only": true
     }
   ]
 }

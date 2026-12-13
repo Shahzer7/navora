@@ -14,3 +14,7 @@ Second edition checks: self-hosted fonts loaded in the browser; original logo re
 Soft botanical refinement: 100-record native checks and JS syntax pass. Browser confirms filter backdrop blur, Berea search, 13 EA II matches, keyboard reset to 100 colleges and no console errors. Mobile width at 390px remains within the viewport. Custom botanical artwork is local.
 
 Latest mobile refinement: checked at 390px and 320px. Filter controls use 16px text, larger touch targets, full-width round/funding inputs and reset action. Search, EA II filter (13 matches) and keyboard reset work; no console errors. Decorative orbits reduced for the narrowest viewport.
+
+Audit repair checks: 100-record assertions pass, including malformed renderer fields, duplicate IDs, unsafe additional source URLs, apostrophe-insensitive search and 100 generated fallback entries. Browser: mobile card layout at 390px; page bounds at 320px; Save retains keyboard focus in the dialog; saved selection survives reload; review filter returns 41; plain HTML page has 100 articles and zero scripts. Full screen-reader testing was not performed.
+
+Final audit browser pass: a Saint John's search is encoded in the URL and produces one result after reload; deadline cards expose ED I, ED II, EA I, EA II and regular/international labels; console error list is empty. Existing mobile/glass publication verified at c902182163a68c81db68c63e11bfec431bf15f35 before these audit repairs.

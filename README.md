@@ -19,3 +19,9 @@ Developed by Hasan Nawaz Shahzer. Designed by Jannatul Ferdous Rawha.
 ## Custom domain
 
 No domain is currently registered for this project. Keep GitHub Pages on the existing URL until ownership and DNS are configured. Do not add an unowned domain to CNAME or Pages settings.
+
+## Research and accessibility
+
+Read [AUDIT.md](AUDIT.md) for the findings, completed repairs and remaining limitations. [directory.html](directory.html) contains all 100 records without JavaScript.
+
+When changing colleges.json, preserve immutable college IDs, update source/cycle notes, run `node build-directory.mjs`, then `node check.mjs`. Commit directory.html with the data change. The source-check workflow checks this consistency on pushes and pull requests.

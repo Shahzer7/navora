@@ -1,17 +1,35 @@
-import {offered, selectColleges, validateCatalog} from './catalog.mjs?v=20261213-4';
+import {offered, selectColleges, validateCatalog} from './catalog.mjs?v=20261213-audit1';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sourceLink = (url,label) => { try { return new URL(url).protocol==='https:' ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : ''; } catch { return ''; } };
-const shortDate = value => value === '—' ? 'Not offered' : value;
+const shortDate = value => value === '—' ? 'Not listed' : value;
 let colleges = [], page = 1;
-let saved = new Set();
-try { const stored=JSON.parse(localStorage.getItem('atlas-shortlist')||'[]'); if(Array.isArray(stored)) saved=new Set(stored.filter(n=>Number.isInteger(n)&&n>=1&&n<=100)); }
-catch { notice('Browser storage is unavailable. Your shortlist will last for this visit.'); }
+let saved = new Set(), storedIds = null;
+try {
+  const current=localStorage.getItem('navora-shortlist');
+  if(current!==null){const ids=JSON.parse(current);if(!Array.isArray(ids))throw new Error('Invalid shortlist');storedIds=ids.filter(id=>typeof id==='string');}
+  else{const legacy=JSON.parse(localStorage.getItem('atlas-shortlist')||'[]');if(Array.isArray(legacy))saved=new Set(legacy.filter(n=>Number.isInteger(n)&&n>=1&&n<=100));}
+} catch { notice('Your saved colleges could not be restored. You can still make a shortlist during this visit.'); }
+function persistSaved(){
+  try{localStorage.setItem('navora-shortlist',JSON.stringify(colleges.filter(c=>saved.has(c.rank)).map(c=>c.id)));}
+  catch{notice('Your shortlist could not be saved to this browser. Download it to keep a copy.');}
+}
 
 function notice(message){$('storage-notice').textContent=message;$('storage-notice').hidden=false;}
 function view(){const key=location.hash.slice(1);return ['deadlines','funding','shortlist'].includes(key)?key:'colleges';}
 function filters(){return {query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,review:$('review').checked,shortlist:view()==='shortlist'};}
+function restoreFilters(){
+  const params=new URL(location.href).searchParams;
+  $('search').value=(params.get('q')||'').slice(0,150);
+  for(const id of ['round','merit','rank']){const value=params.get(id)||'';$(id).value=[...$(id).options].some(option=>option.value===value)?value:'';}
+  $('review').checked=params.get('review')==='1';
+}
+function syncFilterUrl(){
+  const url=new URL(location.href),values={q:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,review:$('review').checked?'1':''};
+  for(const [key,value] of Object.entries(values)){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
+  history.replaceState(null,'',url);
+}
 function saveButton(c){const active=saved.has(c.rank);return `<button class="save-button ${active?'saved':''}" data-save="${c.rank}" aria-pressed="${active}" aria-label="${active?'Remove':'Save'} ${esc(c.college)}${active?' from shortlist':' to shortlist'}">${active?'Saved':'Save'}</button>`;}
 function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}">${esc(c.college)}</button>${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
 function render(){
@@ -24,24 +42,31 @@ function render(){
   $('saved-count').textContent=saved.size;
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   document.querySelector('.download').textContent=current==='shortlist'?'Download shortlist':'Download data';
-  document.querySelector('.download').dataset.shortlist=current==='shortlist'?'true':'false';
   let result='';
   if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'You haven’t saved any colleges yet.':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Use Save beside a college to keep it here.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button></div>`;
   else if(current==='funding') result='<div class="funding-list">'+shown.map(c=>`<article class="funding-row"><div class="college-name">${titleCell(c)}</div><div class="funding-copy"><p>${esc(c.international_funding)}</p><p class="aid-note"><strong>Scholarship timing:</strong> ${esc(c.scholarship_priority_or_supplement_deadline)}</p><button class="details-link" data-college="${c.rank}">Funding details & sources</button></div>${saveButton(c)}</article>`).join('')+'</div>';
   else {
     const deadline=current==='deadlines';
-    result=`<div class="table-scroll" role="region" aria-label="College comparison" tabindex="0"><table><thead><tr><th scope="col">College <span>Niche rank</span></th>${deadline?'<th scope="col">ED I</th><th scope="col">ED II</th><th scope="col">EA I</th><th scope="col">EA II</th>':'<th scope="col">ED II</th>'}<th scope="col">Regular decision</th>${deadline?'':'<th scope="col">International funding</th>'}<th scope="col"><span class="sr-only">Shortlist</span></th></tr></thead><tbody>`+shown.map(c=>`<tr><th scope="row"><div class="college-name">${titleCell(c)}</div></th>${deadline?['ed_i','ed_ii','ea_i','ea_ii'].map(k=>`<td class="date ${offered(c[k])?'':'muted'}">${esc(shortDate(c[k]))}</td>`).join(''):`<td class="date ${offered(c.ed_ii)?'':'muted'}">${esc(shortDate(c.ed_ii))}</td>`}<td class="date regular-date">${esc(c.regular_or_other)}</td>${deadline?'':`<td class="funding-summary">${esc(c.international_funding)}</td>`}<td>${saveButton(c)}</td></tr>`).join('')+'</tbody></table></div>';
+    result=`<div class="table-scroll" role="region" aria-label="College comparison" tabindex="0"><table role="table" class="${deadline?'deadlines-table':'college-table'}"><thead><tr><th scope="col">College <span>Niche list position</span></th>${deadline?'<th scope="col">ED I</th><th scope="col">ED II</th><th scope="col">EA I</th><th scope="col">EA II</th>':'<th scope="col">ED II</th>'}<th scope="col">Regular decision</th>${deadline?'':'<th scope="col">International funding</th>'}<th scope="col"><span class="sr-only">Shortlist</span></th></tr></thead><tbody>`+shown.map(c=>`<tr role="row"><th scope="row" role="rowheader"><div class="college-name">${titleCell(c)}</div></th>${deadline?['ed_i','ed_ii','ea_i','ea_ii'].map(k=>`<td role="cell" data-label="${({ed_i:'ED I',ed_ii:'ED II',ea_i:'EA I',ea_ii:'EA II'})[k]}" class="date ${offered(c[k])?'':'muted'}">${esc(shortDate(c[k]))}</td>`).join(''):`<td role="cell" data-label="ED II" class="date ${offered(c.ed_ii)?'':'muted'}">${esc(shortDate(c.ed_ii))}</td>`}<td role="cell" data-label="Regular / international" class="date regular-date">${esc(c.regular_or_other)}</td>${deadline?'':`<td role="cell" data-label="International funding" class="funding-summary">${esc(c.international_funding)}</td>`}<td role="cell" class="save-cell">${saveButton(c)}</td></tr>`).join('')+'</tbody></table></div>';
   }
   $('results').innerHTML=result;$('results').setAttribute('aria-busy','false');
   $('pagination').hidden=!matches.length;$('previous').disabled=page===1;$('next').disabled=page===pages;
   $('range').textContent=matches.length?`${(page-1)*25+1}–${Math.min(page*25,matches.length)} of ${matches.length} colleges`:'';
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
-function reset(){for(const id of ['search','round','merit','rank'])$(id).value='';$('review').checked=false;page=1;render();}
-function toggleSaved(rank){if(saved.has(rank))saved.delete(rank);else saved.add(rank);try{localStorage.setItem('atlas-shortlist',JSON.stringify([...saved]));}catch{notice('Your shortlist could not be saved to this browser. It remains available during this visit.');}render();if($('college-dialog').open)showCollege(rank,false);}
+function reset(){for(const id of ['search','round','merit','rank'])$(id).value='';$('review').checked=false;page=1;syncFilterUrl();render();}
+function toggleSaved(rank){
+  const dialog=$('college-dialog'),inDialog=dialog.open;
+  if(saved.has(rank))saved.delete(rank);else saved.add(rank);
+  persistSaved();render();
+  if(inDialog){
+    const button=dialog.querySelector(`[data-save="${rank}"]`),active=saved.has(rank),c=colleges.find(c=>c.rank===rank);
+    button.classList.toggle('saved',active);button.setAttribute('aria-pressed',String(active));button.setAttribute('aria-label',`${active?'Remove':'Save'} ${c.college}${active?' from shortlist':' to shortlist'}`);button.textContent=active?'Saved':'Save';button.focus({preventScroll:true});
+  }else{($('results').querySelector(`[data-save="${rank}"]`)||$('directory-title')).focus({preventScroll:true});}
+}
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
-  $('dialog-rank').textContent=`Niche 2027 · Rank ${c.rank}`;
+  $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
   $('college-content').innerHTML=`<h2 id="dialog-title">${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}</div><h3>Application deadlines</h3><p class="detail-caption">Target entry: fall 2027. Dates without a year are shown as posted.</p><dl class="deadline-grid">${[['Early Decision I','ed_i'],['Early Decision II','ed_ii'],['Early Action I','ea_i'],['Early Action II','ea_ii'],['Regular / international route','regular_or_other']].map(([label,key])=>`<div><dt>${label}</dt><dd>${esc(shortDate(c[key]))}</dd></div>`).join('')}</dl><h3>International scholarships & aid</h3><p>${esc(c.international_funding)}</p><dl class="detail-list"><div><dt>Financial aid deadline</dt><dd>${esc(c.financial_aid_deadline)}</dd></div><div><dt>Scholarship timing</dt><dd>${esc(c.scholarship_priority_or_supplement_deadline)}</dd></div></dl><section class="source-note"><h3>What to confirm</h3><p>${esc(c.notes)}</p><p class="detail-caption">${esc(c.cycle_evidence)}. Source check: ${esc(c.checked_date)}.</p></section><h3>Go to the source</h3><div class="source-links">${sourceLink(c.deadline_source,'Admissions & deadlines')}${sourceLink(c.international_aid_source,'International funding')}${(c.additional_official_sources||[]).map((u,i)=>sourceLink(u,`Additional official source ${i+1}`)).join('')}${sourceLink(c.ranking_source,'Niche ranking')}</div>`;
   if(open)$('college-dialog').showModal();
 }
@@ -51,21 +76,24 @@ document.addEventListener('click',event=>{
   if(save)toggleSaved(Number(save.dataset.save));
   if(event.target.closest('[data-empty-reset]')){reset();if(view()==='shortlist'&&!saved.size)location.hash='colleges';}
 });
-for(const id of ['search','round','merit','rank','review'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;render();});
+for(const id of ['search','round','merit','rank','review'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
 $('reset').addEventListener('click',reset);
+$('show-review').addEventListener('click',()=>{$('review').checked=true;page=1;syncFilterUrl();render();$('directory-title').focus({preventScroll:true});});
 $('previous').addEventListener('click',()=>{page--;render();$('directory-title').scrollIntoView({block:'start'});});
 $('next').addEventListener('click',()=>{page++;render();$('directory-title').scrollIntoView({block:'start'});});
 $('close-dialog').addEventListener('click',()=>$('college-dialog').close());
 $('college-dialog').addEventListener('click',event=>{if(event.target===$('college-dialog')){const b=event.target.getBoundingClientRect();if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom)event.target.close();}});
 window.addEventListener('hashchange',()=>{page=1;render();});
+window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 document.querySelector('.download').addEventListener('click',event=>{
   if(view()!=='shortlist')return;event.preventDefault();
   const blob=new Blob([JSON.stringify({saved_colleges:colleges.filter(c=>saved.has(c.rank))},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='my-college-shortlist.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261213-4');if(!response.ok)throw new Error('Directory unavailable');colleges=validateCatalog(await response.json());render();}
+  try {const response=await fetch('colleges.json?v=20261213-audit1');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
 }
+restoreFilters();
 load();
 
 // Native, once-only entrances; content stays visible if observation is unavailable.
