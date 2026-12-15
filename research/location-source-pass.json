@@ -1,0 +1,1116 @@
+[
+  {
+    "rank": 1,
+    "college": "Harvey Mudd College",
+    "location": null
+  },
+  {
+    "rank": 2,
+    "college": "Pomona College",
+    "location": null
+  },
+  {
+    "rank": 3,
+    "college": "Claremont McKenna College",
+    "location": null
+  },
+  {
+    "rank": 4,
+    "college": "Washington and Lee University",
+    "location": null
+  },
+  {
+    "rank": 5,
+    "college": "Bowdoin College",
+    "location": null
+  },
+  {
+    "rank": 6,
+    "college": "Swarthmore College",
+    "location": null
+  },
+  {
+    "rank": 7,
+    "college": "Williams College",
+    "location": null
+  },
+  {
+    "rank": 8,
+    "college": "Davidson College",
+    "location": null
+  },
+  {
+    "rank": 9,
+    "college": "Middlebury College",
+    "location": null
+  },
+  {
+    "rank": 10,
+    "college": "Amherst College",
+    "location": null
+  },
+  {
+    "rank": 11,
+    "college": "Hamilton College",
+    "location": {
+      "city": "Clinton",
+      "state": "NY",
+      "source_url": "https://www.hamilton.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 12,
+    "college": "Wellesley College",
+    "location": null
+  },
+  {
+    "rank": 13,
+    "college": "Wesleyan University",
+    "location": null
+  },
+  {
+    "rank": 14,
+    "college": "Vassar College",
+    "location": null
+  },
+  {
+    "rank": 15,
+    "college": "Barnard College",
+    "location": null
+  },
+  {
+    "rank": 16,
+    "college": "Trinity University",
+    "location": null
+  },
+  {
+    "rank": 17,
+    "college": "Colby College",
+    "location": null
+  },
+  {
+    "rank": 18,
+    "college": "University of Richmond",
+    "location": null
+  },
+  {
+    "rank": 19,
+    "college": "Bates College",
+    "location": null
+  },
+  {
+    "rank": 20,
+    "college": "Colgate University",
+    "location": {
+      "city": "Hamilton",
+      "state": "NY",
+      "source_url": "https://www.colgate.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 21,
+    "college": "Haverford College",
+    "location": null
+  },
+  {
+    "rank": 22,
+    "college": "Carleton College",
+    "location": null
+  },
+  {
+    "rank": 23,
+    "college": "Wabash College",
+    "location": null
+  },
+  {
+    "rank": 24,
+    "college": "Grinnell College",
+    "location": null
+  },
+  {
+    "rank": 25,
+    "college": "Kenyon College",
+    "location": null
+  },
+  {
+    "rank": 26,
+    "college": "College of the Holy Cross",
+    "location": {
+      "city": "Worcester",
+      "state": "MA",
+      "source_url": "https://www.holycross.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 27,
+    "college": "Reed College",
+    "location": null
+  },
+  {
+    "rank": 28,
+    "college": "Bucknell University",
+    "location": null
+  },
+  {
+    "rank": 29,
+    "college": "Smith College",
+    "location": null
+  },
+  {
+    "rank": 30,
+    "college": "Macalester College",
+    "location": null
+  },
+  {
+    "rank": 31,
+    "college": "Lafayette College",
+    "location": null
+  },
+  {
+    "rank": 32,
+    "college": "Furman University",
+    "location": null
+  },
+  {
+    "rank": 33,
+    "college": "St. Olaf College",
+    "location": null
+  },
+  {
+    "rank": 34,
+    "college": "Mount Holyoke College",
+    "location": {
+      "city": "South Hadley",
+      "state": "MA",
+      "source_url": "https://www.mtholyoke.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 35,
+    "college": "Thomas Aquinas College",
+    "location": null
+  },
+  {
+    "rank": 36,
+    "college": "Whitman College",
+    "location": {
+      "city": "Walla Walla",
+      "state": "WA",
+      "source_url": "https://www.whitman.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 37,
+    "college": "Pitzer College",
+    "location": null
+  },
+  {
+    "rank": 38,
+    "college": "Denison University",
+    "location": {
+      "city": "Granville",
+      "state": "OH",
+      "source_url": "https://denison.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 39,
+    "college": "Occidental College",
+    "location": null
+  },
+  {
+    "rank": 40,
+    "college": "Wheaton College (Illinois)",
+    "location": null
+  },
+  {
+    "rank": 41,
+    "college": "Rhodes College",
+    "location": null
+  },
+  {
+    "rank": 42,
+    "college": "Sewanee: The University of the South",
+    "location": null
+  },
+  {
+    "rank": 43,
+    "college": "University of Virginia's College at Wise",
+    "location": null
+  },
+  {
+    "rank": 44,
+    "college": "Union College (New York)",
+    "location": null
+  },
+  {
+    "rank": 45,
+    "college": "Colorado College",
+    "location": null
+  },
+  {
+    "rank": 46,
+    "college": "Skidmore College",
+    "location": null
+  },
+  {
+    "rank": 47,
+    "college": "Wofford College",
+    "location": null
+  },
+  {
+    "rank": 48,
+    "college": "Hope College",
+    "location": null
+  },
+  {
+    "rank": 49,
+    "college": "Hampden-Sydney College",
+    "location": null
+  },
+  {
+    "rank": 50,
+    "college": "Gettysburg College",
+    "location": null
+  },
+  {
+    "rank": 51,
+    "college": "Trinity College (Connecticut)",
+    "location": null
+  },
+  {
+    "rank": 52,
+    "college": "Dickinson College",
+    "location": null
+  },
+  {
+    "rank": 53,
+    "college": "Lake Forest College",
+    "location": null
+  },
+  {
+    "rank": 54,
+    "college": "Ouachita Baptist University",
+    "location": null
+  },
+  {
+    "rank": 55,
+    "college": "Bryn Mawr College",
+    "location": null
+  },
+  {
+    "rank": 56,
+    "college": "Lawrence University",
+    "location": null
+  },
+  {
+    "rank": 57,
+    "college": "Centre College",
+    "location": null
+  },
+  {
+    "rank": 58,
+    "college": "St. Lawrence University",
+    "location": {
+      "city": "Canton",
+      "state": "NY",
+      "source_url": "https://www.stlawu.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 59,
+    "college": "New College of Florida",
+    "location": null
+  },
+  {
+    "rank": 60,
+    "college": "Spelman College",
+    "location": null
+  },
+  {
+    "rank": 61,
+    "college": "Allegheny College",
+    "location": null
+  },
+  {
+    "rank": 62,
+    "college": "University of Minnesota Morris",
+    "location": null
+  },
+  {
+    "rank": 63,
+    "college": "Earlham College",
+    "location": null
+  },
+  {
+    "rank": 64,
+    "college": "Luther College",
+    "location": null
+  },
+  {
+    "rank": 65,
+    "college": "Berea College",
+    "location": null
+  },
+  {
+    "rank": 66,
+    "college": "Hobart and William Smith Colleges",
+    "location": {
+      "city": "Geneva",
+      "state": "NY",
+      "source_url": "https://www2.hws.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 67,
+    "college": "Millsaps College",
+    "location": null
+  },
+  {
+    "rank": 68,
+    "college": "Gustavus Adolphus College",
+    "location": null
+  },
+  {
+    "rank": 69,
+    "college": "College of Wooster",
+    "location": null
+  },
+  {
+    "rank": 70,
+    "college": "Oberlin College",
+    "location": null
+  },
+  {
+    "rank": 71,
+    "college": "University of Puget Sound",
+    "location": {
+      "city": "Tacoma",
+      "state": "WA",
+      "source_url": "https://www.pugetsound.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 72,
+    "college": "Virginia Military Institute",
+    "location": null
+  },
+  {
+    "rank": 73,
+    "college": "Franklin & Marshall College",
+    "location": null
+  },
+  {
+    "rank": 74,
+    "college": "Connecticut College",
+    "location": {
+      "city": "New London",
+      "state": "CT",
+      "source_url": "https://www.conncoll.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 75,
+    "college": "Augustana College (Illinois)",
+    "location": {
+      "city": "Rock Island",
+      "state": "Illinois",
+      "source_url": "https://www.augustana.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 76,
+    "college": "DePauw University",
+    "location": null
+  },
+  {
+    "rank": 77,
+    "college": "Transylvania University",
+    "location": null
+  },
+  {
+    "rank": 78,
+    "college": "Hendrix College",
+    "location": null
+  },
+  {
+    "rank": 79,
+    "college": "Westmont College",
+    "location": null
+  },
+  {
+    "rank": 80,
+    "college": "University of New Hampshire at Manchester",
+    "location": null
+  },
+  {
+    "rank": 81,
+    "college": "St. Norbert College",
+    "location": null
+  },
+  {
+    "rank": 82,
+    "college": "Muhlenberg College",
+    "location": null
+  },
+  {
+    "rank": 83,
+    "college": "Washington & Jefferson College",
+    "location": null
+  },
+  {
+    "rank": 84,
+    "college": "Linfield University",
+    "location": null
+  },
+  {
+    "rank": 85,
+    "college": "Willamette University",
+    "location": {
+      "city": "Salem",
+      "state": "OR",
+      "source_url": "https://willamette.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 86,
+    "college": "Scripps College",
+    "location": null
+  },
+  {
+    "rank": 87,
+    "college": "Juniata College",
+    "location": null
+  },
+  {
+    "rank": 88,
+    "college": "Southwestern University",
+    "location": null
+  },
+  {
+    "rank": 89,
+    "college": "Saint John’s University (Minnesota)",
+    "location": null
+  },
+  {
+    "rank": 90,
+    "college": "Washington College",
+    "location": null
+  },
+  {
+    "rank": 91,
+    "college": "Kalamazoo College",
+    "location": null
+  },
+  {
+    "rank": 92,
+    "college": "Drew University",
+    "location": null
+  },
+  {
+    "rank": 93,
+    "college": "Claflin University",
+    "location": null
+  },
+  {
+    "rank": 94,
+    "college": "Meredith College",
+    "location": null
+  },
+  {
+    "rank": 95,
+    "college": "College of Saint Benedict",
+    "location": null
+  },
+  {
+    "rank": 96,
+    "college": "St. Mary’s College of Maryland",
+    "location": {
+      "city": "St. Mary's City",
+      "state": "MD",
+      "source_url": "https://www.smcm.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 97,
+    "college": "Saint Anselm College",
+    "location": null
+  },
+  {
+    "rank": 98,
+    "college": "Maryville College",
+    "location": null
+  },
+  {
+    "rank": 99,
+    "college": "Austin College",
+    "location": null
+  },
+  {
+    "rank": 100,
+    "college": "Lewis & Clark College",
+    "location": null
+  },
+  {
+    "rank": 101,
+    "college": "Bethany Lutheran College",
+    "location": null
+  },
+  {
+    "rank": 102,
+    "college": "University of Mary Washington",
+    "location": null
+  },
+  {
+    "rank": 103,
+    "college": "Ohio Wesleyan University",
+    "location": null
+  },
+  {
+    "rank": 104,
+    "college": "Beloit College",
+    "location": null
+  },
+  {
+    "rank": 105,
+    "college": "Concordia College (Moorhead)",
+    "location": null
+  },
+  {
+    "rank": 106,
+    "college": "Coe College",
+    "location": null
+  },
+  {
+    "rank": 107,
+    "college": "Central College",
+    "location": null
+  },
+  {
+    "rank": 108,
+    "college": "Westminster College (Pennsylvania)",
+    "location": null
+  },
+  {
+    "rank": 109,
+    "college": "University of Science & Arts of Oklahoma",
+    "location": null
+  },
+  {
+    "rank": 110,
+    "college": "Lycoming College",
+    "location": null
+  },
+  {
+    "rank": 111,
+    "college": "Morehouse College",
+    "location": null
+  },
+  {
+    "rank": 112,
+    "college": "Franklin College",
+    "location": null
+  },
+  {
+    "rank": 113,
+    "college": "Tougaloo College",
+    "location": null
+  },
+  {
+    "rank": 114,
+    "college": "Eckerd College",
+    "location": null
+  },
+  {
+    "rank": 115,
+    "college": "Illinois College",
+    "location": null
+  },
+  {
+    "rank": 116,
+    "college": "Bard College",
+    "location": null
+  },
+  {
+    "rank": 117,
+    "college": "Ursinus College",
+    "location": null
+  },
+  {
+    "rank": 118,
+    "college": "Hollins University",
+    "location": null
+  },
+  {
+    "rank": 119,
+    "college": "Cornell College",
+    "location": null
+  },
+  {
+    "rank": 120,
+    "college": "Wheaton College (Massachusetts)",
+    "location": null
+  },
+  {
+    "rank": 121,
+    "college": "Saint Mary’s College (Indiana)",
+    "location": null
+  },
+  {
+    "rank": 122,
+    "college": "Centenary College of Louisiana",
+    "location": null
+  },
+  {
+    "rank": 123,
+    "college": "Susquehanna University",
+    "location": null
+  },
+  {
+    "rank": 124,
+    "college": "Gordon College",
+    "location": null
+  },
+  {
+    "rank": 125,
+    "college": "Monmouth College",
+    "location": null
+  },
+  {
+    "rank": 126,
+    "college": "Randolph-Macon College",
+    "location": null
+  },
+  {
+    "rank": 127,
+    "college": "Hartwick College",
+    "location": null
+  },
+  {
+    "rank": 128,
+    "college": "Knox College",
+    "location": null
+  },
+  {
+    "rank": 129,
+    "college": "Holy Cross College (Notre Dame)",
+    "location": null
+  },
+  {
+    "rank": 130,
+    "college": "Goucher College",
+    "location": null
+  },
+  {
+    "rank": 131,
+    "college": "Massachusetts College of Liberal Arts",
+    "location": null
+  },
+  {
+    "rank": 132,
+    "college": "Albion College",
+    "location": null
+  },
+  {
+    "rank": 133,
+    "college": "Saint Vincent College",
+    "location": {
+      "city": "Latrobe",
+      "state": "PA",
+      "source_url": "https://www.stvincent.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 134,
+    "college": "Johnson C. Smith University",
+    "location": null
+  },
+  {
+    "rank": 135,
+    "college": "Agnes Scott College",
+    "location": null
+  },
+  {
+    "rank": 136,
+    "college": "Presbyterian College",
+    "location": null
+  },
+  {
+    "rank": 137,
+    "college": "University of North Carolina Asheville",
+    "location": null
+  },
+  {
+    "rank": 138,
+    "college": "Hanover College",
+    "location": null
+  },
+  {
+    "rank": 139,
+    "college": "Stonehill College",
+    "location": null
+  },
+  {
+    "rank": 140,
+    "college": "Covenant College",
+    "location": {
+      "city": "Lookout Mountain",
+      "state": "GA",
+      "source_url": "https://covenant.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 141,
+    "college": "Wartburg College",
+    "location": null
+  },
+  {
+    "rank": 142,
+    "college": "Aquinas College (Michigan)",
+    "location": null
+  },
+  {
+    "rank": 143,
+    "college": "Guilford College",
+    "location": null
+  },
+  {
+    "rank": 144,
+    "college": "Georgetown College",
+    "location": null
+  },
+  {
+    "rank": 145,
+    "college": "Saint Michael’s College",
+    "location": null
+  },
+  {
+    "rank": 146,
+    "college": "Bethune-Cookman University",
+    "location": null
+  },
+  {
+    "rank": 147,
+    "college": "Simpson University",
+    "location": null
+  },
+  {
+    "rank": 148,
+    "college": "Oglethorpe University",
+    "location": null
+  },
+  {
+    "rank": 149,
+    "college": "Whittier College",
+    "location": null
+  },
+  {
+    "rank": 150,
+    "college": "Ripon College",
+    "location": null
+  },
+  {
+    "rank": 151,
+    "college": "Bloomfield College of Montclair State University",
+    "location": null
+  },
+  {
+    "rank": 152,
+    "college": "Roanoke College",
+    "location": null
+  },
+  {
+    "rank": 153,
+    "college": "Bridgewater College",
+    "location": null
+  },
+  {
+    "rank": 154,
+    "college": "Fisk University",
+    "location": null
+  },
+  {
+    "rank": 155,
+    "college": "Randolph College",
+    "location": null
+  },
+  {
+    "rank": 156,
+    "college": "Lyon College",
+    "location": {
+      "city": "Batesville",
+      "state": "AR",
+      "source_url": "https://www.lyon.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 157,
+    "college": "Young Harris College",
+    "location": null
+  },
+  {
+    "rank": 158,
+    "college": "Emmanuel College (Massachusetts)",
+    "location": null
+  },
+  {
+    "rank": 159,
+    "college": "Ave Maria University",
+    "location": {
+      "city": "Ave Maria",
+      "state": "FL",
+      "source_url": "https://www.avemaria.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 160,
+    "college": "Westminster College (Missouri)",
+    "location": null
+  },
+  {
+    "rank": 161,
+    "college": "Bennington College",
+    "location": null
+  },
+  {
+    "rank": 162,
+    "college": "SUNY Purchase College",
+    "location": null
+  },
+  {
+    "rank": 163,
+    "college": "Oakwood University",
+    "location": null
+  },
+  {
+    "rank": 164,
+    "college": "CUNY Medgar Evers College",
+    "location": null
+  },
+  {
+    "rank": 165,
+    "college": "Wittenberg University",
+    "location": null
+  },
+  {
+    "rank": 166,
+    "college": "Dillard University",
+    "location": null
+  },
+  {
+    "rank": 167,
+    "college": "Virginia Union University",
+    "location": null
+  },
+  {
+    "rank": 168,
+    "college": "Houghton University",
+    "location": null
+  },
+  {
+    "rank": 169,
+    "college": "Hampshire College",
+    "location": null
+  },
+  {
+    "rank": 170,
+    "college": "Sarah Lawrence College",
+    "location": null
+  },
+  {
+    "rank": 171,
+    "college": "University of Pittsburgh at Greensburg",
+    "location": null
+  },
+  {
+    "rank": 172,
+    "college": "Allen University",
+    "location": {
+      "city": "Columbia",
+      "state": "SC",
+      "source_url": "https://allenuniversity.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 173,
+    "college": "Rust College",
+    "location": null
+  },
+  {
+    "rank": 174,
+    "college": "Bethany College (West Virginia)",
+    "location": {
+      "city": "",
+      "state": "",
+      "source_url": "https://www.bethanywv.edu/",
+      "checked_date": "2026-12-16",
+      "method": "Official structured postal address"
+    }
+  },
+  {
+    "rank": 175,
+    "college": "Warren Wilson College",
+    "location": null
+  },
+  {
+    "rank": 176,
+    "college": "Cheyney University of Pennsylvania",
+    "location": null
+  },
+  {
+    "rank": 177,
+    "college": "Southern Virginia University",
+    "location": null
+  },
+  {
+    "rank": 178,
+    "college": "Albright College",
+    "location": null
+  },
+  {
+    "rank": 179,
+    "college": "Northeastern University – New York City",
+    "location": null
+  },
+  {
+    "rank": 180,
+    "college": "Batten University",
+    "location": null
+  },
+  {
+    "rank": 181,
+    "college": "East-West University",
+    "location": null
+  },
+  {
+    "rank": 182,
+    "college": "Lane College",
+    "location": null
+  },
+  {
+    "rank": 183,
+    "college": "United States Naval Academy",
+    "location": null
+  },
+  {
+    "rank": 184,
+    "college": "Hillsdale College",
+    "location": null
+  },
+  {
+    "rank": 185,
+    "college": "Principia College",
+    "location": null
+  },
+  {
+    "rank": 186,
+    "college": "United States Military Academy at West Point",
+    "location": null
+  },
+  {
+    "rank": 187,
+    "college": "Soka University of America",
+    "location": null
+  },
+  {
+    "rank": 188,
+    "college": "Bryn Athyn College of the New Church",
+    "location": null
+  },
+  {
+    "rank": 189,
+    "college": "College of the Atlantic",
+    "location": null
+  },
+  {
+    "rank": 190,
+    "college": "Patrick Henry College",
+    "location": null
+  },
+  {
+    "rank": 191,
+    "college": "New Saint Andrews College",
+    "location": null
+  },
+  {
+    "rank": 192,
+    "college": "St. John’s College (Annapolis)",
+    "location": null
+  },
+  {
+    "rank": 193,
+    "college": "St. John’s College (Santa Fe)",
+    "location": null
+  },
+  {
+    "rank": 194,
+    "college": "Pillar College",
+    "location": null
+  },
+  {
+    "rank": 195,
+    "college": "University of Maine at Machias",
+    "location": null
+  },
+  {
+    "rank": 196,
+    "college": "Antioch College",
+    "location": null
+  },
+  {
+    "rank": 197,
+    "college": "Sweet Briar College",
+    "location": null
+  },
+  {
+    "rank": 198,
+    "college": "Salem College",
+    "location": null
+  },
+  {
+    "rank": 199,
+    "college": "Paine College",
+    "location": null
+  },
+  {
+    "rank": 200,
+    "college": "Randall University",
+    "location": null
+  }
+]
