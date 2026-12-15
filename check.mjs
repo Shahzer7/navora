@@ -78,3 +78,5 @@ assert.equal(colleges.find(c=>c.rank===15).cds.sat.submission_percent,null);
 assert.equal(colleges.find(c=>c.rank===19).cds.average_institutional_aid_usd,84952);
 assert.ok(colleges.find(c=>c.rank===12).ed_ii.includes("conflict"));
 assert.ok(colleges.find(c=>c.rank===19).documents.financial[0].includes("Canadian"));
+
+assert.equal(colleges.find(c=>c.rank===10).cds.sat.page,4);
