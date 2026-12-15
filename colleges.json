@@ -50,10 +50,24 @@
     },
     "cds_research": {
       "checked_date": "2026-12-15",
-      "aid_figures_count": 7,
-      "sat_figures_count": 9,
+      "aid_figures_count": 12,
+      "sat_figures_count": 14,
       "definition_source": "https://commondataset.org/",
-      "status": "First extraction batch; remaining CDS records explicitly pending. No international-only accepted-student SAT distributions or admissions-guaranteeing contribution thresholds have been established."
+      "status": "First extraction batch; remaining CDS records explicitly pending. No international-only accepted-student SAT distributions or admissions-guaranteeing contribution thresholds have been established.",
+      "latest_batch": {
+        "checked_date": "2026-12-15",
+        "colleges": [
+          12,
+          14,
+          15,
+          19,
+          20
+        ],
+        "h6_added": 5,
+        "sat_added": 5,
+        "partial_checklists_added": 3,
+        "document_checklists_count": 13
+      }
     }
   },
   "colleges": [
@@ -1002,72 +1016,85 @@
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/",
       "target_entry_term": "Fall 2027",
       "ed_i": "Nov 1",
-      "ed_ii": "Jan 5",
+      "ed_ii": "Jan 5 main calendar / Jan 1 FAQ — conflict",
       "ea_i": "—",
       "ea_ii": "—",
       "regular_or_other": "Jan 8",
       "international_funding": "Meets full calculated need for admitted international aid applicants; limited international aid places.",
       "international_merit_status": "Individual eligibility not verified",
-      "financial_aid_deadline": "ED I Nov 1; ED II Jan 5; RD Jan 8",
+      "financial_aid_deadline": "ED I Nov 1; ED II Jan 12; RD Jan 15 (main calendar; confirm individual portal instructions)",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
       "international_aid_source": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
       "cycle_evidence": "2027 / 2026–27 cycle explicitly appears in retrieved application evidence",
-      "verification_status": "Official source located; check cycle label",
-      "notes": "Current site gives Jan 5 ED II; the legacy www1 site still gives Jan 1. Use current admission site.",
+      "verification_status": "Review — conflicting official ED II dates",
+      "notes": "Current site gives Jan 5 ED II; the legacy www1 site still gives Jan 1. Use current admission site. Research update 2026-12-15: the main Fall 2027 first-year page lists ED II Jan 5, but the admissions FAQ lists Jan 1 for international aid applicants. Confirm with Wellesley; dates are not resolved by this research.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf",
+        "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
+        "https://www.wellesley.edu/admission-aid/faqs"
+      ],
       "id": "wellesley-college",
       "ranking_position_only": false,
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 71,
+        "average_institutional_aid_usd": 94053,
+        "total_institutional_aid_usd": 6677733,
+        "h6_pages": [
+          22
+        ],
+        "checked_date": "2026-12-15",
+        "note": "H1 selects 2025–26 Estimated (PDF page 19). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf",
+          "page": 9,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1460,
+            "p50": 1500,
+            "p75": 1540
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 750,
+            "p75": 760
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 720,
+            "p50": 770,
+            "p75": 790
           },
-          "submission_percent": null,
+          "submission_percent": 44,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
-        "financial": [],
+        "status": "partial",
+        "admission": [
+          "Application and personal / Wellesley essays; signed ED agreement if applying ED.",
+          "Official academic records for the previous four years, English translations where needed, school report, and certified diplomas / examination certificates.",
+          "Two academic instructor recommendations; one must assess English ability.",
+          "SAT/ACT optional for Fall 2027; English proficiency evidence strongly recommended in the circumstances specified on the official page."
+        ],
+        "financial": [
+          "Complete the Financial Aid Intent Form in the applicant portal. Submit CSS Profile only if instructed by Wellesley."
+        ],
         "visa": [],
         "source_urls": [
           "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
-          "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students"
+          "https://www.wellesley.edu/admission-aid/faqs"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist. Main calendar ED II Jan 5 conflicts with FAQ Jan 1; confirm before applying. Main calendar aid dates: ED I Nov 1, ED II Jan 12, RD Jan 15. Enrolling-student final transcript date July 6 is separate."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -1182,45 +1209,50 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "The linked QuestBridge selection form explicitly lists fall 2027 dates. General applicants should also consult the first-year requirements page.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf"
+      ],
       "id": "vassar-college",
       "ranking_position_only": false,
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 57,
+        "average_institutional_aid_usd": 88709,
+        "total_institutional_aid_usd": 5056441,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-15",
+        "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1460,
+            "p50": 1490,
+            "p75": 1520
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 750,
+            "p75": 770
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 710,
+            "p50": 740,
+            "p75": 770
           },
-          "submission_percent": null,
+          "submission_percent": 32,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -1256,66 +1288,84 @@
       "regular_or_other": "Jan 1",
       "international_funding": "Meets full demonstrated need of admitted students; international admission is need-aware.",
       "international_merit_status": "Individual eligibility not verified",
-      "financial_aid_deadline": "See official international aid checklist; date not separately transcribed",
+      "financial_aid_deadline": "ED Nov 1; RD Jan 15 (official aid page; confirm requested income year)",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://barnard.edu/admissions/the-application-process",
       "international_aid_source": "https://barnard.edu/admissions/internationalstudents",
       "cycle_evidence": "2027 / 2026–27 cycle explicitly appears in retrieved application evidence",
-      "verification_status": "Official source located; check cycle label",
-      "notes": "Barnard has ED and RD only; financial-aid and supporting-material deadlines differ.",
+      "verification_status": "Review — document dates and aid income year need confirmation",
+      "notes": "Barnard has ED and RD only; financial-aid and supporting-material deadlines differ. Research update 2026-12-15: Barnard’s application page has conflicting Feb 28/Mar 1 mid-year report dates. Its aid page currently names 2024 parent foreign income documentation; do not assume this is a confirmed Fall 2027 income-year instruction.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+        "https://barnard.edu/admissions/the-application-process",
+        "https://barnard.edu/admissions/internationalstudents",
+        "https://barnard.edu/finaid/applying-for-aid"
+      ],
       "id": "barnard-college",
       "ranking_position_only": false,
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "reported_with_caveat",
+        "source_url": "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 31,
+        "average_institutional_aid_usd": 80574,
+        "total_institutional_aid_usd": 2497802,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-15",
+        "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships. C9 prints 0.38 in its SAT Percent cell despite reporting 265 submitters. Submission percentage is left unfilled because the scale is inconsistent; the printed value is not silently multiplied by 100.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1480,
+            "p50": 1510,
+            "p75": 1540
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 750,
+            "p75": 760
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 770,
+            "p75": 790
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
-        "financial": [],
+        "status": "partial",
+        "admission": [
+          "Common Application, personal essay, Barnard short answers; fee or waiver.",
+          "Official high-school and any college-credit transcripts; school report/profile; counselor recommendation and two academic teacher recommendations.",
+          "School documents/recommendations: ED Nov 20, RD Jan 15. ED quarter grades Nov 25.",
+          "Mid-year report: same page lists Feb 28 in the materials calendar and Mar 1 in its checklist; confirm portal deadline. SAT/ACT optional through 2027.",
+          "Official English proficiency results when required; consult international waiver eligibility."
+        ],
+        "financial": [
+          "CSS Profile, or ISAFA only where the official exception applies. Foreign parent income documentation; the currently posted page specifies 2024, which has not been relabelled as a confirmed Fall 2027 tax year.",
+          "Upload documents in the Barnard applicant portal; Barnard does not use IDOC."
+        ],
         "visa": [],
         "source_urls": [
           "https://barnard.edu/admissions/the-application-process",
-          "https://barnard.edu/admissions/internationalstudents"
+          "https://barnard.edu/admissions/internationalstudents",
+          "https://barnard.edu/finaid/applying-for-aid"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist. ED application Nov 1, RD Jan 1; aid ED Nov 1 / RD Jan 15. Confirm the aid page’s posted income year and internal mid-year date discrepancy before submission."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -1582,9 +1632,9 @@
       "ea_i": "—",
       "ea_ii": "—",
       "regular_or_other": "Jan 10",
-      "international_funding": "Need-based grants and campus employment; international aid is limited and competitive. Davis UWC funding for eligible students.",
+      "international_funding": "Need-aware; meets full calculated need for admitted aid applicants. No general merit scholarships. Non-Canadian international aid applicants use BISAFA, not CSS Profile; Canadians follow separate CSS instructions.",
       "international_merit_status": "Individual eligibility not verified",
-      "financial_aid_deadline": "See official international aid checklist; date not separately transcribed",
+      "financial_aid_deadline": "ED I Nov 15; ED II / RD Jan 10 (application timeline; follow portal checklist)",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.bates.edu/admission/apply/application-options/",
       "international_aid_source": "https://www.bates.edu/admission/apply/international-students/",
@@ -1592,58 +1642,76 @@
       "verification_status": "Official source located; check cycle label",
       "notes": "Application deadlines differ from interview-request deadlines; do not substitute the latter.",
       "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+        "https://www.bates.edu/admission/apply/",
+        "https://www.bates.edu/admission/apply/international-students/",
+        "https://www.bates.edu/admission/apply/application-options/"
+      ],
       "id": "bates-college",
       "ranking_position_only": false,
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 106,
+        "average_institutional_aid_usd": 84952,
+        "total_institutional_aid_usd": 9000952,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-15",
+        "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1325,
+            "p50": 1440,
+            "p75": 1510
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 673,
+            "p50": 710,
+            "p75": 750
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 623,
+            "p50": 715,
+            "p75": 768
           },
-          "submission_percent": null,
+          "submission_percent": 12.98,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
-        "financial": [],
-        "visa": [],
-        "source_urls": [
-          "https://www.bates.edu/admission/apply/application-options/",
-          "https://www.bates.edu/admission/apply/international-students/"
+        "status": "partial",
+        "admission": [
+          "Common App or Coalition/Scoir application; official school transcript and school report/profile.",
+          "One counselor and one teacher recommendation. ED agreement if applicable.",
+          "Senior grades: ED I Dec 1 or when available; ED II Feb 1; RD Feb 15.",
+          "Official English proficiency scores if neither native language nor school instruction is English. SAT/ACT optional."
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "financial": [
+          "Request aid in the admission application. Most non-U.S. citizens submit BISAFA through the Bates portal; CSS Profile is not required. Canadian aid applicants instead follow CSS Profile/supporting-document instructions."
+        ],
+        "visa": [
+          "Admitted non-U.S. citizens not seeking aid: financial certification plus bank letter required to enroll."
+        ],
+        "source_urls": [
+          "https://www.bates.edu/admission/apply/",
+          "https://www.bates.edu/admission/apply/international-students/",
+          "https://www.bates.edu/admission/apply/application-options/"
+        ],
+        "note": "Partial checklist. Application dates: ED I Nov 15, ED II/RD Jan 10. Supporting materials: ED I Nov 20, ED II/RD Jan 15. Later grade-report dates are separate."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -1675,7 +1743,8 @@
       "notes": "International admission checklist posts Nov 1 ED I and Jan 15 ED II/RD. A new discrepancy affects CSS fee-waiver requests: the international admission page says Jan 22 for ED II/RD, while Apply for Aid says Jan 15. Use the earlier posted request date pending confirmation; CSS submission remains due with the application.",
       "checked_date": "2026-12-15",
       "additional_official_sources": [
-        "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+        "https://www.colgate.edu/admission-aid/financial-aid/apply-aid",
+        "https://www.colgate.edu/media/75541/download?attachment="
       ],
       "id": "colgate-university",
       "ranking_position_only": false,
@@ -1691,39 +1760,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.colgate.edu/media/75541/download?attachment=",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 119,
+        "average_institutional_aid_usd": 86649,
+        "total_institutional_aid_usd": 10311209,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-15",
+        "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.colgate.edu/media/75541/download?attachment=",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1450,
+            "p50": 1480,
+            "p75": 1510
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 720,
+            "p50": 740,
+            "p75": 760
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 710,
+            "p50": 740,
+            "p75": 770
           },
-          "submission_percent": null,
+          "submission_percent": 23,
           "international_only_status": "Not independently published/verified in this research"
         }
       },

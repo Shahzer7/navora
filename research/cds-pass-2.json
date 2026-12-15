@@ -1,0 +1,138 @@
+{
+  "checked_date": "2026-12-15",
+  "method": "Official downloaded PDFs: H1 selections, H6 count/mean/total and C9 visually checked against rendered pages. PDF page numbers are 1-based.",
+  "records": [
+    {
+      "rank": 12,
+      "college": "Wellesley College",
+      "source_url": "https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf",
+      "report_year": "2025–26",
+      "h1_page": 19,
+      "h6_pages": [
+        22
+      ],
+      "c9_pages": [
+        9,
+        10
+      ],
+      "aid_year": "2025–26",
+      "aid_basis": "Estimated",
+      "recipients": 71,
+      "average_usd": 94053,
+      "total_usd": 6677733,
+      "sat_composite": [
+        1460,
+        1500,
+        1540
+      ],
+      "note": "H1 selects 2025–26 Estimated (PDF page 19). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships."
+    },
+    {
+      "rank": 14,
+      "college": "Vassar College",
+      "source_url": "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+      "report_year": "2025–26",
+      "h1_page": 32,
+      "h6_pages": [
+        35,
+        36
+      ],
+      "c9_pages": [
+        19
+      ],
+      "aid_year": "2025–26",
+      "aid_basis": "Estimated",
+      "recipients": 57,
+      "average_usd": 88709,
+      "total_usd": 5056441,
+      "sat_composite": [
+        1460,
+        1490,
+        1520
+      ],
+      "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships."
+    },
+    {
+      "rank": 15,
+      "college": "Barnard College",
+      "source_url": "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+      "report_year": "2025–26",
+      "h1_page": 32,
+      "h6_pages": [
+        35,
+        36
+      ],
+      "c9_pages": [
+        19
+      ],
+      "aid_year": "2025–26",
+      "aid_basis": "Estimated",
+      "recipients": 31,
+      "average_usd": 80574,
+      "total_usd": 2497802,
+      "sat_composite": [
+        1480,
+        1510,
+        1540
+      ],
+      "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships. C9 prints 0.38 in its SAT Percent cell despite reporting 265 submitters. Submission percentage is left unfilled because the scale is inconsistent; the printed value is not silently multiplied by 100."
+    },
+    {
+      "rank": 19,
+      "college": "Bates College",
+      "source_url": "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+      "report_year": "2025–26",
+      "h1_page": 32,
+      "h6_pages": [
+        35,
+        36
+      ],
+      "c9_pages": [
+        19
+      ],
+      "aid_year": "2025–26",
+      "aid_basis": "Estimated",
+      "recipients": 106,
+      "average_usd": 84952,
+      "total_usd": 9000952,
+      "sat_composite": [
+        1325,
+        1440,
+        1510
+      ],
+      "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships."
+    },
+    {
+      "rank": 20,
+      "college": "Colgate University",
+      "source_url": "https://www.colgate.edu/media/75541/download?attachment=",
+      "report_year": "2025–26",
+      "h1_page": 32,
+      "h6_pages": [
+        35,
+        36
+      ],
+      "c9_pages": [
+        19
+      ],
+      "aid_year": "2025–26",
+      "aid_basis": "Estimated",
+      "recipients": 119,
+      "average_usd": 86649,
+      "total_usd": 10311209,
+      "sat_composite": [
+        1450,
+        1480,
+        1510
+      ],
+      "note": "H1 selects 2025–26 Estimated (PDF page 32). H6 describes aided nonresident undergraduates across class years; C9 describes Fall 2025 enrolled first-year SAT submitters of all citizenships."
+    }
+  ],
+  "pending_sources": [
+    {
+      "college": "Scripps College",
+      "source_url": "https://www.scrippscollege.edu/assessir/wp-content/uploads/sites/30/CDS_2025-2026_FINAL_V3.pdf",
+      "status": "Direct retrieval blocked (403); no figures transcribed."
+    }
+  ]
+}
