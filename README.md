@@ -25,3 +25,7 @@ No domain is currently registered for this project. Keep GitHub Pages on the exi
 Read [AUDIT.md](AUDIT.md) for the findings, completed repairs and remaining limitations. [directory.html](directory.html) contains all 100 records without JavaScript.
 
 When changing colleges.json, preserve immutable college IDs, update source/cycle notes, run `node build-directory.mjs`, then `node check.mjs`. Commit directory.html with the data change. The source-check workflow checks this consistency on pushes and pull requests.
+
+## 200-college research build
+
+The current directory contains 200 publisher listings. Research remains in progress: see RESEARCH-200.md for exact coverage. CDS H6 aid averages and C9 SAT percentiles preserve the reporting cohort and source; missing figures are not zero. Run `node build-directory.mjs`, `node check.mjs`, and `node --check app.mjs` in the published root layout. Commit both generated `directory.html` and `navora-200-research.csv` after data edits. In the local project layout, scripts use dist/ automatically.

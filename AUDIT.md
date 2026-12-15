@@ -54,3 +54,7 @@ All 41 flagged records were rechecked on 13 December 2026. See [VERIFICATION.md]
 ## December 15 follow-up
 
 Revisited all 38 retained flags. Furman, Transylvania and Scripps now have additional current-cycle application evidence; 35 records retain review notes. New findings include Colgate CSS fee-waiver date disagreement, CMC international merit credential conflict, Willamette financial certification and award ceiling, F&M prior-cycle merit amount, and Lewis & Clark international ED II uncertainty. See VERIFICATION.md for the full evidence table. Fixed missing additional official source links in the plain HTML fallback, and distinguished the dataset update date from each college’s source-check date. Automated checks validate latest-pass totals and resolved records; flags remain where official evidence is insufficient.
+
+## 200-listing expansion
+
+Added explicit CDS H1/H6/C9 cohorts, source links and missing-data states; SATs are enrolled submitters across citizenships, never an invented international-admit distribution. Added a local arithmetic funding-gap planner and partial document checklist status. A closure notice supersedes Hampshire’s cached application/ranking listing. Service-academy routes are identified separately. There are 53 newly transcribed calendars, 7 H6 averages and 9 SAT records; remaining research is explicitly pending. No admissions-guaranteeing family contribution is claimed. See RESEARCH-200.md for coverage, caveats and outstanding verification.
