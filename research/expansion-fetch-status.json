@@ -1,0 +1,676 @@
+[
+  {
+    "rank": 101,
+    "college": "Bethany Lutheran College",
+    "source": "https://usa.blc.edu/admissions-en/",
+    "resolved_url": "https://usa.blc.edu/admissions-en/",
+    "http_status": 200
+  },
+  {
+    "rank": 102,
+    "college": "University of Mary Washington",
+    "source": "https://www.umw.edu/admissions/apply/undergraduate-application/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 103,
+    "college": "Ohio Wesleyan University",
+    "source": "https://www.owu.edu/admission/apply/international-students/how-to-apply/how-to-apply-first-year-students/",
+    "resolved_url": "https://www.owu.edu/admission/apply/international-students/how-to-apply/how-to-apply-first-year-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 104,
+    "college": "Beloit College",
+    "source": "https://www.beloit.edu/admission/apply/application-deadlines/",
+    "resolved_url": "https://www.beloit.edu/admission/apply/application-deadlines/",
+    "http_status": 200
+  },
+  {
+    "rank": 105,
+    "college": "Concordia College (Moorhead)",
+    "source": "https://www.concordiacollege.edu/admission/international-students/how-to-apply/",
+    "resolved_url": "https://www.concordiacollege.edu/admission/international-students/how-to-apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 106,
+    "college": "Coe College",
+    "source": "https://www.coe.edu/admission/international-students/admission-plans",
+    "resolved_url": "https://www.coe.edu/admission/international-students/admission-plans",
+    "http_status": 200
+  },
+  {
+    "rank": 107,
+    "college": "Central College",
+    "source": "https://central.edu/international/apply/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 108,
+    "college": "Westminster College (Pennsylvania)",
+    "source": "https://www.westminster.edu/admissions/international.cfm",
+    "resolved_url": "https://www.westminster.edu/admissions/international.cfm",
+    "http_status": 200
+  },
+  {
+    "rank": 109,
+    "college": "University of Science & Arts of Oklahoma",
+    "source": "https://usao.edu/future-students/international.html",
+    "resolved_url": "https://usao.edu/future-students/international.html",
+    "http_status": 200
+  },
+  {
+    "rank": 110,
+    "college": "Lycoming College",
+    "source": "https://www.lycoming.edu/catalog/admission.aspx",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "rank": 111,
+    "college": "Morehouse College",
+    "source": "https://morehouse.edu/admissions",
+    "resolved_url": "https://morehouse.edu/admissions",
+    "http_status": 200
+  },
+  {
+    "rank": 112,
+    "college": "Franklin College",
+    "source": "https://franklincollege.edu/",
+    "resolved_url": "https://franklincollege.edu/",
+    "http_status": 200
+  },
+  {
+    "rank": 113,
+    "college": "Tougaloo College",
+    "source": "https://www.tougaloo.edu/admissions/admission-requirements",
+    "resolved_url": "https://www.tougaloo.edu/admissions/admission-requirements",
+    "http_status": 200
+  },
+  {
+    "rank": 114,
+    "college": "Eckerd College",
+    "source": "https://www.eckerd.edu/admissions/international/",
+    "resolved_url": "https://www.eckerd.edu/admissions/international/",
+    "http_status": 200
+  },
+  {
+    "rank": 115,
+    "college": "Illinois College",
+    "source": "https://www.ic.edu/apply",
+    "resolved_url": "https://www.ic.edu/apply",
+    "http_status": 200
+  },
+  {
+    "rank": 116,
+    "college": "Bard College",
+    "source": "https://www.bard.edu/admission/applying/first-year/",
+    "resolved_url": "https://www.bard.edu/admission/applying/first-year/",
+    "http_status": 200
+  },
+  {
+    "rank": 117,
+    "college": "Ursinus College",
+    "source": "https://www.ursinus.edu/admission/applying/",
+    "resolved_url": "https://www.ursinus.edu/admission/applying/",
+    "http_status": 200
+  },
+  {
+    "rank": 118,
+    "college": "Hollins University",
+    "source": "https://www.hollins.edu/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 119,
+    "college": "Cornell College",
+    "source": "https://www.cornellcollege.edu/Admissions/international-students/index.shtml",
+    "resolved_url": "https://www.cornellcollege.edu/Admissions/international-students/index.shtml",
+    "http_status": 200
+  },
+  {
+    "rank": 120,
+    "college": "Wheaton College (Massachusetts)",
+    "source": "https://wheatoncollege.edu/admission/apply/international/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 121,
+    "college": "Saint Mary\u2019s College (Indiana)",
+    "source": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
+    "resolved_url": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
+    "http_status": 200
+  },
+  {
+    "rank": 122,
+    "college": "Centenary College of Louisiana",
+    "source": "https://www.centenary.edu/admission/how-to-apply/",
+    "resolved_url": "https://www.centenary.edu/admission/how-to-apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 123,
+    "college": "Susquehanna University",
+    "source": "https://www.susqu.edu/admission/apply/international-students/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 124,
+    "college": "Gordon College",
+    "source": "https://www.gordon.edu/admissions/apply",
+    "resolved_url": "https://www.gordon.edu/admissions/apply",
+    "http_status": 200
+  },
+  {
+    "rank": 125,
+    "college": "Monmouth College",
+    "source": "https://www.monmouthcollege.edu/admission/apply/",
+    "resolved_url": "https://www.monmouthcollege.edu/admission/apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 126,
+    "college": "Randolph-Macon College",
+    "source": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/",
+    "resolved_url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/",
+    "http_status": 200
+  },
+  {
+    "rank": 127,
+    "college": "Hartwick College",
+    "source": "https://www.hartwick.edu/admissions/ways-to-apply/admissions-requirements-deadlines/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 128,
+    "college": "Knox College",
+    "source": "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply",
+    "resolved_url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply",
+    "http_status": 200
+  },
+  {
+    "rank": 129,
+    "college": "Holy Cross College (Notre Dame)",
+    "source": "https://www.hcc-nd.edu/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 130,
+    "college": "Goucher College",
+    "source": "https://www.goucher.edu/become/international-students/exceptional-education/",
+    "resolved_url": "https://www.goucher.edu/become/international-students/exceptional-education/",
+    "http_status": 200
+  },
+  {
+    "rank": 131,
+    "college": "Massachusetts College of Liberal Arts",
+    "source": "https://bcrc.mcla.edu/admission-aid/undergraduate-admission/international-students.php",
+    "resolved_url": "https://bcrc.mcla.edu/admission-aid/undergraduate-admission/international-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 132,
+    "college": "Albion College",
+    "source": "https://www.albion.edu/admission/international/",
+    "resolved_url": "https://www.albion.edu/admission/international/",
+    "http_status": 200
+  },
+  {
+    "rank": 133,
+    "college": "Saint Vincent College",
+    "source": "https://www.stvincent.edu/admission-aid/international-students/index.html",
+    "resolved_url": "https://www.stvincent.edu/admission-aid/international-students/index.html",
+    "http_status": 200
+  },
+  {
+    "rank": 134,
+    "college": "Johnson C. Smith University",
+    "source": "https://www.jcsu.edu/admissions/freshman-admissions",
+    "resolved_url": "https://www.jcsu.edu/admissions/freshman-admissions",
+    "http_status": 200
+  },
+  {
+    "rank": 135,
+    "college": "Agnes Scott College",
+    "source": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/",
+    "resolved_url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 136,
+    "college": "Presbyterian College",
+    "source": "https://www.presby.edu/admissions/international-students/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 137,
+    "college": "University of North Carolina Asheville",
+    "source": "https://www.unca.edu/admission/international-students/",
+    "resolved_url": "https://www.unca.edu/admission/international-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 138,
+    "college": "Hanover College",
+    "source": "https://www.hanover.edu/admission/international/apply/",
+    "resolved_url": "https://www.hanover.edu/admission/international/apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 139,
+    "college": "Stonehill College",
+    "source": "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
+    "resolved_url": "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 140,
+    "college": "Covenant College",
+    "source": "https://covenant.edu/admissions/deadlines.html",
+    "resolved_url": "https://covenant.edu/admissions/deadlines.html",
+    "http_status": 200
+  },
+  {
+    "rank": 141,
+    "college": "Wartburg College",
+    "source": "https://www.wartburg.edu/admissions/global/global-apply/",
+    "resolved_url": "https://www.wartburg.edu/admissions/global/global-apply/",
+    "http_status": 202
+  },
+  {
+    "rank": 142,
+    "college": "Aquinas College (Michigan)",
+    "source": "https://aquinas.edu/admissions/dates-and-deadlines.html",
+    "resolved_url": "https://aquinas.edu/admissions/dates-and-deadlines.html",
+    "http_status": 200
+  },
+  {
+    "rank": 143,
+    "college": "Guilford College",
+    "source": "https://www.guilford.edu/admissions/international-students/how-to-apply",
+    "resolved_url": "https://www.guilford.edu/admissions/international-students/how-to-apply",
+    "http_status": 200
+  },
+  {
+    "rank": 144,
+    "college": "Georgetown College",
+    "source": "https://www.georgetowncollege.edu/admissions/get-started/international-students/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 145,
+    "college": "Saint Michael\u2019s College",
+    "source": "https://www.smcvt.edu/admission-aid/apply/first-year-students/",
+    "resolved_url": "https://www.smcvt.edu/admission-aid/apply/first-year-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 146,
+    "college": "Bethune-Cookman University",
+    "source": "https://www.cookman.edu/",
+    "resolved_url": "https://www.cookman.edu/",
+    "http_status": 200
+  },
+  {
+    "rank": 147,
+    "college": "Simpson University",
+    "source": "https://simpsonu.edu/admissions/international-student-admissions/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 148,
+    "college": "Oglethorpe University",
+    "source": "https://oglethorpe.edu/admission/apply/international-application/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 149,
+    "college": "Whittier College",
+    "source": "https://www.whittier.edu/admission/applying/international",
+    "resolved_url": "https://www.whittier.edu/admission/applying/international",
+    "http_status": 200
+  },
+  {
+    "rank": 150,
+    "college": "Ripon College",
+    "source": "https://ripon.edu/admission/apply/international-applicants/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 151,
+    "college": "Bloomfield College of Montclair State University",
+    "source": "https://www.msche.org/institution/0204/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 152,
+    "college": "Roanoke College",
+    "source": "https://www.roanoke.edu/admissions/how_to_apply",
+    "resolved_url": "https://www.roanoke.edu/admissions/how_to_apply",
+    "http_status": 200
+  },
+  {
+    "rank": 153,
+    "college": "Bridgewater College",
+    "source": "https://www.bridgewater.edu/admissions-aid/apply/international-student-admissions/",
+    "resolved_url": "https://www.bridgewater.edu/admissions-aid/apply/international-student-admissions/",
+    "http_status": 200
+  },
+  {
+    "rank": 154,
+    "college": "Fisk University",
+    "source": "https://www.fisk.edu/admissions/apply/international/",
+    "resolved_url": "https://www.fisk.edu/admissions/apply/international/",
+    "http_status": 200
+  },
+  {
+    "rank": 155,
+    "college": "Randolph College",
+    "source": "https://admission.randolphcollege.edu/apply/",
+    "resolved_url": "https://admission.randolphcollege.edu/apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 156,
+    "college": "Lyon College",
+    "source": "https://www.lyon.edu/international-student-info",
+    "resolved_url": "https://www.lyon.edu/international-student-info",
+    "http_status": 200
+  },
+  {
+    "rank": 157,
+    "college": "Young Harris College",
+    "source": "https://www.yhc.edu/admissions/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 158,
+    "college": "Emmanuel College (Massachusetts)",
+    "source": "https://www.emmanuel.edu/international",
+    "resolved_url": "https://www.emmanuel.edu/international",
+    "http_status": 200
+  },
+  {
+    "rank": 159,
+    "college": "Ave Maria University",
+    "source": "https://www.avemaria.edu/admissions/international-students",
+    "resolved_url": "https://www.avemaria.edu/admissions/international-students",
+    "http_status": 200
+  },
+  {
+    "rank": 160,
+    "college": "Westminster College (Missouri)",
+    "source": "https://www.wcmo.edu/admissions-aid/international/getting-started.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 161,
+    "college": "Bennington College",
+    "source": "https://www.bennington.edu/admissions/apply/admissions-application-financial-aid-deadlines",
+    "resolved_url": "https://www.bennington.edu/admissions/apply/admissions-application-financial-aid-deadlines",
+    "http_status": 200
+  },
+  {
+    "rank": 162,
+    "college": "SUNY Purchase College",
+    "source": "https://www.purchase.edu/admissions/apply-to-purchase/deadlines/",
+    "resolved_url": "https://www.purchase.edu/admissions/apply-to-purchase/deadlines/",
+    "http_status": 200
+  },
+  {
+    "rank": 163,
+    "college": "Oakwood University",
+    "source": "https://catalog.oakwood.edu/admission-of-international-applicants",
+    "resolved_url": "https://catalog.oakwood.edu/admission-of-international-applicants",
+    "http_status": 200
+  },
+  {
+    "rank": 164,
+    "college": "CUNY Medgar Evers College",
+    "source": "https://www.mec.cuny.edu/admissions/international-applicant/f-1-students/",
+    "resolved_url": "https://www.mec.cuny.edu/admissions/international-applicant/f-1-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 165,
+    "college": "Wittenberg University",
+    "source": "https://www.wittenberg.edu/admission/international",
+    "resolved_url": "https://www.wittenberg.edu/admission/international",
+    "http_status": 200
+  },
+  {
+    "rank": 166,
+    "college": "Dillard University",
+    "source": "https://www.dillard.edu/admissions-aid/admission-requirements/international-students/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 167,
+    "college": "Virginia Union University",
+    "source": "https://www.vuu.edu/admissions-at-union/international-students",
+    "resolved_url": "https://www.vuu.edu/admissions-at-union/international-students",
+    "http_status": 200
+  },
+  {
+    "rank": 168,
+    "college": "Houghton University",
+    "source": "https://www.houghton.edu/undergraduate/admission/international-students/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 169,
+    "college": "Hampshire College",
+    "source": "https://www.hampshire.edu/offices/office-president/closure-information",
+    "resolved_url": "https://www.hampshire.edu/offices/office-president/closure-information",
+    "http_status": 200
+  },
+  {
+    "rank": 170,
+    "college": "Sarah Lawrence College",
+    "source": "https://www.sarahlawrence.edu/admission/apply/international/apply.html",
+    "resolved_url": "https://www.sarahlawrence.edu/admission/apply/international/apply.html",
+    "http_status": 200
+  },
+  {
+    "rank": 171,
+    "college": "University of Pittsburgh at Greensburg",
+    "source": "https://www.upg.pitt.edu/admissions/apply-now/international-students",
+    "resolved_url": "https://www.upg.pitt.edu/admissions/apply-now/international-students",
+    "http_status": 200
+  },
+  {
+    "rank": 172,
+    "college": "Allen University",
+    "source": "https://allenuniversity.edu/international-students",
+    "resolved_url": "https://allenuniversity.edu/international-students",
+    "http_status": 200
+  },
+  {
+    "rank": 173,
+    "college": "Rust College",
+    "source": "https://rustcollege.edu/admissions/",
+    "resolved_url": "https://rustcollege.edu/admissions/",
+    "http_status": 200
+  },
+  {
+    "rank": 174,
+    "college": "Bethany College (West Virginia)",
+    "source": "https://www.bethanywv.edu/admissions-aid/apply-now/international-application/",
+    "resolved_url": "https://www.bethanywv.edu/admissions-aid/apply-now/international-application/",
+    "http_status": 200
+  },
+  {
+    "rank": 175,
+    "college": "Warren Wilson College",
+    "source": "https://www.warren-wilson.edu/admission/international-students/international-student-admissions/",
+    "resolved_url": "https://www.warren-wilson.edu/admission/international-students/international-student-admissions/",
+    "http_status": 200
+  },
+  {
+    "rank": 176,
+    "college": "Cheyney University of Pennsylvania",
+    "source": "https://cheyney.edu/",
+    "resolved_url": "https://cheyney.edu/",
+    "http_status": 200
+  },
+  {
+    "rank": 177,
+    "college": "Southern Virginia University",
+    "source": "https://svu.edu/",
+    "error": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+  },
+  {
+    "rank": 178,
+    "college": "Albright College",
+    "source": "https://www.albright.edu/admission-and-aid/international",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 179,
+    "college": "Northeastern University \u2013 New York City",
+    "source": "https://admissions.northeastern.edu/academics/specialized-entry-programs/admissions-deadlines-decisions/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 180,
+    "college": "Batten University",
+    "source": "https://www.batten.edu/enrollment-aid/international/",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  {
+    "rank": 181,
+    "college": "East-West University",
+    "source": "https://www.eastwest.edu/admissions/international-admissions/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 182,
+    "college": "Lane College",
+    "source": "https://www.lanecollege.edu/",
+    "resolved_url": "https://www.lanecollege.edu/",
+    "http_status": 200
+  },
+  {
+    "rank": 183,
+    "college": "United States Naval Academy",
+    "source": "https://usna.edu/Admissions/Apply/International-Candidates.php",
+    "resolved_url": "https://usna.edu/Admissions/Apply/International-Candidates.php",
+    "http_status": 200
+  },
+  {
+    "rank": 184,
+    "college": "Hillsdale College",
+    "source": "https://www.hillsdale.edu/",
+    "resolved_url": "https://www.hillsdale.edu/",
+    "http_status": 200
+  },
+  {
+    "rank": 185,
+    "college": "Principia College",
+    "source": "https://www.principiacollege.edu/admissions/apply/international-students",
+    "resolved_url": "https://www.principiacollege.edu/admissions/apply/international-students",
+    "http_status": 200
+  },
+  {
+    "rank": 186,
+    "college": "United States Military Academy at West Point",
+    "source": "https://www.westpoint.edu/admissions",
+    "resolved_url": "https://www.westpoint.edu/admissions",
+    "http_status": 200
+  },
+  {
+    "rank": 187,
+    "college": "Soka University of America",
+    "source": "https://www.soka.edu/admissions-aid/how-apply",
+    "resolved_url": "https://www.soka.edu/admissions-aid/how-apply",
+    "http_status": 200
+  },
+  {
+    "rank": 188,
+    "college": "Bryn Athyn College of the New Church",
+    "source": "https://www.brynathyn.edu/admissions/applying-to-bryn-athyn/index.html",
+    "resolved_url": "https://www.brynathyn.edu/admissions/applying-to-bryn-athyn/index.html",
+    "http_status": 200
+  },
+  {
+    "rank": 189,
+    "college": "College of the Atlantic",
+    "source": "https://www.coa.edu/admissions/apply/application-deadlines/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 190,
+    "college": "Patrick Henry College",
+    "source": "https://www.phc.edu/applying-to-phc",
+    "resolved_url": "https://www.phc.edu/applying-to-phc",
+    "http_status": 200
+  },
+  {
+    "rank": 191,
+    "college": "New Saint Andrews College",
+    "source": "https://nsa.edu/",
+    "resolved_url": "https://nsa.edu/",
+    "http_status": 200
+  },
+  {
+    "rank": 192,
+    "college": "St. John\u2019s College (Annapolis)",
+    "source": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
+    "resolved_url": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
+    "http_status": 200
+  },
+  {
+    "rank": 193,
+    "college": "St. John\u2019s College (Santa Fe)",
+    "source": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
+    "resolved_url": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
+    "http_status": 200
+  },
+  {
+    "rank": 194,
+    "college": "Pillar College",
+    "source": "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid",
+    "resolved_url": "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid",
+    "http_status": 200
+  },
+  {
+    "rank": 195,
+    "college": "University of Maine at Machias",
+    "source": "https://machias.edu/admissions/apply/",
+    "resolved_url": "https://machias.edu/admissions/apply/",
+    "http_status": 200
+  },
+  {
+    "rank": 196,
+    "college": "Antioch College",
+    "source": "https://antiochcollege.edu/admission/apply/international-student-admission/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 197,
+    "college": "Sweet Briar College",
+    "source": "https://www.sbc.edu/admissions/apply/international/",
+    "resolved_url": "https://www.sbc.edu/admissions/apply/international/",
+    "http_status": 200
+  },
+  {
+    "rank": 198,
+    "college": "Salem College",
+    "source": "https://www.salem.edu/admissions/international/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "rank": 199,
+    "college": "Paine College",
+    "source": "https://paine.edu/apply/international-students/",
+    "resolved_url": "https://paine.edu/apply/international-students/",
+    "http_status": 200
+  },
+  {
+    "rank": 200,
+    "college": "Randall University",
+    "source": "https://ru.edu/future-students/applications/",
+    "resolved_url": "https://ru.edu/future-students/applications/",
+    "http_status": 200
+  }
+]

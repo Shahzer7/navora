@@ -10,14 +10,15 @@ export function selectColleges(colleges, filters, saved) {
     (!filters.merit || c.international_merit_status === filters.merit) &&
     (!filters.rank || c.rank <= Number(filters.rank)) &&
     (!filters.review || c.verification_status.startsWith('Review')) &&
+    (!filters.cds || c.cds.average_institutional_aid_usd!==null || c.cds.sat.composite.p25!==null) &&
     (!filters.shortlist || saved.has(c.rank))
   );
 }
 export function validateCatalog(data) {
   const keys=['id','verification_status','cycle_evidence','financial_aid_deadline','scholarship_priority_or_supplement_deadline','checked_date','international_merit_status','college','ed_i','ed_ii','ea_i','ea_ii','regular_or_other','international_funding','deadline_source','international_aid_source','notes'];
-  if (!data || !Array.isArray(data.colleges) || data.colleges.length !== 100 || new Set(data.colleges.map(c=>c.rank)).size !== 100 || new Set(data.colleges.map(c=>c.id)).size !== 100) throw new Error('Invalid college directory');
+  if (!data || !Array.isArray(data.colleges) || data.colleges.length !== 200 || new Set(data.colleges.map(c=>c.rank)).size !== 200 || new Set(data.colleges.map(c=>c.id)).size !== 200) throw new Error('Invalid college directory');
   for (const c of data.colleges) {
-    if (!Number.isInteger(c.rank) || c.rank < 1 || c.rank > 100 || keys.some(k=>typeof c[k] !== 'string')) throw new Error('Invalid college record');
+    if (!Number.isInteger(c.rank) || c.rank < 1 || c.rank > 200 || keys.some(k=>typeof c[k] !== 'string')) throw new Error('Invalid college record');
     if (!/^[a-z0-9-]+$/.test(c.id) || typeof c.ranking_position_only!=='boolean' || !/^\d{4}-\d{2}-\d{2}$/.test(c.checked_date) || !Array.isArray(c.additional_official_sources)) throw new Error('Invalid college metadata');
     for (const key of ['deadline_source','international_aid_source','ranking_source']) if (new URL(c[key]).protocol !== 'https:') throw new Error('Invalid official source');
   }
@@ -31,11 +32,40 @@ export function validateCatalog(data) {
   }
   if (data.metadata.follow_up_review) {
     const r=data.metadata.follow_up_review;
-    if (r.reviewed_count!==data.colleges.filter(c=>c.source_review).length || r.remaining_review_count!==data.colleges.filter(c=>c.verification_status.startsWith('Review')).length || r.current_cycle_application_supported_count!==data.colleges.filter(c=>c.source_review?.outcome==='current_cycle_supported').length) throw new Error('Invalid research totals');
+    if (r.reviewed_count!==data.colleges.filter(c=>c.source_review).length || r.remaining_review_count!==data.colleges.filter(c=>c.source_review && c.verification_status.startsWith('Review')).length || r.current_cycle_application_supported_count!==data.colleges.filter(c=>c.source_review?.outcome==='current_cycle_supported').length) throw new Error('Invalid research totals');
   }
   if (data.metadata.latest_review) {
     const r=data.metadata.latest_review;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(r.checked_date) || !Array.isArray(r.resolved_ranks) || new Set(r.resolved_ranks).size!==r.resolved_ranks.length || r.resolved_count!==r.resolved_ranks.length || r.reviewed_count!==data.colleges.filter(c=>c.source_review?.checked_date===r.checked_date).length || r.remaining_review_count!==data.metadata.follow_up_review?.remaining_review_count || r.resolved_ranks.some(rank=>!data.colleges.some(c=>c.rank===rank && c.source_review?.checked_date===r.checked_date && c.source_review.outcome==='current_cycle_supported' && !c.verification_status.startsWith('Review')))) throw new Error('Invalid latest review totals');
   }
+  const https=url=>typeof url==='string' && new URL(url).protocol==='https:';
+  for (const c of data.colleges) {
+    const x=c.cds;
+    if (!x || !['not_reviewed','source_located','verified','reported_with_caveat'].includes(x.status) || typeof x.note!=='string' || (x.source_url!==null && !https(x.source_url)) || !Array.isArray(x.h6_pages) || x.h6_pages.some(n=>!Number.isInteger(n)||n<1)) throw new Error('Invalid CDS metadata');
+    for (const k of ['aid_recipients','average_institutional_aid_usd','total_institutional_aid_usd']) if (x[k]!==null && (typeof x[k]!=='number'||!Number.isFinite(x[k])||x[k]<0)) throw new Error('Invalid aid figure');
+    if (x.average_institutional_aid_usd!==null && (!x.source_url || !x.aid_year || !['Estimated','Final'].includes(x.aid_basis) || !Number.isInteger(x.aid_recipients) || x.aid_recipients<1 || !x.h6_pages.length)) throw new Error('Aid figure lacks cohort evidence');
+    const sat=x.sat;
+    if (!sat || typeof sat.population!=='string' || !sat.population.includes('Enrolled') || (sat.source_url!==null && !https(sat.source_url))) throw new Error('Invalid SAT evidence');
+    for (const key of ['composite','reading_writing','math']) {
+      const scores=['p25','p50','p75'].map(k=>sat[key]?.[k]);
+      if (scores.some(n=>n!==null && (!Number.isInteger(n)||n<(key==='composite'?400:200)||n>(key==='composite'?1600:800)))) throw new Error('Invalid SAT percentile');
+      const known=scores.filter(n=>n!==null);
+      if (known.some((n,i)=>i && n<known[i-1]) || (known.length && (!sat.source_url || !sat.cohort || !Number.isInteger(sat.page)||sat.page<1))) throw new Error('Invalid SAT cohort or ordering');
+    }
+    if (!c.documents || !['not_reviewed','partial','verified'].includes(c.documents.status) || ['admission','financial','visa','source_urls'].some(k=>!Array.isArray(c.documents[k])||c.documents[k].some(v=>typeof v!=='string')) || c.documents.source_urls.some(u=>!https(u))) throw new Error('Invalid document checklist');
+    const f=c.financial_planning;
+    if (!f || typeof f.note!=='string' || (f.published_contribution_usd!==null && (!Number.isFinite(f.published_contribution_usd)||f.published_contribution_usd<0||!https(f.source_url)))) throw new Error('Invalid financial planning evidence');
+  }
+  const coverage=data.metadata.cds_research;
+  if (data.metadata.directory_count!==data.colleges.length || !coverage || coverage.aid_figures_count!==data.colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length || coverage.sat_figures_count!==data.colleges.filter(c=>c.cds.sat.composite.p25!==null).length) throw new Error('Invalid directory coverage totals');
   return data.colleges;
+}
+
+export function fundingGap(cost, family, other=0) {
+  if (![cost,family,other].every(n=>typeof n==='number' && Number.isFinite(n) && n>=0) || cost===0) throw new Error('Enter a positive annual cost and nonnegative funding amounts');
+  return Math.max(0,cost-family-other);
+}
+export function aidMismatch(cds) {
+  const {aid_recipients:n,average_institutional_aid_usd:a,total_institutional_aid_usd:t}=cds;
+  return n!==null && a!==null && t!==null && Math.abs(n*a-t)>n/2+1;
 }
