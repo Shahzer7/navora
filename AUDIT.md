@@ -25,7 +25,7 @@ Reviewed 13 December 2026. This is a review of the current source, research data
 
 | Priority | Drawback / limit | Solution / next action |
 |---|---|---|
-| High | Forty-one colleges have additional review notes; other records can still rely on unversioned official pages. Some pages disagree, and some evidence is from an earlier cycle. | Reconfirm each affected admission and aid rule with a current official page or college response; record the exact cycle and checked date. Never change “Not verified” into a guessed deadline. |
+| High | All 41 previously flagged colleges have been rechecked; 38 retain review flags. Three application-date caveats were resolved using explicit Fall 2027 instructions. Other records can still rely on unversioned official pages. Some pages disagree, and some evidence is from an earlier cycle. | Reconfirm each affected admission and aid rule with a current official page or college response; record the exact cycle and checked date. Never change “Not verified” into a guessed deadline. |
 | High | Funding amounts, country restrictions, family-contribution rules and award eligibility can change. | Recheck the linked international aid page before applications; model restrictions explicitly only after current evidence is obtained. Existing summaries are not guarantees of an award. |
 | Medium | Research is a manual December 2026 snapshot rather than a live admissions feed. | Assign a data editor and review checklist before each application cycle; regenerate directory.html and run checks after edits. Automated scraping alone would not resolve contradictory pages. |
 | Medium | One publisher’s list is not a universal measure of fit or academic quality. | Keep Niche attribution; add subject/location/cost data from identified sources before building richer comparison filters. |
@@ -46,3 +46,7 @@ Reviewed 13 December 2026. This is a review of the current source, research data
 3. Run `node build-directory.mjs`, `node check.mjs` and `node --check app.mjs` in the GitHub repository root.
 4. Commit the data, generated directory and any changed code together. Confirm both source checks and Pages deployment succeeded.
 5. Recheck the live site’s filters, shortlist and one detail dialog.
+
+## Follow-up research pass
+
+All 41 flagged records were rechecked on 13 December 2026. See [VERIFICATION.md](VERIFICATION.md) for findings, official sources and unresolved questions. Corrections include Hendrix international May 12, W&J international March 1, DePauw international aid dates, Puget Sound scholarship values and removal of unsupported international round assumptions. The review filter now returns 38; flags were retained wherever source conflicts, entry-year ambiguity or funding eligibility remain. Follow-up evidence and totals are validated in the shared catalog module. The three resolved application-cycle caveats do not guarantee current scholarship amounts.

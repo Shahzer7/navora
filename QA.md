@@ -18,3 +18,7 @@ Latest mobile refinement: checked at 390px and 320px. Filter controls use 16px t
 Audit repair checks: 100-record assertions pass, including malformed renderer fields, duplicate IDs, unsafe additional source URLs, apostrophe-insensitive search and 100 generated fallback entries. Browser: mobile card layout at 390px; page bounds at 320px; Save retains keyboard focus in the dialog; saved selection survives reload; review filter returns 41; plain HTML page has 100 articles and zero scripts. Full screen-reader testing was not performed.
 
 Final audit browser pass: a Saint John's search is encoded in the URL and produces one result after reload; deadline cards expose ED I, ED II, EA I, EA II and regular/international labels; console error list is empty. Existing mobile/glass publication verified at c902182163a68c81db68c63e11bfec431bf15f35 before these audit repairs.
+
+Research follow-up: checked all 41 previously flagged records. Native checks cover 41 evidence objects, three current-cycle application outcomes, 38 remaining flags, corrected international dates, unsupported round suppression and unsafe/mismatched review metadata. Plain HTML regenerated from the same dataset. Browser verification is recorded after the final pass.
+
+Follow-up browser pass: review count and filter return 38, Hendrix detail displays May 12 and unverified EA II, Westmont search returns one result without a review flag. At 390px viewport, page width remains contained and filter backdrop is blur(18px) saturate(1.8). No console errors observed.
