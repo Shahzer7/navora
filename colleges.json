@@ -53,7 +53,7 @@
       "aid_figures_count": 12,
       "sat_figures_count": 14,
       "definition_source": "https://commondataset.org/",
-      "status": "First extraction batch; remaining CDS records explicitly pending. No international-only accepted-student SAT distributions or admissions-guaranteeing contribution thresholds have been established.",
+      "status": "Two extraction batches published; remaining CDS records explicitly pending. Historical SAT data cover enrolled score submitters of all citizenships. No admission-guaranteeing family contribution is inferred.",
       "latest_batch": {
         "checked_date": "2026-12-15",
         "colleges": [
@@ -886,7 +886,7 @@
         "sat": {
           "status": "verified",
           "source_url": "https://www.amherst.edu/system/files/C.%20First-Time%20First-Year%20Admission%202025-26_0.pdf",
-          "page": 3,
+          "page": 4,
           "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
@@ -895,16 +895,16 @@
             "p75": 1540
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 760,
+            "p75": 770
           },
           "math": {
             "p25": 730,
             "p50": 770,
             "p75": 790
           },
-          "submission_percent": null,
+          "submission_percent": 40,
           "international_only_status": "Not independently published/verified in this research"
         }
       },

@@ -52,6 +52,8 @@ Five more reports were read as PDFs, including the actual H1 selection, H6 cells
 - [Machine-readable coverage for every listing](research/coverage-200.json) identifies the remaining missing aid, SAT, documents and unverified round fields. There are **188 missing H6 averages**, **186 missing SAT composite records**, and **187 untranscribed checklists**, plus 13 partial checklists. None of the checklists is certified complete.
 - [Extraction record](research/cds-pass-2.json) preserves source pages and caveats. Scripps’ V3 official file was located but direct retrieval was blocked; no numbers were inferred.
 
+Amherst C9 reference corrected to PDF page 4; reading/writing 730 / 760 / 770 and SAT submission share 40% transcribed from its official [Section C](https://www.amherst.edu/system/files/C.%20First-Time%20First-Year%20Admission%202025-26_0.pdf).
+
 ## Operational and data-quality findings
 
 - Hampshire’s [official closure notice](https://www.hampshire.edu/offices/office-president/closure-information) says it will close following Fall 2026. It is retained only to explain the cached publisher listing, with Fall 2027 application fields marked not applicable.
