@@ -3,7 +3,7 @@
     "title": "Top 100 liberal arts colleges: deadlines and international funding",
     "ranking": "Niche 2027 Best Liberal Arts Colleges in America; list positions 1–100",
     "target_cycle": "First-year undergraduate Fall 2027",
-    "checked_date": "2026-12-13",
+    "checked_date": "2026-12-15",
     "date_convention": "Month/day transcribed as posted. Fall deadlines generally occur in 2026 and winter/spring deadlines in 2027, but undated pages are not independently confirmed for the cycle. Do not automatically convert undated dates into confirmed ISO dates.",
     "symbols": {
       "—": "Round not offered/listed in the comprehensive first-year options consulted",
@@ -15,12 +15,24 @@
     "scope_note": "General first-year deadlines unless an international-specific route is explicitly shown. Review notes for applicants abroad, conservatories, restricted awards and conflicting pages. Scholarship summaries are not an exhaustive award catalog.",
     "publication_note": "Research snapshot with official source links. Review notes identify unversioned dates, prior-cycle documents and conflicting sources. Not verified means an application-ready deadline or eligibility rule has not been established.",
     "follow_up_review": {
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-15",
       "reviewed_count": 41,
-      "current_cycle_application_supported_count": 3,
-      "remaining_review_count": 38,
+      "current_cycle_application_supported_count": 6,
+      "remaining_review_count": 35,
       "report_url": "https://github.com/Shahzer7/navora/blob/main/VERIFICATION.md",
-      "scope": "Follow-up of the 41 previously flagged records. Other records can also contain unversioned evidence. Source review is not a guarantee of an offer or a full funding package."
+      "scope": "41 initial review records; the remaining 38 were rechecked on December 15. Three additional application-cycle caveats resolved. Other records can contain unversioned evidence."
+    },
+    "latest_review": {
+      "checked_date": "2026-12-15",
+      "reviewed_count": 38,
+      "resolved_count": 3,
+      "resolved_ranks": [
+        32,
+        77,
+        86
+      ],
+      "remaining_review_count": 35,
+      "scope": "Follow-up of all 38 records that retained flags after the initial review. Individual checked_date values identify the records actually revisited."
     }
   },
   "colleges": [
@@ -92,24 +104,27 @@
       "regular_or_other": "Jan 10",
       "international_funding": "Need-based aid for admitted international students; merit scholarships available, with Dec 1 priority consideration.",
       "international_merit_status": "Available",
-      "financial_aid_deadline": "ED I Nov 8; ED II/RD Jan 17; use international-specific form",
-      "scholarship_priority_or_supplement_deadline": "Dec 1 priority; supporting-document dates conflict",
+      "financial_aid_deadline": "International applicants: CMC Financial Aid Application in applicant portal; CSS Profile and ISFAA are not accepted. General aid grid gives ED I Nov 8 / ED II-RD Jan 17; confirm the international-specific filing date.",
+      "scholarship_priority_or_supplement_deadline": "Dec 1 application. Credential deadline conflicts: international page Dec 1; general first-year and Scholar Communities pages Jan 10. Confirm directly.",
       "deadline_source": "https://claremontmckenna.edu/admission/first-year-application-instructions",
       "international_aid_source": "https://claremontmckenna.edu/admission/international",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "First-year instructions give Dec 1 for the merit application and Jan 10 for credentials. Other official merit instructions have used Dec 1 for all materials; confirm the credentials deadline. Admission dates remain Nov 1 / Jan 10.",
-      "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "notes": "General first-year and Scholar Communities pages allow merit credentials through Jan 10 after a Dec 1 application; the international instructions still require application AND credentials by Dec 1. This conflict remains. International need aid uses CMC’s own portal form, not CSS Profile or ISFAA; confirm the international filing date.",
+      "checked_date": "2026-12-15",
+      "additional_official_sources": [
+        "https://claremontmckenna.edu/soll-center/scholar-community-students"
+      ],
       "id": "claremont-mckenna-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "First-year instructions give Dec 1 for the merit application and Jan 10 for credentials. Other official merit instructions have used Dec 1 for all materials; confirm the credentials deadline. Admission dates remain Nov 1 / Jan 10.",
+        "summary": "General first-year and Scholar Communities pages allow merit credentials through Jan 10 after a Dec 1 application; the international instructions still require application AND credentials by Dec 1. This conflict remains. International need aid uses CMC’s own portal form, not CSS Profile or ISFAA; confirm the international filing date.",
         "sources": [
           "https://claremontmckenna.edu/admission/first-year-application-instructions",
-          "https://claremontmckenna.edu/admission/international"
+          "https://claremontmckenna.edu/admission/international",
+          "https://claremontmckenna.edu/soll-center/scholar-community-students"
         ]
       }
     },
@@ -545,24 +560,26 @@
       "regular_or_other": "Jan 15",
       "international_funding": "Meets full demonstrated need of international students; no academic merit scholarships.",
       "international_merit_status": "Not offered (general merit)",
-      "financial_aid_deadline": "Same as admission round",
+      "financial_aid_deadline": "CSS Profile due with admission: ED I Nov 1; ED II / RD Jan 15. Fee-waiver REQUEST dates conflict: aid office Jan 15 vs international admission page Jan 22; use earlier date pending confirmation.",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
-      "deadline_source": "https://www.colgate.edu/admission-aid/apply/",
+      "deadline_source": "https://www.colgate.edu/admission-aid/apply/international-applicants",
       "international_aid_source": "https://www.colgate.edu/admission-aid/apply/international-applicants",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
-      "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Replaced the development-server URL with the production application checklist. It posts ED I Nov 1, ED II/RD Jan 15; the older Nov 15 news article is not the current checklist. No explicit entry year on the deadline grid.",
-      "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
+      "verification_status": "Review — conflicting or incomplete official instructions",
+      "notes": "International admission checklist posts Nov 1 ED I and Jan 15 ED II/RD. A new discrepancy affects CSS fee-waiver requests: the international admission page says Jan 22 for ED II/RD, while Apply for Aid says Jan 15. Use the earlier posted request date pending confirmation; CSS submission remains due with the application.",
+      "checked_date": "2026-12-15",
+      "additional_official_sources": [
+        "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+      ],
       "id": "colgate-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "posted_unversioned",
-        "summary": "Replaced the development-server URL with the production application checklist. It posts ED I Nov 1, ED II/RD Jan 15; the older Nov 15 news article is not the current checklist. No explicit entry year on the deadline grid.",
+        "checked_date": "2026-12-15",
+        "outcome": "conflict_remains",
+        "summary": "International admission checklist posts Nov 1 ED I and Jan 15 ED II/RD. A new discrepancy affects CSS fee-waiver requests: the international admission page says Jan 22 for ED II/RD, while Apply for Aid says Jan 15. Use the earlier posted request date pending confirmation; CSS submission remains due with the application.",
         "sources": [
-          "https://www.colgate.edu/admission-aid/apply/",
-          "https://www.colgate.edu/admission-aid/apply/international-applicants"
+          "https://www.colgate.edu/admission-aid/apply/international-applicants",
+          "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
         ]
       }
     },
@@ -604,29 +621,28 @@
       "ea_i": "—",
       "ea_ii": "—",
       "regular_or_other": "Jan 15",
-      "international_funding": "Limited need-based international scholarships and campus employment. International checklist accepts a financial aid application or the 2027–28 CSS Profile; no guarantee of admission or a particular award.",
+      "international_funding": "Limited need-based international scholarships and campus work. Aid applicants may submit the free ISAFA directly to Admissions or the 2027–28 CSS Profile. Certification of Finances is required for all international applicants, including those not seeking aid.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "ED I Nov 15; ED II / RD Jan 15; consult international checklist.",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.carleton.edu/admissions/apply/",
       "international_aid_source": "https://www.carleton.edu/admissions/apply/steps/international/",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
+      "cycle_evidence": "Some cycle evidence; remaining caveats; details and unresolved questions are identified above",
       "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Replaced the round-change form and old aid brochure with current US Carleton application and international checklists. The international page accepts the 2027–28 CSS Profile; its displayed attendance costs are still 2026–27. Deadline grid is not explicitly year-labelled.",
-      "checked_date": "2026-12-13",
+      "notes": "Current international instructions accept the free International Student Application for Financial Assistance (ISAFA), submitted directly to Admissions, OR the 2027–28 CSS Profile. Certification of Finances is required even without aid. Nov 15 ED I / Jan 15 ED II and RD remain posted without an explicit entry year.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://cdn.carleton.edu/uploads/sites/848/2024/10/Carleton_AcademicCatalog_2024-25_v2.pdf#page=871"
       ],
       "id": "carleton-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "partial_cycle_evidence",
-        "summary": "Replaced the round-change form and old aid brochure with current US Carleton application and international checklists. The international page accepts the 2027–28 CSS Profile; its displayed attendance costs are still 2026–27. Deadline grid is not explicitly year-labelled.",
+        "summary": "Current international instructions accept the free International Student Application for Financial Assistance (ISAFA), submitted directly to Admissions, OR the 2027–28 CSS Profile. Certification of Finances is required even without aid. Nov 15 ED I / Jan 15 ED II and RD remain posted without an explicit entry year.",
         "sources": [
           "https://www.carleton.edu/admissions/apply/",
-          "https://www.carleton.edu/admissions/apply/steps/international/",
-          "https://cdn.carleton.edu/uploads/sites/848/2024/10/Carleton_AcademicCatalog_2024-25_v2.pdf#page=871"
+          "https://www.carleton.edu/admissions/apply/steps/international/"
         ]
       }
     },
@@ -892,26 +908,32 @@
       "ea_i": "Nov 1",
       "ea_ii": "—",
       "regular_or_other": "Jan 15",
-      "international_funding": "International students eligible for institutional merit scholarships; not eligible for need-based grants.",
+      "international_funding": "International students may receive institutional merit scholarships. The #YouAreWelcomeHere award selects two international students for a renewable tuition scholarship, with a separate application. Need-based grants are not offered to international students under the published prospective-aid policy.",
       "international_merit_status": "Available",
-      "financial_aid_deadline": "International need-based grants are not offered. Domestic FAFSA priorities do not apply; confirm separate merit requirements.",
-      "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
+      "financial_aid_deadline": "All international applicants: Furman Financial Information Form plus CSS Profile; no CSS fee waiver. Follow admission/portal requirements; a separate international filing date is not stated.",
+      "scholarship_priority_or_supplement_deadline": "#YouAreWelcomeHere: separate portal application by Feb 1. Premier scholarship consideration: apply by Nov 1; supporting-material deadlines differ by round.",
       "deadline_source": "https://www.furman.edu/admissions-aid/apply/",
-      "international_aid_source": "https://www.furman.edu/financial-aid/apply-aid/prospective-students/",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
-      "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Application grid labelled 2026–2027 posts ED I/EA Nov 1 and ED II/RD Jan 15. The aid page explicitly permits international institutional merit, but excludes international need-based grants. Do not apply domestic FAFSA priorities to international applicants.",
-      "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "international_aid_source": "https://www.furman.edu/admissions-aid/apply/international-students/",
+      "cycle_evidence": "Current-cycle evidence is identified above; international award terms remain subject to the college’s instructions",
+      "verification_status": "Official sources checked — current-cycle application evidence",
+      "notes": "International and main application grids agree: ED I/EA Nov 1; ED II/RD Jan 15. Counselor guidance dates supporting materials to Nov 7/16, 2026 and Jan 23/Feb 1, 2027, corroborating the cycle. International applicants must submit the Furman Financial Information Form and CSS Profile; #YouAreWelcomeHere requires a separate Feb 1 application.",
+      "checked_date": "2026-12-15",
+      "additional_official_sources": [
+        "https://www.furman.edu/admissions-aid/counselor-hub/",
+        "https://www.furman.edu/admissions-aid/apply/international-students/",
+        "https://admission.furman.edu/register/edaidestimate2026"
+      ],
       "id": "furman-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "partial_cycle_evidence",
-        "summary": "Application grid labelled 2026–2027 posts ED I/EA Nov 1 and ED II/RD Jan 15. The aid page explicitly permits international institutional merit, but excludes international need-based grants. Do not apply domestic FAFSA priorities to international applicants.",
+        "checked_date": "2026-12-15",
+        "outcome": "current_cycle_supported",
+        "summary": "International and main application grids agree: ED I/EA Nov 1; ED II/RD Jan 15. Counselor guidance dates supporting materials to Nov 7/16, 2026 and Jan 23/Feb 1, 2027, corroborating the cycle. International applicants must submit the Furman Financial Information Form and CSS Profile; #YouAreWelcomeHere requires a separate Feb 1 application.",
         "sources": [
           "https://www.furman.edu/admissions-aid/apply/",
-          "https://www.furman.edu/financial-aid/apply-aid/prospective-students/"
+          "https://www.furman.edu/admissions-aid/apply/international-students/",
+          "https://www.furman.edu/admissions-aid/counselor-hub/",
+          "https://admission.furman.edu/register/edaidestimate2026"
         ]
       }
     },
@@ -1037,19 +1059,19 @@
       "scholarship_priority_or_supplement_deadline": "General limited merit: automatic consideration. Tuition Exchange: ED II / RD Jan 5, restricted eligibility; admissions deadline is Jan 10.",
       "deadline_source": "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
       "international_aid_source": "https://www.pitzer.edu/offices/financial-aid/types-aid/grants",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
+      "cycle_evidence": "Some cycle evidence; remaining caveats; details and unresolved questions are identified above",
       "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Current first-year instructions post Nov 15 / Jan 10 and reference the 2026–2027 application cycle. The old Jan 12 facts page is superseded for admissions. Tuition Exchange has a separate Jan 5 ED II/RD deadline and restricted eligibility.",
-      "checked_date": "2026-12-13",
+      "notes": "First-year instructions reference the 2026–2027 application cycle and retain Nov 15 / Jan 10. International need-based aid is supported. Tuition Exchange is a restricted separate program: its page quotes a 2026–27 amount and Jan 5 ED II/RD deadline; do not apply that amount or deadline to ordinary international need aid.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.pitzer.edu/offices/financial-aid/types-aid/grants"
       ],
       "id": "pitzer-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "partial_cycle_evidence",
-        "summary": "Current first-year instructions post Nov 15 / Jan 10 and reference the 2026–2027 application cycle. The old Jan 12 facts page is superseded for admissions. Tuition Exchange has a separate Jan 5 ED II/RD deadline and restricted eligibility.",
+        "summary": "First-year instructions reference the 2026–2027 application cycle and retain Nov 15 / Jan 10. International need-based aid is supported. Tuition Exchange is a restricted separate program: its page quotes a 2026–27 amount and Jan 5 ED II/RD deadline; do not apply that amount or deadline to ordinary international need aid.",
         "sources": [
           "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
           "https://www.pitzer.edu/offices/financial-aid/types-aid/grants"
@@ -1311,17 +1333,17 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.wofford.edu/admission/apply/first-year-applicants",
       "international_aid_source": "https://www.wofford.edu/admission/apply/international-applicants",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "International checklist omits ED II while the general first-year checklist includes Jan 15. International ED II eligibility remains unverified. The international page currently posts automatic merit awards of $15,000–$30,000; confirm the entering-year offer.",
-      "checked_date": "2026-12-13",
+      "notes": "International page still lists ED I, EA and RD only; general first-year page includes ED II Jan 15. International ED II eligibility remains unresolved. The international page posts $15,000–$30,000 merit and no CSS fee waiver; amounts are not expressly tied to Fall 2027.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "wofford-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "International checklist omits ED II while the general first-year checklist includes Jan 15. International ED II eligibility remains unverified. The international page currently posts automatic merit awards of $15,000–$30,000; confirm the entering-year offer.",
+        "summary": "International page still lists ED I, EA and RD only; general first-year page includes ED II Jan 15. International ED II eligibility remains unresolved. The international page posts $15,000–$30,000 merit and no CSS fee waiver; amounts are not expressly tied to Fall 2027.",
         "sources": [
           "https://www.wofford.edu/admission/apply/first-year-applicants",
           "https://www.wofford.edu/admission/apply/international-applicants"
@@ -1430,17 +1452,17 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/",
       "international_aid_source": "https://www.trincoll.edu/admissions/finaid/international-students/",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
+      "cycle_evidence": "Some cycle evidence; remaining caveats; details and unresolved questions are identified above",
       "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Application page is labelled 2026–27. International need-based aid checklist gives Nov 15 for ED I and Jan 15 for ED II/RD. General merit consideration does not establish international eligibility for every named award.",
-      "checked_date": "2026-12-13",
+      "notes": "2026–27 application grid and international aid checklist agree on Nov 15 ED I and Jan 15 ED II/RD. General application instructions say all applicants are considered for merit; no international-specific named-award guarantee was found. Need-based international aid meets institutionally demonstrated need.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "trinity-college-connecticut",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "partial_cycle_evidence",
-        "summary": "Application page is labelled 2026–27. International need-based aid checklist gives Nov 15 for ED I and Jan 15 for ED II/RD. General merit consideration does not establish international eligibility for every named award.",
+        "summary": "2026–27 application grid and international aid checklist agree on Nov 15 ED I and Jan 15 ED II/RD. General application instructions say all applicants are considered for merit; no international-specific named-award guarantee was found. Need-based international aid meets institutionally demonstrated need.",
         "sources": [
           "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/",
           "https://www.trincoll.edu/admissions/finaid/international-students/"
@@ -1517,17 +1539,17 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://obu.edu/registrar/admissions-information.php",
       "international_aid_source": "https://obu.edu/internationalstudentscholarships.php",
-      "cycle_evidence": "Some relevant instructions still refer to an earlier cycle; Fall 2027 details are not fully established",
+      "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
       "verification_status": "Review — earlier-cycle evidence remains",
-      "notes": "Registrar instructions also post Jul 31 for fall international materials, but retain 2024–2025 admission language. This does not independently establish a Fall 2027 deadline. Current scholarship page confirms international merit and discretionary Global Scholarships.",
-      "checked_date": "2026-12-13",
+      "notes": "Registrar still posts Jul 31 fall / Dec 20 spring international materials alongside older admission language. No explicit Fall 2027 deadline established. Current international scholarship page supports merit and discretionary Global Scholarships, not a guaranteed full-cost award.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "ouachita-baptist-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "prior_cycle_only",
-        "summary": "Registrar instructions also post Jul 31 for fall international materials, but retain 2024–2025 admission language. This does not independently establish a Fall 2027 deadline. Current scholarship page confirms international merit and discretionary Global Scholarships.",
+        "summary": "Registrar still posts Jul 31 fall / Dec 20 spring international materials alongside older admission language. No explicit Fall 2027 deadline established. Current international scholarship page supports merit and discretionary Global Scholarships, not a guaranteed full-cost award.",
         "sources": [
           "https://obu.edu/registrar/admissions-information.php",
           "https://obu.edu/internationalstudentscholarships.php"
@@ -1552,17 +1574,17 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.brynmawr.edu/admissions-aid/apply/first-year-students",
       "international_aid_source": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
-      "cycle_evidence": "Some relevant instructions still refer to an earlier cycle; Fall 2027 details are not fully established",
+      "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
       "verification_status": "Review — earlier-cycle evidence remains",
-      "notes": "First-year instructions still reference a 2025–26 application cycle. Current international aid instructions require CSS Profile, not ISFAA, and match the posted admission dates. Fee-waiver request dates are separate from aid submission deadlines.",
-      "checked_date": "2026-12-13",
+      "notes": "International aid FAQ confirms CSS Profile only, automatic international merit consideration, and aid dates Nov 15 / Jan 1 / Jan 15. Separate CSS fee-waiver request dates are later and do not extend those filing dates. The admissions text still includes an earlier-cycle prompt; Fall 2027 admission dates remain unconfirmed.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "bryn-mawr-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "prior_cycle_only",
-        "summary": "First-year instructions still reference a 2025–26 application cycle. Current international aid instructions require CSS Profile, not ISFAA, and match the posted admission dates. Fee-waiver request dates are separate from aid submission deadlines.",
+        "summary": "International aid FAQ confirms CSS Profile only, automatic international merit consideration, and aid dates Nov 15 / Jan 1 / Jan 15. Separate CSS fee-waiver request dates are later and do not extend those filing dates. The admissions text still includes an earlier-cycle prompt; Fall 2027 admission dates remain unconfirmed.",
         "sources": [
           "https://www.brynmawr.edu/admissions-aid/apply/first-year-students",
           "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid"
@@ -1743,23 +1765,22 @@
       "scholarship_priority_or_supplement_deadline": "General scholarship priority Dec 15; international applicability not verified",
       "deadline_source": "https://morris.umn.edu/admissions/apply/apply-international-student",
       "international_aid_source": "https://morris.umn.edu/costs-aid/financial-aid/grants-waivers",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "International page confirms May 1 fall priority and June 15 enrollment deposit; priority is not a final cutoff. Nonresident Tuition Waiver explicitly includes international applicants. Separate international merit eligibility remains unverified.",
-      "checked_date": "2026-12-13",
+      "notes": "May 1 remains the international fall priority application date; June 15 is the enrollment deposit date, not application deadline. Reduced-tuition consideration explicitly includes international students. Separate scholarship eligibility and a Fall 2027-labelled deadline remain unconfirmed.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://morris.umn.edu/admissions/apply"
       ],
       "id": "university-of-minnesota-morris",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "International page confirms May 1 fall priority and June 15 enrollment deposit; priority is not a final cutoff. Nonresident Tuition Waiver explicitly includes international applicants. Separate international merit eligibility remains unverified.",
+        "summary": "May 1 remains the international fall priority application date; June 15 is the enrollment deposit date, not application deadline. Reduced-tuition consideration explicitly includes international students. Separate scholarship eligibility and a Fall 2027-labelled deadline remain unconfirmed.",
         "sources": [
           "https://morris.umn.edu/admissions/apply/apply-international-student",
-          "https://morris.umn.edu/costs-aid/financial-aid/grants-waivers",
-          "https://morris.umn.edu/admissions/apply"
+          "https://morris.umn.edu/costs-aid/financial-aid/grants-waivers"
         ]
       }
     },
@@ -1993,17 +2014,17 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.pugetsound.edu/admission/international-students/first-year-international-students",
       "international_aid_source": "https://www.pugetsound.edu/admission/international-students/first-year-international-students",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
-      "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Current indexed official international page confirms Nov 1 ED/EA and Jan 15 RD. Merit is now posted up to $45,000 annually plus a $2,000 International Student Scholarship. It requires Verification of Finances and does not accept CSS Profile or ISFAA. No explicit deadline cycle.",
-      "checked_date": "2026-12-13",
+      "cycle_evidence": "Source access or eligibility unresolved; details and unresolved questions are identified above",
+      "verification_status": "Review — source access or eligibility unresolved",
+      "notes": "Direct international-page retrieval was unavailable in this pass. Prior official indexed evidence supports Nov 1 ED/EA, Jan 15 RD, up to $45,000 merit plus a $2,000 international scholarship, and Verification of Finances instead of CSS/ISFAA. Do not treat blocked retrieval or the prior amounts as fresh Fall 2027 confirmation.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "university-of-puget-sound",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "posted_unversioned",
-        "summary": "Current indexed official international page confirms Nov 1 ED/EA and Jan 15 RD. Merit is now posted up to $45,000 annually plus a $2,000 International Student Scholarship. It requires Verification of Finances and does not accept CSS Profile or ISFAA. No explicit deadline cycle.",
+        "checked_date": "2026-12-15",
+        "outcome": "access_limited",
+        "summary": "Direct international-page retrieval was unavailable in this pass. Prior official indexed evidence supports Nov 1 ED/EA, Jan 15 RD, up to $45,000 merit plus a $2,000 international scholarship, and Verification of Finances instead of CSS/ISFAA. Do not treat blocked retrieval or the prior amounts as fresh Fall 2027 confirmation.",
         "sources": [
           "https://www.pugetsound.edu/admission/international-students/first-year-international-students"
         ]
@@ -2027,23 +2048,22 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.vmi.edu/admissions/admissions-dates-deadlines/",
       "international_aid_source": "https://www.vmi.edu/about/offices-a-z/financialaid/merit/",
-      "cycle_evidence": "Direct source retrieval was limited; indexed evidence does not resolve current international eligibility",
+      "cycle_evidence": "Source access or eligibility unresolved; details and unresolved questions are identified above",
       "verification_status": "Review — source access or eligibility unresolved",
-      "notes": "Direct deadline and scholarship page retrieval failed. Indexed official material supports an Institute Scholars 2026–2027 interview cycle, but does not establish international award eligibility. Prior Nov 15 ED / Feb 1 priority dates remain subject to confirmation; ROTC funding is not assumed.",
-      "checked_date": "2026-12-13",
+      "notes": "Direct deadline, merit and aid-category pages remain unavailable to the research reader. Indexed official Apply text also states ROTC enrollment eligibility requirements; applicants must confirm their individual international admission route with VMI. Neither current-cycle dates nor international merit eligibility were established by this pass.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.vmi.edu/academics/excellence-achievement/institute-scholars/"
       ],
       "id": "virginia-military-institute",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "access_limited",
-        "summary": "Direct deadline and scholarship page retrieval failed. Indexed official material supports an Institute Scholars 2026–2027 interview cycle, but does not establish international award eligibility. Prior Nov 15 ED / Feb 1 priority dates remain subject to confirmation; ROTC funding is not assumed.",
+        "summary": "Direct deadline, merit and aid-category pages remain unavailable to the research reader. Indexed official Apply text also states ROTC enrollment eligibility requirements; applicants must confirm their individual international admission route with VMI. Neither current-cycle dates nor international merit eligibility were established by this pass.",
         "sources": [
           "https://www.vmi.edu/admissions/admissions-dates-deadlines/",
-          "https://www.vmi.edu/about/offices-a-z/financialaid/merit/",
-          "https://www.vmi.edu/academics/excellence-achievement/institute-scholars/"
+          "https://www.vmi.edu/about/offices-a-z/financialaid/merit/"
         ]
       }
     },
@@ -2062,22 +2082,22 @@
       "international_funding": "International Student Grant meets institutionally determined need for admitted aid applicants; merit programs exist, with international eligibility to confirm per award.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Submit the Fall 2027 / Spring 2028 CSS Profile or International Financial Aid Form with the application; aid documents are required for review.",
-      "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
+      "scholarship_priority_or_supplement_deadline": "Automatic general merit consideration is posted, but the quoted up-to-$40,000 amount is explicitly Fall 2026. Named scholarships have separate applications/restrictions; confirm international eligibility and current-cycle terms.",
       "deadline_source": "https://www.fandm.edu/apply/international-first-year-application-checklist.html",
       "international_aid_source": "https://www.fandm.edu/apply/international-student-admission/",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
-      "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "International checklist uses Fall 2027/Spring 2028 aid documentation and posts Nov 15 ED I / Jan 15 ED II/RD. Institutional need-based grants are supported. International eligibility for newly advertised named merit programs remains unverified.",
-      "checked_date": "2026-12-13",
+      "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
+      "verification_status": "Review — earlier-cycle evidence remains",
+      "notes": "International checklist supplies 2027–28 aid documentation and current posted admission dates. The separate scholarship page says all applicants are considered for merit, but explicitly labels its up-to-$40,000 amount for Fall 2026. Do not advertise that amount as a Fall 2027 international offer; named awards have separate restrictions.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.fandm.edu/scholarships/"
       ],
       "id": "franklin-marshall-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "partial_cycle_evidence",
-        "summary": "International checklist uses Fall 2027/Spring 2028 aid documentation and posts Nov 15 ED I / Jan 15 ED II/RD. Institutional need-based grants are supported. International eligibility for newly advertised named merit programs remains unverified.",
+        "checked_date": "2026-12-15",
+        "outcome": "prior_cycle_only",
+        "summary": "International checklist supplies 2027–28 aid documentation and current posted admission dates. The separate scholarship page says all applicants are considered for merit, but explicitly labels its up-to-$40,000 amount for Fall 2026. Do not advertise that amount as a Fall 2027 international offer; named awards have separate restrictions.",
         "sources": [
           "https://www.fandm.edu/apply/international-first-year-application-checklist.html",
           "https://www.fandm.edu/apply/international-student-admission/",
@@ -2103,27 +2123,26 @@
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
       "deadline_source": "https://www.conncoll.edu/admission/international-applicants/requirements-and-deadlines/index.html",
       "international_aid_source": "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "Fall 2027 EA page confirms Nov 1 applications. International checklist says Nov 1 for ED I/EA aid; dated 2027–28 general aid instructions say Nov 16, 2026. Both sources are retained; confirm before relying on the later aid date.",
-      "checked_date": "2026-12-13",
+      "notes": "Admission homepage explicitly confirms Fall 2027 applications Nov 1 ED I/EA and Jan 15 ED II/RD. International aid checklist still says Nov 1 for ED I/EA; 2027–28 general aid page says Nov 16, 2026. This date conflict remains; general merit consideration does not establish every named international award.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.conncoll.edu/admission/scholarships-and-grants/",
         "https://www.conncoll.edu/admission/apply/early-action/index.html",
-        "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/first-year-and-transfer-students/index.html"
+        "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/first-year-and-transfer-students/index.html",
+        "https://www.conncoll.edu/admission/"
       ],
       "id": "connecticut-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "Fall 2027 EA page confirms Nov 1 applications. International checklist says Nov 1 for ED I/EA aid; dated 2027–28 general aid instructions say Nov 16, 2026. Both sources are retained; confirm before relying on the later aid date.",
+        "summary": "Admission homepage explicitly confirms Fall 2027 applications Nov 1 ED I/EA and Jan 15 ED II/RD. International aid checklist still says Nov 1 for ED I/EA; 2027–28 general aid page says Nov 16, 2026. This date conflict remains; general merit consideration does not establish every named international award.",
         "sources": [
           "https://www.conncoll.edu/admission/international-applicants/requirements-and-deadlines/index.html",
           "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
-          "https://www.conncoll.edu/admission/scholarships-and-grants/",
-          "https://www.conncoll.edu/admission/apply/early-action/index.html",
-          "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/first-year-and-transfer-students/index.html"
+          "https://www.conncoll.edu/admission/"
         ]
       }
     },
@@ -2179,23 +2198,22 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.depauw.edu/admission-aid/apply/",
       "international_aid_source": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Corrected international aid timing: aid deadlines match admission rounds, including EA I Nov 1. International applicants submit Student Certification of Finances; the college says it no longer accepts CSS Profile or ISFAA. Dec 15 applies to ED II and EA II.",
-      "checked_date": "2026-12-13",
+      "notes": "Rechecked Dec 15 ED II/EA II and the international aid page: Student Certification of Finances is required; CSS Profile and ISFAA are no longer accepted; aid filing matches admission rounds. No explicit entry-year label was found on this deadline grid.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.depauw.edu/admission-aid/scholarships-aid/apply-for-aid/prospective-students/"
       ],
       "id": "depauw-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Corrected international aid timing: aid deadlines match admission rounds, including EA I Nov 1. International applicants submit Student Certification of Finances; the college says it no longer accepts CSS Profile or ISFAA. Dec 15 applies to ED II and EA II.",
+        "summary": "Rechecked Dec 15 ED II/EA II and the international aid page: Student Certification of Finances is required; CSS Profile and ISFAA are no longer accepted; aid filing matches admission rounds. No explicit entry-year label was found on this deadline grid.",
         "sources": [
           "https://www.depauw.edu/admission-aid/apply/",
-          "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
-          "https://www.depauw.edu/admission-aid/scholarships-aid/apply-for-aid/prospective-students/"
+          "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/"
         ]
       }
     },
@@ -2214,23 +2232,26 @@
       "international_funding": "International students may receive partial merit scholarships. No international need-based or fully funded aid is offered.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified for fall 2027; confirm with the financial aid office.",
-      "scholarship_priority_or_supplement_deadline": "Dec 1 for Premier Scholarship consideration; confirm international eligibility and interview requirements.",
+      "scholarship_priority_or_supplement_deadline": "Dec 1 priority for admission, merit and Premier Scholarship Program. International applicants receive partial merit only; confirm eligibility for individual competitive awards.",
       "deadline_source": "https://www.transy.edu/admission/apply-now/important-deadlines/",
       "international_aid_source": "https://www.transy.edu/admission/international-student-applications/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
-      "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Rechecked posted Oct 31 ED/EA I, Dec 1 EA II and Feb 1 RD. International aid is partial merit; the international page excludes need-based and fully funded aid. The entry year is not explicit.",
-      "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "cycle_evidence": "Current-cycle evidence is identified above; international award terms remain subject to the college’s instructions",
+      "verification_status": "Official sources checked — current-cycle application evidence",
+      "notes": "Official Oct 28, 2026 admissions article explicitly identifies Fall 2027 applicants and confirms Oct 31 ED/EA I and Dec 1 EA II, linking the current deadline page with Feb 1 RD. International funding remains partial merit, with no need-based or fully funded aid. Premier Scholarship priority is Dec 1; confirm individual international award terms.",
+      "checked_date": "2026-12-15",
+      "additional_official_sources": [
+        "https://www.transy.edu/1780/2026/10/thinking-about-transy-heres-what-to-know-before-oct-31/"
+      ],
       "id": "transylvania-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "posted_unversioned",
-        "summary": "Rechecked posted Oct 31 ED/EA I, Dec 1 EA II and Feb 1 RD. International aid is partial merit; the international page excludes need-based and fully funded aid. The entry year is not explicit.",
+        "checked_date": "2026-12-15",
+        "outcome": "current_cycle_supported",
+        "summary": "Official Oct 28, 2026 admissions article explicitly identifies Fall 2027 applicants and confirms Oct 31 ED/EA I and Dec 1 EA II, linking the current deadline page with Feb 1 RD. International funding remains partial merit, with no need-based or fully funded aid. Premier Scholarship priority is Dec 1; confirm individual international award terms.",
         "sources": [
           "https://www.transy.edu/admission/apply-now/important-deadlines/",
-          "https://www.transy.edu/admission/international-student-applications/"
+          "https://www.transy.edu/admission/international-student-applications/",
+          "https://www.transy.edu/1780/2026/10/thinking-about-transy-heres-what-to-know-before-oct-31/"
         ]
       }
     },
@@ -2248,27 +2269,26 @@
       "target_entry_term": "Fall 2027",
       "international_funding": "Applicants are considered automatically for merit scholarships. International applicants submit the CSS Profile or the college’s international aid form.",
       "international_merit_status": "Available",
-      "financial_aid_deadline": "Submit CSS Profile or the college-provided international aid form with international application materials. Fall materials May 12; cycle not explicit.",
+      "financial_aid_deadline": "CSS Profile or college-provided international aid form with application materials. Fall materials May 12; I-20 documents May 31 priority / Jun 15 final. Deadline cycle not explicit.",
       "scholarship_priority_or_supplement_deadline": "Automatic merit consideration. Nov 15 EA on current calendar; Feb 1 EA II is not supported by the current page.",
       "deadline_source": "https://via.hendrix.edu/admission-aid/international-applicants/",
       "international_aid_source": "https://via.hendrix.edu/admission-aid/financial-aid/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Moved sources to the current via.hendrix.edu site. Corrected international fall materials from May 13 to May 12. Current financial-aid calendar lists only Nov 15 EA; removed the unsupported Feb 1 EA II date. International fall dates are not explicitly year-labelled.",
-      "checked_date": "2026-12-13",
+      "notes": "Current international page retains May 12 fall materials, May 21 enrollment fee, May 31 priority and Jun 15 final first-year I-20 documents. Current general calendar lists Nov 15 EA only. The 2027–28 cost heading is not proof that these undated international deadlines belong to that cycle.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.hendrix.edu/financialaid/default.aspx?id=240"
       ],
       "id": "hendrix-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Moved sources to the current via.hendrix.edu site. Corrected international fall materials from May 13 to May 12. Current financial-aid calendar lists only Nov 15 EA; removed the unsupported Feb 1 EA II date. International fall dates are not explicitly year-labelled.",
+        "summary": "Current international page retains May 12 fall materials, May 21 enrollment fee, May 31 priority and Jun 15 final first-year I-20 documents. Current general calendar lists Nov 15 EA only. The 2027–28 cost heading is not proof that these undated international deadlines belong to that cycle.",
         "sources": [
           "https://via.hendrix.edu/admission-aid/international-applicants/",
-          "https://via.hendrix.edu/admission-aid/financial-aid/",
-          "https://www.hendrix.edu/financialaid/default.aspx?id=240"
+          "https://via.hendrix.edu/admission-aid/financial-aid/"
         ]
       }
     },
@@ -2328,17 +2348,17 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://manchester.unh.edu/admissions/international-students",
       "international_aid_source": "https://manchester.unh.edu/admissions/financial-aid/scholarships",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Manchester undergraduate international page posts Nov 15 EA and Apr 1 RD. Scholarship pages do not clearly establish international first-year eligibility. Innovation Award is for master’s students; New Hampshire resident programs cannot be applied to international applicants.",
-      "checked_date": "2026-12-13",
+      "notes": "Manchester international undergraduate dates remain Nov 15 EA / Apr 1 RD. Current award list distinguishes undergraduate merit from the graduate-only Innovation Award. Non-NH-resident award categories alone do not establish international first-year eligibility; no explicit cycle confirmation found.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "university-of-new-hampshire-at-manchester",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Manchester undergraduate international page posts Nov 15 EA and Apr 1 RD. Scholarship pages do not clearly establish international first-year eligibility. Innovation Award is for master’s students; New Hampshire resident programs cannot be applied to international applicants.",
+        "summary": "Manchester international undergraduate dates remain Nov 15 EA / Apr 1 RD. Current award list distinguishes undergraduate merit from the graduate-only Innovation Award. Non-NH-resident award categories alone do not establish international first-year eligibility; no explicit cycle confirmation found.",
         "sources": [
           "https://manchester.unh.edu/admissions/international-students",
           "https://manchester.unh.edu/admissions/financial-aid/scholarships"
@@ -2363,17 +2383,17 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://snc.edu/apply",
       "international_aid_source": "https://snc.edu/admission/apply/international-students",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Rechecked rolling admission and automatic international merit of $30,000–$35,000 annually, renewable with the stated academic requirements. No explicit Fall 2027 award year or strict application cutoff is stated.",
-      "checked_date": "2026-12-13",
+      "notes": "Rolling admission remains explicit for international applicants. Current international page offers $30,000–$35,000 automatic merit with four-year renewal and minimum 2.0 GPA. The posted amounts lack a Fall 2027 label; allow time for finances and visa processing.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "st-norbert-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Rechecked rolling admission and automatic international merit of $30,000–$35,000 annually, renewable with the stated academic requirements. No explicit Fall 2027 award year or strict application cutoff is stated.",
+        "summary": "Rolling admission remains explicit for international applicants. Current international page offers $30,000–$35,000 automatic merit with four-year renewal and minimum 2.0 GPA. The posted amounts lack a Fall 2027 label; allow time for finances and visa processing.",
         "sources": [
           "https://snc.edu/apply",
           "https://snc.edu/admission/apply/international-students"
@@ -2397,24 +2417,22 @@
       "financial_aid_deadline": "Not verified for fall 2027; confirm with the financial aid office.",
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
-      "international_aid_source": "https://www.muhlenberg.edu/media/contentassets/pdf/admissions/InternationalBrochure.pdf",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "international_aid_source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "Fall 2027 first-year guide confirms ED Nov 16, EA Jan 11 and RD Feb 1. It does not list ED II, and the international instructions link loops back to the same page. Older brochures cannot establish current ED II or international aid terms.",
-      "checked_date": "2026-12-13",
+      "notes": "Current Fall 2027 guide still lists only ED Nov 16, EA Jan 11, RD Feb 1. The international link leads back to that guide and does not provide a usable international aid checklist. Removed the inaccessible older brochure as the primary funding source; current international aid terms and ED II remain unverified.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.muhlenberg.edu/wp-content/uploads/early-decision-agreement.pdf"
       ],
       "id": "muhlenberg-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "Fall 2027 first-year guide confirms ED Nov 16, EA Jan 11 and RD Feb 1. It does not list ED II, and the international instructions link loops back to the same page. Older brochures cannot establish current ED II or international aid terms.",
+        "summary": "Current Fall 2027 guide still lists only ED Nov 16, EA Jan 11, RD Feb 1. The international link leads back to that guide and does not provide a usable international aid checklist. Removed the inaccessible older brochure as the primary funding source; current international aid terms and ED II remain unverified.",
         "sources": [
-          "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
-          "https://www.muhlenberg.edu/media/contentassets/pdf/admissions/InternationalBrochure.pdf",
-          "https://www.muhlenberg.edu/wp-content/uploads/early-decision-agreement.pdf"
+          "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/"
         ]
       }
     },
@@ -2436,22 +2454,24 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/",
       "international_aid_source": "https://www.washjeff.edu/future-students/international-admission/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Corrected the international deadline to March 1 from the international checklist. General April 1 RD priority does not replace it. General ED Dec 15 is separately identified; international ED availability and current first-year award terms still need confirmation.",
-      "checked_date": "2026-12-13",
+      "notes": "International checklist still states March 1. Current financial-aid navigation leads to general FAFSA-based affordability guidance, which is insufficient to establish international first-year award eligibility. General Dec 15 ED is not independently confirmed for the international route or Fall 2027.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
-        "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/"
+        "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/",
+        "https://www.washjeff.edu/future-students/financial-aid-affordability/"
       ],
       "id": "washington-jefferson-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Corrected the international deadline to March 1 from the international checklist. General April 1 RD priority does not replace it. General ED Dec 15 is separately identified; international ED availability and current first-year award terms still need confirmation.",
+        "summary": "International checklist still states March 1. Current financial-aid navigation leads to general FAFSA-based affordability guidance, which is insufficient to establish international first-year award eligibility. General Dec 15 ED is not independently confirmed for the international route or Fall 2027.",
         "sources": [
           "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/",
-          "https://www.washjeff.edu/future-students/international-admission/"
+          "https://www.washjeff.edu/future-students/international-admission/",
+          "https://www.washjeff.edu/future-students/financial-aid-affordability/"
         ]
       }
     },
@@ -2473,10 +2493,10 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.linfield.edu/admission/apply/dates-and-deadlines.html",
       "international_aid_source": "https://www.linfield.edu/financial-aid/financial-aid-policies/linfield-scholarships.html",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Dates-and-deadlines page confirms international Apr 15 priority; replaced a blank international page as primary date evidence. International aid policy confirms limited automatic scholarships and need-based ISAFA assistance. Entry year is not explicit.",
-      "checked_date": "2026-12-13",
+      "notes": "Current dates page retains Apr 15 international priority and says applications may be accepted after priorities. International scholarship policy supports limited aid. The general EA and Scholarship Visit Weekend timetable does not establish international visa-holder eligibility or an explicit Fall 2027 cycle.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.linfield.edu/admission/apply/dates-and-deadlines.html",
         "https://www.linfield.edu/admission/visit/visit-weekend/rules.html"
@@ -2484,13 +2504,12 @@
       "id": "linfield-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Dates-and-deadlines page confirms international Apr 15 priority; replaced a blank international page as primary date evidence. International aid policy confirms limited automatic scholarships and need-based ISAFA assistance. Entry year is not explicit.",
+        "summary": "Current dates page retains Apr 15 international priority and says applications may be accepted after priorities. International scholarship policy supports limited aid. The general EA and Scholarship Visit Weekend timetable does not establish international visa-holder eligibility or an explicit Fall 2027 cycle.",
         "sources": [
           "https://www.linfield.edu/admission/apply/dates-and-deadlines.html",
-          "https://www.linfield.edu/financial-aid/financial-aid-policies/linfield-scholarships.html",
-          "https://www.linfield.edu/admission/visit/visit-weekend/rules.html"
+          "https://www.linfield.edu/financial-aid/financial-aid-policies/linfield-scholarships.html"
         ]
       }
     },
@@ -2506,16 +2525,16 @@
       "ranking_year": 2027,
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=4",
       "target_entry_term": "Fall 2027",
-      "international_funding": "Automatic international grant consideration; the official page posts $52,000 annually with enrollment, residence and renewal requirements. Full cost of attendance is not covered.",
+      "international_funding": "Official international pages describe a $52,000 annual grant or combined merit/grant package. Campus residence, meal-plan, enrollment and renewal conditions apply. No full-cost funding; do not assume additional Willamette merit stacks above $52,000.",
       "international_merit_status": "Available",
-      "financial_aid_deadline": "Not verified for fall 2027; confirm with the financial aid office.",
-      "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
+      "financial_aid_deadline": "Fall 2027 undergraduate page requires evidence of at least $38,000 financial support before admission review. Fall application deadline conflicts (Feb 1 vs Mar 1); confirm the correct deadline.",
+      "scholarship_priority_or_supplement_deadline": "Automatic consideration with admission; no separate scholarship application. International students cannot use CSS Profile for additional Willamette aid; confirm total award and remaining cost.",
       "deadline_source": "https://willamette.edu/admissions/international/college",
       "international_aid_source": "https://willamette.edu/cost-aid/financial-aid/undergrad/international-scholarships",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "International undergraduate page still posts March 1 for fall, while the international overview says apply by February 1. Kept the international deadline unverified instead of choosing one. Published $52,000 grant is not full-cost funding.",
-      "checked_date": "2026-12-13",
+      "notes": "College-specific page identifies Fall 2027 and requires evidence of at least $38,000 support before an admission decision; it gives Mar 1 fall materials. The international overview still gives Feb 1 and says later applications cannot be accepted. Funding pages describe a $52,000 annual award/package; do not add merit awards on top of this as guaranteed additional aid.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://willamette.edu/admissions/international/",
         "https://willamette.edu/admissions/apply/undergrad/"
@@ -2523,14 +2542,13 @@
       "id": "willamette-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "International undergraduate page still posts March 1 for fall, while the international overview says apply by February 1. Kept the international deadline unverified instead of choosing one. Published $52,000 grant is not full-cost funding.",
+        "summary": "College-specific page identifies Fall 2027 and requires evidence of at least $38,000 support before an admission decision; it gives Mar 1 fall materials. The international overview still gives Feb 1 and says later applications cannot be accepted. Funding pages describe a $52,000 annual award/package; do not add merit awards on top of this as guaranteed additional aid.",
         "sources": [
           "https://willamette.edu/admissions/international/college",
           "https://willamette.edu/cost-aid/financial-aid/undergrad/international-scholarships",
-          "https://willamette.edu/admissions/international/",
-          "https://willamette.edu/admissions/apply/undergrad/"
+          "https://willamette.edu/admissions/international/"
         ]
       }
     },
@@ -2548,27 +2566,28 @@
       "target_entry_term": "Fall 2027",
       "international_funding": "Limited international need-based aid is available through a need-aware process. International applicants may also receive renewable merit scholarships.",
       "international_merit_status": "Available",
-      "financial_aid_deadline": "Fall 2027: ED I Nov 15, 2026; ED II / RD Jan 31, 2027; complete IDOC requirements.",
+      "financial_aid_deadline": "Fall 2027: ED I Nov 15, 2026; ED II / RD Jan 31, 2027; complete IDOC requirements. The official page reports a CSS/IDOC service disruption; follow college guidance, not an assumed deadline extension.",
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.scrippscollege.edu/admission/apply/admission-deadlines",
       "international_aid_source": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
-      "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Admission grid confirms Nov 15 ED I and Jan 8 ED II/RD. International aid page explicitly says Fall 2027: Nov 15, 2026 ED I and Jan 31, 2027 ED II/RD. Admission, supporting-document and aid dates are different; admission grid itself is unversioned.",
-      "checked_date": "2026-12-13",
+      "cycle_evidence": "Current-cycle evidence is identified above; international award terms remain subject to the college’s instructions",
+      "verification_status": "Official sources checked — current-cycle application evidence",
+      "notes": "College homepage explicitly advertises applications through Jan 8, 2027, corroborating Jan 8 ED II/RD on its admission grid. International aid page explicitly lists Fall 2027: Nov 15, 2026 ED I and Jan 31, 2027 ED II/RD. These are aid dates, not extensions of the admission deadline.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
-        "https://www.scrippscollege.edu/admission/apply/international-applicants"
+        "https://www.scrippscollege.edu/admission/apply/international-applicants",
+        "https://www.scrippscollege.edu/"
       ],
       "id": "scripps-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "partial_cycle_evidence",
-        "summary": "Admission grid confirms Nov 15 ED I and Jan 8 ED II/RD. International aid page explicitly says Fall 2027: Nov 15, 2026 ED I and Jan 31, 2027 ED II/RD. Admission, supporting-document and aid dates are different; admission grid itself is unversioned.",
+        "checked_date": "2026-12-15",
+        "outcome": "current_cycle_supported",
+        "summary": "College homepage explicitly advertises applications through Jan 8, 2027, corroborating Jan 8 ED II/RD on its admission grid. International aid page explicitly lists Fall 2027: Nov 15, 2026 ED I and Jan 31, 2027 ED II/RD. These are aid dates, not extensions of the admission deadline.",
         "sources": [
           "https://www.scrippscollege.edu/admission/apply/admission-deadlines",
           "https://www.scrippscollege.edu/financialaid/information-for-international-students",
-          "https://www.scrippscollege.edu/admission/apply/international-applicants"
+          "https://www.scrippscollege.edu/"
         ]
       }
     },
@@ -2590,17 +2609,17 @@
       "scholarship_priority_or_supplement_deadline": "ED / EA give optimum scholarship consideration; competitive awards can have earlier separate deadlines.",
       "deadline_source": "https://www.juniata.edu/admission/apply/",
       "international_aid_source": "https://www.juniata.edu/admission/scholarships-and-aid/scholarships.php",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Current application page confirms Nov 15 ED, Dec 1 EA, Jan 15 EA II and Mar 15 RD. International scholarship section confirms automatic merit up to $40,000 and requires ISFAA before admission review. No explicit entry year.",
-      "checked_date": "2026-12-13",
+      "notes": "Application page still posts Nov 15 ED, Dec 1 EA, Jan 15 EA II and Mar 15 RD. International merit up to $40,000 and ISFAA before admission review remain posted. External scholarship listings with 2025 deadlines are not current institutional awards or Fall 2027 evidence.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "juniata-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Current application page confirms Nov 15 ED, Dec 1 EA, Jan 15 EA II and Mar 15 RD. International scholarship section confirms automatic merit up to $40,000 and requires ISFAA before admission review. No explicit entry year.",
+        "summary": "Application page still posts Nov 15 ED, Dec 1 EA, Jan 15 EA II and Mar 15 RD. International merit up to $40,000 and ISFAA before admission review remain posted. External scholarship listings with 2025 deadlines are not current institutional awards or Fall 2027 evidence.",
         "sources": [
           "https://www.juniata.edu/admission/apply/",
           "https://www.juniata.edu/admission/scholarships-and-aid/scholarships.php"
@@ -2625,23 +2644,22 @@
       "scholarship_priority_or_supplement_deadline": "General merit: first Tuesday in February or while funding remains; fine arts may require separate auditions.",
       "deadline_source": "https://www.southwestern.edu/admission/application-faqs/",
       "international_aid_source": "https://www.southwestern.edu/admission/international-students/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Current FAQ retains first-Tuesday rules for ED in November, EA in December and RD in February. Kept rules rather than manufacturing confirmed Fall 2027 calendar dates. Older first-of-month alumni descriptions should not override this FAQ.",
-      "checked_date": "2026-12-13",
+      "notes": "FAQ still gives first Tuesday in November ED, December EA and February RD. It permits supporting materials after the application itself; no precise later document cutoff is supplied. Retained the published rules without converting them into confirmed Fall 2027 dates.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.southwestern.edu/scholarships-financial-aid/scholarships/"
       ],
       "id": "southwestern-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Current FAQ retains first-Tuesday rules for ED in November, EA in December and RD in February. Kept rules rather than manufacturing confirmed Fall 2027 calendar dates. Older first-of-month alumni descriptions should not override this FAQ.",
+        "summary": "FAQ still gives first Tuesday in November ED, December EA and February RD. It permits supporting materials after the application itself; no precise later document cutoff is supplied. Retained the published rules without converting them into confirmed Fall 2027 dates.",
         "sources": [
           "https://www.southwestern.edu/admission/application-faqs/",
-          "https://www.southwestern.edu/admission/international-students/",
-          "https://www.southwestern.edu/scholarships-financial-aid/scholarships/"
+          "https://www.southwestern.edu/admission/international-students/"
         ]
       }
     },
@@ -2663,17 +2681,17 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.csbsju.edu/admission/apply/application-timeline/",
       "international_aid_source": "https://www.csbsju.edu/admission/international-students/",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
+      "cycle_evidence": "Some cycle evidence; remaining caveats; details and unresolved questions are identified above",
       "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Shared CSB+SJU timeline confirms Nov 1 / Dec 1 EA and Jan 15 RD, then rolling. International page links 2027–28 ISFAA and finances forms and estimated costs; the admissions timeline itself has no explicit year.",
-      "checked_date": "2026-12-13",
+      "notes": "Shared CSB+SJU page still links 2027–28 aid and finances forms and up-to-$40,000 international awards. The timeline lists priority Nov 1 / Dec 1 EA and Jan 15 RD, then rolling; the timeline does not explicitly state its entry year.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "saint-john-s-university-minnesota",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "partial_cycle_evidence",
-        "summary": "Shared CSB+SJU timeline confirms Nov 1 / Dec 1 EA and Jan 15 RD, then rolling. International page links 2027–28 ISFAA and finances forms and estimated costs; the admissions timeline itself has no explicit year.",
+        "summary": "Shared CSB+SJU page still links 2027–28 aid and finances forms and up-to-$40,000 international awards. The timeline lists priority Nov 1 / Dec 1 EA and Jan 15 RD, then rolling; the timeline does not explicitly state its entry year.",
         "sources": [
           "https://www.csbsju.edu/admission/apply/application-timeline/",
           "https://www.csbsju.edu/admission/international-students/"
@@ -2698,23 +2716,22 @@
       "scholarship_priority_or_supplement_deadline": "Dec 1 for Honors Fellowships priority; verify whether the advertised Dec 31 extension applies.",
       "deadline_source": "https://catalog.washcoll.edu/catalog/admission-financial-aid-business-office/admission/new-student-admission/",
       "international_aid_source": "https://www.washcoll.edu/admissions/apply/international-students/index.php",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "International page confirms Dec 1 EA priority and automatic Colin Ferguson Tuition Grant consideration; it expressly excludes full-tuition scholarships. The undated Dec 31 general extension and general full-tuition promotion remain unsafe to apply to international applicants.",
-      "checked_date": "2026-12-13",
+      "notes": "International page still excludes full-tuition scholarships and recommends Dec 1 EA for honors priority. A general undated Dec 31 extension cannot safely replace that international date. Retained the international-specific funding limits; current deadline cycle and extension applicability remain unresolved.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.washcoll.edu/admissions/admitted/available-scholarships.php"
       ],
       "id": "washington-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "International page confirms Dec 1 EA priority and automatic Colin Ferguson Tuition Grant consideration; it expressly excludes full-tuition scholarships. The undated Dec 31 general extension and general full-tuition promotion remain unsafe to apply to international applicants.",
+        "summary": "International page still excludes full-tuition scholarships and recommends Dec 1 EA for honors priority. A general undated Dec 31 extension cannot safely replace that international date. Retained the international-specific funding limits; current deadline cycle and extension applicability remain unresolved.",
         "sources": [
           "https://catalog.washcoll.edu/catalog/admission-financial-aid-business-office/admission/new-student-admission/",
-          "https://www.washcoll.edu/admissions/apply/international-students/index.php",
-          "https://www.washcoll.edu/admissions/admitted/available-scholarships.php"
+          "https://www.washcoll.edu/admissions/apply/international-students/index.php"
         ]
       }
     },
@@ -2736,17 +2753,17 @@
       "scholarship_priority_or_supplement_deadline": "Automatic general merit. Global Leadership Scholarship instructions still reference a Dec 18, 2025 admission decision; Fall 2027 process not verified.",
       "deadline_source": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
       "international_aid_source": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
-      "cycle_evidence": "Some relevant instructions still refer to an earlier cycle; Fall 2027 details are not fully established",
+      "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
       "verification_status": "Review — earlier-cycle evidence remains",
-      "notes": "International page confirms posted Nov 15 ED, Dec 1 EA and Feb 1 RD and $44,000–$52,000 merit. Global Leadership Scholarship instructions still require an admission decision by Dec 18, 2025; that process is not a verified Fall 2027 opportunity.",
-      "checked_date": "2026-12-13",
+      "notes": "International page was updated in October 2026 but still requires a Dec 18, 2025 admission decision for Global Leadership Scholarships. An update date does not fix that obsolete instruction. Ordinary merit range and Nov 15 / Dec 1 / Feb 1 admission dates remain posted without a clear entering-year label.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "kalamazoo-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "prior_cycle_only",
-        "summary": "International page confirms posted Nov 15 ED, Dec 1 EA and Feb 1 RD and $44,000–$52,000 merit. Global Leadership Scholarship instructions still require an admission decision by Dec 18, 2025; that process is not a verified Fall 2027 opportunity.",
+        "summary": "International page was updated in October 2026 but still requires a Dec 18, 2025 admission decision for Global Leadership Scholarships. An update date does not fix that obsolete instruction. Ordinary merit range and Nov 15 / Dec 1 / Feb 1 admission dates remain posted without a clear entering-year label.",
         "sources": [
           "https://admission.kzoo.edu/how-to-apply-2/international-students/"
         ]
@@ -2770,17 +2787,17 @@
       "scholarship_priority_or_supplement_deadline": "Apply early while need-based funds remain. Action Scholars and arts awards require separate checks.",
       "deadline_source": "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/",
       "international_aid_source": "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "International checklist confirms Nov 1 ED, Dec 1 EA, Jan 15 ED II, Feb 1 RD then space availability. Automatic merit and limited ISFAA-based need aid are explicit; Action Scholars and arts awards require additional applications. No explicit deadline cycle.",
-      "checked_date": "2026-12-13",
+      "notes": "International page retains Nov 1 ED, Dec 1 EA, Jan 15 ED II and Feb 1 RD, then space availability. Automatic merit and limited ISFAA-based need aid are explicit; no separate current-cycle deadline label found. Action Scholars and arts awards use additional applications.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "drew-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "International checklist confirms Nov 1 ED, Dec 1 EA, Jan 15 ED II, Feb 1 RD then space availability. Automatic merit and limited ISFAA-based need aid are explicit; Action Scholars and arts awards require additional applications. No explicit deadline cycle.",
+        "summary": "International page retains Nov 1 ED, Dec 1 EA, Jan 15 ED II and Feb 1 RD, then space availability. Automatic merit and limited ISFAA-based need aid are explicit; no separate current-cycle deadline label found. Action Scholars and arts awards use additional applications.",
         "sources": [
           "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/"
         ]
@@ -2804,22 +2821,21 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
       "international_aid_source": "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "International first-year instructions confirm March 1 fall materials; Feb 1 on that page belongs to international transfers. Limited aid is stated; no evidence establishing international eligibility for each named general honors award.",
-      "checked_date": "2026-12-13",
+      "notes": "International first-year materials remain due Mar 1; Feb 1 belongs to international transfers. Limited aid is stated, but general Presidential/Honors descriptions do not establish eligibility for an international first-year applicant or Fall 2027 award levels.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.claflin.edu/admissions-aid/scholarships-and-grants"
       ],
       "id": "claflin-university",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "International first-year instructions confirm March 1 fall materials; Feb 1 on that page belongs to international transfers. Limited aid is stated; no evidence establishing international eligibility for each named general honors award.",
+        "summary": "International first-year materials remain due Mar 1; Feb 1 belongs to international transfers. Limited aid is stated, but general Presidential/Honors descriptions do not establish eligibility for an international first-year applicant or Fall 2027 award levels.",
         "sources": [
-          "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
-          "https://www.claflin.edu/admissions-aid/scholarships-and-grants"
+          "https://www.claflin.edu/admissions-aid/how-to-apply/international-students"
         ]
       }
     },
@@ -2841,23 +2857,22 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://catalog.meredith.edu/sites/default/files/pdf/academic_page/traditional-admission-freshmen.pdf",
       "international_aid_source": "https://www.meredith.edu/wp-content/uploads/2025/10/26-27_Institutional_Aid_Application.pdf",
-      "cycle_evidence": "Some relevant instructions still refer to an earlier cycle; Fall 2027 details are not fully established",
+      "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
       "verification_status": "Review — earlier-cycle evidence remains",
-      "notes": "Rechecked catalog and 2026–27 international institutional aid form. Application portal offers a 2027 undergraduate application, but does not validate prior-cycle deadlines or aid filing dates. Current-cycle dates remain Not verified.",
-      "checked_date": "2026-12-13",
+      "notes": "Catalog still lists Oct 30 ED, Dec 1 EA and Feb 15 priority RD without current-cycle confirmation. Available international institutional aid form is 2026–27. A 2027 application portal does not validate these old aid/deadline instructions; all application-ready current-cycle fields remain Not verified.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://recruit.meredith.edu/apply/"
       ],
       "id": "meredith-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "prior_cycle_only",
-        "summary": "Rechecked catalog and 2026–27 international institutional aid form. Application portal offers a 2027 undergraduate application, but does not validate prior-cycle deadlines or aid filing dates. Current-cycle dates remain Not verified.",
+        "summary": "Catalog still lists Oct 30 ED, Dec 1 EA and Feb 15 priority RD without current-cycle confirmation. Available international institutional aid form is 2026–27. A 2027 application portal does not validate these old aid/deadline instructions; all application-ready current-cycle fields remain Not verified.",
         "sources": [
           "https://catalog.meredith.edu/sites/default/files/pdf/academic_page/traditional-admission-freshmen.pdf",
-          "https://www.meredith.edu/wp-content/uploads/2025/10/26-27_Institutional_Aid_Application.pdf",
-          "https://recruit.meredith.edu/apply/"
+          "https://www.meredith.edu/wp-content/uploads/2025/10/26-27_Institutional_Aid_Application.pdf"
         ]
       }
     },
@@ -2879,17 +2894,17 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.csbsju.edu/admission/apply/application-timeline/",
       "international_aid_source": "https://www.csbsju.edu/admission/international-students/",
-      "cycle_evidence": "Current-cycle application text or financial documentation is available, but some dates or award eligibility still need confirmation",
+      "cycle_evidence": "Some cycle evidence; remaining caveats; details and unresolved questions are identified above",
       "verification_status": "Review — some cycle evidence; remaining caveats",
-      "notes": "Uses the same CSB+SJU evidence as Saint John’s: Nov 1 / Dec 1 EA, Jan 15 RD then rolling, with 2027–28 financial forms. Confirm the institution selected; year on an aid form does not date the admissions grid.",
-      "checked_date": "2026-12-13",
+      "notes": "Rechecked the shared CSB+SJU timeline and 2027–28 international financial forms. EA priorities remain Nov 1 / Dec 1 and RD Jan 15, then rolling. Aid-form year does not establish the admissions grid year; select the correct institution in the shared application.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "college-of-saint-benedict",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "partial_cycle_evidence",
-        "summary": "Uses the same CSB+SJU evidence as Saint John’s: Nov 1 / Dec 1 EA, Jan 15 RD then rolling, with 2027–28 financial forms. Confirm the institution selected; year on an aid form does not date the admissions grid.",
+        "summary": "Rechecked the shared CSB+SJU timeline and 2027–28 international financial forms. EA priorities remain Nov 1 / Dec 1 and RD Jan 15, then rolling. Aid-form year does not establish the admissions grid year; select the correct institution in the shared application.",
         "sources": [
           "https://www.csbsju.edu/admission/apply/application-timeline/",
           "https://www.csbsju.edu/admission/international-students/"
@@ -2914,17 +2929,17 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://www.smcm.edu/admissions/how-to-apply/international-students/",
       "international_aid_source": "https://www.smcm.edu/student-financial-assistance/guides/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "International page contains the first-year round grid and financial certification requirements. Limited institutional assistance and possible merit are supported. No explicit current entering year or international award amounts established.",
-      "checked_date": "2026-12-13",
+      "notes": "International page retains its first-year round grid and points to separate financial assistance guidance. No explicit Fall 2027 deadline year or current international merit amount established. General campus events dated 2027 are not evidence for the admission cycle.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "st-mary-s-college-of-maryland",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "International page contains the first-year round grid and financial certification requirements. Limited institutional assistance and possible merit are supported. No explicit current entering year or international award amounts established.",
+        "summary": "International page retains its first-year round grid and points to separate financial assistance guidance. No explicit Fall 2027 deadline year or current international merit amount established. General campus events dated 2027 are not evidence for the admission cycle.",
         "sources": [
           "https://www.smcm.edu/admissions/how-to-apply/international-students/",
           "https://www.smcm.edu/student-financial-assistance/guides/"
@@ -2949,10 +2964,10 @@
       "scholarship_priority_or_supplement_deadline": "Talent scholarship portfolio deadline: Feb 1.",
       "deadline_source": "https://www.anselm.edu/about/information/prospective-students/discover-saint-anselm/when-are-deadlines",
       "international_aid_source": "https://www.anselm.edu/admission/apply/international-applicants/international-first-year-applicants",
-      "cycle_evidence": "Official instructions conflict or do not establish the relevant international route; use the notes and confirm with the college",
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
       "verification_status": "Review — conflicting or incomplete official instructions",
-      "notes": "The deadline overview now includes Dec 1 ED; restored it as a posted general option. It gives Nov 15 general EA but Dec 1 EA for nursing, and international aid instructions give Feb 1 while general aid dates differ. Cycle and route-specific dates still need confirmation.",
-      "checked_date": "2026-12-13",
+      "notes": "Deadline overview still gives Dec 1 ED, Nov 15 general EA and Feb 1 priority RD, with a different Dec 1 nursing EA route. International aid filing is posted Feb 1 while general aid dates differ. Keep route and aid distinctions; no explicit current entry year found.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.anselm.edu/admission/apply",
         "https://www.anselm.edu/admission/tuition-aid/new-students"
@@ -2960,14 +2975,12 @@
       "id": "saint-anselm-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "conflict_remains",
-        "summary": "The deadline overview now includes Dec 1 ED; restored it as a posted general option. It gives Nov 15 general EA but Dec 1 EA for nursing, and international aid instructions give Feb 1 while general aid dates differ. Cycle and route-specific dates still need confirmation.",
+        "summary": "Deadline overview still gives Dec 1 ED, Nov 15 general EA and Feb 1 priority RD, with a different Dec 1 nursing EA route. International aid filing is posted Feb 1 while general aid dates differ. Keep route and aid distinctions; no explicit current entry year found.",
         "sources": [
           "https://www.anselm.edu/about/information/prospective-students/discover-saint-anselm/when-are-deadlines",
-          "https://www.anselm.edu/admission/apply/international-applicants/international-first-year-applicants",
-          "https://www.anselm.edu/admission/apply",
-          "https://www.anselm.edu/admission/tuition-aid/new-students"
+          "https://www.anselm.edu/admission/apply/international-applicants/international-first-year-applicants"
         ]
       }
     },
@@ -2989,17 +3002,17 @@
       "scholarship_priority_or_supplement_deadline": "Global Scholar / fellowships Jan 15; other competitive awards Dec 1. Confirm eligibility.",
       "deadline_source": "https://www.maryvillecollege.edu/admissions/apply/application-deadlines/",
       "international_aid_source": "https://www.maryvillecollege.edu/international/admissions/costs/",
-      "cycle_evidence": "Some relevant instructions still refer to an earlier cycle; Fall 2027 details are not fully established",
+      "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
       "verification_status": "Review — earlier-cycle evidence remains",
-      "notes": "General page still posts Oct 15 EA and May 1 RD. International scholarship page explicitly labels amounts 2026–27 and says Fall 2027 values will be updated. Kept old values labelled and did not treat general May 1 as a verified visa-processing cutoff.",
-      "checked_date": "2026-12-13",
+      "notes": "Current international costs page still labels scholarship figures 2026–27 and promises a Fall 2027 update. Its Dec 1 competitive and Jan 15 Global Scholar dates lack current award-year confirmation. General Oct 15 EA / May 1 RD does not establish the international visa-processing cutoff.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "maryville-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "prior_cycle_only",
-        "summary": "General page still posts Oct 15 EA and May 1 RD. International scholarship page explicitly labels amounts 2026–27 and says Fall 2027 values will be updated. Kept old values labelled and did not treat general May 1 as a verified visa-processing cutoff.",
+        "summary": "Current international costs page still labels scholarship figures 2026–27 and promises a Fall 2027 update. Its Dec 1 competitive and Jan 15 Global Scholar dates lack current award-year confirmation. General Oct 15 EA / May 1 RD does not establish the international visa-processing cutoff.",
         "sources": [
           "https://www.maryvillecollege.edu/admissions/apply/application-deadlines/",
           "https://www.maryvillecollege.edu/international/admissions/costs/"
@@ -3024,29 +3037,28 @@
       "scholarship_priority_or_supplement_deadline": "Additional institutional and fine-arts scholarships: admission materials and scholarship applications by Feb 1 for priority consideration.",
       "deadline_source": "https://www.austincollege.edu/details/~board/admissions-aid/post/appropriate-deadlines",
       "international_aid_source": "https://www.austincollege.edu/admission/apply",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
+      "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Current application and deadline pages confirm Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD, with later applications space-dependent. Feb 1 is also priority for additional institutional/fine-arts scholarship applications. No explicit deadline entry year.",
-      "checked_date": "2026-12-13",
+      "notes": "Admission pages retain Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD with later space-dependent review. Feb 1 also governs priority for additional scholarships. No explicit Fall 2027 label or current international-specific scholarship guarantee found.",
+      "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.austincollege.edu/admission/scholarships"
       ],
       "id": "austin-college",
       "ranking_position_only": false,
       "source_review": {
-        "checked_date": "2026-12-13",
+        "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Current application and deadline pages confirm Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD, with later applications space-dependent. Feb 1 is also priority for additional institutional/fine-arts scholarship applications. No explicit deadline entry year.",
+        "summary": "Admission pages retain Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD with later space-dependent review. Feb 1 also governs priority for additional scholarships. No explicit Fall 2027 label or current international-specific scholarship guarantee found.",
         "sources": [
           "https://www.austincollege.edu/details/~board/admissions-aid/post/appropriate-deadlines",
-          "https://www.austincollege.edu/admission/apply",
-          "https://www.austincollege.edu/admission/scholarships"
+          "https://www.austincollege.edu/admission/apply"
         ]
       }
     },
     {
       "ed_i": "Nov 1",
-      "ed_ii": "—",
+      "ed_ii": "Not verified",
       "ea_i": "Nov 1",
       "ea_ii": "—",
       "regular_or_other": "Jan 15",
@@ -3062,20 +3074,27 @@
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
       "deadline_source": "https://college.lclark.edu/offices/admissions/international-students/",
       "international_aid_source": "https://college.lclark.edu/offices/admissions/international-students/financial-aid/",
-      "cycle_evidence": "Month/day and funding instructions are posted currently; deadline entry year is not explicit",
-      "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "International page confirms Nov 1 ED/EA and Jan 15 RD at 11:59 p.m. Pacific. International aid form is required for need aid and CSS Profile is not accepted. Dates lack an explicit cycle; Niche listing position remains distinguished from a numbered badge.",
-      "checked_date": "2026-12-13",
-      "additional_official_sources": [],
+      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
+      "verification_status": "Review — conflicting or incomplete official instructions",
+      "notes": "Main admissions homepage and FAQ list ED II Jan 15; international page lists only one ED round. Marked international ED II Not verified instead of Not listed. Do not apply the general ED scholarship/need guarantees to international applicants without confirmation. International need aid uses the college form, not CSS Profile.",
+      "checked_date": "2026-12-15",
+      "additional_official_sources": [
+        "https://college.lclark.edu/offices/admissions/",
+        "https://college.lclark.edu/offices/admissions/apply/FAQs/",
+        "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/"
+      ],
       "id": "lewis-clark-college",
       "ranking_position_only": true,
       "source_review": {
-        "checked_date": "2026-12-13",
-        "outcome": "posted_unversioned",
-        "summary": "International page confirms Nov 1 ED/EA and Jan 15 RD at 11:59 p.m. Pacific. International aid form is required for need aid and CSS Profile is not accepted. Dates lack an explicit cycle; Niche listing position remains distinguished from a numbered badge.",
+        "checked_date": "2026-12-15",
+        "outcome": "conflict_remains",
+        "summary": "Main admissions homepage and FAQ list ED II Jan 15; international page lists only one ED round. Marked international ED II Not verified instead of Not listed. Do not apply the general ED scholarship/need guarantees to international applicants without confirmation. International need aid uses the college form, not CSS Profile.",
         "sources": [
           "https://college.lclark.edu/offices/admissions/international-students/",
-          "https://college.lclark.edu/offices/admissions/international-students/financial-aid/"
+          "https://college.lclark.edu/offices/admissions/international-students/financial-aid/",
+          "https://college.lclark.edu/offices/admissions/",
+          "https://college.lclark.edu/offices/admissions/apply/FAQs/",
+          "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/"
         ]
       }
     }

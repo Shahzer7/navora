@@ -33,5 +33,9 @@ export function validateCatalog(data) {
     const r=data.metadata.follow_up_review;
     if (r.reviewed_count!==data.colleges.filter(c=>c.source_review).length || r.remaining_review_count!==data.colleges.filter(c=>c.verification_status.startsWith('Review')).length || r.current_cycle_application_supported_count!==data.colleges.filter(c=>c.source_review?.outcome==='current_cycle_supported').length) throw new Error('Invalid research totals');
   }
+  if (data.metadata.latest_review) {
+    const r=data.metadata.latest_review;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.checked_date) || !Array.isArray(r.resolved_ranks) || new Set(r.resolved_ranks).size!==r.resolved_ranks.length || r.resolved_count!==r.resolved_ranks.length || r.reviewed_count!==data.colleges.filter(c=>c.source_review?.checked_date===r.checked_date).length || r.remaining_review_count!==data.metadata.follow_up_review?.remaining_review_count || r.resolved_ranks.some(rank=>!data.colleges.some(c=>c.rank===rank && c.source_review?.checked_date===r.checked_date && c.source_review.outcome==='current_cycle_supported' && !c.verification_status.startsWith('Review')))) throw new Error('Invalid latest review totals');
+  }
   return data.colleges;
 }

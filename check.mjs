@@ -30,7 +30,7 @@ console.log('Passed: 100 records, filtering, ranking, shortlist, empty states, r
 
 const reviewed=colleges.filter(c=>c.source_review);
 assert.equal(reviewed.length,41);
-assert.equal(reviewed.filter(c=>c.source_review.outcome==='current_cycle_supported').length,3);
+assert.equal(reviewed.filter(c=>c.source_review.outcome==='current_cycle_supported').length,6);
 assert.equal(colleges.find(c=>c.rank===78).regular_or_other,'May 12 (international materials)');
 assert.equal(colleges.find(c=>c.rank===78).ea_ii,'Not verified');
 assert.equal(colleges.find(c=>c.rank===83).regular_or_other,'Mar 1 (international)');
@@ -39,3 +39,12 @@ assert.equal(colleges.find(c=>c.rank===94).regular_or_other,'Not verified');
 assert.throws(()=>validateCatalog({...data,colleges:colleges.map(c=>c.rank!==3?c:{...c,source_review:{...c.source_review,sources:['javascript:alert(1)']}})}));
 assert.throws(()=>validateCatalog({...data,metadata:{...data.metadata,follow_up_review:{...data.metadata.follow_up_review,remaining_review_count:0}}}));
 console.log('Passed: 41 follow-up reviews, evidence totals, international deadline corrections and unresolved-source safeguards.');
+
+assert.equal(colleges.filter(c=>c.source_review?.checked_date==='2026-12-15').length,38);
+assert.deepEqual(data.metadata.latest_review.resolved_ranks,[32,77,86]);
+assert.equal(colleges.find(c=>c.rank===100).ed_ii,'Not verified');
+assert.equal(colleges.find(c=>c.rank===3).source_review.outcome,'conflict_remains');
+assert.equal(colleges.find(c=>c.rank===20).source_review.outcome,'conflict_remains');
+assert.throws(()=>validateCatalog({...data,metadata:{...data.metadata,latest_review:{...data.metadata.latest_review,resolved_ranks:[32,32,86]}}}));
+assert.ok(fallback.includes('https://www.transy.edu/1780/2026/10/thinking-about-transy-heres-what-to-know-before-oct-31/'));
+console.log('Passed: December 15 evidence, retained source conflicts, international ED II caveat and fallback source parity.');

@@ -22,3 +22,7 @@ Final audit browser pass: a Saint John's search is encoded in the URL and produc
 Research follow-up: checked all 41 previously flagged records. Native checks cover 41 evidence objects, three current-cycle application outcomes, 38 remaining flags, corrected international dates, unsupported round suppression and unsafe/mismatched review metadata. Plain HTML regenerated from the same dataset. Browser verification is recorded after the final pass.
 
 Follow-up browser pass: review count and filter return 38, Hendrix detail displays May 12 and unverified EA II, Westmont search returns one result without a review flag. At 390px viewport, page width remains contained and filter backdrop is blur(18px) saturate(1.8). No console errors observed.
+
+December 15 follow-up: all 38 retained flags rechecked, 3 application-cycle caveats resolved, 35 flags retained. Shared validation checks latest-pass dates, unique resolved ranks, review totals and source URLs. Regression checks preserve CMC/Colgate conflicts and Lewis & Clark international ED II uncertainty; static fallback must include Transylvania’s current-cycle source.
+
+December 15 browser pass: review filter returns 35; Colgate dialog shows separate CSS filing and fee-waiver request dates plus the Dec 15 check date. Scripps search returns one record without a review flag. No console errors. Plain HTML contains 100 articles, no scripts, and the additional current-cycle Transylvania source link.
