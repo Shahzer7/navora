@@ -175,3 +175,7 @@ The goal remains college-by-college current-cycle dates, all required documents,
 The [earlier verification report](VERIFICATION.md) preserves review of the original 41 flagged records and later 38-record pass. Counts in those dated reports refer to their respective scopes.
 
 Ranking sources: [Niche page 5](https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=5), [Niche page 6](https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=6), [Niche page 7](https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=7), [Niche page 8](https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=8).
+
+## December 16 interface evidence additions
+
+Added separate source-linked location and decision-notification fields. Twenty-five college locations are supported by official postal addresses (structured-address extraction ledger: `research/location-source-pass.json`, plus directly reviewed addresses for Harvey Mudd, Pomona, Claremont McKenna, Washington and Lee, Wellesley, Barnard and Bates). Empty/missing addresses are not promoted to verified locations. Eight notification entries across Wellesley, Barnard and Bates come from their official application calendars. These calendar rows do not independently state the entry year, so the interface warns that cycle confirmation is required. Application deadlines and historical research counts are unchanged. No additional aid or SAT values were inferred.

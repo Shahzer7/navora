@@ -19,3 +19,24 @@ jobs:
       - run: node check.mjs
       - run: node build-directory.mjs
       - run: git diff --exit-code -- directory.html navora-200-research.csv
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install isolated browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/navora-browser" playwright --no-audit --no-fund
+          "$RUNNER_TEMP/navora-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Check directory and application tracker in Chromium
+        run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node browser-check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: navora-mobile-previews
+          path: navora-mobile-*.png
+          if-no-files-found: ignore

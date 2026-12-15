@@ -1,13 +1,14 @@
 export function offered(value) {
-  return typeof value === 'string' && !['—','Not listed','Not verified','Not applicable'].includes(value);
+  return typeof value === 'string' && value.trim()!=='' && !/^(—|Not listed|Not verified|Not applicable)(?:$|[ —])/i.test(value);
 }
 const normalized = value => value.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/&/g,'and').replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 export function selectColleges(colleges, filters, saved) {
   const query = normalized(filters.query);
   return colleges.filter(c =>
-    (!query || normalized(`${c.college} ${c.international_funding}`).includes(query)) &&
+    (!query || normalized(`${c.college} ${c.international_funding} ${c.location?.city||''} ${c.location?.state||''}`).includes(query)) &&
     (!filters.round || offered(c[filters.round])) &&
     (!filters.merit || c.international_merit_status === filters.merit) &&
+    (!filters.city || (filters.city==='pending' ? !c.location?.city : c.location?.city===filters.city)) &&
     (!filters.rank || c.rank <= Number(filters.rank)) &&
     (!filters.review || c.verification_status.startsWith('Review')) &&
     (!filters.cds || c.cds.average_institutional_aid_usd!==null || c.cds.sat.composite.p25!==null) &&
@@ -56,6 +57,10 @@ export function validateCatalog(data) {
     const f=c.financial_planning;
     if (!f || typeof f.note!=='string' || (f.published_contribution_usd!==null && (!Number.isFinite(f.published_contribution_usd)||f.published_contribution_usd<0||!https(f.source_url)))) throw new Error('Invalid financial planning evidence');
   }
+  for(const c of data.colleges){
+    if(!c.location || (c.location.city!==null && (typeof c.location.city!=='string'||!c.location.city.trim()||!https(c.location.source_url))))throw new Error('Location lacks official evidence');
+    if(!c.decision_dates || Object.entries(c.decision_dates).some(([key,v])=>!Object.hasOwn(applicationRounds,key)||typeof v.date!=='string'||!https(v.source_url)||!/^\d{4}-\d{2}-\d{2}$/.test(v.checked_date)))throw new Error('Invalid decision evidence');
+  }
   const coverage=data.metadata.cds_research;
   if (data.metadata.directory_count!==data.colleges.length || !coverage || coverage.aid_figures_count!==data.colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length || coverage.sat_figures_count!==data.colleges.filter(c=>c.cds.sat.composite.p25!==null).length) throw new Error('Invalid directory coverage totals');
   return data.colleges;
@@ -68,4 +73,16 @@ export function fundingGap(cost, family, other=0) {
 export function aidMismatch(cds) {
   const {aid_recipients:n,average_institutional_aid_usd:a,total_institutional_aid_usd:t}=cds;
   return n!==null && a!==null && t!==null && Math.abs(n*a-t)>n/2+1;
+}
+
+// Only recognized fields enter browser storage; stable college IDs survive ranking changes.
+export const applicationStages=['Planning','Preparing','Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined','Withdrawn'];
+export const applicationRounds={ed_i:'ED I',ed_ii:'ED II',ea_i:'EA I',ea_ii:'EA II',regular_or_other:'Regular decision'};
+export function cleanApplications(value, ids){
+ const entries=value && typeof value==='object' && !Array.isArray(value)?Object.entries(value):[];
+ return Object.fromEntries(entries.filter(([id,v])=>ids.has(id) && v && typeof v==='object').map(([id,v])=>[id,{
+  stage:applicationStages.includes(v.stage)?v.stage:'Planning',round:Object.hasOwn(applicationRounds,v.round)?v.round:'',
+  due:/^\d{4}-\d{2}-\d{2}$/.test(v.due||'') && Number.isFinite(Date.parse(v.due+'T00:00:00Z')) && new Date(v.due+'T00:00:00Z').toISOString().slice(0,10)===v.due?v.due:'',
+  notes:typeof v.notes==='string'?v.notes.slice(0,500):''
+ }]));
 }

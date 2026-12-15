@@ -80,3 +80,24 @@ assert.ok(colleges.find(c=>c.rank===12).ed_ii.includes("conflict"));
 assert.ok(colleges.find(c=>c.rank===19).documents.financial[0].includes("Canadian"));
 
 assert.equal(colleges.find(c=>c.rank===10).cds.sat.page,4);
+
+const {cleanApplications,applicationRounds}=await import(new URL(directory+'catalog.mjs',import.meta.url));
+assert.equal(selectColleges(colleges,{...empty,city:'Lewiston'},new Set())[0].rank,19);
+assert.equal(selectColleges(colleges,{...empty,query:'Walla Walla'},new Set())[0].rank,36);
+assert.equal(selectColleges(colleges,{...empty,city:'pending'},new Set()).length,175);
+assert.ok(!offered('Not applicable — closure announced'));
+assert.ok(!selectColleges(colleges,{...empty,round:'regular_or_other'},new Set()).some(c=>c.rank===169));
+const applicationId=colleges[0].id;
+const restored=cleanApplications({[applicationId]:{stage:'Submitted',round:'regular_or_other',due:'2027-01-01',notes:'Essay ready'},unknown:{stage:'Accepted'}},new Set([applicationId]));
+assert.deepEqual(Object.keys(restored),[applicationId]);
+assert.equal(restored[applicationId].notes,'Essay ready');
+assert.equal(cleanApplications({[applicationId]:{stage:'invalid',round:'unknown',due:'2027-99-99',notes:'x'.repeat(700)}},new Set([applicationId]))[applicationId].due,'');
+assert.equal(cleanApplications({[applicationId]:{due:'2027-02-30'}},new Set([applicationId]))[applicationId].due,'');
+assert.equal(cleanApplications([],new Set([applicationId]))[applicationId],undefined);
+for(const c of colleges) for(const key of Object.keys(c.decision_dates)) assert.ok(Object.hasOwn(applicationRounds,key));
+assert.equal(colleges.find(c=>c.rank===19).decision_dates.ed_ii.date,'By February 6');
+assert.equal(colleges.find(c=>c.rank===19).ed_ii,'Jan 10');
+const index=await readFile(new URL(directory+'index.html',import.meta.url),'utf8');
+assert.ok(!/\bdownload(?:>|\s|=)/i.test(index));
+assert.ok(!/\bdownload(?:>|\s|=)/i.test(fallback));
+console.log('Passed: verified city filtering, closure exclusion, safe tracker restoration, decision/application separation and no download controls.');
