@@ -23,5 +23,15 @@ export function validateCatalog(data) {
   }
   if (!data.metadata || !/^\d{4}-\d{2}-\d{2}$/.test(data.metadata.checked_date)) throw new Error('Invalid research metadata');
   for (const c of data.colleges) for (const url of c.additional_official_sources) if (new URL(url).protocol!=='https:') throw new Error('Invalid additional source');
+  const outcomes=['current_cycle_supported','partial_cycle_evidence','posted_unversioned','conflict_remains','prior_cycle_only','access_limited'];
+  for (const c of data.colleges) if (c.source_review !== undefined) {
+    const r=c.source_review;
+    if (!r || typeof r.summary!=='string' || !r.summary.trim() || !outcomes.includes(r.outcome) || r.checked_date!==c.checked_date || !Array.isArray(r.sources) || !r.sources.length) throw new Error('Invalid source review');
+    for (const url of r.sources) if (typeof url!=='string' || new URL(url).protocol!=='https:') throw new Error('Invalid review source');
+  }
+  if (data.metadata.follow_up_review) {
+    const r=data.metadata.follow_up_review;
+    if (r.reviewed_count!==data.colleges.filter(c=>c.source_review).length || r.remaining_review_count!==data.colleges.filter(c=>c.verification_status.startsWith('Review')).length || r.current_cycle_application_supported_count!==data.colleges.filter(c=>c.source_review?.outcome==='current_cycle_supported').length) throw new Error('Invalid research totals');
+  }
   return data.colleges;
 }

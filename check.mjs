@@ -11,7 +11,7 @@ assert.equal(selectColleges(colleges,{...empty,query:'Berea'},new Set())[0].rank
 assert.equal(selectColleges(colleges,{...empty,rank:'25'},new Set()).length,25);
 assert.deepEqual(selectColleges(colleges,{...empty,shortlist:true},new Set([1,65])).map(c=>c.rank),[1,65]);
 assert.equal(selectColleges(colleges,{...empty,query:'no-college-matches-this'},new Set()).length,0);
-assert.equal(selectColleges(colleges,{...empty,review:true},new Set()).length,41);
+assert.equal(selectColleges(colleges,{...empty,review:true},new Set()).length,data.metadata.follow_up_review.remaining_review_count);
 assert.ok(selectColleges(colleges,{...empty,round:'ed_ii'},new Set()).every(c=>offered(c.ed_ii)));
 assert.ok(!offered('Not verified')&&!offered('Not applicable')&&!offered('—'));
 assert.deepEqual(selectColleges(colleges,{...empty,shortlist:true},new Set([100])).map(c=>c.rank),[100]);
@@ -27,3 +27,15 @@ const fallback=await readFile(new URL(directory+'directory.html',import.meta.url
 assert.equal((fallback.match(/<article id=/g)||[]).length,100);
 for(const name of ['index.html','styles.css','app.mjs','catalog.mjs','colleges.json'])assert.ok((await readFile(new URL(directory+name,import.meta.url))).length);
 console.log('Passed: 100 records, filtering, ranking, shortlist, empty states, review notes and source validation.');
+
+const reviewed=colleges.filter(c=>c.source_review);
+assert.equal(reviewed.length,41);
+assert.equal(reviewed.filter(c=>c.source_review.outcome==='current_cycle_supported').length,3);
+assert.equal(colleges.find(c=>c.rank===78).regular_or_other,'May 12 (international materials)');
+assert.equal(colleges.find(c=>c.rank===78).ea_ii,'Not verified');
+assert.equal(colleges.find(c=>c.rank===83).regular_or_other,'Mar 1 (international)');
+assert.equal(colleges.find(c=>c.rank===47).ed_ii,'Not verified');
+assert.equal(colleges.find(c=>c.rank===94).regular_or_other,'Not verified');
+assert.throws(()=>validateCatalog({...data,colleges:colleges.map(c=>c.rank!==3?c:{...c,source_review:{...c.source_review,sources:['javascript:alert(1)']}})}));
+assert.throws(()=>validateCatalog({...data,metadata:{...data.metadata,follow_up_review:{...data.metadata.follow_up_review,remaining_review_count:0}}}));
+console.log('Passed: 41 follow-up reviews, evidence totals, international deadline corrections and unresolved-source safeguards.');
