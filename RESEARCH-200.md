@@ -7,8 +7,8 @@ Updated 15 December 2026. **This is a research build, not a fully verified ultim
 - 200 listings, retaining stable identifiers for the original 100.
 - 100 new official/research starting routes identified; 74 were directly retrieved in the initial fetch pass. Retrieval is not the same as semantic verification.
 - 53 new application calendars have transcribed dates. Remaining dates are explicitly Not verified; deposit, decision and aid deadlines are not silently substituted for application deadlines.
-- Seven CDS H6 aid-average records transcribed with aid year, estimated/final basis, recipient count, total and source pages; nine C9 SAT percentile records. Remaining CDS records are pending, not zero.
-- Ten partial college-specific document checklists. Other checklists remain untranscribed with official links. A general preparation checklist is separately labelled.
+- Twelve CDS H6 aid-average records transcribed with aid year, estimated/final basis, recipient count, total and source pages; fourteen C9 SAT percentile records. Remaining CDS records are pending, not zero.
+- Thirteen partial college-specific document checklists. Other checklists remain untranscribed with official links. A general preparation checklist is separately labelled.
 
 ## How to use the figures
 
@@ -31,6 +31,26 @@ A CDS cannot reveal the family contribution that will secure admission. The on-p
 | Davidson College | 2025–26 | 2025–26 Estimated | 201 | 60298 | 12246462 | Fall 2025 | 1410 / 1460 / 1500 | [Official source](https://www.davidson.edu/media/9718/download?attachment=) — H1 selects estimated 2025–26 figures. Reported H6 recipient count, mean and total do not reconcile within normal whole-dollar rounding; do not replace the reported mean with a calculated one. |
 | Middlebury College | 2025–26 file; internal headers 2024–25 | 2025–26 Estimated | 198 | 83697 | 16572104 | Fall 2025 | 1460 / 1500 / 1530 | [Official source](https://www.middlebury.edu/sites/default/files/2026-04/Fall%202025%20CDS%20FINAL.pdf) — File is labelled Fall 2025 while internal headers retain 2024–25. H1 explicitly selects 2025–26 estimated and C9 says Fall 2025; use those field-specific years. |
 | Amherst College | 2025–26 | Pending  | Pending | Pending | Pending | Fall 2025 | 1470 / 1510 / 1540 | [Official source](https://www.amherst.edu/system/files/H.%20Financial%20Aid%202025-26.pdf) — Official section-specific PDFs located. H6 reports aid figures, but H1 reporting-year selection requires a complete visual check; average is not populated pending that check. |
+
+## Second official-source batch — 15 December 2026
+
+Five more reports were read as PDFs, including the actual H1 selection, H6 cells, and C9 table. All five select **2025–26 Estimated** aid; SAT cohorts are Fall 2025, all citizenships, enrolled score submitters.
+
+| College | Aided nonresident undergraduates | H6 average USD | H6 total USD | SAT 25 / 50 / 75 | Official PDF |
+|---|---:|---:|---:|---|---|
+| Wellesley College | 71 | 94053 | 6677733 | 1460 / 1500 / 1540 | [Source](https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf) — H1 p.19; H6 pp.22; C9 pp.9,10 |
+| Vassar College | 57 | 88709 | 5056441 | 1460 / 1490 / 1520 | [Source](https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf) — H1 p.32; H6 pp.35,36; C9 pp.19 |
+| Barnard College | 31 | 80574 | 2497802 | 1480 / 1510 / 1540 | [Source](https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf) — H1 p.32; H6 pp.35,36; C9 pp.19 |
+| Bates College | 106 | 84952 | 9000952 | 1325 / 1440 / 1510 | [Source](https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf) — H1 p.32; H6 pp.35,36; C9 pp.19 |
+| Colgate University | 119 | 86649 | 10311209 | 1450 / 1480 / 1510 | [Source](https://www.colgate.edu/media/75541/download?attachment=) — H1 p.32; H6 pp.35,36; C9 pp.19 |
+
+- Barnard prints **0.38** in the C9 percent cell alongside 265 submitters. The site leaves the submission percentage blank; the composite and section percentiles are directly transcribed.
+- Wellesley’s [main calendar](https://www.wellesley.edu/admission-aid/apply/first-year-applicants) lists ED II January 5, but its [FAQ](https://www.wellesley.edu/admission-aid/faqs) says January 1 for international aid applicants. Both are flagged. Its current international checklist requires an aid intent form and says to submit CSS Profile only if instructed.
+- Bates’ [international instructions](https://www.bates.edu/admission/apply/international-students/) specify BISAFA for most non-U.S. aid applicants, with separate CSS instructions for Canadians; CSS is not a universal international requirement.
+- Barnard’s [application checklist](https://barnard.edu/admissions/the-application-process) has February 28 / March 1 mid-year report dates. Its [aid page](https://barnard.edu/finaid/applying-for-aid) still names 2024 income documents. These remain confirmation flags, rather than being silently assigned to Fall 2027.
+- Added three **partial** checklists, separating application, supporting-document, financial, and enrollment requirements. Full visa/document verification is still pending.
+- [Machine-readable coverage for every listing](research/coverage-200.json) identifies the remaining missing aid, SAT, documents and unverified round fields. There are **188 missing H6 averages**, **186 missing SAT composite records**, and **187 untranscribed checklists**, plus 13 partial checklists. None of the checklists is certified complete.
+- [Extraction record](research/cds-pass-2.json) preserves source pages and caveats. Scripps’ V3 official file was located but direct retrieval was blocked; no numbers were inferred.
 
 ## Operational and data-quality findings
 

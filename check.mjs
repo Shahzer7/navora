@@ -11,7 +11,7 @@ assert.equal(selectColleges(colleges,{...empty,query:'Berea'},new Set())[0].rank
 assert.equal(selectColleges(colleges,{...empty,rank:'25'},new Set()).length,25);
 assert.deepEqual(selectColleges(colleges,{...empty,shortlist:true},new Set([1,65])).map(c=>c.rank),[1,65]);
 assert.equal(selectColleges(colleges,{...empty,query:'no-college-matches-this'},new Set()).length,0);
-assert.equal(selectColleges(colleges,{...empty,review:true},new Set()).length,135);
+assert.equal(selectColleges(colleges,{...empty,review:true},new Set()).length,137);
 assert.ok(selectColleges(colleges,{...empty,round:'ed_ii'},new Set()).every(c=>offered(c.ed_ii)));
 assert.ok(!offered('Not verified')&&!offered('Not applicable')&&!offered('—'));
 assert.deepEqual(selectColleges(colleges,{...empty,shortlist:true},new Set([100])).map(c=>c.rank),[100]);
@@ -50,7 +50,7 @@ assert.ok(fallback.includes('https://www.transy.edu/1780/2026/10/thinking-about-
 console.log('Passed: December 15 evidence, retained source conflicts, international ED II caveat and fallback source parity.');
 
 assert.equal(selectColleges(colleges,{...empty,shortlist:true},new Set([200])).map(c=>c.rank)[0],200);
-assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,9);
+assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,14);
 assert.equal(selectColleges(colleges,{...empty,query:'Knox'},new Set())[0].ea_ii,'Dec 1');
 assert.equal(colleges.find(c=>c.rank===128).regular_or_other,'Jan 15; then rolling');
 assert.equal(colleges.find(c=>c.rank===104).ea_ii,'Dec 1');
@@ -59,7 +59,7 @@ assert.equal(colleges.find(c=>c.rank===169).regular_or_other,'Not applicable —
 assert.equal(colleges.find(c=>c.rank===200).cds.average_institutional_aid_usd,null);
 assert.equal(colleges[0].cds.aid_year,'2025–26');
 assert.equal(colleges[0].cds.sat.cohort,'Fall 2026');
-assert.equal(usdCount(),7);
+assert.equal(usdCount(),12);
 function usdCount(){return colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length;}
 assert.equal(fundingGap(100000,20000,5000),75000);
 assert.equal(fundingGap(50000,60000),0);
@@ -73,3 +73,8 @@ assert.throws(()=>validateCatalog({...data,colleges:colleges.map((c,i)=>i?c:{...
 assert.throws(()=>validateCatalog({...data,colleges:colleges.map((c,i)=>i?c:{...c,cds:{...c.cds,sat:{...c.cds.sat,composite:{p25:1550,p50:1500,p75:1560}}}})}));
 assert.throws(()=>validateCatalog({...data,colleges:colleges.map((c,i)=>i?c:{...c,cds:{...c.cds,aid_year:null}})}));
 console.log('Passed: 200-listing expansion, SAT cohort boundaries, missing-data states, application/notification distinctions and funding arithmetic.');
+
+assert.equal(colleges.find(c=>c.rank===15).cds.sat.submission_percent,null);
+assert.equal(colleges.find(c=>c.rank===19).cds.average_institutional_aid_usd,84952);
+assert.ok(colleges.find(c=>c.rank===12).ed_ii.includes("conflict"));
+assert.ok(colleges.find(c=>c.rank===19).documents.financial[0].includes("Canadian"));
