@@ -89,6 +89,12 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
      await page.goto('http://127.0.0.1:8765/'+path);
      await page.waitForSelector(path==='directory.html'?'article':'#results[aria-busy="false"]');
      await page.evaluate(()=>document.fonts.ready);
+     const overflow=await page.evaluate(()=>{
+       if(document.documentElement.scrollWidth<=innerWidth)return [];
+       return [...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1)
+         .slice(0,5).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right]);
+     });
+     assert.deepEqual(overflow,[],path+' overflow at '+width+': '+JSON.stringify(overflow));
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,path+' overflow at '+width);
    }
    await page.goto('http://127.0.0.1:8765/#shortlist');await page.waitForSelector('.tracker-card');
