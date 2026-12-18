@@ -1,4 +1,4 @@
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-bloom';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-ept2';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -34,10 +34,10 @@ for(const [id,key] of Object.entries({round:'deadlines',merit:'merit',rank:'data
 }
 function englishPanel(c){
  const e=c.english, review=e||c.english_review;
- const links=[sourceLink(review.url,e?'English policy ↗':'Admissions ↗')];
+ const links=[sourceLink(review.url,review.current_policy_unconfirmed?(e?'Historical source ↗':'Admissions ↗'):'English policy ↗')];
  if(e?.waiver_url)links.push(sourceLink(e.waiver_url,'Waiver rules ↗'));
  if(e?.additional_url)links.push(sourceLink(e.additional_url,'Additional source ↗'));
- return `<details class="plan-english"><summary>${icon('english')}English proficiency · ${esc(e?.policy||'Check requirements')}</summary>
+ return `<details class="plan-english"><summary>${icon('english')}English proficiency · ${esc(review.current_policy_unconfirmed?'Current policy unconfirmed':e.policy)}</summary>
  <table class="round-table"><tbody>${englishTests(c).map(([label,value])=>`<tr><th scope="row">${label}</th><td>${esc(value||'Unverified')}</td></tr>`).join('')}</tbody></table>
  ${review.note?`<p>${esc(review.note)}</p>`:''}
  <p class="language-waiver"><strong>Waivers & eligibility</strong> ${esc(e?.waiver||'Unverified. Ask admissions before skipping a test.')}</p>
@@ -223,7 +223,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-bloom');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=20261218-ept2');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}

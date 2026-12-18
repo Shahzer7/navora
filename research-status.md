@@ -4,7 +4,23 @@ Rows show evidence available, not complete verification. A campus address does n
 
 ## English proficiency review
 
-All 200 listings were searched. 195 have source-linked guidance of varying scope. The two service academies have historical references only. Current English test policies remain unresolved for both academies, Thomas Aquinas College, College of the Atlantic and Pillar College. Scores marked unverified are not evidence of a test waiver. The 107 waiver and eligibility notes include conditional testing rules and historical evidence. Numeric entries include recommendations and admitted-student ranges as well as minimum scores.
+All 200 listings were searched. 195 have source-linked guidance of varying scope. The two service academies have historical references only. Current English test policies remain unresolved for both academies, Thomas Aquinas College, College of the Atlantic and Pillar College. Scores marked unverified are not evidence of a test waiver. The 160 waiver and eligibility notes include conditional testing rules and historical evidence. Numeric entries include recommendations and admitted-student ranges as well as minimum scores.
+
+### Open questions for fall 2027
+
+| College | Evidence and remaining question |
+|---|---|
+| [Thomas Aquinas College](https://www.thomasaquinas.edu/admissions/apply/standardized-testing) | The admissions testing guidance did not establish an English exam or exemption rule. |
+| [U.S. Naval Academy](https://www.reginfo.gov/public/do/DownloadDocument?objectID=124597901#page=2) | The nomination document refers to 2017. Confirm current TOEFL and spoken English certification requirements with the nominating authority. |
+| [West Point](https://www.dami.army.pentagon.mil/g2Docs/DAMI-FL/USMAInternationalProgram_2014.pdf#page=15) | The 2014 briefing names TOEFL. Current score thresholds, alternatives and waivers remain unconfirmed. |
+| [College of the Atlantic](https://www.coa.edu/admissions/apply/) | The SAT and ACT policy does not establish an English testing exemption. |
+| [Pillar College](https://www.pillar.edu/admission-aid/requirement-for-admission) | A writing assessment and [ESL coursework](https://www.pillar.edu/academics/esl) do not establish an English exam cutoff. |
+
+### Application requirements and benchmarks
+
+[Wesleyan](https://www.wesleyan.edu/admission/undergraduate-admission/international/) and [Macalester](https://www.macalester.edu/admissions/international/faq/) describe optional testing and may request individual results. [Bowdoin](https://www.bowdoin.edu/admissions/apply/international-students/) explicitly sets no qualifying minimum. For [Medgar Evers](https://www.cuny.edu/admissions/undergraduate/apply/toefl/), use the campus row, not a different CUNY college. [Oakwood](https://catalog.oakwood.edu/english-as-a-second-language-esl-support-services) distinguishes competitive scores from language placement.
+
+### College records
 
 |College|Campus / programs link|Aid H6 / SAT C9|Cost|Decision calendar|Documents|
 |---|---|---|---|---|---|

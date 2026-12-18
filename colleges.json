@@ -76,7 +76,7 @@
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     },
     "english_profiles": 197,
-    "english_waiver_notes": 107
+    "english_waiver_notes": 160
   },
   "colleges": [
     {
@@ -780,8 +780,8 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Optional testing",
-        "note": "Submitted scores cannot be removed.",
-        "url": "https://www.bowdoin.edu/admissions/apply/international-students/index.html",
+        "note": "Bowdoin sets no qualifying minimum. Submitted scores cannot be removed.",
+        "url": "https://www.bowdoin.edu/admissions/apply/international-students/",
         "checked": "2026-12-18",
         "waiver": "English testing is optional. No waiver is needed."
       }
@@ -1013,9 +1013,10 @@
         "ielts": "7.5–9",
         "duolingo": "135–160",
         "policy": "Competitive scores",
-        "note": "Williams encourages scores when English is not your first language or your school’s language of instruction.",
+        "note": "",
         "url": "https://www.williams.edu/admission-aid/how-to-apply/additional-applicant-information/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Williams encourages scores if English is not your first language or the language used at your school."
       }
     },
     {
@@ -1764,10 +1765,11 @@
         "toefl": "5/6 or 100/120",
         "ielts": "7.5",
         "duolingo": "130",
-        "policy": "Minimum scores",
-        "note": "Minimum expected scores. IELTS Academic is accepted.",
+        "policy": "Optional testing",
+        "note": "Expected scores if submitted. IELTS Academic is accepted. SAT reading and writing 700 is another option.",
         "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing is optional but strongly recommended if your first language is not English. Wesleyan may request results individually."
       }
     },
     {
@@ -3481,7 +3483,8 @@
         "policy": "Competitive scores",
         "note": "",
         "url": "https://www.holycross.edu/admissions-aid/how-to-apply/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit scores if you are not a native English speaker and do not attend an English-speaking high school."
       }
     },
     {
@@ -3964,10 +3967,11 @@
         "toefl": "5/6 or 100/120",
         "ielts": "7",
         "duolingo": "130",
-        "policy": "Minimum scores",
-        "note": "",
+        "policy": "Optional testing",
+        "note": "Macalester sets no minimum. These scores describe students who tend to succeed in class.",
         "url": "https://www.macalester.edu/admissions/international/faq/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Proof is recommended if your first language is not English and you have less than two years of English-medium secondary schooling. InitialView or Vericant interviews can also serve as evidence. Admission staff may request scores."
       }
     },
     {
@@ -4560,7 +4564,8 @@
       "english_review": {
         "url": "https://www.thomasaquinas.edu/admissions/apply/standardized-testing",
         "checked": "2026-12-18",
-        "note": "The standardized testing page did not establish English exam requirements. Ask admissions before booking a test."
+        "note": "The standardized testing page did not establish English exam requirements. Ask admissions before booking a test.",
+        "current_policy_unconfirmed": true
       }
     },
     {
@@ -5719,7 +5724,8 @@
         "policy": "Competitive scores",
         "note": "",
         "url": "https://www.union.edu/admissions/apply/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International applicants whose first language is not English must submit an English test."
       }
     },
     {
@@ -5947,7 +5953,8 @@
         "policy": "Score guidance",
         "note": "Skidmore uses these as general proficiency indicators.",
         "url": "https://skidmore.edu/admissions/apply/international.php",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if English is not your first language and you lack three years of exclusively English-medium schooling. IB Diploma candidates can request a waiver."
       }
     },
     {
@@ -6085,7 +6092,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.wofford.edu/admission/apply/international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Non-native speakers must submit scores. Wofford may consider a recorded or scored interview if you fall below a minimum."
       }
     },
     {
@@ -7915,7 +7923,8 @@
         "policy": "Minimum scores",
         "note": "Earlham recommends TOEFL 92, IELTS 7 or DET 125.",
         "url": "https://catalog.earlham.edu/academic-catalog-2026-27/undergraduate-international-admissions",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants whose first language is not English can also use a completed IB English grade equivalent to CEFR B2+ or higher."
       }
     },
     {
@@ -8024,7 +8033,8 @@
         "policy": "Minimum scores",
         "note": "TOEFL Essentials 8.5 is also accepted.",
         "url": "https://www.luther.edu/admission-aid/how-to-apply/international/apply",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit a test if you are not a native English speaker and do not attend an English-speaking high school."
       }
     },
     {
@@ -8948,7 +8958,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://www.vmi.edu/admissions/apply/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "VMI requires language results if your first language is not English."
       }
     },
     {
@@ -9313,7 +9324,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.augustana.edu/admissions/apply/international/procedure/english",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Check the country list and where you completed secondary school. Citizenship alone may not qualify if you studied elsewhere."
       }
     },
     {
@@ -9559,7 +9571,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.transy.edu/admission/international-student-applications/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants from English-speaking countries, native speakers and those in English-taught programs should follow Transylvania’s domestic test-optional guidelines. Confirm if more than one rule applies."
       }
     },
     {
@@ -9680,7 +9693,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://via.hendrix.edu/admission-aid/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Non-native speakers must send official results. SAT reading and writing 730 or ACT English 32 can also qualify."
       }
     },
     {
@@ -9801,7 +9815,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.westmont.edu/admissions/international-students.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Provide proof if English is not the main language in your home country."
       }
     },
     {
@@ -9919,7 +9934,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://manchester.unh.edu/admissions/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "UNH Manchester waives English scores for permanent residents and requires them for refugees."
       }
     },
     {
@@ -11042,7 +11058,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://catalog.csbsju.edu/catalog/campus-support-services/admission/admission.pdf#page=1",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International applicants whose first language is not English must demonstrate proficiency."
       }
     },
     {
@@ -11158,10 +11175,11 @@
         "toefl": "4.5/6 or 90/120",
         "ielts": "6.5",
         "duolingo": "115",
-        "policy": "Minimum scores",
+        "policy": "Minimums if testing",
         "note": "",
         "url": "https://www.washcoll.edu/admissions/apply/international-students/index.php",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "If English is an official language in your country and your cumulative GPA is at least 3.5, ask your counselor about discretionary test-optional admission. SAT or ACT scores are alternatives."
       }
     },
     {
@@ -11509,7 +11527,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Claflin lists an exception for countries where English is the official language. Confirm eligibility if your native language differs."
       }
     },
     {
@@ -11746,7 +11765,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://catalog.csbsju.edu/catalog/campus-support-services/admission/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International applicants whose first language is not English must demonstrate proficiency."
       }
     },
     {
@@ -12224,7 +12244,9 @@
         "policy": "Minimum scores",
         "note": "Austin recommends TOEFL 100 or higher.",
         "url": "https://www.austincollege.edu/admission/apply",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "If English is not your primary language, SAT or ACT results are also accepted as proof.",
+        "waiver_url": "https://www.austincollege.edu/admission/apply/"
       }
     },
     {
@@ -12351,7 +12373,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.lclark.edu/offices/international/eng_prof/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Native English speakers do not need proof. Other international applicants must provide it."
       }
     },
     {
@@ -12564,7 +12587,9 @@
         "policy": "Score guidance",
         "note": "IELTS Academic.",
         "url": "https://www.umw.edu/admissions/international/checklist/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants whose native language is not English must demonstrate competency. Confirm alternatives with Mary Washington.",
+        "waiver_url": "https://catalog.umw.edu/undergraduate/admission-enrollment/additional-requirements-international-students/"
       }
     },
     {
@@ -13324,7 +13349,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://usao.edu/future-students/international.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Provide proficiency evidence if English is not the main language of your country."
       }
     },
     {
@@ -13428,7 +13454,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.lycoming.edu/admissions/apply/international/default.aspx",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Lycoming lists SAT or ACT results as alternatives when English is not your primary language.",
+        "waiver_url": "https://www.lycoming.edu/admissions/apply/international/"
       }
     },
     {
@@ -15022,7 +15050,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.gordon.edu/admissions/undergraduate/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "If English is not your first language, Gordon accepts verified English-medium high school instruction instead of exam scores."
       }
     },
     {
@@ -15238,7 +15267,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Randolph-Macon asks for evidence if English is not your first language or you have not attended an English-speaking school. Its fee-waiver FAQ concerns exam costs."
       }
     },
     {
@@ -16225,7 +16255,8 @@
         "policy": "Minimum scores",
         "note": "TOEFL MyBest is accepted.",
         "url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/application-requirements.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Check Agnes Scott’s country list for native English speakers from English-speaking countries. Regional exclusions apply."
       }
     },
     {
@@ -16329,7 +16360,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.presby.edu/admissions/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants whose first language is not English must provide qualifying test results. Transfer rules are separate."
       }
     },
     {
@@ -16700,7 +16732,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International non-native speakers must submit results. US citizens and permanent residents are exempt."
       }
     },
     {
@@ -16913,7 +16946,9 @@
         "policy": "Score guidance",
         "note": "",
         "url": "https://www.wartburg.edu/admissions/global/global-apply/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Students educated in English can consider SAT or ACT results instead. A language test may still be required after arrival.",
+        "waiver_url": "https://www.wartburg.edu/admissions/global/"
       }
     },
     {
@@ -17983,7 +18018,8 @@
         "policy": "Score guidance",
         "note": "Montclair first-year minimums. Confirm Bloomfield program eligibility separately.",
         "url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/international-applicants/international-first-year-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Montclair considers US or listed citizenship, graduation in the US or a listed country, and qualifying international curricula. Students who switched curricula should check non-ESL coursework and grade rules."
       }
     },
     {
@@ -18199,7 +18235,8 @@
         "policy": "Score guidance",
         "note": "IELTS Academic.",
         "url": "https://www.bridgewater.edu/admissions-aid/apply/international-student-admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Native speakers and students from English-speaking secondary schools should submit SAT or ACT scores instead of or alongside English scores."
       }
     },
     {
@@ -18307,7 +18344,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.fisk.edu/admissions/apply/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Proof is requested if either your native language or your country’s official language is not English."
       }
     },
     {
@@ -18627,9 +18665,10 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Accepted tests",
-        "note": "ELS Language Center completion is another option.",
+        "note": "",
         "url": "https://www.yhc.edu/admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants whose native language is not English may use ELS Language Center completion instead of testing."
       }
     },
     {
@@ -18870,7 +18909,8 @@
         "policy": "Minimum scores",
         "note": "For applicants whose first language is not English.",
         "url": "https://www.avemaria.edu/admissions/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit official TOEFL results if English is not your first language."
       }
     },
     {
@@ -18974,7 +19014,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://www.wcmo.edu/admissions-aid/international/getting-started.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants from countries where English is not an official language must submit approved exam results."
       }
     },
     {
@@ -19192,7 +19233,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.purchase.edu/admissions/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Have your school counselor complete the TOEFL Waiver Request Form. Purchase may still require the English Proficiency Report."
       }
     },
     {
@@ -19291,13 +19333,14 @@
         ]
       },
       "english": {
-        "toefl": "Accepted",
+        "toefl": "101/120",
         "ielts": "Accepted",
         "duolingo": "Accepted",
-        "policy": "Accepted tests",
-        "note": "Oakwood publishes proficiency bands. Confirm the admission threshold separately.",
-        "url": "https://catalog.oakwood.edu/admission-of-international-applicants",
-        "checked": "2026-12-18"
+        "policy": "Competitive benchmark",
+        "note": "Oakwood lists 101 as competitive. Its ESL placement table lists exemption at IELTS 7.5 or DET 131. These placement levels are not admission cutoffs.",
+        "url": "https://catalog.oakwood.edu/english-as-a-second-language-esl-support-services",
+        "checked": "2026-12-18",
+        "additional_url": "https://catalog.oakwood.edu/admission-of-international-applicants"
       }
     },
     {
@@ -19397,13 +19440,16 @@
         ]
       },
       "english": {
-        "toefl": "52/120",
-        "ielts": "Unverified",
-        "duolingo": "Unverified",
+        "toefl": "3.5/6 or 52/120",
+        "ielts": "5.5",
+        "duolingo": "80",
         "policy": "Minimum scores",
-        "note": "",
-        "url": "https://www.mec.cuny.edu/admissions/international-applicant/faqs/",
-        "checked": "2026-12-18"
+        "note": "Medgar Evers row in the CUNY undergraduate table. Use IELTS Academic.",
+        "url": "https://www.cuny.edu/admissions/undergraduate/apply/toefl/",
+        "checked": "2026-12-18",
+        "waiver": "CUNY asks temporary visa applicants educated in a non-English environment for scores. Medgar Evers requires proof for non-native speakers. Confirm any exemption with the campus.",
+        "waiver_url": "https://www.cuny.edu/admissions/undergraduate/apply/toefl/",
+        "additional_url": "https://www.mec.cuny.edu/admissions/international-applicant/faqs/"
       }
     },
     {
@@ -20040,7 +20086,8 @@
         "policy": "Competitive scores",
         "note": "",
         "url": "https://www.sarahlawrence.edu/admission/apply/international/apply.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit scores if English is not your first language and you have not studied in an English-language curriculum for the past four years."
       }
     },
     {
@@ -20148,7 +20195,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.upg.pitt.edu/admissions/apply-now/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "The country’s official language determines whether the published English proof requirement applies."
       }
     },
     {
@@ -20584,7 +20632,8 @@
         "policy": "Score guidance",
         "note": "",
         "url": "https://www.warren-wilson.edu/admission/international-students/international-student-admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "One alternative is three consecutive years of study and graduation from an accredited English-medium school. Qualifying English-medium degrees also count."
       }
     },
     {
@@ -20692,7 +20741,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://cheyney.edu/admissions/international-admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies to applicants from non-English-speaking countries. ACT English 21 or SAT reading and writing 500 can also qualify."
       }
     },
     {
@@ -20796,7 +20846,8 @@
         "policy": "Score guidance",
         "note": "Exceptional applicants with lower scores may be required to arrange ESL tutoring.",
         "url": "https://catalog.svu.edu/policies/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International applicants whose primary language is not English must submit TOEFL."
       }
     },
     {
@@ -20900,7 +20951,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.albright.edu/admission-and-aid/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Non-native English speakers must submit an accepted test result."
       }
     },
     {
@@ -21110,7 +21162,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.batten.edu/enrollment-aid/international/admission-requirments",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International students whose native language is not English must provide proof."
       }
     },
     {
@@ -21321,7 +21374,8 @@
         "policy": "Testing policy",
         "note": "Lane requires TOEFL for language proficiency. Confirm the accepted test format.",
         "url": "https://www.lanecollege.edu/admissions/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Non-native English speakers must demonstrate proficiency unless they are US citizens or permanent residents."
       }
     },
     {
@@ -21427,7 +21481,8 @@
         "url": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=124597901#page=1",
         "checked": "2026-12-18",
         "note": "The 2017 nomination cycle instructions mention TOEFL. Confirm current requirements with the nominating authority.",
-        "waiver": "Historical only. The nominee instructions allow consideration without TOEFL if English is your primary language. Spoken English certification by the defense attaché or diplomatic representative still applies."
+        "waiver": "Historical only. The 2017 instructions allowed consideration without TOEFL for primary English speakers and still required spoken English certification from a defense attaché or diplomatic representative.",
+        "current_policy_unconfirmed": true
       }
     },
     {
@@ -21531,9 +21586,10 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Accepted tests",
-        "note": "Other equivalents are listed for students whose first language is not English.",
+        "note": "",
         "url": "https://www.hillsdale.edu/admissions-aid/admissions-2/application-process-2/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants whose first language is not English can also use approved alternatives including ACT, SAT, CLT or WASSCE."
       }
     },
     {
@@ -21641,7 +21697,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.principiacollege.edu/admissions/apply/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "All international applicants must show university-level proficiency. Official scores are required. Principia accepts TOEFL iBT but excludes MyBest."
       }
     },
     {
@@ -21749,7 +21806,8 @@
         "duolingo": "Unverified",
         "url": "https://www.dami.army.pentagon.mil/g2Docs/DAMI-FL/USMAInternationalProgram_2014.pdf#page=15",
         "checked": "2026-12-18",
-        "note": "The 2014 instructions mention TOEFL. Confirm current requirements with the nominating authority."
+        "note": "The 2014 instructions mention TOEFL. Confirm current requirements with the nominating authority.",
+        "current_policy_unconfirmed": true
       }
     },
     {
@@ -21860,7 +21918,8 @@
         "policy": "Preferred scores",
         "note": "Undergraduate preferences. Confirm accepted formats with Soka.",
         "url": "https://catalog.soka.edu/applying-for-undergraduate-admission",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Non-native English speakers must provide TOEFL iBT or Duolingo results for undergraduate admission."
       }
     },
     {
@@ -22091,7 +22150,8 @@
       "english_review": {
         "url": "https://www.coa.edu/admissions/apply/",
         "checked": "2026-12-18",
-        "note": "The test-optional policy covers SAT and ACT. It does not establish an English exam waiver."
+        "note": "The test-optional policy covers SAT and ACT. It does not establish an English exam waiver.",
+        "current_policy_unconfirmed": true
       }
     },
     {
@@ -22306,7 +22366,8 @@
         "policy": "Testing policy",
         "note": "The school lists paper TOEFL 570 plus TWE 4.5 or computer-based section requirements. Confirm iBT eligibility.",
         "url": "https://nsa.edu/admissions/transfer-international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "The published TOEFL requirements apply if your native language is not English. Confirm the current test format."
       }
     },
     {
@@ -22412,7 +22473,8 @@
         "policy": "Accepted tests",
         "note": "Send DET results to the Annapolis listing.",
         "url": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International students who were not educated in English must submit proficiency scores."
       }
     },
     {
@@ -22518,7 +22580,8 @@
         "policy": "Accepted tests",
         "note": "Santa Fe accepts DET reports through the Annapolis listing.",
         "url": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "International students who were not educated in English must submit proficiency scores."
       }
     },
     {
@@ -22622,7 +22685,8 @@
       "english_review": {
         "url": "https://www.pillar.edu/admission-aid/requirement-for-admission",
         "checked": "2026-12-18",
-        "note": "The writing assessment does not establish a TOEFL, IELTS or DET requirement. Confirm with admissions."
+        "note": "The writing assessment does not establish a TOEFL, IELTS or DET requirement. Confirm with admissions.",
+        "current_policy_unconfirmed": true
       }
     },
     {
@@ -22833,7 +22897,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://antiochcollege.edu/admission/apply/international-student-admission/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Nonimmigrant applicants whose native language is not English must demonstrate proficiency. A writing placement test still applies to all new students."
       }
     },
     {
