@@ -1,4 +1,4 @@
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-petal';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-bloom';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -6,7 +6,9 @@ const sourceLink = (url,label) => { try { return new URL(url).protocol==='https:
 const rounds=Object.entries(applicationRounds);
 const shortDate=value=>['Not listed','Not verified'].includes(value)?'Check':value;
 const compactDate=value=>value.length>19 && value!=='Not verified'?'See details':shortDate(value);
-const roundKey='<p class="round-key">— No round in published options &nbsp; · &nbsp; Check = deadline unverified &nbsp; · &nbsp; RD = regular or other route</p>';
+const roundOff=`<span class="round-off" role="img" aria-label="Round not offered" title="Round not offered"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="#eee6fa" d="M4 7Q4 5 6 5H18Q20 5 20 7V18Q20 20 18 20H6Q4 20 4 18Z"/><path d="M8 3V7M16 3V7M4 10H20M9 15H15"/></svg></span>`;
+const dateCell=value=>value==='—'?roundOff:esc(shortDate(value));
+const roundKey=`<p class="round-key">${roundOff} Round not offered · Check = unverified · RD = regular or other route</p>`;
 const motifs = {
  colleges:'M2 9 12 3l10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M3 21h18',
  deadlines:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM8 3v4m8-4v4M3 10h18m-12 5 2 2 4-4',
@@ -31,12 +33,15 @@ for(const [id,key] of Object.entries({round:'deadlines',merit:'merit',rank:'data
  document.querySelector(`label[for="${id}"]`).insertAdjacentHTML('afterbegin',icon(key));
 }
 function englishPanel(c){
- const e=c.english;
+ const e=c.english, review=e||c.english_review;
+ const links=[sourceLink(review.url,e?'English policy ↗':'Admissions ↗')];
+ if(e?.waiver_url)links.push(sourceLink(e.waiver_url,'Waiver rules ↗'));
+ if(e?.additional_url)links.push(sourceLink(e.additional_url,'Additional source ↗'));
  return `<details class="plan-english"><summary>${icon('english')}English proficiency · ${esc(e?.policy||'Check requirements')}</summary>
  <table class="round-table"><tbody>${englishTests(c).map(([label,value])=>`<tr><th scope="row">${label}</th><td>${esc(value||'Unverified')}</td></tr>`).join('')}</tbody></table>
- ${e?.note?`<p>${esc(e.note)}</p>`:''}
- <p class="detail-caption">${e?'Check test dates and waiver eligibility.':'No first-year test policy confirmed. Ask admissions about exams and waivers.'}</p>
- ${e?sourceLink(e.url,'Official English requirements ↗')+' · Reviewed '+esc(e.checked):sourceLink(c.deadline_source,'Admissions instructions ↗')}</details>`;
+ ${review.note?`<p>${esc(review.note)}</p>`:''}
+ <p class="language-waiver"><strong>Waivers & eligibility</strong> ${esc(e?.waiver||'Unverified. Ask admissions before skipping a test.')}</p>
+ <p class="detail-caption">${links.join(' · ')} · Reviewed ${esc(review.checked)}</p></details>`;
 }
 function writing(c){
  const w=c.writing;
@@ -120,7 +125,7 @@ function render(){
     result=roundKey+`<div class="college-grid"><div class="column-head" aria-hidden="true"><span>College</span><span>ED I</span><span>ED II</span><span>EA I</span><span>EA II</span><span>RD</span><span>Sources</span></div>`+shown.map(c=>{
       const merit=c.international_merit_status;
       return `<article class="college-card"><div class="college-name">${titleCell(c)}</div>
-        <dl class="card-dates">${fields.map(key=>`<div class="${key===$('round').value?'chosen':''}"><dt>${key==='regular_or_other'?'RD':applicationRounds[key]}</dt><dd>${esc(compactDate(c[key]))}</dd></div>`).join('')}</dl>
+        <dl class="card-dates">${fields.map(key=>`<div class="${key===$('round').value?'chosen':''}"><dt>${key==='regular_or_other'?'RD':applicationRounds[key]}</dt><dd>${dateCell(compactDate(c[key]))}</dd></div>`).join('')}</dl>
         <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'Merit awards available':merit==='Not offered (general merit)'?'No general merit awards':'Merit status unverified'}</p>
         <div class="card-bottom">${c.cds.source_url||c.resources['CDS index']?cdsLink(c).replace('Common Data Set ↗','CDS ↗'):'<span class="muted">Pending</span>'}</div>${saveButton(c)}</article>`;
     }).join('')+'</div>';
@@ -128,7 +133,7 @@ function render(){
   else if(current==='funding') result='<div class="funding-list">'+shown.map(c=>`<article class="funding-row"><div class="college-name">${titleCell(c)}</div><div class="funding-copy"><p>${esc(c.international_funding)}</p><p class="aid-note"><strong>CDS H6:</strong> ${aidCell(c)}</p><p class="aid-note"><strong>Scholarship timing:</strong> ${esc(c.scholarship_priority_or_supplement_deadline)}</p><button class="details-link" data-college="${c.rank}">Funding details & sources</button></div>${saveButton(c)}</article>`).join('')+'</div>';
   else {
     const key=$('round').value||'regular_or_other';
-    result=roundKey+`<div class="table-scroll" tabindex="0"><table class="deadlines-table"><thead><tr><th>College</th>${rounds.map(([,label])=>`<th>${label}</th>`).join('')}<th>${applicationRounds[key]} result</th><th>Sources</th><th>Plan</th></tr></thead><tbody>${shown.map(c=>`<tr><th scope="row"><div class="college-name">${titleCell(c)}</div></th>${rounds.map(([k,label])=>`<td data-label="${label}">${esc(shortDate(c[k]))}</td>`).join('')}<td data-label="${applicationRounds[key]} result">${esc(decision(c,key))}</td><td data-label="Sources">${cdsLink(c)}</td><td class="save-cell">${saveButton(c)}</td></tr>`).join('')}</tbody></table></div>`;
+    result=roundKey+`<div class="table-scroll" tabindex="0"><table class="deadlines-table"><thead><tr><th>College</th>${rounds.map(([,label])=>`<th>${label}</th>`).join('')}<th>${applicationRounds[key]} result</th><th>Sources</th><th>Plan</th></tr></thead><tbody>${shown.map(c=>`<tr><th scope="row"><div class="college-name">${titleCell(c)}</div></th>${rounds.map(([k,label])=>`<td data-label="${label}">${dateCell(c[k])}</td>`).join('')}<td data-label="${applicationRounds[key]} result">${c[key]==='—'?roundOff:esc(decision(c,key))}</td><td data-label="Sources">${cdsLink(c)}</td><td class="save-cell">${saveButton(c)}</td></tr>`).join('')}</tbody></table></div>`;
   }
   $('results').innerHTML=result;$('results').setAttribute('aria-busy','false');
   $('pagination').hidden=!matches.length;$('previous').disabled=page===1;$('next').disabled=page===pages;
@@ -168,7 +173,7 @@ ${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>
 <div class="applicant-guide"><details open><summary>${icon('deadlines')}Deadlines & decisions</summary>
 <p class="detail-caption">Fall 2027 entry · Confirm undated calendars with admissions.</p>
 <table class="round-table"><thead><tr><th>Round</th><th>Apply by</th><th>Decision</th></tr></thead><tbody>
-${rounds.map(([k,label])=>`<tr><th scope="row">${label}</th><td>${esc(shortDate(c[k]))}</td><td>${c.decision_dates[k]?sourceLink(c.decision_dates[k].source_url,decision(c,k)):c[k]==='—'?'—':'Check'}</td></tr>`).join('')}</tbody></table>
+${rounds.map(([k,label])=>`<tr><th scope="row">${label}</th><td>${dateCell(c[k])}</td><td>${c.decision_dates[k]?sourceLink(c.decision_dates[k].source_url,decision(c,k)):c[k]==='—'?roundOff:'Check'}</td></tr>`).join('')}</tbody></table>
 ${roundKey}${sourceLink(c.deadline_source,'Official application calendar ↗')}</details>
 ${englishPanel(c)}
 <details class="plan-writing"><summary>${icon('essay')}Essays · ${esc(c.writing?.status||'Check requirements')}</summary>${writing(c)}</details>
@@ -218,7 +223,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-petal');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=20261218-bloom');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}

@@ -4,7 +4,7 @@ Rows show evidence available, not complete verification. A campus address does n
 
 ## English proficiency review
 
-All 200 listings were searched. 195 have source-linked guidance, including partial and historical policies. No first-year policy was confirmed for Thomas Aquinas College, the U.S. Naval Academy, West Point, College of the Atlantic or Pillar College. Accepted tests without verified scores are labeled separately from numerical thresholds. The two TOEFL scales are shown only where supported by the institution.
+All 200 listings were searched. 195 have source-linked guidance of varying scope. The two service academies have historical references only. Current English test policies remain unresolved for both academies, Thomas Aquinas College, College of the Atlantic and Pillar College. Scores marked unverified are not evidence of a test waiver. The 107 waiver and eligibility notes include conditional testing rules and historical evidence. Numeric entries include recommendations and admitted-student ranges as well as minimum scores.
 
 |College|Campus / programs link|Aid H6 / SAT C9|Cost|Decision calendar|Documents|
 |---|---|---|---|---|---|
