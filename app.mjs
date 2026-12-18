@@ -1,4 +1,4 @@
-import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-hamilton';
+import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-marks';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,7 +49,7 @@ function cdsDetails(c){
 }
 function documentDetails(c){const x=c.documents;return `<h3>Application documents</h3><p class="detail-caption">${x.status==='not_reviewed'?'College-specific checklist not yet transcribed':x.status==='partial'?'Partial official checklist':'Official checklist reviewed'}</p><p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${x.source_urls.map((url,i)=>sourceLink(url,`Official checklist ${i+1}`)).join(' · ')}${['admission','financial','visa'].map(k=>x[k].length?`<h4>${({admission:'Admission materials',financial:'Financial aid / finances',visa:'Immigration documents'})[k]}</h4><ul>${x[k].map(item=>`<li>${esc(item)}</li>`).join('')}</ul>`:'').join('')}<p class="detail-caption">Check the official instructions for transcript translation, recommendations, English-proficiency testing, portfolios, financial evidence and any program-specific requirements.</p>`;}
 
-function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}">${esc(c.college)}</button><small class="college-location">${esc(locationLabel(c))}</small>${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
+function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button><small class="college-location">${esc(locationLabel(c))}</small>${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
 function render(){
   if(!colleges.length)return;
   const current=view(), matches=selectColleges(colleges,filters(),saved), pages=Math.max(1,Math.ceil(matches.length/25));
@@ -101,7 +101,7 @@ document.addEventListener('change',event=>{
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
   $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
-  $('college-content').innerHTML=`<h2 id="dialog-title">${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><div class="applicant-guide">
+  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><div class="applicant-guide">
 <details open><summary>Programs & eligibility</summary>
 <p>${c.operating_status.startsWith('Closure')?esc(c.operating_status):'Check that your intended major is offered and open to international first-year applicants for fall 2027.'}</p>
 ${sourceLink(c.deadline_source,'Admissions requirements ↗')} ${Object.entries(c.resources).filter(([k])=>!['Costs','CDS index'].includes(k)).map(([k,u])=>sourceLink(u,k+' ↗')).join(' · ')}</details>
@@ -130,7 +130,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-hamilton');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=20261218-marks');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   const citySelect=$('city');citySelect.innerHTML='<option value="">All verified cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
