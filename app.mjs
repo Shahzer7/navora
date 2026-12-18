@@ -1,4 +1,4 @@
-import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-guide';
+import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-research';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,7 +33,7 @@ function syncFilterUrl(){
 }
 function saveButton(c){const active=saved.has(c.rank);return `<button class="save-button ${active?'saved':''}" data-save="${c.rank}" aria-pressed="${active}" aria-label="${active?'Stop tracking':'Track'} ${esc(c.college)}">${active?'Tracking':'Track'}</button>`;}
 const locationLabel=c=>c.location?.city?`${c.location.city}, ${c.location.state}`:'Location not verified';
-function cdsLink(c){return c.cds.source_url?sourceLink(c.cds.source_url,'Common Data Set ↗'):c.cds.sat.source_url?sourceLink(c.cds.sat.source_url,'Common Data Set ↗'):'<span class="muted">CDS not yet located</span>';}
+function cdsLink(c){return c.resources['CDS index']&&!c.cds.source_url?sourceLink(c.resources['CDS index'],'CDS index ↗'):c.cds.source_url?sourceLink(c.cds.source_url,'Common Data Set ↗'):c.cds.sat.source_url?sourceLink(c.cds.sat.source_url,'Common Data Set ↗'):'<span class="muted">CDS not yet located</span>';}
 function decision(c,round){return c.decision_dates?.[round]?.date||'Not verified';}
 function trackerCard(c){
  const t=applications[c.id]||{stage:'Planning',round:'',due:'',notes:''};
@@ -104,8 +104,9 @@ function showCollege(rank,open=true){
   $('college-content').innerHTML=`<h2 id="dialog-title">${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><div class="applicant-guide">
 <details open><summary>Programs & eligibility</summary>
 <p>${c.operating_status.startsWith('Closure')?esc(c.operating_status):'Check that your intended major is offered and open to international first-year applicants for fall 2027.'}</p>
-${sourceLink(c.deadline_source,'Admissions requirements ↗')}</details>
+${sourceLink(c.deadline_source,'Admissions requirements ↗')} ${Object.entries(c.resources).filter(([k])=>!['Costs','CDS index'].includes(k)).map(([k,u])=>sourceLink(u,k+' ↗')).join(' · ')}</details>
 <details class="detail-section"><summary>Scholarships & need-based aid</summary><p>${sourceLink(c.international_aid_source,"Official funding instructions ↗")}</p><p>${esc(c.international_funding)}</p><dl class="detail-list"><div><dt>Financial aid deadline</dt><dd>${esc(c.financial_aid_deadline)}</dd></div><div><dt>Scholarship timing</dt><dd>${esc(c.scholarship_priority_or_supplement_deadline)}</dd></div></dl></details><details><summary>Annual cost & funding gap</summary>
+<p>${esc(c.cost_note||"Annual cost pending verification.")} ${sourceLink(c.resources.Costs,"Official costs ↗")}</p>
 <p>Confirm tuition, fees, housing, meals, health insurance, books and travel for your entry year. Subtract confirmed grants and available funds. Check which awards renew each year.</p>
 <p>${sourceLink(c.international_aid_source,'College funding page ↗')} · <a href="#budget" id="open-budget">Estimate my funding gap</a></p></details>
 <details open><summary>Deadlines & decisions</summary><h3>Application deadlines</h3><p class="detail-caption">Target entry: fall 2027. Dates without a year are shown as posted.</p><dl class="deadline-grid">${[['Early Decision I','ed_i'],['Early Decision II','ed_ii'],['Early Action I','ea_i'],['Early Action II','ea_ii'],['Regular / international route','regular_or_other']].map(([label,key])=>`<div><dt>${label}</dt><dd>${esc(shortDate(c[key]))}</dd></div>`).join('')}</dl><h3>Decision notification dates</h3><p class="detail-caption">Separate from application deadlines. Unversioned dates need confirmation for your entry year.</p><dl class="deadline-grid">${Object.entries(applicationRounds).map(([key,label])=>`<div><dt>${label}</dt><dd>${esc(decision(c,key))}</dd>${c.decision_dates[key]?`<small>${sourceLink(c.decision_dates[key].source_url,'Official calendar')} · checked ${esc(c.decision_dates[key].checked_date)}</small>`:''}</div>`).join('')}</dl></details>
@@ -129,7 +130,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-guide');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=20261218-research');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   const citySelect=$('city');citySelect.innerHTML='<option value="">All verified cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}

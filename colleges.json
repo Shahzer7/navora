@@ -3,7 +3,7 @@
     "title": "200 liberal arts college listings: applications, international aid and CDS research",
     "ranking": "Niche 2027 Best Liberal Arts Colleges in America; first 200 list positions, with scope and operating-status caveats",
     "target_cycle": "First-year undergraduate Fall 2027",
-    "checked_date": "2026-12-15",
+    "checked_date": "2026-12-18",
     "date_convention": "Month/day transcribed as posted. Fall deadlines generally occur in 2026 and winter/spring deadlines in 2027, but undated pages are not independently confirmed for the cycle. Do not automatically convert undated dates into confirmed ISO dates.",
     "symbols": {
       "—": "Round not offered/listed in the comprehensive first-year options consulted",
@@ -51,7 +51,7 @@
     "cds_research": {
       "checked_date": "2026-12-15",
       "aid_figures_count": 12,
-      "sat_figures_count": 14,
+      "sat_figures_count": 15,
       "definition_source": "https://commondataset.org/",
       "status": "Two extraction batches published; remaining CDS records explicitly pending. Historical SAT data cover enrolled score submitters of all citizenships. No admission-guaranteeing family contribution is inferred.",
       "latest_batch": {
@@ -70,9 +70,9 @@
       }
     },
     "interface_review": {
-      "checked_date": "2026-12-16",
-      "location_count": 25,
-      "decision_calendar_count": 3,
+      "checked_date": "2026-12-18",
+      "location_count": 98,
+      "decision_calendar_count": 6,
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     }
   },
@@ -169,7 +169,19 @@
         "source_url": "https://www.hmc.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.hmc.edu/admission/apply/international-applicants/",
+        "Costs": "https://www.hmc.edu/admission/afford/cost-of-attendance/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.hmc.edu/admission/apply/",
+          "https://www.hmc.edu/admission/afford/international-student-financial-aid/",
+          "https://www.hmc.edu/"
+        ]
+      }
     },
     {
       "rank": 2,
@@ -258,7 +270,18 @@
         "source_url": "https://www.pomona.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://emergency.pomona.edu/admissions/apply/international-applicants"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.pomona.edu/admissions/paths-apply",
+          "https://emergency.pomona.edu/admissions/apply/international-applicants",
+          "https://www.pomona.edu/"
+        ]
+      }
     },
     {
       "rank": 3,
@@ -363,7 +386,17 @@
         "source_url": "https://www.cmc.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://claremontmckenna.edu/admission/international"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://claremontmckenna.edu/admission/first-year-application-instructions",
+          "https://claremontmckenna.edu/admission/international"
+        ]
+      }
     },
     {
       "rank": 4,
@@ -455,7 +488,18 @@
         "source_url": "https://www.wlu.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.wlu.edu/academics/areas-of-study"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.wlu.edu/admissions/apply",
+          "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
+          "https://www.wlu.edu/"
+        ]
+      }
     },
     {
       "rank": 5,
@@ -525,15 +569,18 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Three recommendations from a counselor, a core academic teacher and another recommender.",
+          "School report and official transcript. ED I requires first-quarter or trimester grades. ED II and RD require a midyear report.",
+          "English proficiency scores are optional."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
-          "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html"
+          "https://www.bowdoin.edu/admissions/apply/index.html"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year checklist checked December 18, 2026. Confirm international exceptions and financial forms with the college."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -547,7 +594,39 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mid-December",
+          "source_url": "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        },
+        "ed_ii": {
+          "date": "Early February",
+          "source_url": "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        },
+        "regular_or_other": {
+          "date": "Mid-March",
+          "source_url": "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        }
+      },
+      "resources": {
+        "International students": "https://www.bowdoin.edu/admissions/apply/international-students/index.html",
+        "Costs": "https://www.bowdoin.edu/bursar/tuition/index.html"
+      },
+      "cost_note": "2026–27 tuition, activities, housing and full meal plan total $95,400. Health insurance adds $4,442 unless waived. Budget separately for personal expenses, travel and books.",
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+          "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+          "https://www.bowdoin.edu/"
+        ]
+      }
     },
     {
       "rank": 6,
@@ -639,7 +718,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 7,
@@ -706,15 +790,17 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "School transcript and midyear report.",
+          "One counselor and two teacher recommendations. SAT and ACT scores are optional."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
-          "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/"
+          "https://www.williams.edu/admission-aid/how-to-apply/first-year/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year checklist checked December 18, 2026. Confirm international exceptions and financial forms with the college."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -728,7 +814,25 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {
+        "ed_i": {
+          "date": "By December 14",
+          "source_url": "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        },
+        "regular_or_other": {
+          "date": "April 1",
+          "source_url": "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        }
+      },
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 8,
@@ -820,7 +924,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.davidson.edu/admission-and-financial-aid/cost-attendance",
+        "International students": "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline",
+          "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+          "https://www.davidson.edu/"
+        ]
+      }
     },
     {
       "rank": 9,
@@ -889,15 +1005,18 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Request at least two teacher recommendations. Your counselor sends the school report, recommendation and transcript.",
+          "Midyear grades are due January 15 for ED II and February 15 for RD. Check the international instructions for exceptions.",
+          "SAT and ACT are optional. English proficiency has separate exemption rules."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
-          "https://www.middlebury.edu/office-student-financial-services/common-questions"
+          "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year checklist checked December 18, 2026. Confirm international exceptions and financial forms with the college."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -906,12 +1025,44 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Middlebury",
+        "state": "VT",
+        "source_url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mid-December",
+          "source_url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        },
+        "ed_ii": {
+          "date": "Mid-February",
+          "source_url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        },
+        "regular_or_other": {
+          "date": "Late March",
+          "source_url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year with admissions."
+        }
+      },
+      "resources": {
+        "Programs": "https://www.middlebury.edu/college/academics/majors-minors",
+        "Costs": "https://www.middlebury.edu/student-financial-services/tuition-fees-and-payment/tuition-and-fees"
+      },
+      "cost_note": "2026–27 estimated cost of attendance is $97,386 including housing, food, books, transportation and personal expenses. Actual travel and insurance costs may differ.",
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+          "https://www.middlebury.edu/office-student-financial-services/common-questions",
+          "https://www.middlebury.edu/"
+        ]
+      }
     },
     {
       "rank": 10,
@@ -1000,7 +1151,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 11,
@@ -1030,39 +1186,39 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
+        "status": "source_located",
+        "source_url": "https://www.hamilton.edu/documents/CDS_2024-2025%20updated%20in%20June.pdf",
+        "report_year": "2024–25",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
         "h6_pages": [],
-        "checked_date": null,
+        "checked_date": "2026-12-18",
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.hamilton.edu/documents/CDS_2024-2025%20updated%20in%20June.pdf",
+          "page": 11,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1460,
+            "p50": 1500,
+            "p75": 1530
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 720,
+            "p50": 740,
+            "p75": 770
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 760,
+            "p75": 780
           },
-          "submission_percent": null,
+          "submission_percent": 34,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -1090,7 +1246,19 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.hamilton.edu/admission/finaid/international",
+        "CDS index": "https://www.hamilton.edu/offices/oir/common-data-sets"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.hamilton.edu/admission/apply/first-year",
+          "https://www.hamilton.edu/admission/finaid/international",
+          "https://www.hamilton.edu/"
+        ]
+      }
     },
     {
       "rank": 12,
@@ -1211,6 +1379,11 @@
           "checked_date": "2026-12-16",
           "cycle_note": "Posted calendar; notification row does not independently specify the entry year. Confirm in the applicant portal."
         }
+      },
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
       }
     },
     {
@@ -1302,7 +1475,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 14,
@@ -1396,7 +1574,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://offices.vassar.edu/student-financial-services/tuition/",
+        "International students": "https://www.vassar.edu/admission/apply/international/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://apply.vassar.edu/register/qbr_app_select",
+          "https://offices.vassar.edu/student-financial-services/financial-aid-faq/",
+          "https://apply.vassar.edu/"
+        ]
+      }
     },
     {
       "rank": 15,
@@ -1516,6 +1706,15 @@
           "checked_date": "2026-12-16",
           "cycle_note": "Posted calendar; notification row does not independently specify the entry year. Confirm in the applicant portal."
         }
+      },
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://barnard.edu/admissions/the-application-process",
+          "https://barnard.edu/admissions/internationalstudents",
+          "https://barnard.edu/"
+        ]
       }
     },
     {
@@ -1600,12 +1799,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "San Antonio",
+        "state": "TX",
+        "source_url": "https://trinity.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://trinity.edu/academics/majors-minors"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://trinity.edu/admissions/apply",
+          "https://trinity.edu/admissions/aid/types/international",
+          "https://trinity.edu/"
+        ]
+      }
     },
     {
       "rank": 17,
@@ -1694,7 +1904,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 18,
@@ -1778,12 +1993,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Richmond",
+        "state": "VA",
+        "source_url": "https://admission.richmond.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://financialaid.richmond.edu/law/cost.html",
+        "Programs": "https://www.richmond.edu/academics/majors/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://admission.richmond.edu/process/materials/index.html",
+          "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+          "https://admission.richmond.edu/"
+        ]
+      }
     },
     {
       "rank": 19,
@@ -1909,6 +2136,18 @@
           "checked_date": "2026-12-16",
           "cycle_note": "Posted calendar; notification row does not independently specify the entry year. Confirm in the applicant portal."
         }
+      },
+      "resources": {
+        "International students": "https://www.bates.edu/admission/apply/international-students/",
+        "Programs": "https://www.bates.edu/academics/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bates.edu/admission/apply/application-options/",
+          "https://www.bates.edu/admission/apply/international-students/",
+          "https://www.bates.edu/"
+        ]
       }
     },
     {
@@ -2014,7 +2253,17 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.colgate.edu/admission-aid/apply/international-applicants"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.colgate.edu/admission-aid/apply/international-applicants",
+          "https://www.colgate.edu/"
+        ]
+      }
     },
     {
       "rank": 21,
@@ -2103,7 +2352,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 22,
@@ -2202,12 +2456,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Northfield",
+        "state": "MN",
+        "source_url": "https://www.carleton.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.carleton.edu/admissions/apply/steps/international/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.carleton.edu/admissions/apply/",
+          "https://www.carleton.edu/admissions/apply/steps/international/",
+          "https://www.carleton.edu/"
+        ]
+      }
     },
     {
       "rank": 23,
@@ -2291,12 +2556,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Crawfordsville",
+        "state": "IN",
+        "source_url": "https://www.wabash.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.wabash.edu/admissions/apply",
+          "https://www.wabash.edu/admissions/international/scholarships",
+          "https://www.wabash.edu/"
+        ]
+      }
     },
     {
       "rank": 24,
@@ -2380,12 +2654,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Grinnell",
+        "state": "IA",
+        "source_url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.grinnell.edu/about/leadership/offices-services/institutional-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.grinnell.edu/admission/apply/first-year/requirements"
+        ]
+      }
     },
     {
       "rank": 25,
@@ -2474,7 +2757,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.kenyon.edu/offices-and-services/office-of-institutional-research/common-data-sets/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/deadlines-requirements/",
+          "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+          "https://www.kenyon.edu/"
+        ]
+      }
     },
     {
       "rank": 26,
@@ -2566,7 +2860,18 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.holycross.edu/admissions-aid/how-to-apply/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.holycross.edu/admissions-aid/how-to-apply",
+          "https://www.holycross.edu/admissions-aid/tuition-financial-aid/financial-aid",
+          "https://www.holycross.edu/"
+        ]
+      }
     },
     {
       "rank": 27,
@@ -2655,7 +2960,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.reed.edu/admission-aid/how-to-apply/international.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+          "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html",
+          "https://www.reed.edu/"
+        ]
+      }
     },
     {
       "rank": 28,
@@ -2744,7 +3060,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bucknell.edu/admissions-aid",
+          "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students",
+          "https://www.bucknell.edu/"
+        ]
+      }
     },
     {
       "rank": 29,
@@ -2830,12 +3157,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Northampton",
+        "state": "MA",
+        "source_url": "https://new.smith.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://new.smith.edu/admission-aid/tuition-aid-applicants/international-applicants"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://new.smith.edu/admission-aid/apply-smith/first-year-applicants",
+          "https://new.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+          "https://new.smith.edu/"
+        ]
+      }
     },
     {
       "rank": 30,
@@ -2931,12 +3269,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Saint Paul",
+        "state": "MN",
+        "source_url": "https://www.macalester.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.macalester.edu/admissions/deadlines/",
+          "https://www.macalester.edu/financial-aid/apply/international/",
+          "https://www.macalester.edu/"
+        ]
+      }
     },
     {
       "rank": 31,
@@ -3020,12 +3367,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Easton",
+        "state": "PA",
+        "source_url": "https://admissions.lafayette.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://admissions.lafayette.edu/resources-for-international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://admissions.lafayette.edu/apply/",
+          "https://admissions.lafayette.edu/apply/international-students/international-student-faq/",
+          "https://admissions.lafayette.edu/"
+        ]
+      }
     },
     {
       "rank": 32,
@@ -3131,7 +3489,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.furman.edu/admissions-aid/tuition-fees/",
+        "International students": "https://www.furman.edu/admissions-aid/apply/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.furman.edu/admissions-aid/apply/",
+          "https://www.furman.edu/admissions-aid/apply/international-students/",
+          "https://www.furman.edu/"
+        ]
+      }
     },
     {
       "rank": 33,
@@ -3215,12 +3585,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Northfield",
+        "state": "MN",
+        "source_url": "https://wp.stolaf.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://wp.stolaf.edu/admissions/students/international/",
+        "CDS index": "https://wp.stolaf.edu/iea/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://wp.stolaf.edu/admissions/apply",
+          "https://wp.stolaf.edu/financialaid/international-student-information/",
+          "https://wp.stolaf.edu/"
+        ]
+      }
     },
     {
       "rank": 34,
@@ -3310,7 +3692,18 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.mtholyoke.edu/directory/departments-offices-centers/institutional-planning-and-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-deadlines-undergraduates",
+          "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission",
+          "https://www.mtholyoke.edu/"
+        ]
+      }
     },
     {
       "rank": 35,
@@ -3399,7 +3792,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.thomasaquinas.edu/financialaid/cost-attendance",
+        "International students": "https://www.thomasaquinas.edu/financialaid/how-apply-financial-aid/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.thomasaquinas.edu/index.php/admissions/apply",
+          "https://www.thomasaquinas.edu/financialaid/how-apply-financial-aid/international-students",
+          "https://www.thomasaquinas.edu/"
+        ]
+      }
     },
     {
       "rank": 36,
@@ -3489,7 +3894,19 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students",
+        "CDS index": "https://www.whitman.edu/institutional-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.whitman.edu/admission-and-aid/applying-to-whitman/first-year-students",
+          "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students/financial-aid",
+          "https://www.whitman.edu/"
+        ]
+      }
     },
     {
       "rank": 37,
@@ -3584,12 +4001,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Claremont",
+        "state": "CA",
+        "source_url": "https://www.pitzer.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.pitzer.edu/admission-aid/cost-attendance",
+        "CDS index": "https://www.pitzer.edu/offices/institutional-research/common-data-sets"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
+          "https://www.pitzer.edu/offices/financial-aid/types-aid/grants",
+          "https://www.pitzer.edu/"
+        ]
+      }
     },
     {
       "rank": 38,
@@ -3679,7 +4108,20 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://denison.edu/campus/admission/international-applicants",
+        "Programs": "https://denison.edu/academics",
+        "CDS index": "https://denison.edu/forms/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://denison.edu/campus/admission/apply-for-admission",
+          "https://denison.edu/campus/admission/international-applicant-financial-aid",
+          "https://denison.edu/"
+        ]
+      }
     },
     {
       "rank": 39,
@@ -3768,7 +4210,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.oxy.edu/financial-aid/cost",
+        "CDS index": "https://www.oxy.edu/offices-services/institutional-research/institutional-data/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.oxy.edu/admission-aid/first-year/application-deadlines",
+          "https://www.oxy.edu/financial-aid/apply/international",
+          "https://www.oxy.edu/"
+        ]
+      }
     },
     {
       "rank": 40,
@@ -3857,7 +4311,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 41,
@@ -3941,12 +4400,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Memphis",
+        "state": "TN",
+        "source_url": "https://www.rhodes.edu/admission-aid/international-student-admission/international-student-financial-aid",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.rhodes.edu/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.rhodes.edu/admission-aid",
+          "https://www.rhodes.edu/admission-aid/international-student-admission/international-student-financial-aid",
+          "https://www.rhodes.edu/"
+        ]
+      }
     },
     {
       "rank": 42,
@@ -4035,7 +4505,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/",
+        "CDS index": "https://new.sewanee.edu/offices/university-offices/ir/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+          "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+          "https://new.sewanee.edu/"
+        ]
+      }
     },
     {
       "rank": 43,
@@ -4119,12 +4601,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Wise",
+        "state": "VA",
+        "source_url": "https://www.uvawise.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.uvawise.edu/about/leadership/institutional-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.uvawise.edu/admissions/international-exchange",
+          "https://www.uvawise.edu/"
+        ]
+      }
     },
     {
       "rank": 44,
@@ -4208,12 +4700,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Schenectady",
+        "state": "NY",
+        "source_url": "https://www.union.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.union.edu/admissions/apply",
+          "https://www.union.edu/admissions/apply/international",
+          "https://www.union.edu/"
+        ]
+      }
     },
     {
       "rank": 45,
@@ -4297,12 +4798,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Colorado Springs",
+        "state": "CO",
+        "source_url": "https://www.coloradocollege.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.coloradocollege.edu/admission/apply/international-students.html",
+        "Costs": "https://www.coloradocollege.edu/offices/sfs/studentaccounts/tuition-and-fees.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.coloradocollege.edu/admission/apply/first-year-students.html",
+          "https://www.coloradocollege.edu/offices/sfs/international-undocumented-/",
+          "https://www.coloradocollege.edu/"
+        ]
+      }
     },
     {
       "rank": 46,
@@ -4389,12 +4902,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Saratoga Springs",
+        "state": "NY",
+        "source_url": "https://admissions.skidmore.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.skidmore.edu/admissions/apply/international.php"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://skidmore.edu/admissions/apply/international.php",
+          "https://admissions.skidmore.edu/"
+        ]
+      }
     },
     {
       "rank": 47,
@@ -4492,7 +5015,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.wofford.edu/admission/apply/international-applicants",
+        "Costs": "https://www.wofford.edu/administration/business-office/billing-tuition-and-fees"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.wofford.edu/admission/apply/first-year-applicants",
+          "https://www.wofford.edu/admission/apply/international-applicants",
+          "https://www.wofford.edu/"
+        ]
+      }
     },
     {
       "rank": 48,
@@ -4583,7 +5118,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://hope.edu/admissions/international-students.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://hope.edu/admissions/apply.html/international-students",
+          "https://hope.edu/admissions/international-students.html",
+          "https://hope.edu/"
+        ]
+      }
     },
     {
       "rank": 49,
@@ -4669,12 +5215,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Hampden Sydney",
+        "state": "VA",
+        "source_url": "https://www.hsc.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.hsc.edu/apply",
+          "https://www.hsc.edu/admission-and-financial-aid/apply/international-student-applicant",
+          "https://www.hsc.edu/"
+        ]
+      }
     },
     {
       "rank": 50,
@@ -4760,12 +5315,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Gettysburg",
+        "state": "PA",
+        "source_url": "https://www.gettysburg.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.gettysburg.edu/admissions-aid/tuition-fees",
+        "CDS index": "https://gettysburg.edu/offices/institutional-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.gettysburg.edu/admissions-aid/undergraduate/ed-ea-rd",
+          "https://www.gettysburg.edu/admissions-aid/financial-aid/options",
+          "https://www.gettysburg.edu/"
+        ]
+      }
     },
     {
       "rank": 51,
@@ -4858,12 +5425,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Hartford",
+        "state": "CT",
+        "source_url": "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/",
+          "https://www.trincoll.edu/admissions/finaid/international-students/",
+          "https://www.trincoll.edu/"
+        ]
+      }
     },
     {
       "rank": 52,
@@ -4947,12 +5523,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Carlisle",
+        "state": "PA",
+        "source_url": "https://www.dickinson.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.dickinson.edu/info/20081/financial_aid/1125/cost_of_attendance"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.dickinson.edu/info/20081/financial_aid/1116/how_to_apply",
+          "https://www.dickinson.edu/info/20045/admissions/1179/international_scholarships_and_financial_aid",
+          "https://www.dickinson.edu/"
+        ]
+      }
     },
     {
       "rank": 53,
@@ -5041,7 +5628,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.lakeforest.edu/admissions/international-students",
+        "Programs": "https://www.lakeforest.edu/academics/majors-and-minors"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.lakeforest.edu/admissions/apply",
+          "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students",
+          "https://www.lakeforest.edu/"
+        ]
+      }
     },
     {
       "rank": 54,
@@ -5139,7 +5738,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 55,
@@ -5232,12 +5836,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "source_url": "https://www.brynmawr.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.brynmawr.edu/admissions-aid/apply/first-year-students",
+          "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+          "https://www.brynmawr.edu/"
+        ]
+      }
     },
     {
       "rank": 56,
@@ -5321,12 +5934,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Appleton",
+        "state": "WI",
+        "source_url": "https://www.lawrence.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.lawrence.edu/admissions-aid/apply/",
+          "https://www.lawrence.edu/admissions-aid/apply/international/",
+          "https://www.lawrence.edu/"
+        ]
+      }
     },
     {
       "rank": 57,
@@ -5415,7 +6037,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.centre.edu/about/college-policies-initiatives/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 58,
@@ -5505,7 +6134,20 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.stlawu.edu/majors-and-minors",
+        "Costs": "https://www.stlawu.edu/admissions/tuition-and-fees",
+        "International students": "https://www.stlawu.edu/applying-st-lawrence/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.stlawu.edu/admissions/applying-st-lawrence",
+          "https://www.stlawu.edu/admissions/financial-aid-scholarships/financial-aid/financial-aid-international-students",
+          "https://www.stlawu.edu/"
+        ]
+      }
     },
     {
       "rank": 59,
@@ -5594,7 +6236,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 60,
@@ -5678,12 +6325,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Atlanta",
+        "state": "GA",
+        "source_url": "https://www.spelman.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.spelman.edu/admissions/applying-to-spelman/international-students.html",
+        "Programs": "https://www.spelman.edu/academics/index.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html",
+          "https://www.spelman.edu/financial-aid/explore-types-of-financial-aid/scholarships/scholarships-for-future-students.html",
+          "https://www.spelman.edu/"
+        ]
+      }
     },
     {
       "rank": 61,
@@ -5772,7 +6431,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://sites.allegheny.edu/institutional-effectiveness/the-common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 62,
@@ -5872,7 +6538,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 63,
@@ -5961,7 +6632,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://earlham.edu/about/leadership-and-governance/administrative-departments/institutional-effectiveness/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 64,
@@ -6050,7 +6728,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.luther.edu/offices/institutional-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.luther.edu/admission-aid/how-to-apply/international/apply",
+          "https://www.luther.edu/admission-aid/how-to-apply/international/financial-aid",
+          "https://www.luther.edu/"
+        ]
+      }
     },
     {
       "rank": 65,
@@ -6139,7 +6828,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+          "https://www.berea.edu/"
+        ]
+      }
     },
     {
       "rank": 66,
@@ -6229,7 +6926,19 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www2.hws.edu/admissions/apply/international-students.aspx",
+        "CDS index": "https://www.hws.edu/offices/irp/common-data-set.aspx"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www2.hws.edu/admissions/apply/international-students.aspx",
+          "https://www.hws.edu/admissions/tuition-scholarships-and-aid/international-student-financial-aid.aspx",
+          "https://www2.hws.edu/"
+        ]
+      }
     },
     {
       "rank": 67,
@@ -6318,7 +7027,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 68,
@@ -6404,12 +7118,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Saint Peter",
+        "state": "MN",
+        "source_url": "https://gustavus.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://gustavus.edu/admission-aid/apply/first-year-students",
+          "https://gustavus.edu/admission-aid/financial-aid/applying-for-financial-aid",
+          "https://gustavus.edu/"
+        ]
+      }
     },
     {
       "rank": 69,
@@ -6493,12 +7216,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Wooster",
+        "state": "OH",
+        "source_url": "https://wooster.edu/apply",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://inside.wooster.edu/consumer-and-accreditation-information/common-data-sets/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://wooster.edu/apply",
+          "https://wooster.edu/admissions/financial-aid/international-students",
+          "https://wooster.edu/"
+        ]
+      }
     },
     {
       "rank": 70,
@@ -6584,12 +7318,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Oberlin",
+        "state": "OH",
+        "source_url": "https://www.oberlin.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.oberlin.edu/institutional-effectiveness/institutional-research-analytics/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences",
+          "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students",
+          "https://www.oberlin.edu/"
+        ]
+      }
     },
     {
       "rank": 71,
@@ -6689,7 +7434,17 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.pugetsound.edu/admission/apply/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.pugetsound.edu/admission/international-students/first-year-international-students",
+          "https://www.pugetsound.edu/"
+        ]
+      }
     },
     {
       "rank": 72,
@@ -6789,7 +7544,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.vmi.edu/about/offices-a-z/financialaid/tuition/",
+        "CDS index": "https://www.vmi.edu/about/offices-a-z/irpa/common-data-sets/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.vmi.edu/admissions/admissions-dates-deadlines/",
+          "https://www.vmi.edu/about/offices-a-z/financialaid/merit/",
+          "https://www.vmi.edu/"
+        ]
+      }
     },
     {
       "rank": 73,
@@ -6885,12 +7652,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Lancaster",
+        "state": "PA",
+        "source_url": "https://www.fandm.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.fandm.edu/apply/international-student-experience/index.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.fandm.edu/apply/international-first-year-application-checklist.html",
+          "https://www.fandm.edu/apply/international-student-admission/",
+          "https://www.fandm.edu/"
+        ]
+      }
     },
     {
       "rank": 74,
@@ -6995,7 +7773,18 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.conncoll.edu/admission/international-applicants/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.conncoll.edu/admission/international-applicants/requirements-and-deadlines/index.html",
+          "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
+          "https://www.conncoll.edu/"
+        ]
+      }
     },
     {
       "rank": 75,
@@ -7093,7 +7882,17 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.augustana.edu/student-life/international-student-life"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.augustana.edu/admissions/apply/international/procedure",
+          "https://www.augustana.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 1",
@@ -7195,7 +7994,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.depauw.edu/admission-aid/apply/international-applicants/",
+        "CDS index": "https://www.depauw.edu/offices/institutional-research/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.depauw.edu/admission-aid/apply/",
+          "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+          "https://www.depauw.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Oct 31",
@@ -7291,12 +8102,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Lexington",
+        "state": "KY",
+        "source_url": "https://www.transy.edu/admission/international-student-applications/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.transy.edu/academics/find-your-major/?text=academic_programs",
+        "Costs": "https://www.transy.edu/financial-aid/basics-of-financial-aid/cost-of-attendance/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.transy.edu/admission/apply-now/important-deadlines/",
+          "https://www.transy.edu/admission/international-student-applications/",
+          "https://www.transy.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -7391,12 +8214,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Conway",
+        "state": "AR",
+        "source_url": "https://via.hendrix.edu/admission-aid/financial-aid/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://via.hendrix.edu/admission-aid/international-applicants",
+        "Costs": "https://via.hendrix.edu/admission-aid/financial-aid/cost-of-attendance"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://via.hendrix.edu/admission-aid/international-applicants/",
+          "https://via.hendrix.edu/admission-aid/financial-aid/",
+          "https://via.hendrix.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -7497,7 +8332,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.westmont.edu/admissions/prospective-students/international.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.westmont.edu/admissions/apply/index.html",
+          "https://www.westmont.edu/admissions/international-students.html",
+          "https://www.westmont.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -7595,7 +8441,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://manchester.unh.edu/admissions/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://manchester.unh.edu/admissions/international-students",
+          "https://manchester.unh.edu/admissions/financial-aid/scholarships",
+          "https://manchester.unh.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -7688,12 +8545,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "De Pere",
+        "state": "WI",
+        "source_url": "https://snc.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://my.snc.edu/academicaffairs/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://snc.edu/apply",
+          "https://snc.edu/admission/apply/international-students",
+          "https://snc.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 16",
@@ -7792,7 +8660,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "ed_i": "Dec 15",
@@ -7894,7 +8767,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "ed_i": "Not applicable",
@@ -7995,7 +8873,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.linfield.edu/about/institutional-research/common-data-sets.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.linfield.edu/admission/apply/dates-and-deadlines.html",
+          "https://www.linfield.edu/financial-aid/financial-aid-policies/linfield-scholarships.html",
+          "https://www.linfield.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 1",
@@ -8102,7 +8991,19 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://willamette.edu/admissions/international/index.html",
+        "Costs": "https://willamette.edu/cost-aid/tuition.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://willamette.edu/admissions/international/college",
+          "https://willamette.edu/cost-aid/financial-aid/undergrad/international-scholarships",
+          "https://willamette.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 15",
@@ -8204,7 +9105,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "ed_i": "Nov 15",
@@ -8302,7 +9208,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "ed_i": "1st Tue in Nov",
@@ -8402,7 +9313,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.southwestern.edu/admission/international-students/",
+        "CDS index": "https://www.southwestern.edu/institutional-research/the-common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.southwestern.edu/admission/application-faqs/",
+          "https://www.southwestern.edu/admission/international-students/",
+          "https://www.southwestern.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -8495,12 +9418,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Collegeville",
+        "state": "MN",
+        "source_url": "https://www.csbsju.edu/admission/apply/application-timeline/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.csbsju.edu/admission/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.csbsju.edu/admission/apply/application-timeline/",
+          "https://www.csbsju.edu/admission/international-students/",
+          "https://www.csbsju.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 15",
@@ -8600,7 +9534,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.washcoll.edu/admissions/apply/international-students/index.php",
+        "CDS index": "https://www.washcoll.edu/people_departments/offices/institutional-research/common-data-set.php"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.washcoll.edu/admissions/apply/international-students/index.php"
+        ]
+      }
     },
     {
       "ed_i": "Nov 15",
@@ -8692,12 +9636,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Kalamazoo",
+        "state": "MI",
+        "source_url": "https://admission.kzoo.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://admission.kzoo.edu/how-to-apply-2/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+          "https://admission.kzoo.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 1",
@@ -8794,7 +9748,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "ed_i": "Not listed",
@@ -8888,12 +9847,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Orangeburg",
+        "state": "SC",
+        "source_url": "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
+          "https://www.claflin.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Not verified",
@@ -8993,7 +9960,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://catalog.meredith.edu/tuition-and-fees",
+        "Programs": "https://catalog.meredith.edu/academic-programs"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://catalog.meredith.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -9091,7 +10068,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.csbsju.edu/admission/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.csbsju.edu/admission/apply/application-timeline/",
+          "https://www.csbsju.edu/admission/international-students/",
+          "https://www.csbsju.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Nov 1",
@@ -9190,7 +10178,19 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.smcm.edu/academics/majors-minors-concentrations/",
+        "CDS index": "https://www.smcm.edu/ir/data/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.smcm.edu/admissions/how-to-apply/international-students/",
+          "https://www.smcm.edu/student-financial-assistance/guides/",
+          "https://www.smcm.edu/"
+        ]
+      }
     },
     {
       "ed_i": "Dec 1",
@@ -9286,12 +10286,25 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Manchester",
+        "state": "NH",
+        "source_url": "https://www.anselm.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.anselm.edu/admission/apply/international-applicants",
+        "Costs": "https://www.anselm.edu/admission/tuition-aid/cost-attendance",
+        "CDS index": "https://www.anselm.edu/about/offices-centers-institutes/academic-affairs/institutional-research/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.anselm.edu/about/information/prospective-students/discover-saint-anselm/when-are-deadlines",
+          "https://www.anselm.edu/admission/apply/international-applicants/international-first-year-applicants",
+          "https://www.anselm.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -9389,7 +10402,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.maryvillecollege.edu/admissions/tuition-and-fees/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.maryvillecollege.edu/admissions/apply/application-deadlines/",
+          "https://www.maryvillecollege.edu/international/admissions/costs/",
+          "https://www.maryvillecollege.edu/"
+        ]
+      }
     },
     {
       "ed_i": "—",
@@ -9489,7 +10513,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "ed_i": "Nov 1",
@@ -9596,7 +10625,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://college.lclark.edu/offices/admissions/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://college.lclark.edu/offices/admissions/international-students/",
+          "https://college.lclark.edu/offices/admissions/international-students/financial-aid/",
+          "https://college.lclark.edu/"
+        ]
+      }
     },
     {
       "rank": 101,
@@ -9680,12 +10720,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Mankato",
+        "state": "MN",
+        "source_url": "https://usa.blc.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://usa.blc.edu/admissions-en/",
+          "https://usa.blc.edu/"
+        ]
+      }
     },
     {
       "rank": 102,
@@ -9774,7 +10822,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://academics.umw.edu/iae/looking-for-data/common-data-sets-ms-excel-files/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 103,
@@ -9858,12 +10913,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Delaware",
+        "state": "OH",
+        "source_url": "https://www.owu.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.owu.edu/admission/apply/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.owu.edu/admission/apply/international-students/how-to-apply/how-to-apply-first-year-students/",
+          "https://www.owu.edu/"
+        ]
+      }
     },
     {
       "rank": 104,
@@ -9952,7 +11017,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.beloit.edu/admission/apply/international-applicants/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.beloit.edu/admission/apply/application-deadlines/",
+          "https://www.beloit.edu/"
+        ]
+      }
     },
     {
       "rank": 105,
@@ -10041,7 +11116,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.concordiacollege.edu/admission/international-students/",
+        "Costs": "https://www.concordiacollege.edu/tuition-aid/cost-of-attendance/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.concordiacollege.edu/admission/international-students/how-to-apply/",
+          "https://www.concordiacollege.edu/"
+        ]
+      }
     },
     {
       "rank": 106,
@@ -10125,12 +11211,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Cedar Rapids",
+        "state": "IA",
+        "source_url": "https://www.coe.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.coe.edu/admission-cost/international-students/index.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.coe.edu/admission/international-students/admission-plans",
+          "https://www.coe.edu/"
+        ]
+      }
     },
     {
       "rank": 107,
@@ -10219,7 +11315,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://departments.central.edu/registrar/other/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 108,
@@ -10303,12 +11406,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "New Wilmington",
+        "state": "PA",
+        "source_url": "https://www.westminster.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.westminster.edu/admissions/international.cfm"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.westminster.edu/admissions/international.cfm",
+          "https://www.westminster.edu/"
+        ]
+      }
     },
     {
       "rank": 109,
@@ -10392,12 +11505,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Chickasha",
+        "state": "OK",
+        "source_url": "https://usao.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://usao.edu/academics/programs.html",
+        "Costs": "https://usao.edu/financial-aid/cost-of-attendance.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://usao.edu/future-students/international.html",
+          "https://usao.edu/"
+        ]
+      }
     },
     {
       "rank": 110,
@@ -10486,7 +11610,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 111,
@@ -10570,12 +11699,25 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Atlanta",
+        "state": "GA",
+        "source_url": "https://morehouse.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://morehouse.edu/life/student-services/international-student-services?hsLang=en",
+        "Programs": "https://morehouse.edu/academics/majors-minors",
+        "Costs": "https://morehouse.edu/admissions/tuition-and-fees",
+        "CDS index": "https://morehouse.edu/about/offices-and-services/data-analytics-institutional-research-and-effectiveness/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://morehouse.edu/admissions",
+          "https://morehouse.edu/"
+        ]
+      }
     },
     {
       "rank": 112,
@@ -10659,12 +11801,19 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Franklin",
+        "state": "IN",
+        "source_url": "https://franklincollege.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://franklincollege.edu/"
+        ]
+      }
     },
     {
       "rank": 113,
@@ -10748,12 +11897,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Tougaloo",
+        "state": "MS",
+        "source_url": "https://www.tougaloo.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.tougaloo.edu/academic-programs",
+        "International students": "https://www.tougaloo.edu/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.tougaloo.edu/admissions/admission-requirements",
+          "https://www.tougaloo.edu/"
+        ]
+      }
     },
     {
       "rank": 114,
@@ -10842,7 +12002,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.eckerd.edu/admissions/international/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.eckerd.edu/admissions/international/",
+          "https://www.eckerd.edu/"
+        ]
+      }
     },
     {
       "rank": 115,
@@ -10931,7 +12101,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.ic.edu/international/admission"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.ic.edu/apply",
+          "https://www.ic.edu/"
+        ]
+      }
     },
     {
       "rank": 116,
@@ -11024,7 +12204,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.bard.edu/institutionalresearch/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bard.edu/admission/applying/first-year/",
+          "https://www.bard.edu/sfs/international/",
+          "https://www.bard.edu/"
+        ]
+      }
     },
     {
       "rank": 117,
@@ -11113,7 +12304,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.ursinus.edu/admission/applying/international-applicants/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.ursinus.edu/admission/applying/",
+          "https://www.ursinus.edu/"
+        ]
+      }
     },
     {
       "rank": 118,
@@ -11202,7 +12403,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 119,
@@ -11291,7 +12497,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.cornellcollege.edu/institutional-research/institutional-profile/common-data-sets.shtml"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 120,
@@ -11380,7 +12593,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 121,
@@ -11464,12 +12682,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Notre Dame",
+        "state": "IN",
+        "source_url": "https://www.saintmarys.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.saintmarys.edu/academics/academic-programs",
+        "International students": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students",
+        "Costs": "https://www.saintmarys.edu/admission-aid/first-year-students/tuition-fees"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
+          "https://www.saintmarys.edu/"
+        ]
+      }
     },
     {
       "rank": 122,
@@ -11558,7 +12788,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.centenary.edu/admission/how-to-apply/",
+          "https://www.centenary.edu/"
+        ]
+      }
     },
     {
       "rank": 123,
@@ -11647,7 +12885,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 124,
@@ -11731,12 +12974,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Wenham",
+        "state": "MA",
+        "source_url": "https://www.gordon.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.gordon.edu/about/profile/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.gordon.edu/admissions/apply",
+          "https://www.gordon.edu/"
+        ]
+      }
     },
     {
       "rank": 125,
@@ -11820,12 +13073,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Monmouth",
+        "state": "IL",
+        "source_url": "https://www.monmouthcollege.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.monmouthcollege.edu/admission/apply/international-applicants/",
+        "Programs": "https://www.monmouthcollege.edu/academics/majors-minors/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.monmouthcollege.edu/admission/apply/",
+          "https://www.monmouthcollege.edu/"
+        ]
+      }
     },
     {
       "rank": 126,
@@ -11909,12 +13173,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Ashland",
+        "state": "VA",
+        "source_url": "https://www.rmc.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/",
+          "https://www.rmc.edu/"
+        ]
+      }
     },
     {
       "rank": 127,
@@ -12003,7 +13275,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 128,
@@ -12092,7 +13369,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply",
+          "https://www.knox.edu/"
+        ]
+      }
     },
     {
       "rank": 129,
@@ -12181,7 +13466,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 130,
@@ -12265,12 +13555,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Baltimore",
+        "state": "MD",
+        "source_url": "https://www.goucher.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.goucher.edu/become/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.goucher.edu/become/international-students/exceptional-education/",
+          "https://www.goucher.edu/"
+        ]
+      }
     },
     {
       "rank": 131,
@@ -12354,12 +13654,24 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "North Adams",
+        "state": "MA",
+        "source_url": "https://bcrc.mcla.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://bcrc.mcla.edu/admission-aid/undergraduate-admission/international-students.php",
+        "Costs": "https://bcrc.mcla.edu/admission-aid/financial-aid/cost-of-attendance.php",
+        "Programs": "https://bcrc.mcla.edu/academics/academic-departments/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://bcrc.mcla.edu/admission-aid/undergraduate-admission/international-students.php",
+          "https://bcrc.mcla.edu/"
+        ]
+      }
     },
     {
       "rank": 132,
@@ -12448,7 +13760,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.albion.edu/admission/international/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.albion.edu/admission/international/",
+          "https://www.albion.edu/"
+        ]
+      }
     },
     {
       "rank": 133,
@@ -12538,7 +13860,17 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.stvincent.edu/admission-aid/international-students/index.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.stvincent.edu/admission-aid/international-students/index.html",
+          "https://www.stvincent.edu/"
+        ]
+      }
     },
     {
       "rank": 134,
@@ -12622,12 +13954,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Charlotte",
+        "state": "NC",
+        "source_url": "https://www.jcsu.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.jcsu.edu/admissions/international-students",
+        "CDS index": "https://www.jcsu.edu/who-we-are/our-school/statistics/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.jcsu.edu/admissions/freshman-admissions",
+          "https://www.jcsu.edu/"
+        ]
+      }
     },
     {
       "rank": 135,
@@ -12718,7 +14061,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.agnesscott.edu/institutionalresearch/common-data-set.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/",
+          "https://www.agnesscott.edu/"
+        ]
+      }
     },
     {
       "rank": 136,
@@ -12807,7 +14160,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 137,
@@ -12891,12 +14249,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Asheville",
+        "state": "NC",
+        "source_url": "https://www.unca.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.unca.edu/admission/international-students/",
+        "CDS index": "https://www.unca.edu/irep/publications/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.unca.edu/admission/international-students/",
+          "https://www.unca.edu/"
+        ]
+      }
     },
     {
       "rank": 138,
@@ -12984,12 +14353,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Hanover",
+        "state": "IN",
+        "source_url": "https://www.hanover.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.hanover.edu/admission/international"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.hanover.edu/admission/international/apply/",
+          "https://www.hanover.edu/"
+        ]
+      }
     },
     {
       "rank": 139,
@@ -13078,7 +14457,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.stonehill.edu/offices-and-services/institutional-research-assessment/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
+          "https://www.stonehill.edu/"
+        ]
+      }
     },
     {
       "rank": 140,
@@ -13168,7 +14557,17 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://covenant.edu/admissions/international.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://covenant.edu/admissions/deadlines.html",
+          "https://covenant.edu/"
+        ]
+      }
     },
     {
       "rank": 141,
@@ -13257,7 +14656,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 142,
@@ -13341,12 +14745,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Grand Rapids",
+        "state": "MI",
+        "source_url": "https://aquinas.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://aquinas.edu/admissions/tuition-and-fees.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://aquinas.edu/admissions/dates-and-deadlines.html",
+          "https://aquinas.edu/"
+        ]
+      }
     },
     {
       "rank": 143,
@@ -13435,7 +14849,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.guilford.edu/program-finder",
+        "International students": "https://www.guilford.edu/admissions/international-students",
+        "Costs": "https://www.guilford.edu/admissions/financial-aid/tuition-and-fees"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.guilford.edu/admissions/international-students/how-to-apply",
+          "https://www.guilford.edu/"
+        ]
+      }
     },
     {
       "rank": 144,
@@ -13524,7 +14950,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 145,
@@ -13613,7 +15044,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.smcvt.edu/majors-minors-and-curriculum/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.smcvt.edu/admission-aid/apply/first-year-students/",
+          "https://www.smcvt.edu/"
+        ]
+      }
     },
     {
       "rank": 146,
@@ -13697,12 +15138,19 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Daytona Beach",
+        "state": "FL",
+        "source_url": "https://www.cookman.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.cookman.edu/"
+        ]
+      }
     },
     {
       "rank": 147,
@@ -13791,7 +15239,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 148,
@@ -13880,7 +15333,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 149,
@@ -13964,12 +15422,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Whittier",
+        "state": "CA",
+        "source_url": "https://www.whittier.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.whittier.edu/admission/applying/international"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.whittier.edu/admission/applying/international",
+          "https://www.whittier.edu/"
+        ]
+      }
     },
     {
       "rank": 150,
@@ -14058,7 +15526,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 151,
@@ -14143,12 +15616,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Bloomfield",
+        "state": "NJ",
+        "source_url": "https://www.montclair.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.montclair.edu/admissions-aid/international-admissions",
+        "Costs": "https://www.montclair.edu/admissions-aid/tuition-and-fees"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.montclair.edu/"
+        ]
+      }
     },
     {
       "rank": 152,
@@ -14237,7 +15720,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.roanoke.edu/admissions/how_to_apply",
+          "https://www.roanoke.edu/"
+        ]
+      }
     },
     {
       "rank": 153,
@@ -14328,7 +15819,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bridgewater.edu/admissions-aid/apply/international-student-admissions/",
+          "https://www.bridgewater.edu/"
+        ]
+      }
     },
     {
       "rank": 154,
@@ -14414,12 +15913,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Nashville",
+        "state": "TN",
+        "source_url": "https://www.fisk.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.fisk.edu/admissions/apply/international/",
+          "https://www.fisk.edu/"
+        ]
+      }
     },
     {
       "rank": 155,
@@ -14508,7 +16015,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://admission.randolphcollege.edu/apply/"
+        ]
+      }
     },
     {
       "rank": 156,
@@ -14598,7 +16112,18 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.lyon.edu/academic-programs",
+        "Costs": "https://www.lyon.edu/tuition-and-fees"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.lyon.edu/international-student-info",
+          "https://www.lyon.edu/"
+        ]
+      }
     },
     {
       "rank": 157,
@@ -14687,7 +16212,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 158,
@@ -14776,7 +16306,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.emmanuel.edu/international",
+          "https://www.emmanuel.edu/"
+        ]
+      }
     },
     {
       "rank": 159,
@@ -14866,7 +16404,15 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.avemaria.edu/admissions/international-students",
+          "https://www.avemaria.edu/"
+        ]
+      }
     },
     {
       "rank": 160,
@@ -14955,7 +16501,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 161,
@@ -15039,12 +16590,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Bennington",
+        "state": "VT",
+        "source_url": "https://www.bennington.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.bennington.edu/admissions/international-students-thrive-bennington"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bennington.edu/admissions/apply/admissions-application-financial-aid-deadlines",
+          "https://www.bennington.edu/"
+        ]
+      }
     },
     {
       "rank": 162,
@@ -15128,12 +16689,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Purchase",
+        "state": "NY",
+        "source_url": "https://www.purchase.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.purchase.edu/admissions/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.purchase.edu/admissions/apply-to-purchase/deadlines/",
+          "https://www.purchase.edu/"
+        ]
+      }
     },
     {
       "rank": 163,
@@ -15222,7 +16793,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://catalog.oakwood.edu/admission-of-international-applicants"
+        ]
+      }
     },
     {
       "rank": 164,
@@ -15306,12 +16884,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Brooklyn",
+        "state": "NY",
+        "source_url": "https://www.mec.cuny.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.mec.cuny.edu/admissions/international-applicant/f-1-students/",
+          "https://www.mec.cuny.edu/"
+        ]
+      }
     },
     {
       "rank": 165,
@@ -15395,12 +16981,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Springfield",
+        "state": "OH",
+        "source_url": "https://www.wittenberg.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.wittenberg.edu/admission/international"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.wittenberg.edu/admission/international",
+          "https://www.wittenberg.edu/"
+        ]
+      }
     },
     {
       "rank": 166,
@@ -15489,7 +17085,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 167,
@@ -15578,7 +17179,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.vuu.edu/admissions-at-union/international-students",
+          "https://www.vuu.edu/"
+        ]
+      }
     },
     {
       "rank": 168,
@@ -15667,7 +17276,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 169,
@@ -15751,12 +17365,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Amherst",
+        "state": "MA",
+        "source_url": "https://www.hampshire.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.hampshire.edu/offices/office-president/closure-information",
+          "https://www.hampshire.edu/"
+        ]
+      }
     },
     {
       "rank": 170,
@@ -15845,7 +17467,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.sarahlawrence.edu/admission/apply/international/index.html"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.sarahlawrence.edu/financial-aid/undergraduate/international-applicants.html",
+          "https://www.sarahlawrence.edu/"
+        ]
+      }
     },
     {
       "rank": 171,
@@ -15929,12 +17561,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Greensburg",
+        "state": "PA",
+        "source_url": "https://www.upg.pitt.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.upg.pitt.edu/admissions/apply-now/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.upg.pitt.edu/admissions/apply-now/international-students",
+          "https://www.upg.pitt.edu/"
+        ]
+      }
     },
     {
       "rank": 172,
@@ -16024,7 +17666,18 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://allenuniversity.edu/international-students",
+        "Costs": "https://allenuniversity.edu/cost-of-attendance"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://allenuniversity.edu/international-students",
+          "https://allenuniversity.edu/"
+        ]
+      }
     },
     {
       "rank": 173,
@@ -16113,7 +17766,17 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://rustcollege.edu/admissions/#tab-1785361622802-0"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://rustcollege.edu/admissions/",
+          "https://rustcollege.edu/"
+        ]
+      }
     },
     {
       "rank": 174,
@@ -16202,7 +17865,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.bethanywv.edu/admissions-aid/apply-now/international-application/",
+          "https://www.bethanywv.edu/"
+        ]
+      }
     },
     {
       "rank": 175,
@@ -16291,7 +17962,18 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.warren-wilson.edu/admission/international-students/",
+        "Programs": "https://www.warren-wilson.edu/academics/programs/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.warren-wilson.edu/admission/international-students/international-student-admissions/",
+          "https://www.warren-wilson.edu/"
+        ]
+      }
     },
     {
       "rank": 176,
@@ -16375,12 +18057,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Cheyney",
+        "state": "PA",
+        "source_url": "https://cheyney.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://cheyney.edu/studentfinancialservices/cost-of-attendance/",
+        "Programs": "https://cheyney.edu/academics/programs/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://cheyney.edu/"
+        ]
+      }
     },
     {
       "rank": 177,
@@ -16469,7 +18161,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 178,
@@ -16558,7 +18255,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 179,
@@ -16647,7 +18349,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 180,
@@ -16736,7 +18443,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 181,
@@ -16825,7 +18537,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 182,
@@ -16909,12 +18626,21 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Jackson",
+        "state": "TN",
+        "source_url": "https://www.lanecollege.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://www.lanecollege.edu/admissions/international-students"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.lanecollege.edu/"
+        ]
+      }
     },
     {
       "rank": 183,
@@ -16998,12 +18724,19 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Annapolis",
+        "state": "MD",
+        "source_url": "https://usna.edu/Admissions/Apply/International-Candidates.php",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://usna.edu/Admissions/Apply/International-Candidates.php"
+        ]
+      }
     },
     {
       "rank": 184,
@@ -17092,7 +18825,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.hillsdale.edu/"
+        ]
+      }
     },
     {
       "rank": 185,
@@ -17176,12 +18916,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Elsah",
+        "state": "IL",
+        "source_url": "https://www.principiacollege.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "CDS index": "https://www.principiacollege.edu/about/consumer-information/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.principiacollege.edu/admissions/apply/international-students",
+          "https://www.principiacollege.edu/"
+        ]
+      }
     },
     {
       "rank": 186,
@@ -17265,12 +19015,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "West Point",
+        "state": "NY",
+        "source_url": "https://www.westpoint.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.westpoint.edu/academics/majors-and-minors"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.westpoint.edu/admissions",
+          "https://www.westpoint.edu/"
+        ]
+      }
     },
     {
       "rank": 187,
@@ -17356,12 +19116,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Aliso Viejo",
+        "state": "CA",
+        "source_url": "https://www.soka.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.soka.edu/admissions-aid/cost-attendance",
+        "CDS index": "https://www.soka.edu/about/institutional-research-assessment/common-data-set"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.soka.edu/admissions-aid/how-apply",
+          "https://www.soka.edu/"
+        ]
+      }
     },
     {
       "rank": 188,
@@ -17445,12 +19216,20 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Bryn Athyn",
+        "state": "PA",
+        "source_url": "https://www.brynathyn.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.brynathyn.edu/admissions/applying-to-bryn-athyn/index.html",
+          "https://www.brynathyn.edu/"
+        ]
+      }
     },
     {
       "rank": 189,
@@ -17539,7 +19318,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 190,
@@ -17628,7 +19412,19 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.phc.edu/cost-of-attendance",
+        "International students": "https://www.phc.edu/international-students",
+        "Programs": "https://www.phc.edu/majors?hsLang=en"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.phc.edu/applying-to-phc",
+          "https://www.phc.edu/"
+        ]
+      }
     },
     {
       "rank": 191,
@@ -17712,12 +19508,19 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Moscow",
+        "state": "ID",
+        "source_url": "https://nsa.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://nsa.edu/"
+        ]
+      }
     },
     {
       "rank": 192,
@@ -17806,7 +19609,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
+          "https://www.sjc.edu/"
+        ]
+      }
     },
     {
       "rank": 193,
@@ -17895,7 +19706,15 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
+          "https://www.sjc.edu/"
+        ]
+      }
     },
     {
       "rank": 194,
@@ -17979,12 +19798,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Newark",
+        "state": "NJ",
+        "source_url": "https://www.pillar.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://www.pillar.edu/academics"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid",
+          "https://www.pillar.edu/"
+        ]
+      }
     },
     {
       "rank": 195,
@@ -18073,7 +19902,16 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Programs": "https://machias.edu/academics/majors-programs/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://machias.edu/"
+        ]
+      }
     },
     {
       "rank": 196,
@@ -18162,7 +20000,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 197,
@@ -18246,12 +20089,23 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Sweet Briar",
+        "state": "VA",
+        "source_url": "https://www.sbc.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "Costs": "https://www.sbc.edu/financial-aid/tuition-and-fees/",
+        "CDS index": "https://www.sbc.edu/institutional-effectiveness/common-data-set/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://www.sbc.edu/admissions/apply/international/",
+          "https://www.sbc.edu/"
+        ]
+      }
     },
     {
       "rank": 198,
@@ -18340,7 +20194,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     },
     {
       "rank": 199,
@@ -18424,12 +20283,22 @@
         "note": "No family contribution that guarantees admission can be derived from the CDS. Report your finances accurately; use the college’s institutional aid calculation."
       },
       "location": {
-        "city": null,
-        "state": null,
-        "source_url": null,
-        "checked_date": null
+        "city": "Augusta",
+        "state": "GA",
+        "source_url": "https://paine.edu/",
+        "checked_date": "2026-12-18"
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {
+        "International students": "https://paine.edu/apply/international-students/"
+      },
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": [
+          "https://paine.edu/apply/international-students/",
+          "https://paine.edu/"
+        ]
+      }
     },
     {
       "rank": 200,
@@ -18518,7 +20387,12 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {}
+      "decision_dates": {},
+      "resources": {},
+      "source_check": {
+        "date": "2026-12-18",
+        "pages_retrieved": []
+      }
     }
   ]
 }

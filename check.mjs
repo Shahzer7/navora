@@ -50,7 +50,7 @@ assert.ok(fallback.includes('https://www.transy.edu/1780/2026/10/thinking-about-
 console.log('Passed: December 15 evidence, retained source conflicts, international ED II caveat and fallback source parity.');
 
 assert.equal(selectColleges(colleges,{...empty,shortlist:true},new Set([200])).map(c=>c.rank)[0],200);
-assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,14);
+assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,15);
 assert.equal(selectColleges(colleges,{...empty,query:'Knox'},new Set())[0].ea_ii,'Dec 1');
 assert.equal(colleges.find(c=>c.rank===128).regular_or_other,'Jan 15; then rolling');
 assert.equal(colleges.find(c=>c.rank===104).ea_ii,'Dec 1');
@@ -84,7 +84,7 @@ assert.equal(colleges.find(c=>c.rank===10).cds.sat.page,4);
 const {cleanApplications,applicationRounds}=await import(new URL(directory+'catalog.mjs',import.meta.url));
 assert.equal(selectColleges(colleges,{...empty,city:'Lewiston'},new Set())[0].rank,19);
 assert.equal(selectColleges(colleges,{...empty,query:'Walla Walla'},new Set())[0].rank,36);
-assert.equal(selectColleges(colleges,{...empty,city:'pending'},new Set()).length,175);
+assert.equal(selectColleges(colleges,{...empty,city:'pending'},new Set()).length,200-data.metadata.interface_review.location_count);
 assert.ok(!offered('Not applicable — closure announced'));
 assert.ok(!selectColleges(colleges,{...empty,round:'regular_or_other'},new Set()).some(c=>c.rank===169));
 const applicationId=colleges[0].id;
@@ -101,3 +101,6 @@ const index=await readFile(new URL(directory+'index.html',import.meta.url),'utf8
 assert.ok(!/\bdownload(?:>|\s|=)/i.test(index));
 assert.ok(!/\bdownload(?:>|\s|=)/i.test(fallback));
 console.log('Passed: verified city filtering, closure exclusion, safe tracker restoration, decision/application separation and no download controls.');
+
+assert.equal(colleges[10].cds.sat.composite.p50,1500);
+for(const c of colleges)for(const url of Object.values(c.resources))assert.equal(new URL(url).protocol,'https:');
