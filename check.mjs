@@ -137,3 +137,13 @@ assert.equal(colleges.find(c=>c.rank===106).english.duolingo,'Unverified');
 assert.equal(colleges.find(c=>c.rank===188).english.duolingo,'105');
 assert.match(colleges.find(c=>c.rank===143).english.note,/catalog/);
 assert.match(colleges.find(c=>c.rank===183).english.waiver,/Historical/);
+
+const pendingEnglish=colleges.filter(c=>(c.english||c.english_review).current_policy_unconfirmed);
+assert.deepEqual(pendingEnglish.map(c=>c.rank),[35,183,186,189,194]);
+for(const c of pendingEnglish)for(const test of ['toefl','ielts','duolingo']){
+  assert.equal(c.english?.[test]??'Unverified','Unverified');
+}
+for(const rank of [13,30])assert.equal(colleges.find(c=>c.rank===rank).english.policy,'Optional testing');
+const medgar=colleges.find(c=>c.rank===164).english;
+assert.deepEqual([medgar.toefl,medgar.ielts,medgar.duolingo],['3.5/6 or 52/120','5.5','80']);
+assert.equal(colleges.find(c=>c.rank===163).english.policy,'Competitive benchmark');
