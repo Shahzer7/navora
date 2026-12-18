@@ -86,3 +86,8 @@ export function cleanApplications(value, ids){
   notes:typeof v.notes==='string'?v.notes.slice(0,500):''
  }]));
 }
+
+export function englishTests(c) {
+  const e=c.english;
+  return [['TOEFL iBT',e?.toefl],['IELTS',e?.ielts],['Duolingo (DET)',e?.duolingo]];
+}
