@@ -14,7 +14,7 @@ Rows show evidence available, not complete verification. A campus address does n
 | Davidson College | — / — | 2025–26 / Fall 2025 | linked | 0 rounds | not_reviewed |
 | Middlebury College | Middlebury / linked | 2025–26 / Fall 2025 | dated figure | 3 rounds | partial |
 | Amherst College | — / — | — / Fall 2025 | — | 0 rounds | not_reviewed |
-| Hamilton College | Clinton / — | — / Fall 2024 | — | 0 rounds | not_reviewed |
+| Hamilton College | Clinton / — | 2024–25 / Fall 2024 | — | 0 rounds | not_reviewed |
 | Wellesley College | Wellesley / — | 2025–26 / Fall 2025 | — | 3 rounds | partial |
 | Wesleyan University | — / — | — / — | — | 0 rounds | not_reviewed |
 | Vassar College | — / — | 2025–26 / Fall 2025 | linked | 0 rounds | not_reviewed |
