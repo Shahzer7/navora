@@ -107,3 +107,6 @@ for(const c of colleges)for(const url of Object.values(c.resources))assert.equal
 
 assert.equal(colleges[40].cds.sat.composite.p25,1352.5);
 assert.equal(aidMismatch(colleges[65].cds),true);
+
+const marks=(await Promise.all(['marks.css','marks2.css'].map(file=>readFile(new URL(directory+file,import.meta.url),'utf8')))).join('');
+for(const c of colleges) assert.ok(marks.includes('.campus-mark.'+c.id+'{background-image:url(data:image/png;base64,'),c.id);
