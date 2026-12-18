@@ -42,6 +42,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('[data-track="notes"]').inputValue(),'Check scholarship essay');
   for(const width of [390,320]){
    await page.setViewportSize({width,height:844});
+   await page.goto('http://127.0.0.1:8765/#shortlist');await page.waitForSelector('.tracker-card');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Tracker overflow at ${width}`);
    await page.goto('http://127.0.0.1:8765/#colleges');await page.waitForSelector('.college-card');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Directory overflow at ${width}`);
@@ -51,7 +52,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.locator('#filter-toggle').click();
   await page.locator('#round').selectOption('ed_ii');
   await page.reload();await page.waitForSelector('.college-card');assert.equal(await page.locator('#round').inputValue(),'ed_ii');
-  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.sculpture').evaluate(e=>getComputedStyle(e).animationName),'none');
+  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.intro-main h1').evaluate(e=>getComputedStyle(e).animationName),'none');
   assert.deepEqual(errors,[]);
   console.log('Passed browser checks: cards, city/round filters, CDS links, modal, tracker persistence, no downloads, mobile bounds, glass and reduced motion.');
  }finally{await browser?.close();server.kill();}
