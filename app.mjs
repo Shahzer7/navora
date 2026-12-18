@@ -1,4 +1,4 @@
-import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-evidence';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-english';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -7,6 +7,14 @@ const rounds=Object.entries(applicationRounds);
 const shortDate=value=>['Not listed','Not verified'].includes(value)?'Check':value;
 const compactDate=value=>value.length>19 && value!=='Not verified'?'See details':shortDate(value);
 const roundKey='<p class="round-key">— No round in published options &nbsp; · &nbsp; Check = deadline unverified &nbsp; · &nbsp; RD = regular or other route</p>';
+function englishPanel(c){
+ const e=c.english;
+ return `<details class="plan-english"><summary>English proficiency · ${esc(e?.policy||'Check requirements')}</summary>
+ <table class="round-table"><tbody>${englishTests(c).map(([label,value])=>`<tr><th scope="row">${label}</th><td>${esc(value||'Unverified')}</td></tr>`).join('')}</tbody></table>
+ ${e?.note?`<p>${esc(e.note)}</p>`:''}
+ <p class="detail-caption">${e?'Confirm accepted test dates, section scores and waiver eligibility before applying.':'Test rules have not been verified. Check whether your school’s teaching language qualifies you for a waiver.'}</p>
+ ${e?sourceLink(e.url,'Official English requirements ↗')+' · Checked '+esc(e.checked):sourceLink(c.deadline_source,'Admissions instructions ↗')}</details>`;
+}
 function writing(c){
  const w=c.writing;
  return w?`<strong>${esc(w.status)}</strong><p>${esc(w.summary)}</p>${sourceLink(w.url,'Writing instructions ↗')} · Checked ${esc(w.checked)}`:
@@ -49,7 +57,8 @@ function cdsLink(c){return c.resources['CDS index']&&!c.cds.source_url?sourceLin
 function decision(c,round){return c.decision_dates?.[round]?.date||'Not verified';}
 function trackerCard(c){
  const t=applications[c.id]||{stage:'Planning',round:'',due:'',notes:''};
- return `<article class="tracker-card" id="plan-${c.id}" tabindex="-1"><div class="tracker-head"><div class="college-name">${titleCell(c)}</div>${saveButton(c,true)}</div><div class="tracker-fields"><label>Application round<select data-track="round" data-id="${c.id}"><option value="">Choose round</option>${Object.entries(applicationRounds).filter(([key])=>offered(c[key])||t.round===key).map(([key,label])=>`<option value="${key}" ${t.round===key?'selected':''}>${label}</option>`).join('')}</select></label><label>Progress<select data-track="stage" data-id="${c.id}">${applicationStages.map(stage=>`<option ${stage===t.stage?'selected':''}>${stage}</option>`).join('')}</select></label><label>My due date<input type="date" data-track="due" data-id="${c.id}" value="${esc(t.due)}"></label></div><div class="tracker-dates"><p><span>Application deadline</span><strong>${t.round?esc(shortDate(c[t.round])):'Choose a round'}</strong></p><p><span>Decision expected</span><strong>${t.round?esc(decision(c,t.round)):'Choose a round'}</strong></p></div><details class="plan-writing"><summary>Supplemental essays</summary>${writing(c)}</details><label class="tracker-notes">My notes<textarea data-track="notes" data-id="${c.id}" maxlength="500" rows="2" placeholder="Essays, recommendations, questions…">${esc(t.notes)}</textarea></label><div class="tracker-links">${sourceLink(c.deadline_source,'Official requirements ↗')}${cdsLink(c)}</div></article>`;
+ return `<article class="tracker-card" id="plan-${c.id}" tabindex="-1"><div class="tracker-head"><div class="college-name">${titleCell(c)}</div>${saveButton(c,true)}</div><div class="tracker-fields"><label>Application round<select data-track="round" data-id="${c.id}"><option value="">Choose round</option>${Object.entries(applicationRounds).filter(([key])=>offered(c[key])||t.round===key).map(([key,label])=>`<option value="${key}" ${t.round===key?'selected':''}>${label}</option>`).join('')}</select></label><label>Progress<select data-track="stage" data-id="${c.id}">${applicationStages.map(stage=>`<option ${stage===t.stage?'selected':''}>${stage}</option>`).join('')}</select></label><label>My due date<input type="date" data-track="due" data-id="${c.id}" value="${esc(t.due)}"></label></div><div class="tracker-dates"><p><span>Application deadline</span><strong>${t.round?esc(shortDate(c[t.round])):'Choose a round'}</strong></p><p><span>Decision expected</span><strong>${t.round?esc(decision(c,t.round)):'Choose a round'}</strong></p></div>${englishPanel(c)}
+<details class="plan-writing"><summary>Supplemental essays</summary>${writing(c)}</details><label class="tracker-notes">My notes<textarea data-track="notes" data-id="${c.id}" maxlength="500" rows="2" placeholder="Essays, recommendations, questions…">${esc(t.notes)}</textarea></label><div class="tracker-links">${sourceLink(c.deadline_source,'Official requirements ↗')}${cdsLink(c)}</div></article>`;
 }
 const usd=value=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(value);
 const score=value=>value===null?'Not transcribed':String(value);
@@ -138,6 +147,7 @@ ${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>
 <table class="round-table"><thead><tr><th>Round</th><th>Apply by</th><th>Decision</th></tr></thead><tbody>
 ${rounds.map(([k,label])=>`<tr><th scope="row">${label}</th><td>${esc(shortDate(c[k]))}</td><td>${c.decision_dates[k]?sourceLink(c.decision_dates[k].source_url,decision(c,k)):c[k]==='—'?'—':'Check'}</td></tr>`).join('')}</tbody></table>
 ${roundKey}${sourceLink(c.deadline_source,'Official application calendar ↗')}</details>
+${englishPanel(c)}
 <details class="plan-writing"><summary>Supplemental essays · ${esc(c.writing?.status||'Check requirements')}</summary>${writing(c)}</details>
 
 <details><summary>Estimate family costs</summary>
@@ -185,7 +195,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-evidence');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=20261218-english');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}

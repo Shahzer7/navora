@@ -116,3 +116,13 @@ assert.equal(colleges.find(c=>c.rank===156).regular_or_other,'Jun 1 (internation
 assert.match(colleges.find(c=>c.rank===85).regular_or_other,/conflict/);
 assert.equal(colleges.find(c=>c.rank===86).cds.aid_year,'2024–25');
 assert.equal(colleges.find(c=>c.rank===120).decision_dates.ea_ii.date,'By end of February');
+
+const englishProfiles=colleges.filter(c=>c.english);
+assert.equal(englishProfiles.length,data.metadata.english_profiles);
+for(const {english:e} of englishProfiles){
+  assert.equal(new URL(e.url).protocol,'https:');
+  for(const value of [e.toefl,e.ielts,e.duolingo,e.policy,e.checked])assert.ok(value?.trim());
+}
+assert.equal(colleges.find(c=>c.rank===79).english.duolingo,'Not accepted');
+assert.equal(colleges.find(c=>c.rank===5).english.policy,'Optional testing');
+assert.equal(colleges.find(c=>c.rank===1).english.toefl,'5/6 or 100/120');
