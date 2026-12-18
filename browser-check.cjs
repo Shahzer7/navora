@@ -16,7 +16,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('[download]').count(),0);
   await page.locator('#city').selectOption('Lewiston');
   await page.waitForSelector('[data-college="19"]');assert.equal(await page.locator('.college-card').count(),1);
-  await page.locator('.college-card .card-dates').click();
+  await page.locator('.college-card .card-dates dd').first().click();
   await page.locator('summary').filter({hasText:'Estimate family costs'}).click();
   await page.fill('#family-cost [name=cost]','90000');
   await page.fill('#family-cost [name=grants]','60000');
@@ -48,6 +48,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    await page.screenshot({path:`navora-mobile-${width}.png`,fullPage:true});
   }
   assert.match(await page.locator('.filters').evaluate(e=>getComputedStyle(e).backdropFilter),/blur\(18px\)/);
+  await page.locator('#filter-toggle').click();
   await page.locator('#round').selectOption('ed_ii');
   await page.reload();await page.waitForSelector('.college-card');assert.equal(await page.locator('#round').inputValue(),'ed_ii');
   await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.sculpture').evaluate(e=>getComputedStyle(e).animationName),'none');
