@@ -50,7 +50,7 @@ assert.ok(fallback.includes('https://www.transy.edu/1780/2026/10/thinking-about-
 console.log('Passed: December 15 evidence, retained source conflicts, international ED II caveat and fallback source parity.');
 
 assert.equal(selectColleges(colleges,{...empty,shortlist:true},new Set([200])).map(c=>c.rank)[0],200);
-assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,25);
+assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,29);
 assert.equal(selectColleges(colleges,{...empty,query:'Knox'},new Set())[0].ea_ii,'Dec 1');
 assert.equal(colleges.find(c=>c.rank===128).regular_or_other,'Jan 15; then rolling');
 assert.equal(colleges.find(c=>c.rank===104).ea_ii,'Dec 1');
@@ -59,7 +59,7 @@ assert.equal(colleges.find(c=>c.rank===169).regular_or_other,'Not applicable —
 assert.equal(colleges.find(c=>c.rank===200).cds.average_institutional_aid_usd,null);
 assert.equal(colleges[0].cds.aid_year,'2025–26');
 assert.equal(colleges[0].cds.sat.cohort,'Fall 2026');
-assert.equal(usdCount(),25);
+assert.equal(usdCount(),29);
 function usdCount(){return colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length;}
 assert.equal(fundingGap(100000,20000,5000),75000);
 assert.equal(fundingGap(50000,60000),0);
@@ -110,3 +110,9 @@ assert.equal(aidMismatch(colleges[65].cds),true);
 
 const marks=(await Promise.all(['marks.css','marks2.css'].map(file=>readFile(new URL(directory+file,import.meta.url),'utf8')))).join('');
 for(const c of colleges) assert.ok(marks.includes('.campus-mark.'+c.id+'{background-image:url(data:image/png;base64,'),c.id);
+
+assert.equal(colleges.filter(c=>Object.keys(c.decision_dates).length).length,data.metadata.interface_review.decision_calendar_count);
+assert.equal(colleges.find(c=>c.rank===156).regular_or_other,'Jun 1 (international, fall 2027)');
+assert.match(colleges.find(c=>c.rank===85).regular_or_other,/conflict/);
+assert.equal(colleges.find(c=>c.rank===86).cds.aid_year,'2024–25');
+assert.equal(colleges.find(c=>c.rank===120).decision_dates.ea_ii.date,'By end of February');

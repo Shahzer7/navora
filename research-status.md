@@ -5,9 +5,9 @@ Rows show evidence available, not complete verification. A campus address does n
 |College|Campus / programs link|Aid H6 / SAT C9|Cost|Decision calendar|Documents|
 |---|---|---|---|---|---|
 | Harvey Mudd College | Claremont / — | 2025–26 / Fall 2026 | linked | 3 rounds | not_reviewed |
-| Pomona College | Claremont / — | — / — | — | 0 rounds | not_reviewed |
-| Claremont McKenna College | Claremont / — | 2024–25 / Fall 2025 | — | 0 rounds | partial |
-| Washington and Lee University | Lexington / linked | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
+| Pomona College | Claremont / — | — / — | — | 3 rounds | not_reviewed |
+| Claremont McKenna College | Claremont / — | 2024–25 / Fall 2025 | — | 3 rounds | partial |
+| Washington and Lee University | Lexington / linked | 2025–26 / Fall 2025 | — | 3 rounds | not_reviewed |
 | Bowdoin College | — / — | 2025–26 / Fall 2025 | dated figure | 3 rounds | partial |
 | Swarthmore College | — / — | 2024–25 / Fall 2024 | — | 0 rounds | not_reviewed |
 | Williams College | — / — | 2025–26 / Fall 2025 | — | 2 rounds | partial |
@@ -19,38 +19,38 @@ Rows show evidence available, not complete verification. A campus address does n
 | Wesleyan University | — / — | — / — | — | 3 rounds | not_reviewed |
 | Vassar College | — / — | 2025–26 / Fall 2025 | linked | 0 rounds | not_reviewed |
 | Barnard College | New York / — | 2025–26 / Fall 2025 | — | 2 rounds | partial |
-| Trinity University | San Antonio / linked | — / — | — | 0 rounds | not_reviewed |
+| Trinity University | San Antonio / linked | — / — | — | 4 rounds | not_reviewed |
 | Colby College | — / — | — / — | — | 3 rounds | partial |
-| University of Richmond | Richmond / linked | — / — | linked | 0 rounds | not_reviewed |
+| University of Richmond | Richmond / linked | — / — | linked | 4 rounds | not_reviewed |
 | Bates College | Lewiston / linked | 2025–26 / Fall 2025 | — | 3 rounds | partial |
-| Colgate University | Hamilton / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
+| Colgate University | Hamilton / — | 2025–26 / Fall 2025 | — | 3 rounds | not_reviewed |
 | Haverford College | — / — | — / — | — | 3 rounds | not_reviewed |
-| Carleton College | Northfield / — | — / — | — | 0 rounds | partial |
+| Carleton College | Northfield / — | — / — | — | 3 rounds | partial |
 | Wabash College | Crawfordsville / — | — / — | — | 0 rounds | not_reviewed |
-| Grinnell College | Grinnell / — | 2024–25 / Fall 2024 | — | 0 rounds | not_reviewed |
+| Grinnell College | Grinnell / — | 2024–25 / Fall 2024 | — | 3 rounds | not_reviewed |
 | Kenyon College | — / — | — / — | — | 0 rounds | not_reviewed |
-| College of the Holy Cross | Worcester / — | — / — | — | 0 rounds | not_reviewed |
-| Reed College | — / — | — / — | — | 0 rounds | not_reviewed |
+| College of the Holy Cross | Worcester / — | — / — | — | 3 rounds | not_reviewed |
+| Reed College | — / — | — / — | — | 4 rounds | partial |
 | Bucknell University | — / — | — / — | — | 0 rounds | not_reviewed |
 | Smith College | Northampton / — | — / — | — | 0 rounds | not_reviewed |
-| Macalester College | Saint Paul / — | — / — | — | 0 rounds | not_reviewed |
-| Lafayette College | Easton / — | — / — | — | 0 rounds | not_reviewed |
+| Macalester College | Saint Paul / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
+| Lafayette College | Easton / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
 | Furman University | — / — | — / — | linked | 0 rounds | partial |
 | St. Olaf College | Northfield / — | — / — | — | 0 rounds | not_reviewed |
-| Mount Holyoke College | South Hadley / — | — / — | — | 0 rounds | not_reviewed |
+| Mount Holyoke College | South Hadley / — | — / — | — | 3 rounds | not_reviewed |
 | Thomas Aquinas College | — / — | — / — | linked | 0 rounds | not_reviewed |
-| Whitman College | Walla Walla / — | — / — | — | 0 rounds | not_reviewed |
-| Pitzer College | Claremont / — | 2025–26 / — | linked | 0 rounds | not_reviewed |
+| Whitman College | Walla Walla / — | 2024–25 / Fall 2024 | — | 4 rounds | not_reviewed |
+| Pitzer College | Claremont / — | 2025–26 / — | linked | 3 rounds | partial |
 | Denison University | Granville / linked | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
-| Occidental College | — / — | — / — | linked | 0 rounds | not_reviewed |
+| Occidental College | — / — | — / — | linked | 4 rounds | not_reviewed |
 | Wheaton College (Illinois) | — / — | — / — | — | 3 rounds | not_reviewed |
-| Rhodes College | Memphis / — | 2023–24 / Fall 2024 | — | 0 rounds | not_reviewed |
-| Sewanee: The University of the South | — / — | 2024–25 / Fall 2025 | — | 0 rounds | not_reviewed |
+| Rhodes College | Memphis / — | 2023–24 / Fall 2024 | — | 0 rounds | partial |
+| Sewanee: The University of the South | — / — | 2024–25 / Fall 2025 | — | 4 rounds | not_reviewed |
 | University of Virginia's College at Wise | Wise / — | — / — | — | 0 rounds | not_reviewed |
-| Union College (New York) | Schenectady / — | — / — | — | 0 rounds | not_reviewed |
+| Union College (New York) | Schenectady / — | — / — | — | 3 rounds | not_reviewed |
 | Colorado College | Colorado Springs / — | — / — | linked | 0 rounds | not_reviewed |
 | Skidmore College | Saratoga Springs / — | — / — | — | 0 rounds | not_reviewed |
-| Wofford College | — / — | — / — | linked | 0 rounds | not_reviewed |
+| Wofford College | — / — | — / — | linked | 3 rounds | not_reviewed |
 | Hope College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Hampden-Sydney College | Hampden Sydney / — | — / — | — | 0 rounds | not_reviewed |
 | Gettysburg College | Gettysburg / — | — / — | linked | 0 rounds | not_reviewed |
@@ -63,7 +63,7 @@ Rows show evidence available, not complete verification. A campus address does n
 | Centre College | — / — | — / — | — | 4 rounds | not_reviewed |
 | St. Lawrence University | Canton / linked | — / — | linked | 0 rounds | not_reviewed |
 | New College of Florida | — / — | — / — | — | 0 rounds | partial |
-| Spelman College | Atlanta / linked | — / — | — | 0 rounds | not_reviewed |
+| Spelman College | Atlanta / linked | — / — | — | 0 rounds | partial |
 | Allegheny College | — / — | — / — | — | 0 rounds | partial |
 | University of Minnesota Morris | — / — | — / — | — | 0 rounds | partial |
 | Earlham College | — / — | — / — | — | 4 rounds | not_reviewed |
@@ -73,7 +73,7 @@ Rows show evidence available, not complete verification. A campus address does n
 | Millsaps College | — / — | — / — | — | 2 rounds | partial |
 | Gustavus Adolphus College | Saint Peter / — | — / — | — | 0 rounds | not_reviewed |
 | College of Wooster | Wooster / — | — / — | — | 0 rounds | not_reviewed |
-| Oberlin College | Oberlin / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
+| Oberlin College | Oberlin / — | 2025–26 / Fall 2025 | — | 0 rounds | partial |
 | University of Puget Sound | Tacoma / — | — / — | — | 0 rounds | partial |
 | Virginia Military Institute | — / — | 2024–25 / Fall 2025 | linked | 0 rounds | not_reviewed |
 | Franklin & Marshall College | Lancaster / — | — / — | — | 0 rounds | not_reviewed |
@@ -88,8 +88,8 @@ Rows show evidence available, not complete verification. A campus address does n
 | Muhlenberg College | — / — | — / — | — | 0 rounds | partial |
 | Washington & Jefferson College | — / — | — / — | — | 0 rounds | partial |
 | Linfield University | — / — | — / — | — | 0 rounds | not_reviewed |
-| Willamette University | Salem / — | — / — | linked | 0 rounds | partial |
-| Scripps College | — / — | — / — | — | 3 rounds | not_reviewed |
+| Willamette University | Salem / — | — / — | linked | 1 rounds | partial |
+| Scripps College | — / — | 2024–25 / Fall 2025 | — | 3 rounds | not_reviewed |
 | Juniata College | — / — | — / — | — | 3 rounds | partial |
 | Southwestern University | — / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
 | Saint John’s University (Minnesota) | Collegeville / — | — / — | — | 0 rounds | not_reviewed |
@@ -123,10 +123,10 @@ Rows show evidence available, not complete verification. A campus address does n
 | Ursinus College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Hollins University | — / — | — / — | — | 0 rounds | partial |
 | Cornell College | — / — | — / — | — | 0 rounds | partial |
-| Wheaton College (Massachusetts) | — / — | — / — | — | 0 rounds | partial |
-| Saint Mary’s College (Indiana) | Notre Dame / linked | — / — | linked | 0 rounds | not_reviewed |
+| Wheaton College (Massachusetts) | — / — | — / — | — | 5 rounds | partial |
+| Saint Mary’s College (Indiana) | Notre Dame / linked | — / — | linked | 3 rounds | partial |
 | Centenary College of Louisiana | — / — | — / — | — | 0 rounds | not_reviewed |
-| Susquehanna University | — / — | — / — | — | 0 rounds | partial |
+| Susquehanna University | — / — | — / — | — | 3 rounds | partial |
 | Gordon College | Wenham / — | — / — | — | 0 rounds | not_reviewed |
 | Monmouth College | Monmouth / linked | — / — | — | 0 rounds | not_reviewed |
 | Randolph-Macon College | Ashland / — | — / — | — | 0 rounds | not_reviewed |
@@ -142,7 +142,7 @@ Rows show evidence available, not complete verification. A campus address does n
 | Presbyterian College | — / — | — / — | — | 0 rounds | partial |
 | University of North Carolina Asheville | Asheville / — | — / — | — | 0 rounds | not_reviewed |
 | Hanover College | Hanover / — | — / — | — | 0 rounds | partial |
-| Stonehill College | — / — | — / — | — | 0 rounds | not_reviewed |
+| Stonehill College | — / — | — / — | — | 5 rounds | partial |
 | Covenant College | Lookout Mountain / — | — / — | — | 0 rounds | not_reviewed |
 | Wartburg College | — / — | — / — | — | 0 rounds | partial |
 | Aquinas College (Michigan) | Grand Rapids / — | — / — | linked | 0 rounds | not_reviewed |
@@ -159,9 +159,9 @@ Rows show evidence available, not complete verification. A campus address does n
 | Bridgewater College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Fisk University | Nashville / — | — / — | — | 0 rounds | not_reviewed |
 | Randolph College | — / — | — / — | — | 0 rounds | not_reviewed |
-| Lyon College | Batesville / linked | — / — | linked | 0 rounds | not_reviewed |
+| Lyon College | Batesville / linked | — / — | linked | 0 rounds | partial |
 | Young Harris College | — / — | — / — | — | 0 rounds | partial |
-| Emmanuel College (Massachusetts) | — / — | — / — | — | 0 rounds | not_reviewed |
+| Emmanuel College (Massachusetts) | — / — | — / — | — | 4 rounds | not_reviewed |
 | Ave Maria University | Ave Maria / — | — / — | — | 0 rounds | not_reviewed |
 | Westminster College (Missouri) | — / — | — / — | — | 0 rounds | partial |
 | Bennington College | Bennington / — | — / — | — | 0 rounds | not_reviewed |
@@ -187,7 +187,7 @@ Rows show evidence available, not complete verification. A campus address does n
 | East-West University | — / — | — / — | — | 0 rounds | partial |
 | Lane College | Jackson / — | — / — | — | 0 rounds | not_reviewed |
 | United States Naval Academy | Annapolis / — | — / — | — | 0 rounds | not_reviewed |
-| Hillsdale College | — / — | — / — | — | 0 rounds | not_reviewed |
+| Hillsdale College | — / — | — / — | — | 0 rounds | partial |
 | Principia College | Elsah / — | — / — | — | 0 rounds | not_reviewed |
 | United States Military Academy at West Point | West Point / linked | — / — | — | 0 rounds | not_reviewed |
 | Soka University of America | Aliso Viejo / — | — / — | linked | 0 rounds | not_reviewed |
