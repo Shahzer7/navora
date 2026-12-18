@@ -14,6 +14,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.goto('http://127.0.0.1:8765');await page.waitForSelector('.college-card');
   assert.equal(await page.locator('.college-card').count(),25);
   assert.equal(await page.locator('[download]').count(),0);
+  assert.deepEqual(await page.locator('.college-card').first().locator('dt').allTextContents(),['ED I','ED II','EA I','EA II','RD']);
   await page.locator('#city').selectOption('Lewiston');
   await page.waitForSelector('[data-college="19"]');assert.equal(await page.locator('.college-card').count(),1);
   await page.locator('.college-card .card-dates dd').first().click();
@@ -28,7 +29,8 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.keyboard.press('Escape');
   await page.locator('#reset').click();
   await page.locator('[data-save="1"]').click();
-  await page.locator('nav a[href="#shortlist"]').click();await page.waitForSelector('.tracker-card');
+  await page.waitForSelector('.tracker-card');
+  assert.equal(new URL(page.url()).hash,'#shortlist');
   await page.locator('[data-track="round"]').selectOption('regular_or_other');
   await page.locator('[data-track="stage"]').selectOption('Submitted');
   await page.locator('[data-track="due"]').fill('2027-01-01');

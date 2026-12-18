@@ -72,7 +72,7 @@
     "interface_review": {
       "checked_date": "2026-12-18",
       "location_count": 98,
-      "decision_calendar_count": 18,
+      "decision_calendar_count": 19,
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     }
   },
@@ -169,7 +169,26 @@
         "source_url": "https://www.hmc.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "December 15",
+          "source_url": "https://www.hmc.edu/admission/apply/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Check entry year."
+        },
+        "ed_ii": {
+          "date": "February 15",
+          "source_url": "https://www.hmc.edu/admission/apply/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Check entry year."
+        },
+        "regular_or_other": {
+          "date": "April 1",
+          "source_url": "https://www.hmc.edu/admission/apply/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Check entry year."
+        }
+      },
       "resources": {
         "International students": "https://www.hmc.edu/admission/apply/international-applicants/",
         "Costs": "https://www.hmc.edu/admission/afford/cost-of-attendance/"
@@ -181,6 +200,12 @@
           "https://www.hmc.edu/admission/afford/international-student-financial-aid/",
           "https://www.hmc.edu/"
         ]
+      },
+      "writing": {
+        "status": "Two responses",
+        "summary": "Describe how your background shaped a problem you want to solve (500 words maximum). Reflect on asking for help and what you learned (250 words maximum).",
+        "url": "https://www.hmc.edu/admission/apply/first-year-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -281,6 +306,12 @@
           "https://emergency.pomona.edu/admissions/apply/international-applicants",
           "https://www.pomona.edu/"
         ]
+      },
+      "writing": {
+        "status": "Two responses",
+        "summary": "Explain an academic interest in 150 words. Choose one short-response prompt for a 250-word essay.",
+        "url": "https://www.pomona.edu/admissions/paths-apply",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -396,6 +427,12 @@
           "https://claremontmckenna.edu/admission/first-year-application-instructions",
           "https://claremontmckenna.edu/admission/international"
         ]
+      },
+      "writing": {
+        "status": "Two required responses",
+        "summary": "Explain why CMC fits your goals. For the second prompt, reflect on listening and learning across differences.",
+        "url": "https://www.cmc.edu/admission/first-year-application-instructions",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -499,6 +536,12 @@
           "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
           "https://www.wlu.edu/"
         ]
+      },
+      "writing": {
+        "status": "Optional",
+        "summary": "Write about your interest in W&L (up to 250 words). You can also choose one short answer, up to 250 words or a two-minute video, through the applicant portal.",
+        "url": "https://www.wlu.edu/admissions/apply/supplemental-application-prompts",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -626,6 +669,12 @@
           "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
           "https://www.bowdoin.edu/"
         ]
+      },
+      "writing": {
+        "status": "Optional",
+        "summary": "Bowdoin offers two prompts, each up to 250 words. One explores The Offer of the College and the other explores navigating differences.",
+        "url": "https://www.bowdoin.edu/admissions/apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -834,6 +883,12 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "writing": {
+        "status": "Optional academic paper",
+        "summary": "No extra essay required. You may send a paper with its assignment or prompt. Exclude lab reports.",
+        "url": "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1405,6 +1460,12 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "writing": {
+        "status": "Required",
+        "summary": "Submit a personal essay (250–650 words) and a Wellesley response (250–400 words).",
+        "url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1755,6 +1816,12 @@
           "https://barnard.edu/admissions/internationalstudents",
           "https://barnard.edu/"
         ]
+      },
+      "writing": {
+        "status": "Two required responses",
+        "summary": "Describe an intellectual interest (100 words maximum) and a conversation with a woman whose views differ from yours (250 words maximum).",
+        "url": "https://barnard.edu/admissions/the-application-process",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1970,6 +2037,12 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "writing": {
+        "status": "No additional writing required",
+        "summary": "Check the application platform for the main personal essay.",
+        "url": "https://afa.colby.edu/apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -2209,6 +2282,12 @@
           "https://www.bates.edu/admission/apply/international-students/",
           "https://www.bates.edu/"
         ]
+      },
+      "writing": {
+        "status": "No supplemental essay required",
+        "summary": "An arts portfolio is a separate optional submission.",
+        "url": "https://www.bates.edu/admission/apply/apply/",
+        "checked": "2026-12-18"
       }
     },
     {

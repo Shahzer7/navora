@@ -4,7 +4,7 @@ Rows show evidence available, not complete verification. A campus address does n
 
 |College|Campus / programs link|Aid H6 / SAT C9|Cost|Decision calendar|Documents|
 |---|---|---|---|---|---|
-| Harvey Mudd College | Claremont / — | 2025–26 / Fall 2026 | linked | 0 rounds | not_reviewed |
+| Harvey Mudd College | Claremont / — | 2025–26 / Fall 2026 | linked | 3 rounds | not_reviewed |
 | Pomona College | Claremont / — | — / — | — | 0 rounds | not_reviewed |
 | Claremont McKenna College | Claremont / — | 2024–25 / Fall 2025 | — | 0 rounds | partial |
 | Washington and Lee University | Lexington / linked | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |

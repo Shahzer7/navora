@@ -219,3 +219,31 @@ dialog .applicant-guide,dialog .detail-section,dialog .funding-focus{border-radi
 .college-grid{border-top:1px solid #d7cce0;margin-top:14px}
 .college-card .card-merit,.college-card .card-bottom{font-size:12px}
 }
+
+/* Keep the same round order at every width. */
+.round-key{font-size:12px;line-height:1.6;color:#695974;margin:8px 0 14px}
+.college-grid{--cols:minmax(230px,3.2fr) repeat(4,minmax(0,.85fr)) minmax(0,1.1fr) 70px 80px}
+.college-grid .card-dates>div{grid-area:auto;min-width:0}
+.college-grid .card-dates dd{font-size:13px;line-height:1.5}
+.college-grid .chosen dd{color:#63359d;font-weight:600}
+.college-card .card-merit{grid-column:1;grid-row:2;margin:-10px 0 0 88px;font-size:12px}
+.college-card .card-bottom{grid-column:7;grid-row:1}
+.college-card .save-button{grid-column:8;grid-row:1}
+.college-card .campus-mark{width:34px;height:34px;transform:none;top:4px}
+.college-card .college-title:hover,.college-card .college-title:active{transform:none}
+.card-dates div:nth-child(3) dt{display:none}
+.plan-writing{font-size:14px;line-height:1.6;margin:14px 0;overflow-wrap:anywhere}
+.plan-writing summary{cursor:pointer;padding:10px 0;color:#563c70}
+.tracker-card:focus{outline:2px solid #aa86cf;outline-offset:3px}
+#college-content .round-table{width:100%;min-width:0;table-layout:fixed;font-size:14px}
+#college-content .round-table :is(td,th){white-space:normal;min-width:0;width:auto;padding:11px 5px;text-align:left;font:inherit;overflow-wrap:anywhere}
+#college-content .round-table th{font-weight:600}
+@media(max-width:970px){
+.college-card .card-bottom{grid-column:2;grid-row:3}
+.college-card .save-button{grid-column:2;grid-row:1}
+.college-card .card-merit{grid-column:1;grid-row:3;margin:0}
+.college-grid .college-card .card-dates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;grid-row:2}
+.college-grid .card-dates div dt{display:block;margin:0 0 4px}
+.college-grid .card-dates div dd{margin:0;font-size:13px;overflow-wrap:normal}
+.college-grid .card-dates div dd{overflow-wrap:anywhere;font-size:12px}
+}
