@@ -75,7 +75,10 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('[data-track="round"]').inputValue(),'regular_or_other');
   assert.equal(await page.locator('[data-track="due"]').inputValue(),'2027-01-01');
   assert.equal(await page.locator('[data-track="notes"]').inputValue(),'Check scholarship essay');
-  const colorOf=(selector,prop='color')=>page.locator(selector).first().evaluate((e,k)=>getComputedStyle(e)[k],prop);
+  const colorOf=(selector,prop='color')=>page.locator(selector).first().evaluate(async(e,k)=>{
+    await Promise.all(e.getAnimations().filter(a=>a instanceof CSSTransition).map(a=>a.finished));
+    return getComputedStyle(e)[k];
+  },prop);
   const berry='rgb(162, 29, 104)';
   assert.equal(await colorOf('.masthead nav a[aria-current]'),berry);
   assert.equal(await colorOf('.budget-form button','backgroundColor'),berry);
