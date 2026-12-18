@@ -75,12 +75,29 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('[data-track="round"]').inputValue(),'regular_or_other');
   assert.equal(await page.locator('[data-track="due"]').inputValue(),'2027-01-01');
   assert.equal(await page.locator('[data-track="notes"]').inputValue(),'Check scholarship essay');
+  const colorOf=(selector,prop='color')=>page.locator(selector).first().evaluate((e,k)=>getComputedStyle(e)[k],prop);
+  const berry='rgb(162, 29, 104)';
+  assert.equal(await colorOf('.masthead nav a[aria-current]'),berry);
+  assert.equal(await colorOf('.budget-form button','backgroundColor'),berry);
+  assert.equal(await colorOf('body','backgroundColor'),'rgb(255, 250, 252)');
   for(const width of [390,320]){
    await page.setViewportSize({width,height:844});
+   for(const path of ['#funding','#deadlines','#data','directory.html']){
+     await page.goto('http://127.0.0.1:8765/'+path);
+     await page.waitForSelector(path==='directory.html'?'article':'#results[aria-busy="false"]');
+     await page.evaluate(()=>document.fonts.ready);
+     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,path+' overflow at '+width);
+   }
    await page.goto('http://127.0.0.1:8765/#shortlist');await page.waitForSelector('.tracker-card');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Tracker overflow at ${width}`);
    await page.goto('http://127.0.0.1:8765/#colleges');await page.waitForSelector('.college-card');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Directory overflow at ${width}`);
+   await page.locator('#filter-toggle').click();
+   assert.ok(await page.locator('#round').isVisible());
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Expanded filters overflow');
+   assert.equal(await colorOf('#filter-toggle'),berry);
+   assert.ok(await page.locator('.college-card .save-button').first().evaluate(e=>e.offsetHeight>=44));
+   await page.locator('#filter-toggle').click();
    await page.screenshot({path:`navora-mobile-${width}.png`,fullPage:true});
   }
   assert.match(await page.locator('.filters').evaluate(e=>getComputedStyle(e).backdropFilter),/blur\(18px\)/);
