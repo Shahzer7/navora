@@ -20,14 +20,14 @@ Rows show evidence available, not complete verification. A campus address does n
 | Vassar College | — / — | 2025–26 / Fall 2025 | linked | 0 rounds | not_reviewed |
 | Barnard College | New York / — | 2025–26 / Fall 2025 | — | 2 rounds | partial |
 | Trinity University | San Antonio / linked | — / — | — | 0 rounds | not_reviewed |
-| Colby College | — / — | — / — | — | 0 rounds | not_reviewed |
+| Colby College | — / — | — / — | — | 3 rounds | partial |
 | University of Richmond | Richmond / linked | — / — | linked | 0 rounds | not_reviewed |
 | Bates College | Lewiston / linked | 2025–26 / Fall 2025 | — | 3 rounds | partial |
 | Colgate University | Hamilton / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
 | Haverford College | — / — | — / — | — | 3 rounds | not_reviewed |
 | Carleton College | Northfield / — | — / — | — | 0 rounds | partial |
 | Wabash College | Crawfordsville / — | — / — | — | 0 rounds | not_reviewed |
-| Grinnell College | Grinnell / — | — / — | — | 0 rounds | not_reviewed |
+| Grinnell College | Grinnell / — | 2024–25 / Fall 2024 | — | 0 rounds | not_reviewed |
 | Kenyon College | — / — | — / — | — | 0 rounds | not_reviewed |
 | College of the Holy Cross | Worcester / — | — / — | — | 0 rounds | not_reviewed |
 | Reed College | — / — | — / — | — | 0 rounds | not_reviewed |
@@ -40,12 +40,12 @@ Rows show evidence available, not complete verification. A campus address does n
 | Mount Holyoke College | South Hadley / — | — / — | — | 0 rounds | not_reviewed |
 | Thomas Aquinas College | — / — | — / — | linked | 0 rounds | not_reviewed |
 | Whitman College | Walla Walla / — | — / — | — | 0 rounds | not_reviewed |
-| Pitzer College | Claremont / — | — / — | linked | 0 rounds | not_reviewed |
-| Denison University | Granville / linked | — / — | — | 0 rounds | not_reviewed |
+| Pitzer College | Claremont / — | 2025–26 / — | linked | 0 rounds | not_reviewed |
+| Denison University | Granville / linked | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
 | Occidental College | — / — | — / — | linked | 0 rounds | not_reviewed |
 | Wheaton College (Illinois) | — / — | — / — | — | 3 rounds | not_reviewed |
-| Rhodes College | Memphis / — | — / — | — | 0 rounds | not_reviewed |
-| Sewanee: The University of the South | — / — | — / — | — | 0 rounds | not_reviewed |
+| Rhodes College | Memphis / — | 2023–24 / Fall 2024 | — | 0 rounds | not_reviewed |
+| Sewanee: The University of the South | — / — | 2024–25 / Fall 2025 | — | 0 rounds | not_reviewed |
 | University of Virginia's College at Wise | Wise / — | — / — | — | 0 rounds | not_reviewed |
 | Union College (New York) | Schenectady / — | — / — | — | 0 rounds | not_reviewed |
 | Colorado College | Colorado Springs / — | — / — | linked | 0 rounds | not_reviewed |
@@ -69,13 +69,13 @@ Rows show evidence available, not complete verification. A campus address does n
 | Earlham College | — / — | — / — | — | 4 rounds | not_reviewed |
 | Luther College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Berea College | — / — | — / — | — | 0 rounds | not_reviewed |
-| Hobart and William Smith Colleges | Geneva / — | — / — | — | 0 rounds | not_reviewed |
+| Hobart and William Smith Colleges | Geneva / — | 2024–25 / Fall 2025 | — | 0 rounds | not_reviewed |
 | Millsaps College | — / — | — / — | — | 2 rounds | partial |
 | Gustavus Adolphus College | Saint Peter / — | — / — | — | 0 rounds | not_reviewed |
 | College of Wooster | Wooster / — | — / — | — | 0 rounds | not_reviewed |
-| Oberlin College | Oberlin / — | — / — | — | 0 rounds | not_reviewed |
+| Oberlin College | Oberlin / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
 | University of Puget Sound | Tacoma / — | — / — | — | 0 rounds | partial |
-| Virginia Military Institute | — / — | — / — | linked | 0 rounds | not_reviewed |
+| Virginia Military Institute | — / — | 2024–25 / Fall 2025 | linked | 0 rounds | not_reviewed |
 | Franklin & Marshall College | Lancaster / — | — / — | — | 0 rounds | not_reviewed |
 | Connecticut College | New London / — | — / — | — | 0 rounds | not_reviewed |
 | Augustana College (Illinois) | Rock Island / — | — / — | — | 0 rounds | not_reviewed |
@@ -85,24 +85,24 @@ Rows show evidence available, not complete verification. A campus address does n
 | Westmont College | — / — | — / — | — | 0 rounds | not_reviewed |
 | University of New Hampshire at Manchester | — / — | — / — | — | 0 rounds | not_reviewed |
 | St. Norbert College | De Pere / — | — / — | — | 0 rounds | not_reviewed |
-| Muhlenberg College | — / — | — / — | — | 0 rounds | not_reviewed |
+| Muhlenberg College | — / — | — / — | — | 0 rounds | partial |
 | Washington & Jefferson College | — / — | — / — | — | 0 rounds | partial |
 | Linfield University | — / — | — / — | — | 0 rounds | not_reviewed |
 | Willamette University | Salem / — | — / — | linked | 0 rounds | partial |
 | Scripps College | — / — | — / — | — | 3 rounds | not_reviewed |
 | Juniata College | — / — | — / — | — | 3 rounds | partial |
-| Southwestern University | — / — | — / — | — | 0 rounds | not_reviewed |
+| Southwestern University | — / — | 2025–26 / Fall 2025 | — | 0 rounds | not_reviewed |
 | Saint John’s University (Minnesota) | Collegeville / — | — / — | — | 0 rounds | not_reviewed |
 | Washington College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Kalamazoo College | Kalamazoo / — | — / — | — | 0 rounds | not_reviewed |
-| Drew University | — / — | — / — | — | 0 rounds | not_reviewed |
+| Drew University | — / — | — / — | — | 0 rounds | partial |
 | Claflin University | Orangeburg / — | — / — | — | 0 rounds | not_reviewed |
 | Meredith College | — / linked | — / — | linked | 0 rounds | not_reviewed |
 | College of Saint Benedict | — / — | — / — | — | 0 rounds | not_reviewed |
 | St. Mary’s College of Maryland | St. Mary's City / linked | — / — | — | 0 rounds | not_reviewed |
 | Saint Anselm College | Manchester / — | — / — | linked | 0 rounds | not_reviewed |
 | Maryville College | — / — | — / — | linked | 0 rounds | not_reviewed |
-| Austin College | — / — | — / — | — | 0 rounds | not_reviewed |
+| Austin College | — / — | — / — | — | 0 rounds | partial |
 | Lewis & Clark College | — / — | — / — | — | 0 rounds | partial |
 | Bethany Lutheran College | Mankato / — | — / — | — | 0 rounds | not_reviewed |
 | University of Mary Washington | — / — | — / — | — | 0 rounds | partial |
@@ -110,7 +110,7 @@ Rows show evidence available, not complete verification. A campus address does n
 | Beloit College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Concordia College (Moorhead) | — / — | — / — | linked | 0 rounds | not_reviewed |
 | Coe College | Cedar Rapids / — | — / — | — | 0 rounds | not_reviewed |
-| Central College | — / — | — / — | — | 0 rounds | not_reviewed |
+| Central College | — / — | — / — | — | 0 rounds | partial |
 | Westminster College (Pennsylvania) | New Wilmington / — | — / — | — | 0 rounds | not_reviewed |
 | University of Science & Arts of Oklahoma | Chickasha / linked | — / — | linked | 0 rounds | not_reviewed |
 | Lycoming College | — / — | — / — | — | 0 rounds | partial |
@@ -132,13 +132,13 @@ Rows show evidence available, not complete verification. A campus address does n
 | Randolph-Macon College | Ashland / — | — / — | — | 0 rounds | not_reviewed |
 | Hartwick College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Knox College | — / — | — / — | — | 0 rounds | not_reviewed |
-| Holy Cross College (Notre Dame) | — / — | — / — | — | 0 rounds | not_reviewed |
+| Holy Cross College (Notre Dame) | — / — | — / — | — | 1 rounds | partial |
 | Goucher College | Baltimore / — | — / — | — | 0 rounds | not_reviewed |
 | Massachusetts College of Liberal Arts | North Adams / linked | — / — | linked | 0 rounds | not_reviewed |
 | Albion College | — / — | — / — | — | 0 rounds | not_reviewed |
 | Saint Vincent College | Latrobe / — | — / — | — | 0 rounds | not_reviewed |
 | Johnson C. Smith University | Charlotte / — | — / — | — | 0 rounds | not_reviewed |
-| Agnes Scott College | — / — | — / — | — | 0 rounds | partial |
+| Agnes Scott College | — / — | 2025–26 / Fall 2025 | — | 0 rounds | partial |
 | Presbyterian College | — / — | — / — | — | 0 rounds | partial |
 | University of North Carolina Asheville | Asheville / — | — / — | — | 0 rounds | not_reviewed |
 | Hanover College | Hanover / — | — / — | — | 0 rounds | partial |
@@ -180,9 +180,9 @@ Rows show evidence available, not complete verification. A campus address does n
 | Bethany College (West Virginia) | — / — | — / — | — | 0 rounds | not_reviewed |
 | Warren Wilson College | — / linked | — / — | — | 0 rounds | not_reviewed |
 | Cheyney University of Pennsylvania | Cheyney / linked | — / — | linked | 0 rounds | not_reviewed |
-| Southern Virginia University | — / — | — / — | — | 0 rounds | not_reviewed |
+| Southern Virginia University | — / — | — / — | — | 0 rounds | partial |
 | Albright College | — / — | — / — | — | 0 rounds | partial |
-| Northeastern University – New York City | — / — | — / — | — | 0 rounds | not_reviewed |
+| Northeastern University – New York City | — / — | — / — | — | 0 rounds | partial |
 | Batten University | — / — | — / — | — | 0 rounds | partial |
 | East-West University | — / — | — / — | — | 0 rounds | partial |
 | Lane College | Jackson / — | — / — | — | 0 rounds | not_reviewed |
@@ -212,9 +212,9 @@ The original page retrieval log is historical. Each row below lists new evidence
 - [Swarthmore College](https://digital.swarthmore.edu/viewbook/) — no additional field confirmed
 - [Williams College](https://www.williams.edu/admission-aid/how-to-apply/first-year/) — CDS H6
 - [Amherst College](https://www.amherst.edu/admission/apply/firstyear/calendar_deadlines) — partial requirements, CDS H6, notifications
-- [Wellesley College](https://www.wellesley.edu/admission-aid/apply/first-year-applicants) — no additional field confirmed
+- [Wellesley College](https://www.wellesley.edu/admission-aid/apply/first-year-applicants) — partial requirements, see college profile for scope.
 - [Wesleyan University](https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html) — notifications
-- [Colby College](https://afa.colby.edu/) — no additional field confirmed
+- [Colby College](https://afa.colby.edu/apply/requirements/) — partial requirements, see college profile for scope.
 - [Haverford College](https://www.haverford.edu/admission/applying/application-timeline) — notifications
 - [Wheaton College (Illinois)](https://www.wheaton.edu/admissions-cost-and-aid/undergraduate-admissions/apply-to-wheaton) — notifications
 - [Ouachita Baptist University](https://obu.edu/registrar/admissions-information.php) — partial requirements
@@ -224,21 +224,21 @@ The original page retrieval log is historical. Each row below lists new evidence
 - [University of Minnesota Morris](https://morris.umn.edu/admissions/apply/apply-international-student) — partial requirements
 - [Earlham College](https://earlham.edu/admissions/how-to-apply/) — notifications
 - [Millsaps College](https://millsaps.edu/apply-to-millsaps/international-students/) — partial requirements, notifications
-- [Muhlenberg College](https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/) — no additional field confirmed
+- [Muhlenberg College](https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/) — partial requirements, see college profile for scope.
 - [Washington & Jefferson College](https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/) — partial requirements
 - [Scripps College](https://www.scrippscollege.edu/admission/apply/admission-deadlines) — notifications
 - [Juniata College](https://www.juniata.edu/admission/apply/) — partial requirements, notifications
-- [Drew University](https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/) — no additional field confirmed
-- [Austin College](https://www.austincollege.edu/details/~board/admissions-aid/post/appropriate-deadlines) — no additional field confirmed
+- [Drew University](https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/) — partial requirements, see college profile for scope.
+- [Austin College](https://www.austincollege.edu/admission/apply/) — partial requirements, see college profile for scope.
 - [University of Mary Washington](https://www.umw.edu/admissions/apply/undergraduate-application/) — partial requirements, application timing
-- [Central College](https://central.edu/international/apply/) — no additional field confirmed
+- [Central College](https://central.edu/international/admission-requirements/) — partial requirements, see college profile for scope.
 - [Lycoming College](https://www.lycoming.edu/catalog/admission.aspx) — partial requirements
 - [Hollins University](https://www.hollins.edu/admission-aid/international-students/first-year-international-students/) — partial requirements
 - [Cornell College](https://www.cornellcollege.edu/Admissions/international-students/index.shtml) — partial requirements
 - [Wheaton College (Massachusetts)](https://wheatoncollege.edu/admission/apply/international/) — partial requirements
 - [Susquehanna University](https://www.susqu.edu/admission/apply/international-students/) — partial requirements
 - [Hartwick College](https://www.hartwick.edu/admissions/ways-to-apply/admissions-requirements-deadlines/) — application timing
-- [Holy Cross College (Notre Dame)](https://www.hcc-nd.edu/) — no additional field confirmed
+- [Holy Cross College (Notre Dame)](https://www.hcc-nd.edu/international-applicants/) — partial requirements, see college profile for scope.
 - [Presbyterian College](https://www.presby.edu/admissions/international-students/) — partial requirements
 - [Wartburg College](https://www.wartburg.edu/admissions/global/global-apply/) — partial requirements, application timing
 - [Georgetown College](https://www.georgetowncollege.edu/admissions/get-started/international-students/) — partial requirements
@@ -249,9 +249,9 @@ The original page retrieval log is historical. Each row below lists new evidence
 - [Westminster College (Missouri)](https://www.wcmo.edu/admissions-aid/international/getting-started.html) — partial requirements
 - [Dillard University](https://www.dillard.edu/admissions-aid/admission-requirements/international-students/) — application timing
 - [Houghton University](https://www.houghton.edu/undergraduate/admission/international-students/) — partial requirements
-- [Southern Virginia University](https://svu.edu/) — no additional field confirmed
+- [Southern Virginia University](https://svu.edu/admissions/) — partial requirements, see college profile for scope.
 - [Albright College](https://www.albright.edu/admission-and-aid/international) — partial requirements
-- [Northeastern University – New York City](https://admissions.northeastern.edu/academics/specialized-entry-programs/admissions-deadlines-decisions/) — no additional field confirmed
+- [Northeastern University – New York City](https://admissions.northeastern.edu/application-information/international-applicants/) — partial requirements, see college profile for scope.
 - [Batten University](https://www.batten.edu/enrollment-aid/international/) — partial requirements
 - [East-West University](https://www.eastwest.edu/admissions/international-admissions/) — partial requirements
 - [College of the Atlantic](https://www.coa.edu/admissions/apply/application-deadlines/) — application timing, notifications

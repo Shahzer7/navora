@@ -16,7 +16,12 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('[download]').count(),0);
   await page.locator('#city').selectOption('Lewiston');
   await page.waitForSelector('[data-college="19"]');assert.equal(await page.locator('.college-card').count(),1);
-  await page.locator('[data-college="19"]').click();
+  await page.locator('.college-card .card-dates').click();
+  await page.locator('summary').filter({hasText:'Estimate family costs'}).click();
+  await page.fill('#family-cost [name=cost]','90000');
+  await page.fill('#family-cost [name=grants]','60000');
+  await page.click('#family-cost button');
+  assert.match(await page.innerText('#family-cost output'),/30,000/);
   await page.waitForSelector('dialog[open]');
   assert.match(await page.locator('#college-content').innerText(),/By February 6/);
   assert.ok(await page.locator('.detail-actions a').filter({hasText:'Common Data Set'}).count());
