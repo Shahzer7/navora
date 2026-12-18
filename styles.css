@@ -80,3 +80,16 @@ body{background:radial-gradient(ellipse 55% 600px at 90% 9%,#e9d6f375,transparen
 @media(prefers-reduced-motion:no-preference){.college-card{animation:navora-enter .3s both;transition:border-color .25s,box-shadow .3s}.college-card:hover{border-color:#c5abd9;box-shadow:0 10px 26px #79518b0d}}
 @media(max-width:1000px){.college-grid{grid-template-columns:1fr}}
 @media(max-width:720px){.college-card{padding:22px 18px 18px}.college-card .college-title{font-size:27px}.card-dates dt,.college-card .college-location{font-size:11px}.card-merit,.card-bottom{font-size:12px}}
+
+.applicant-guide{counter-reset:topic;margin:20px 0;background:linear-gradient(140deg,#f3eafa,#fff9f6);border:1px solid #e4d6ef;border-radius:20px;padding:0 18px}
+.applicant-guide>details{counter-increment:topic;border:0;border-bottom:1px solid #dfd2e8;border-radius:0;background:none;margin:0;padding:15px 0}
+.applicant-guide>details:last-child{border:0}
+.applicant-guide>details>summary{display:flex;align-items:center;gap:12px;cursor:pointer;font:20px/1.3 'Navora Editorial',Georgia,serif;color:#483251;min-height:38px}
+.applicant-guide summary::-webkit-details-marker{display:none}
+.applicant-guide summary:before{content:counter(topic,decimal-leading-zero);font:12px 'Navora Text',sans-serif;color:#69478c}
+.applicant-guide summary:after{content:'+';margin-left:auto}
+.applicant-guide details[open]>summary:after{content:'−'}
+.applicant-guide p,.applicant-guide li{font-size:14px;line-height:1.65}
+.applicant-guide summary+p{margin-top:12px}
+.applicant-guide a{font-size:13px}
+.applicant-guide .deadline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
