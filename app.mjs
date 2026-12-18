@@ -1,4 +1,4 @@
-import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-profile';
+import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-index';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -55,8 +55,10 @@ function render(){
   const current=view(), matches=selectColleges(colleges,filters(),saved), pages=Math.max(1,Math.ceil(matches.length/25));
   page=Math.min(page,pages);
   const shown=matches.slice((page-1)*25,page*25);
-  const headings={colleges:['Niche 2027',matches.length+' colleges',''],deadlines:['The application calendar','Application deadlines','Compare posted application deadlines. Open a college for cycle evidence, aid dates and international applicant exceptions.'],funding:['Paying for college','Scholarships & financial aid','Compare international merit scholarships and need-based aid. Eligibility and award amounts vary by college.'],data:['Read the reported data','International aid & SAT','SAT percentiles describe enrolled score submitters, across citizenships. H6 averages describe aided nonresident undergraduates, across class years. Missing means not transcribed; figures are historical.'],shortlist:['Your application planner','My applications','Choose a round and update your progress. Saved in this browser only; no portal sync or reminders.']};
+  const headings={colleges:['Niche 2027 ranking',matches.length+(matches.length===1?' college':' colleges'),''],deadlines:['The application calendar','Application deadlines','Compare posted application deadlines. Open a college for cycle evidence, aid dates and international applicant exceptions.'],funding:['Paying for college','Scholarships & financial aid','Compare international merit scholarships and need-based aid. Eligibility and award amounts vary by college.'],data:['Read the reported data','International aid & SAT','SAT percentiles describe enrolled score submitters, across citizenships. H6 averages describe aided nonresident undergraduates, across class years. Missing means not transcribed; figures are historical.'],shortlist:['Your application planner','My applications','Choose a round and update your progress. Saved in this browser only; no portal sync or reminders.']};
   $('view-kicker').textContent=headings[current][0];$('directory-title').textContent=headings[current][1];$('view-description').textContent=headings[current][2];
+  const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked);
+  $('filter-toggle').textContent=count?'Filters ('+count+')':'Filters';
   $('saved-count').textContent=saved.size;
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   let result='';
@@ -69,14 +71,14 @@ function render(){
   else if(current==='data') result='<div class="table-scroll" role="region" aria-label="CDS aid and SAT comparison" tabindex="0"><table role="table" class="cds-table"><thead><tr><th scope="col">College</th><th scope="col">Avg international aid <span>H6 · aided undergraduates</span></th><th scope="col">SAT 25th</th><th scope="col">SAT 50th</th><th scope="col">SAT 75th</th><th scope="col">SAT entering cohort</th><th scope="col"><span class="sr-only">Shortlist</span></th></tr></thead><tbody>'+shown.map(c=>`<tr role="row"><th scope="row" role="rowheader"><div class="college-name">${titleCell(c)}</div></th><td role="cell" data-label="H6 average aid">${aidCell(c)}</td>${['p25','p50','p75'].map((p,i)=>`<td role="cell" data-label="SAT ${[25,50,75][i]}th">${score(c.cds.sat.composite[p])}</td>`).join('')}<td role="cell" data-label="SAT cohort">${esc(c.cds.sat.cohort||'Not transcribed')}</td><td role="cell" class="save-cell">${saveButton(c)}</td></tr>`).join('')+'</tbody></table></div>';
   else if(current==='colleges'){
     const round=$('round').value||'ed_ii';
-    result='<div class="college-grid">'+shown.map(c=>{
-      const fields=round==='regular_or_other'?[round]:[round,'regular_or_other'];
+    result=`<div class="college-grid"><div class="column-head" aria-hidden="true"><span>College</span><span>${round==='regular_or_other'?'ED II':applicationRounds[round]}</span><span>Regular decision</span><span>International funding</span><span>Sources</span></div>`+shown.map(c=>{
+      const fields=round==='regular_or_other'?['ed_ii',round]:[round,'regular_or_other'];
       const merit=c.international_merit_status;
       return `<article class="college-card"><div class="college-name">${titleCell(c)}</div>
         <dl class="card-dates">${fields.map(key=>`<div><dt>${applicationRounds[key]}</dt><dd>${esc(shortDate(c[key]))}</dd></div>`).join('')}
         ${c.decision_dates[round]?`<div><dt>${applicationRounds[round]} result</dt><dd>${esc(decision(c,round))}</dd></div>`:''}</dl>
-        <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'International merit scholarships':merit==='Not offered (general merit)'?'No general merit awards':'Merit eligibility unverified'}</p>
-        <div class="card-bottom">${cdsLink(c)}${saveButton(c)}</div></article>`;
+        <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'Merit awards available':merit==='Not offered (general merit)'?'No general merit awards':'Merit status unverified'}</p>
+        <div class="card-bottom">${c.cds.source_url||c.resources['CDS index']?cdsLink(c).replace('Common Data Set ↗','CDS ↗'):'<span class="muted">Pending</span>'}</div>${saveButton(c)}</article>`;
     }).join('')+'</div>';
   }
   else if(current==='funding') result='<div class="funding-list">'+shown.map(c=>`<article class="funding-row"><div class="college-name">${titleCell(c)}</div><div class="funding-copy"><p>${esc(c.international_funding)}</p><p class="aid-note"><strong>CDS H6:</strong> ${aidCell(c)}</p><p class="aid-note"><strong>Scholarship timing:</strong> ${esc(c.scholarship_priority_or_supplement_deadline)}</p><button class="details-link" data-college="${c.rank}">Funding details & sources</button></div>${saveButton(c)}</article>`).join('')+'</div>';
@@ -150,6 +152,10 @@ document.addEventListener('click',event=>{
   if(event.target.closest('[data-empty-reset]')){reset();if(view()==='shortlist'&&!saved.size)location.hash='colleges';}
 });
 for(const id of ['search','round','merit','rank','city','review','cds-only'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
+$('filter-toggle').onclick=event=>{
+  const button=event.currentTarget;
+  button.setAttribute('aria-expanded',String(button.getAttribute('aria-expanded')!=='true'));
+};
 $('reset').addEventListener('click',reset);
 $('show-review').addEventListener('click',()=>{$('review').checked=true;page=1;syncFilterUrl();render();$('directory-title').focus({preventScroll:true});});
 $('previous').addEventListener('click',()=>{page--;render();$('directory-title').scrollIntoView({block:'start'});});
@@ -159,7 +165,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-profile');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=20261218-index');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}

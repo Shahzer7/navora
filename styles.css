@@ -132,3 +132,90 @@ body{background:radial-gradient(ellipse 55% 600px at 90% 9%,#e9d6f375,transparen
 #family-cost output{font-weight:600}
 #family-cost button{justify-self:start}
 @media(max-width:720px){.introduction h1 br{display:block}.introduction h1 em{margin:0}.introduction .glass-garden,.introduction .glass-garden .sculpture{height:116px}.introduction .hero-side{width:100%}.college-card .college-title{font-size:23px}.college-card{padding:18px}.college-card .college-name{padding-left:52px}.college-card .campus-mark{left:16px;width:40px;height:40px}.tracker-head{flex-wrap:wrap}.tracker-fields>*{min-width:0}}
+
+/* College index */
+:root,body{background:#fcfbf9;color:#312b38}
+body:before,body:after,.directory:before,.filters:before,.filters:after,.introduction:before,.introduction:after{display:none}
+main,.masthead{max-width:1340px;width:100%;margin:auto;padding-inline:4vw}
+.masthead{position:static;border:0;border-bottom:1px solid #e5dfe8;box-shadow:none;background:none;border-radius:0;padding-block:15px}
+.masthead .brand-logo{width:123px}.masthead .brand-tulip{width:36px;height:38px}
+.masthead nav a{font-size:14px}
+.introduction{grid-template-columns:1fr minmax(330px,39%);padding:40px 0 28px;align-items:end}
+.introduction h1{font-size:clamp(42px,4.5vw,64px);letter-spacing:-.045em}
+.introduction h1 em{margin:0;color:#76549b}
+.introduction .edition:before{display:none}
+.introduction .edition{font-size:11px;letter-spacing:.12em}
+.filter-search{position:relative}
+.filter-search:before{content:'';position:absolute;left:19px;top:17px;width:13px;height:13px;border:2px solid #755c87;border-radius:50%}
+.filter-search:after{content:'';position:absolute;left:32px;top:33px;width:8px;height:2px;transform:rotate(45deg);background:#755c87}
+#search{margin:0;height:52px;border:1px solid #d4cadb;border-radius:10px;background:#fff;padding-left:52px;font-size:15px}
+.directory{display:block;padding-top:0}
+.filters,.filters:focus-within{position:relative;top:auto;max-height:none;overflow:visible;display:block;padding:19px 23px 10px;border:1px solid #ded3ea;border-radius:15px;background:linear-gradient(115deg,#eae1f8cf,#f2ecfac9 60%,#f6e9f0bd);box-shadow:inset 0 1px 1px white}
+#filter-toggle{display:none}
+#filter-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 22px}
+.filters .filter-field{grid-column:auto}
+.filters .filter-field>label{margin:0 0 5px;font-size:12px;color:#53445e}
+.filters .filter-field select{margin:0;background-color:#ffffffc9;border:1px solid #dcd1e5;border-radius:7px;font-size:14px;min-height:42px;height:42px;box-shadow:none}
+.filters .checkbox,.filters #reset,.filter-city small{font-size:12px;margin:0;min-height:34px;padding:0;align-items:center;grid-column:auto;grid-row:auto}
+.filters #reset{justify-self:end;background:none;box-shadow:none;border:0;text-decoration:underline;text-underline-offset:4px}
+.filter-city small{position:absolute;bottom:10px;right:26%;display:flex}
+.filters #reset{grid-column:4}
+.results-heading{margin:28px 0 15px}
+.results-heading>div{display:flex;align-items:baseline;gap:15px;flex-direction:row-reverse}
+.results-heading h2{font-size:27px;letter-spacing:-.7px}
+#view-kicker{font-size:11px;margin:0;color:#74687b}
+.college-grid{display:block;--cols:minmax(0,2.6fr) minmax(0,.85fr) minmax(0,1fr) minmax(0,1.35fr) 85px 80px}
+.column-head,.college-grid .college-card{display:grid;grid-template-columns:var(--cols);gap:16px;align-items:center;padding:17px 8px;border:none;border-radius:0;border-bottom:1px solid #e6e0e8;background:none;box-shadow:none;animation:none}
+.column-head{font-size:12px;color:#655b6b;border-block:1px solid #cfc5d5;padding-block:10px}
+.college-grid .college-card:is(:hover,:focus-within){background:#f3eef8;box-shadow:none}
+.college-card .college-name{display:flex;align-items:center;gap:11px;min-width:0;min-height:0;padding:0}
+.college-card .rank{position:static;min-width:25px;color:#766784;font-variant-numeric:tabular-nums;padding:0}
+.college-card .rank:before{content:none}
+.college-card .college-name>div{position:relative;padding-left:52px;min-height:42px;display:flex;flex-direction:column;justify-content:center}
+.college-card .campus-mark{left:0;top:50%;transform:translateY(-50%);width:38px;height:38px}
+.college-card .college-title{font-size:21px;min-height:0;max-width:none;letter-spacing:-.35px}
+.college-card .college-location,.college-card .review-label{margin:3px 0 0;line-height:1.4}
+.college-card .review-label{background:none;padding:0;font-size:11px}
+.college-card .card-dates{display:contents}
+.card-dates div:last-child,.card-dates div:nth-child(2){grid-column:auto}
+.card-dates div:nth-child(3){grid-column:2/4;grid-row:2;font-size:12px}
+.card-dates div:nth-child(3) dt,.card-dates div:nth-child(3) dd{display:inline;margin-right:6px;font-size:12px}
+.card-dates dt{display:none}
+.card-dates dd{font-size:14px;font-weight:500}
+.college-card .card-merit,.college-card .card-bottom{padding:0;margin:0;font-size:13px;line-height:1.5;color:#51465c}
+.college-card .save-button{border-radius:7px;min-height:38px;font-size:13px}
+dialog .applicant-guide,dialog .detail-section,dialog .funding-focus{border-radius:8px;box-shadow:none}
+@media(max-width:970px){
+.introduction{grid-template-columns:1fr;gap:17px;padding:25px 0 20px}
+.college-grid .college-card{grid-template-columns:minmax(0,1fr) auto;gap:12px 14px;padding:21px 0}
+.column-head{display:none}
+.college-card .card-dates{display:flex;grid-column:1/-1;gap:18px;flex-wrap:wrap;margin:0;padding:0;border:0}
+.card-dates dt,.card-dates div:nth-child(3) dt,.card-dates div:nth-child(3) dd{display:block;font-size:12px;margin:0}
+.college-card .save-button{grid-column:2;grid-row:1;min-width:64px}
+.college-card .card-bottom{justify-self:end}
+.filters .filter-field select,#search{font-size:16px}
+.filter-city small{position:static;min-height:0;margin-top:6px}
+#filter-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.filters #reset{grid-column:1/-1}
+}
+@media(max-width:720px){
+.masthead{gap:6px;padding:10px 4vw 0}
+.masthead nav{gap:5px;justify-content:space-between;flex-wrap:wrap;overflow:visible}.masthead nav a{font-size:11px;padding-inline:0;min-height:40px}
+.introduction h1{font-size:clamp(32px,8.5vw,48px)}
+.introduction .edition{margin:0 0 6px}
+.introduction{padding-bottom:12px}
+.filters,.filters:focus-within{padding:0 14px;border-radius:10px}
+#filter-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:45px;color:#493654;background:none;border:0;font-size:15px}
+#filter-toggle:after{content:'+';font-size:22px}
+#filter-toggle[aria-expanded=true]:after{content:'−'}
+#filter-toggle[aria-expanded=false]+#filter-fields{display:none}
+#filter-fields{padding:10px 0}
+.filters .filter-round,.filters .filter-merit{grid-column:1/-1}
+.college-card .rank{display:block;min-width:15px;font-size:10px}.college-card .college-name{gap:6px}
+.college-card .college-title{font-size:20px}
+.results-heading>div{flex-wrap:wrap-reverse;gap:6px 14px}
+.results-heading{margin:24px 0 0}
+.results-heading h2{font-size:24px;margin:0}
+.college-grid{border-top:1px solid #d7cce0;margin-top:14px}
+.college-card .card-merit,.college-card .card-bottom{font-size:12px}
+}

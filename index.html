@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="preload" href="navora-editorial.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261218-profile">
-  <script type="module" src="app.mjs?v=20261218-profile"></script>
+  <link rel="stylesheet" href="styles.css?v=20261218-index">
+  <script type="module" src="app.mjs?v=20261218-index"></script>
 <link rel="stylesheet" href="marks.css?v=20261218-full"><link rel="stylesheet" href="marks2.css?v=20261218-full"></head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -31,46 +31,37 @@
   <main>
     <section class="introduction" aria-labelledby="page-title">
       <div class="intro-main">
-        <p class="edition">200 liberal arts colleges · Fall 2027</p>
-        <h1 id="page-title">Find your<br><em>college.</em></h1>
+        <p class="edition">United States &nbsp; / &nbsp; Fall 2027</p>
+        <h1 id="page-title">Liberal arts <em>colleges</em></h1>
 
 
       </div>
-      <aside class="hero-side">
-        <div class="glass-garden" aria-label="Navora's glass tulip illustration">
-          <div class="garden-orbit orbit-one" aria-hidden="true"></div><div class="garden-orbit orbit-two" aria-hidden="true"></div>
-          <div class="glass-disc" aria-hidden="true"></div>
-          <img class="sculpture" src="navora-tulip-3d.png" width="800" height="761" alt="A sculptural tulip with translucent lavender glass petals" fetchpriority="high">
-
-
-          
+      <div class="filter-field filter-search">
+        <label class="sr-only" for="search">Search colleges</label>
+        <input type="search" id="search" maxlength="150" placeholder="Search by college, city or scholarship" autocomplete="off">
         </div>
-      </aside>
     </section>
 
 
     <section id="directory" class="directory" aria-labelledby="directory-title">
       <aside class="filters" aria-label="Filter colleges">
-        <div class="filter-heading"><img src="navora-tulip-3d.png" width="31" height="31" alt=""><h2>Refine your search</h2></div>
-        <div class="filter-field filter-search">
-        <label for="search">Search colleges</label>
-        <input type="search" id="search" maxlength="150" placeholder="College, city or scholarship" autocomplete="off">
-        </div>
+        <button type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-fields">Filters</button><div id="filter-fields">
+        
         <div class="filter-field filter-round">
         <label for="round">Application round</label>
-        <select id="round"><option value="">All application rounds</option><option value="ed_i">Early Decision I</option><option value="ed_ii">Early Decision II</option><option value="ea_i">Early Action I</option><option value="ea_ii">Early Action II</option><option value="regular_or_other">Regular decision</option></select>
+        <select id="round"><option value="">All rounds</option><option value="ed_i">Early Decision I</option><option value="ed_ii">Early Decision II</option><option value="ea_i">Early Action I</option><option value="ea_ii">Early Action II</option><option value="regular_or_other">Regular decision</option></select>
         </div>
         <div class="filter-field filter-merit">
-        <label for="merit">International merit awards</label>
-        <select id="merit"><option value="">All funding options</option><option value="Available">Merit scholarships available</option><option value="Not offered (general merit)">No general merit program</option><option value="Individual eligibility not verified">Eligibility needs checking</option></select>
+        <label for="merit">International merit</label>
+        <select id="merit"><option value="">All awards</option><option value="Available">Merit scholarships available</option><option value="Not offered (general merit)">No general merit program</option><option value="Individual eligibility not verified">Eligibility needs checking</option></select>
         </div>
         <div class="filter-field filter-rank">
-        <label for="rank">Top rank</label>
+        <label for="rank">Niche rank</label>
         <select id="rank"><option value="">Top 200</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="75">Top 75</option><option value="100">Top 100</option><option value="150">Top 150</option></select>
         </div>
         <div class="filter-field filter-city"><label for="city">City</label><select id="city"><option value="">All cities</option><option value="pending">Location not verified</option></select><small id="city-coverage"></small></div>
-        <label class="checkbox"><input id="review" type="checkbox"><span>Show colleges with review notes</span></label>
-        <label class="checkbox"><input id="cds-only" type="checkbox"><span>Show transcribed CDS figures</span></label><button id="reset" class="text-button" type="button">Reset filters</button>
+        <label class="checkbox"><input id="review" type="checkbox"><span>Needs review</span></label>
+        <label class="checkbox"><input id="cds-only" type="checkbox"><span>Has aid or SAT data</span></label><button id="reset" class="text-button" type="button">Reset filters</button></div>
 
       </aside>
       <div class="results-column">
