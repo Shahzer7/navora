@@ -59,7 +59,7 @@ assert.equal(colleges.find(c=>c.rank===169).regular_or_other,'Not applicable —
 assert.equal(colleges.find(c=>c.rank===200).cds.average_institutional_aid_usd,null);
 assert.equal(colleges[0].cds.aid_year,'2025–26');
 assert.equal(colleges[0].cds.sat.cohort,'Fall 2026');
-assert.equal(usdCount(),12);
+assert.equal(usdCount(),13);
 function usdCount(){return colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length;}
 assert.equal(fundingGap(100000,20000,5000),75000);
 assert.equal(fundingGap(50000,60000),0);

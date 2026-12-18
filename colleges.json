@@ -49,8 +49,8 @@
       "status": "Research in progress. Not a fully verified application-ready list. All missing deadlines, aid and SAT figures remain explicitly marked."
     },
     "cds_research": {
-      "checked_date": "2026-12-15",
-      "aid_figures_count": 12,
+      "checked_date": "2026-12-18",
+      "aid_figures_count": 13,
       "sat_figures_count": 15,
       "definition_source": "https://commondataset.org/",
       "status": "Two extraction batches published; remaining CDS records explicitly pending. Historical SAT data cover enrolled score submitters of all citizenships. No admission-guaranteeing family contribution is inferred.",
@@ -1186,17 +1186,19 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "source_located",
+        "status": "verified",
         "source_url": "https://www.hamilton.edu/documents/CDS_2024-2025%20updated%20in%20June.pdf",
         "report_year": "2024–25",
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
+        "aid_year": "2024–25",
+        "aid_basis": "Estimated",
+        "aid_recipients": 75,
+        "average_institutional_aid_usd": 73694,
+        "total_institutional_aid_usd": 5527021,
+        "h6_pages": [
+          27
+        ],
         "checked_date": "2026-12-18",
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "note": "Hamilton selected estimated 2024–25 on page 23. Page 27 reports aid across undergraduate class years.",
         "sat": {
           "status": "verified",
           "source_url": "https://www.hamilton.edu/documents/CDS_2024-2025%20updated%20in%20June.pdf",
