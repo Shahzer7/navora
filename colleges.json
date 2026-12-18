@@ -50,8 +50,8 @@
     },
     "cds_research": {
       "checked_date": "2026-12-18",
-      "aid_figures_count": 25,
-      "sat_figures_count": 24,
+      "aid_figures_count": 29,
+      "sat_figures_count": 28,
       "definition_source": "https://commondataset.org/",
       "status": "Two extraction batches published; remaining CDS records explicitly pending. Historical SAT data cover enrolled score submitters of all citizenships. No admission-guaranteeing family contribution is inferred.",
       "latest_batch": {
@@ -72,7 +72,7 @@
     "interface_review": {
       "checked_date": "2026-12-18",
       "location_count": 98,
-      "decision_calendar_count": 19,
+      "decision_calendar_count": 42,
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     }
   },
@@ -295,7 +295,26 @@
         "source_url": "https://www.pomona.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By Dec 15",
+          "source_url": "https://www.pomona.edu/admissions/paths-apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "By Feb 15",
+          "source_url": "https://www.pomona.edu/admissions/paths-apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "By Apr 1",
+          "source_url": "https://www.pomona.edu/admissions/paths-apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://emergency.pomona.edu/admissions/apply/international-applicants"
       },
@@ -417,7 +436,26 @@
         "source_url": "https://www.cmc.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By Dec 15",
+          "source_url": "https://claremontmckenna.edu/admission/first-year-application-instructions",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "By Feb 15",
+          "source_url": "https://claremontmckenna.edu/admission/first-year-application-instructions",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "By Apr 1",
+          "source_url": "https://claremontmckenna.edu/admission/first-year-application-instructions",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://claremontmckenna.edu/admission/international"
       },
@@ -525,7 +563,26 @@
         "source_url": "https://www.wlu.edu/",
         "checked_date": "2026-12-16"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Dec 15, 2026",
+          "source_url": "https://www.wlu.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Feb 1, 2027",
+          "source_url": "https://www.wlu.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Apr 1, 2027",
+          "source_url": "https://www.wlu.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "Programs": "https://www.wlu.edu/academics/areas-of-study"
       },
@@ -1911,7 +1968,32 @@
         "source_url": "https://trinity.edu/",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Dec 1",
+          "source_url": "https://trinity.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Mar 1",
+          "source_url": "https://trinity.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Dec 15",
+          "source_url": "https://trinity.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Mar 15",
+          "source_url": "https://trinity.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "Programs": "https://trinity.edu/academics/majors-minors"
       },
@@ -1922,6 +2004,12 @@
           "https://trinity.edu/admissions/aid/types/international",
           "https://trinity.edu/"
         ]
+      },
+      "writing": {
+        "status": "None required",
+        "summary": "Trinity does not require a supplemental essay.",
+        "url": "https://trinity.edu/admissions/apply",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -2132,7 +2220,32 @@
         "source_url": "https://admission.richmond.edu/",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Around Dec 15",
+          "source_url": "https://admission.richmond.edu/process/materials/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Around Feb 15",
+          "source_url": "https://admission.richmond.edu/process/materials/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Around Jan 25",
+          "source_url": "https://admission.richmond.edu/process/materials/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Around Apr 1",
+          "source_url": "https://admission.richmond.edu/process/materials/index.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "Costs": "https://financialaid.richmond.edu/law/cost.html",
         "Programs": "https://www.richmond.edu/academics/majors/"
@@ -2393,7 +2506,26 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Dec 11",
+          "source_url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Mid-February",
+          "source_url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Late March",
+          "source_url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://www.colgate.edu/admission-aid/apply/international-applicants"
       },
@@ -2620,7 +2752,26 @@
         "source_url": "https://www.carleton.edu/",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By Dec 15",
+          "source_url": "https://www.carleton.edu/admissions/apply/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "By Feb 15",
+          "source_url": "https://www.carleton.edu/admissions/apply/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "By Apr 1",
+          "source_url": "https://www.carleton.edu/admissions/apply/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://www.carleton.edu/admissions/apply/steps/international/"
       },
@@ -2820,7 +2971,26 @@
         "source_url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mid to late December",
+          "source_url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Early February",
+          "source_url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Late March to early April",
+          "source_url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "CDS index": "https://www.grinnell.edu/about/leadership/offices-services/institutional-research/common-data-set"
       },
@@ -3021,7 +3191,26 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Dec 15",
+          "source_url": "https://www.holycross.edu/admissions-aid/how-to-apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Feb 15",
+          "source_url": "https://www.holycross.edu/admissions-aid/how-to-apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Mid-March",
+          "source_url": "https://www.holycross.edu/admissions-aid/how-to-apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://www.holycross.edu/admissions-aid/how-to-apply/international-students"
       },
@@ -3099,15 +3288,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Counselor school report and recommendation, official high school transcript and transcripts for all college work."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
-          "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html"
+          "https://www.reed.edu/admission-aid/how-to-apply/first-year.html"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -3121,7 +3311,32 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mailed in December",
+          "source_url": "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Mailed in March",
+          "source_url": "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Mailed in February",
+          "source_url": "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Mailed Apr 1",
+          "source_url": "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://www.reed.edu/admission-aid/how-to-apply/international.html"
       },
@@ -3132,6 +3347,12 @@
           "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html",
           "https://www.reed.edu/"
         ]
+      },
+      "writing": {
+        "status": "Required",
+        "summary": "Submit the Reed writing supplement. The separate personal essay is required for the Common App.",
+        "url": "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3376,39 +3597,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "source_located",
-        "source_url": "https://www.macalester.edu/institutional-research/institutionaldata/",
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": "2026-12-15",
-        "note": "Official CDS index located; H6 and C9 values have not yet been fully verified. Dynamic or blocked documents are not evidence of zero aid.",
+        "status": "verified",
+        "source_url": "https://www.macalester.edu/institutional-research/wp-content/uploads/sites/515/CDS_2025-2026_Macalester-College_completed-1.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 287,
+        "average_institutional_aid_usd": 59839,
+        "total_institutional_aid_usd": 17173928,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 32. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.macalester.edu/institutional-research/wp-content/uploads/sites/515/CDS_2025-2026_Macalester-College_completed-1.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1350,
+            "p50": 1420,
+            "p75": 1480
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 680,
+            "p50": 720,
+            "p75": 750
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 650,
+            "p50": 700,
+            "p75": 750
           },
-          "submission_percent": null,
+          "submission_percent": 35,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -3474,39 +3698,41 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/01/CDS2025-2026.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 111,
+        "average_institutional_aid_usd": 64791,
+        "total_institutional_aid_usd": 7191808,
+        "h6_pages": [
+          29
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 25. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/01/CDS2025-2026.pdf",
+          "page": 12,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1360,
+            "p50": 1420,
+            "p75": 1490
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 680,
+            "p50": 720,
+            "p75": 740
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 660,
+            "p50": 710,
+            "p75": 760
           },
-          "submission_percent": null,
+          "submission_percent": 27,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -3544,6 +3770,12 @@
           "https://admissions.lafayette.edu/apply/international-students/international-student-faq/",
           "https://admissions.lafayette.edu/"
         ]
+      },
+      "writing": {
+        "status": "Optional",
+        "summary": "Explain why Lafayette suits you in 20–200 words.",
+        "url": "https://admissions.lafayette.edu/apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3853,7 +4085,26 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Late December",
+          "source_url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-deadlines-undergraduates",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Late January",
+          "source_url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-deadlines-undergraduates",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Late March",
+          "source_url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-deadlines-undergraduates",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "CDS index": "https://www.mtholyoke.edu/directory/departments-offices-centers/institutional-planning-and-research/common-data-set"
       },
@@ -3995,39 +4246,41 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.whitman.edu/documents/offices/institutional-research/2024/whitman-cds-2024-2025.pdf",
+        "report_year": "2024–25",
+        "aid_year": "2024–25",
+        "aid_basis": "Estimated",
+        "aid_recipients": 214,
+        "average_institutional_aid_usd": 48549,
+        "total_institutional_aid_usd": 10389508,
+        "h6_pages": [
+          21
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 18. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.whitman.edu/documents/offices/institutional-research/2024/whitman-cds-2024-2025.pdf",
+          "page": 10,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1330,
+            "p50": 1410,
+            "p75": 1470
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 670,
+            "p50": 710,
+            "p75": 740
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 640,
+            "p50": 700,
+            "p75": 740
           },
-          "submission_percent": null,
+          "submission_percent": 9,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -4055,7 +4308,32 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mid-December",
+          "source_url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/first-year-students",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Late January",
+          "source_url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/first-year-students",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Early February",
+          "source_url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/first-year-students",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Early March",
+          "source_url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/first-year-students",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students",
         "CDS index": "https://www.whitman.edu/institutional-research/common-data-set"
@@ -4147,15 +4425,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Common App, fee or waiver, writing supplement and one teacher recommendation."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
-          "https://www.pitzer.edu/offices/financial-aid/types-aid/grants"
+          "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -4169,7 +4448,26 @@
         "source_url": "https://www.pitzer.edu/",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By Dec 18",
+          "source_url": "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "By Feb 15",
+          "source_url": "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "By Apr 1",
+          "source_url": "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "Costs": "https://www.pitzer.edu/admission-aid/cost-attendance",
         "CDS index": "https://www.pitzer.edu/offices/institutional-research/common-data-sets"
@@ -4181,6 +4479,12 @@
           "https://www.pitzer.edu/offices/financial-aid/types-aid/grants",
           "https://www.pitzer.edu/"
         ]
+      },
+      "writing": {
+        "status": "Required",
+        "summary": "Choose one of two Pitzer prompts. Maximum 650 words.",
+        "url": "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4287,6 +4591,12 @@
           "https://denison.edu/campus/admission/international-applicant-financial-aid",
           "https://denison.edu/"
         ]
+      },
+      "writing": {
+        "status": "None required",
+        "summary": "No additional essay required for general admission.",
+        "url": "https://denison.edu/campus/admission/apply-for-admission",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4376,7 +4686,32 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By mid-December",
+          "source_url": "https://www.oxy.edu/admission-aid/first-year/application-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "By mid-February",
+          "source_url": "https://www.oxy.edu/admission-aid/first-year/application-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "By mid-January",
+          "source_url": "https://www.oxy.edu/admission-aid/first-year/application-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "By mid-March",
+          "source_url": "https://www.oxy.edu/admission-aid/first-year/application-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "Costs": "https://www.oxy.edu/financial-aid/cost",
         "CDS index": "https://www.oxy.edu/offices-services/institutional-research/institutional-data/common-data-set"
@@ -4571,15 +4906,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Common App, transcript, counselor and teacher recommendations."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.rhodes.edu/admission-aid",
-          "https://www.rhodes.edu/admission-aid/international-student-admission/international-student-financial-aid"
+          "https://www.rhodes.edu/admission-aid"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -4696,7 +5032,32 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mid-December",
+          "source_url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Late January",
+          "source_url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Late January",
+          "source_url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Early March",
+          "source_url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/",
         "CDS index": "https://new.sewanee.edu/offices/university-offices/ir/common-data-set/"
@@ -4896,7 +5257,26 @@
         "source_url": "https://www.union.edu/",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Mid-December",
+          "source_url": "https://www.union.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Weekly from January",
+          "source_url": "https://www.union.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Mid-March",
+          "source_url": "https://www.union.edu/admissions/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {},
       "source_check": {
         "date": "2026-12-18",
@@ -5006,6 +5386,12 @@
           "https://www.coloradocollege.edu/offices/sfs/international-undocumented-/",
           "https://www.coloradocollege.edu/"
         ]
+      },
+      "writing": {
+        "status": "Optional",
+        "summary": "For 2026–27, you may add a short essay to your personal statement.",
+        "url": "https://www.coloradocollege.edu/admission/apply/first-year-students.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -5206,7 +5592,26 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Expected Dec 1",
+          "source_url": "https://www.wofford.edu/admission/apply/first-year-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Expected Dec 20",
+          "source_url": "https://www.wofford.edu/admission/apply/first-year-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Expected Mar 1",
+          "source_url": "https://www.wofford.edu/admission/apply/first-year-applicants",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://www.wofford.edu/admission/apply/international-applicants",
         "Costs": "https://www.wofford.edu/administration/business-office/billing-tuition-and-fees"
@@ -6526,15 +6931,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Two recommendations including a current teacher, official high school transcript and college transcript if applicable."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html",
-          "https://www.spelman.edu/financial-aid/explore-types-of-financial-aid/scholarships/scholarships-for-future-students.html"
+          "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -6560,6 +6966,12 @@
           "https://www.spelman.edu/financial-aid/explore-types-of-financial-aid/scholarships/scholarships-for-future-students.html",
           "https://www.spelman.edu/"
         ]
+      },
+      "writing": {
+        "status": "Required",
+        "summary": "Submit both the Common App personal essay and a Spelman supplement.",
+        "url": "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7566,15 +7978,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Personal essay, core teacher recommendation, secondary school report and transcript."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences",
-          "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students"
+          "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -7599,6 +8012,12 @@
           "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students",
           "https://www.oberlin.edu/"
         ]
+      },
+      "writing": {
+        "status": "None required",
+        "summary": "A personal essay is listed, with no supplemental essay.",
+        "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -9160,7 +9579,7 @@
       "ed_ii": "—",
       "ea_i": "Nov 1",
       "ea_ii": "—",
-      "regular_or_other": "Not verified",
+      "regular_or_other": "Feb 1 or Mar 1 (conflict)",
       "rank": 85,
       "college": "Willamette University",
       "ranking_publisher": "Niche",
@@ -9171,15 +9590,16 @@
       "international_merit_status": "Available",
       "financial_aid_deadline": "Fall 2027 undergraduate page requires evidence of at least $38,000 financial support before admission review. Fall application deadline conflicts (Feb 1 vs Mar 1); confirm the correct deadline.",
       "scholarship_priority_or_supplement_deadline": "Automatic consideration with admission; no separate scholarship application. International students cannot use CSS Profile for additional Willamette aid; confirm total award and remaining cost.",
-      "deadline_source": "https://willamette.edu/admissions/international/college",
+      "deadline_source": "https://willamette.edu/admissions/international/",
       "international_aid_source": "https://willamette.edu/cost-aid/financial-aid/undergrad/international-scholarships",
-      "cycle_evidence": "Conflicting or incomplete official instructions; details and unresolved questions are identified above",
+      "cycle_evidence": "International pages disagree. Confirm with admissions before February 1. The March 1 notification belongs to the February 1 calendar. Checked December 18, 2026.",
       "verification_status": "Review — conflicting or incomplete official instructions",
       "notes": "College-specific page identifies Fall 2027 and requires evidence of at least $38,000 support before an admission decision; it gives Mar 1 fall materials. The international overview still gives Feb 1 and says later applications cannot be accepted. Funding pages describe a $52,000 annual award/package; do not add merit awards on top of this as guaranteed additional aid.",
       "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://willamette.edu/admissions/international/",
-        "https://willamette.edu/admissions/apply/undergrad/"
+        "https://willamette.edu/admissions/apply/undergrad/",
+        "https://willamette.edu/admissions/international/college"
       ],
       "id": "willamette-university",
       "ranking_position_only": false,
@@ -9260,7 +9680,14 @@
         "checked_date": "2026-12-16",
         "method": "Official structured postal address"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "regular_or_other": {
+          "date": "By Mar 1 (Feb 1 calendar only)",
+          "source_url": "https://willamette.edu/admissions/international/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "International students": "https://willamette.edu/admissions/international/index.html",
         "Costs": "https://willamette.edu/cost-aid/tuition.html"
@@ -9315,39 +9742,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.scrippscollege.edu/assessir/wp-content/uploads/sites/30/CDS_2025-2026_FINAL_V3.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2024–25",
+        "aid_basis": "Final",
+        "aid_recipients": 15,
+        "average_institutional_aid_usd": 60832,
+        "total_institutional_aid_usd": 912479,
+        "h6_pages": [
+          33,
+          34
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 30. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.scrippscollege.edu/assessir/wp-content/uploads/sites/30/CDS_2025-2026_FINAL_V3.pdf",
+          "page": 17,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1430,
+            "p50": 1480,
+            "p75": 1500
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 730,
+            "p50": 750,
+            "p75": 770
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 690,
+            "p50": 720,
+            "p75": 750
           },
-          "submission_percent": null,
+          "submission_percent": 19,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -11556,14 +11986,14 @@
       "ed_ii": "Not verified",
       "ea_i": "Not verified",
       "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "regular_or_other": "Apr 1 (international)",
       "international_funding": "International funding eligibility and current award terms have not yet been fully verified. Do not assume general scholarships apply to international students.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
       "deadline_source": "https://central.edu/international/apply/",
       "international_aid_source": "https://central.edu/international/apply/",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "International fall deadline. Confirm entry year. Checked December 18, 2026.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
@@ -12834,22 +13264,24 @@
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=5",
       "ranking_position_only": true,
       "target_entry_term": "Fall 2027",
-      "ed_i": "Not verified",
-      "ed_ii": "Not verified",
-      "ea_i": "Not verified",
-      "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "ed_i": "Nov 15",
+      "ed_ii": "Jan 15",
+      "ea_i": "Nov 15",
+      "ea_ii": "Jan 15",
+      "regular_or_other": "Feb 15",
       "international_funding": "International funding eligibility and current award terms have not yet been fully verified. Do not assume general scholarships apply to international students.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://wheatoncollege.edu/admission/apply/international/",
+      "deadline_source": "https://wheatoncollege.edu/admission/apply/firstyear/",
       "international_aid_source": "https://wheatoncollege.edu/admission/apply/international/",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "General first-year dates. Confirm entry year and international eligibility. Checked December 18, 2026.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://wheatoncollege.edu/admission/apply/international/"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "retrieval_limited",
       "cds": {
@@ -12913,7 +13345,38 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By Dec 15",
+          "source_url": "https://wheatoncollege.edu/admission/apply/firstyear/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "By Feb 5",
+          "source_url": "https://wheatoncollege.edu/admission/apply/firstyear/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "By end of December",
+          "source_url": "https://wheatoncollege.edu/admission/apply/firstyear/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_ii": {
+          "date": "By end of February",
+          "source_url": "https://wheatoncollege.edu/admission/apply/firstyear/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "By end of March",
+          "source_url": "https://wheatoncollege.edu/admission/apply/firstyear/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {},
       "source_check": {
         "date": "2026-12-18",
@@ -12931,20 +13394,22 @@
       "target_entry_term": "Fall 2027",
       "ed_i": "Nov 15",
       "ed_ii": "Not verified",
-      "ea_i": "Not verified",
+      "ea_i": "Nov 15",
       "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "regular_or_other": "Feb 15 priority",
       "international_funding": "International FAQ posts merit awards of $25,000–$36,000 annually plus possible need-based aid using certification of finances. Confirm current-cycle ranges.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
+      "deadline_source": "https://www.saintmarys.edu/admission-aid/first-year-students/apply",
       "international_aid_source": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
-      "cycle_evidence": "Dates are posted, but an explicit Fall 2027 entry-year label has not been established.",
+      "cycle_evidence": "General first-year dates. Confirm entry year and international eligibility. Checked December 18, 2026.",
       "verification_status": "Review — expansion funding / documents / CDS research incomplete",
       "notes": "International FAQ verifies ED Nov 15, but does not establish all other current-cycle round dates.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "dates_transcribed",
       "cds": {
@@ -12985,15 +13450,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "High school transcript, secondary school report and counselor recommendation. Check testing exceptions."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
-          "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq"
+          "https://www.saintmarys.edu/admission-aid/first-year-students/apply"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -13007,7 +13473,26 @@
         "source_url": "https://www.saintmarys.edu/",
         "checked_date": "2026-12-18"
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By mid-December if complete Nov 20",
+          "source_url": "https://www.saintmarys.edu/admission-aid/first-year-students/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Rolling from November",
+          "source_url": "https://www.saintmarys.edu/admission-aid/first-year-students/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Rolling from November",
+          "source_url": "https://www.saintmarys.edu/admission-aid/first-year-students/apply",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "Programs": "https://www.saintmarys.edu/academics/academic-programs",
         "International students": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students",
@@ -13127,22 +13612,24 @@
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=5",
       "ranking_position_only": true,
       "target_entry_term": "Fall 2027",
-      "ed_i": "Not verified",
+      "ed_i": "Nov 15",
       "ed_ii": "Not verified",
-      "ea_i": "Not verified",
-      "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "ea_i": "Nov 1",
+      "ea_ii": "Dec 1",
+      "regular_or_other": "Mar 1 (international priority)",
       "international_funding": "International funding eligibility and current award terms have not yet been fully verified. Do not assume general scholarships apply to international students.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.susqu.edu/admission/apply/international-students/",
+      "deadline_source": "https://www.susqu.edu/admission/apply/deadlines-requirements/",
       "international_aid_source": "https://www.susqu.edu/admission/apply/international-students/",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "International fall priority is March 1. General RD is February 1 with notification March 1. Early dates are general. Checked December 18, 2026.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.susqu.edu/admission/apply/international-students/"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "retrieval_limited",
       "cds": {
@@ -13206,7 +13693,26 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Dec 1",
+          "source_url": "https://www.susqu.edu/admission/apply/deadlines-requirements/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Dec 1",
+          "source_url": "https://www.susqu.edu/admission/apply/deadlines-requirements/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_ii": {
+          "date": "Jan 15",
+          "source_url": "https://www.susqu.edu/admission/apply/deadlines-requirements/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {},
       "source_check": {
         "date": "2026-12-18",
@@ -14714,22 +15220,24 @@
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=6",
       "ranking_position_only": true,
       "target_entry_term": "Fall 2027",
-      "ed_i": "Not verified",
-      "ed_ii": "Not verified",
-      "ea_i": "Not verified",
-      "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "ed_i": "Nov 15",
+      "ed_ii": "Feb 1",
+      "ea_i": "Nov 15",
+      "ea_ii": "Jan 15",
+      "regular_or_other": "Feb 15",
       "international_funding": "International applicants automatically considered for competitive merit scholarships; no separate general merit form required.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
+      "deadline_source": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
       "international_aid_source": "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "General calendar. The ED promotion also mentions December 1. Confirm directly before relying on the later date. Checked December 18, 2026.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "source_located",
       "cds": {
@@ -14770,15 +15278,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Have your school send transcripts, recommendations and the secondary school report directly."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
-          "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/"
+          "https://www.stonehill.edu/apply-for-admission/first-year-applicants/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -14792,7 +15301,38 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "Late December",
+          "source_url": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ed_ii": {
+          "date": "Late February",
+          "source_url": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "Early January",
+          "source_url": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_ii": {
+          "date": "Late February to early March",
+          "source_url": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Mid-March",
+          "source_url": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {
         "CDS index": "https://www.stonehill.edu/offices-and-services/institutional-research-assessment/common-data-set/"
       },
@@ -14802,6 +15342,12 @@
           "https://www.stonehill.edu/apply-for-admission/international-applicants/how-to-apply/",
           "https://www.stonehill.edu/"
         ]
+      },
+      "writing": {
+        "status": "Optional",
+        "summary": "Stonehill includes an optional essay in the member questions.",
+        "url": "https://www.stonehill.edu/apply-for-admission/first-year-applicants/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15986,18 +16532,20 @@
       "ed_ii": "Not verified",
       "ea_i": "Not verified",
       "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "regular_or_other": "Apr 15 (international, fall 2027)",
       "international_funding": "International funding eligibility and current award terms have not yet been fully verified. Do not assume general scholarships apply to international students.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.roanoke.edu/admissions/how_to_apply",
+      "deadline_source": "https://www.roanoke.edu/admissions/international_student_admissions/international_dates_and_deadlines",
       "international_aid_source": "https://www.roanoke.edu/admissions/how_to_apply",
-      "cycle_evidence": "Dates are posted, but an explicit Fall 2027 entry-year label has not been established.",
+      "cycle_evidence": "Spring 2027 international deadline November 30, 2026. Later applications depend on space. Checked December 18, 2026.",
       "verification_status": "Review — expansion funding / documents / CDS research incomplete",
       "notes": "Source posts international Apr 15 for Fall 2026 and Nov 30 for Spring 2027. Do not roll the Fall 2026 date forward into Fall 2027.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.roanoke.edu/admissions/how_to_apply"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "dates_transcribed",
       "cds": {
@@ -16377,18 +16925,20 @@
       "ed_ii": "Not verified",
       "ea_i": "Not verified",
       "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "regular_or_other": "Jun 1 (international, fall 2027)",
       "international_funding": "International funding eligibility and current award terms have not yet been fully verified. Do not assume general scholarships apply to international students.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.lyon.edu/international-student-info",
+      "deadline_source": "https://www.lyon.edu/apply",
       "international_aid_source": "https://www.lyon.edu/international-student-info",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "International first-year application due June 1, deposit August 13. Spring 2027 applications due December 11, 2026. Checked December 18, 2026.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.lyon.edu/international-student-info"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "source_located",
       "cds": {
@@ -16429,15 +16979,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Use the Lyon institutional application. Include an upper secondary transcript and official English proficiency evidence."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.lyon.edu/international-student-info",
-          "https://www.lyon.edu/international-student-info"
+          "https://www.lyon.edu/apply"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -16569,22 +17120,24 @@
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=7",
       "ranking_position_only": true,
       "target_entry_term": "Fall 2027",
-      "ed_i": "Not verified",
+      "ed_i": "Nov 1",
       "ed_ii": "Not verified",
-      "ea_i": "Not verified",
-      "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "ea_i": "Nov 1",
+      "ea_ii": "Dec 15",
+      "regular_or_other": "Feb 15, then rolling",
       "international_funding": "International merit scholarships are available; the international page says need-based aid is unavailable.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.emmanuel.edu/international",
+      "deadline_source": "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-admissions/deadlines-requirements/dates-deadlines",
       "international_aid_source": "https://www.emmanuel.edu/international",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "General first-year dates. Confirm entry year and international eligibility. Checked December 18, 2026.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
-      "additional_official_sources": [],
+      "additional_official_sources": [
+        "https://www.emmanuel.edu/international"
+      ],
       "operating_status": "Not independently verified",
       "admissions_review_status": "source_located",
       "cds": {
@@ -16647,7 +17200,32 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "After Nov 15",
+          "source_url": "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-admissions/deadlines-requirements/dates-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_i": {
+          "date": "After Dec 15",
+          "source_url": "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-admissions/deadlines-requirements/dates-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "ea_ii": {
+          "date": "After Jan 15",
+          "source_url": "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-admissions/deadlines-requirements/dates-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        },
+        "regular_or_other": {
+          "date": "Rolling after Jan 15",
+          "source_url": "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-admissions/deadlines-requirements/dates-deadlines",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year and applicant category."
+        }
+      },
       "resources": {},
       "source_check": {
         "date": "2026-12-18",
@@ -19151,15 +19729,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Include English translations of transcripts. If English is not your first language, provide accepted English proficiency evidence."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.hillsdale.edu/",
-          "https://www.hillsdale.edu/"
+          "https://www.hillsdale.edu/admissions-aid/admissions-2/application-process-2/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial checklist checked December 18, 2026. Confirm exceptions and additional international forms."
       },
       "financial_planning": {
         "published_contribution_usd": null,
