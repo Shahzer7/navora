@@ -18,6 +18,13 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.locator('#city').selectOption('Lewiston');
   await page.waitForSelector('[data-college="19"]');assert.equal(await page.locator('.college-card').count(),1);
   await page.locator('.college-card .card-dates dd').first().click();
+  assert.equal(await page.locator('.masthead nav .motif').count(),5);
+  assert.equal(await page.locator('.filters .motif').count(),4);
+  await page.locator('.plan-english summary').click();
+  assert.match(await page.locator('.plan-english').innerText(),/Duolingo/);
+  const visa=page.locator('summary').filter({hasText:'Visa & I-20'});
+  await visa.click();
+  assert.match(await visa.locator('..').innerText(),/international office/);
   await page.locator('summary').filter({hasText:'Estimate family costs'}).click();
   await page.fill('#family-cost [name=cost]','90000');
   await page.fill('#family-cost [name=grants]','60000');

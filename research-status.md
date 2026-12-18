@@ -2,6 +2,10 @@
 
 Rows show evidence available, not complete verification. A campus address does not establish program eligibility. H6 covers aided nonresident undergraduates. C9 covers enrolled SAT submitters across citizenships. Costs refer to 2026–27. Confirm notification windows for your cycle. Dashes indicate research gaps. The source_check field records page retrieval only.
 
+## English proficiency review
+
+All 200 listings were searched. 195 have source-linked guidance, including partial and historical policies. No first-year policy was confirmed for Thomas Aquinas College, the U.S. Naval Academy, West Point, College of the Atlantic or Pillar College. Accepted tests without verified scores are labeled separately from numerical thresholds. The two TOEFL scales are shown only where supported by the institution.
+
 |College|Campus / programs link|Aid H6 / SAT C9|Cost|Decision calendar|Documents|
 |---|---|---|---|---|---|
 | Harvey Mudd College | Claremont / — | 2025–26 / Fall 2026 | linked | 3 rounds | not_reviewed |

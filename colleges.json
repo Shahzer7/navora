@@ -75,7 +75,7 @@
       "decision_calendar_count": 42,
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     },
-    "english_profiles": 64
+    "english_profiles": 195
   },
   "colleges": [
     {
@@ -875,6 +875,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Testing policy",
+        "note": "The 2024–25 CDS encourages results for students taught in a language other than English. Confirm the current policy.",
+        "url": "https://www.swarthmore.edu/sites/default/files/assets/documents/institutional-effectiveness-research-assessment/Swarthmore-College-CDS-2024-2025.pdf#page=24",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1472,6 +1481,15 @@
           "https://www.hamilton.edu/admission/finaid/international",
           "https://www.hamilton.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7.5",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "Hamilton recommends 5.5 on the newer TOEFL scale.",
+        "url": "https://www.hamilton.edu/admission/apply/international/english-language-proficiency",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1605,6 +1623,15 @@
         "summary": "Submit a personal essay (250–650 words) and a Wellesley response (250–400 words).",
         "url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
         "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Optional testing",
+        "note": "Wellesley does not require a language exam for admission.",
+        "url": "https://www.wellesley.edu/admission-aid/faqs",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1720,6 +1747,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7.5",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "Minimum expected scores. IELTS Academic is accepted.",
+        "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -1826,6 +1862,15 @@
           "https://offices.vassar.edu/student-financial-services/financial-aid-faq/",
           "https://apply.vassar.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Vassar excludes TOEFL Essentials.",
+        "url": "https://www.vassar.edu/admission/apply/international/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -2101,6 +2146,15 @@
         "summary": "Trinity does not require a supplemental essay.",
         "url": "https://trinity.edu/admissions/apply",
         "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "5.5/6",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Recommended scores",
+        "note": "TOEFL and IELTS may be self-reported in the Trinity application portal.",
+        "url": "https://trinity.edu/admissions-and-aid/guides-and-resources/guide-international-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -2357,6 +2411,15 @@
           "https://financialaid.richmond.edu/undergraduate/apply/international.html",
           "https://admission.richmond.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5.5/6 or 100/120",
+        "ielts": "7.5",
+        "duolingo": "135",
+        "policy": "Competitive scores",
+        "note": "Check the waiver criteria before booking a test.",
+        "url": "https://www.admission.richmond.edu/process/international/english-proficiency.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -2766,6 +2829,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "Use IELTS Academic.",
+        "url": "https://www.haverford.edu/admission/applying/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3007,6 +3079,15 @@
           "https://www.wabash.edu/admissions/international/scholarships",
           "https://www.wabash.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 85/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Recommended scores",
+        "note": "",
+        "url": "https://www.wabash.edu/admissions/international",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3366,6 +3447,15 @@
           "https://www.holycross.edu/admissions-aid/tuition-financial-aid/financial-aid",
           "https://www.holycross.edu/"
         ]
+      },
+      "english": {
+        "toefl": "100/120",
+        "ielts": "7",
+        "duolingo": "120",
+        "policy": "Competitive scores",
+        "note": "",
+        "url": "https://www.holycross.edu/admissions-aid/how-to-apply/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3498,6 +3588,15 @@
         "summary": "Submit the Reed writing supplement. The separate personal essay is required for the Common App.",
         "url": "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
         "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "5/6 or 110/120",
+        "ielts": "7",
+        "duolingo": "145",
+        "policy": "Typical scores",
+        "note": "Reed describes these as scores it typically sees.",
+        "url": "https://www.reed.edu/admission-aid/how-to-apply/international.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3598,6 +3697,15 @@
           "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students",
           "https://www.bucknell.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3700,6 +3808,15 @@
           "https://new.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
           "https://new.smith.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Smith also accepts PTE. Check its exemption criteria.",
+        "url": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -3813,6 +3930,15 @@
           "https://www.macalester.edu/financial-aid/apply/international/",
           "https://www.macalester.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.macalester.edu/admissions/international/faq/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4158,6 +4284,15 @@
           "https://wp.stolaf.edu/financialaid/international-student-information/",
           "https://wp.stolaf.edu/"
         ]
+      },
+      "english": {
+        "toefl": "90/120",
+        "ielts": "6.5",
+        "duolingo": "120",
+        "policy": "Minimum scores",
+        "note": "Automatically waived if English is your first language or primary language of instruction.",
+        "url": "https://wp.stolaf.edu/international-applications/checklist/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4278,6 +4413,15 @@
           "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission",
           "https://www.mtholyoke.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5.5/6 or 100/120",
+        "ielts": ">7",
+        "duolingo": ">130",
+        "policy": "Typical scores",
+        "note": "Mount Holyoke reports averages and sets no minimum.",
+        "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission/english-proficiency-requirements",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4508,6 +4652,15 @@
           "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students/financial-aid",
           "https://www.whitman.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 85/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4648,6 +4801,15 @@
         "summary": "Choose one of two Pitzer prompts. Maximum 650 words.",
         "url": "https://www.pitzer.edu/admission-aid/how-apply/first-year-applicants",
         "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "5.5/6 or 105/120",
+        "ielts": "7.5",
+        "duolingo": "135",
+        "policy": "Minimum scores",
+        "note": "Pitzer also lists a first-semester course requirement at TOEFL 5 (formerly 100), IELTS 7 or DET 130. Confirm placement with admissions.",
+        "url": "https://www.pitzer.edu/admission-aid/how-apply/international-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4759,6 +4921,15 @@
         "status": "None required",
         "summary": "No additional essay required for general admission.",
         "url": "https://denison.edu/campus/admission/apply-for-admission",
+        "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Denison also considers English instruction, native language and an admission interview.",
+        "url": "https://denison.edu/campus/admission/international-applicants",
         "checked": "2026-12-18"
       }
     },
@@ -4886,6 +5057,15 @@
           "https://www.oxy.edu/financial-aid/apply/international",
           "https://www.oxy.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.oxy.edu/admission-aid/international-students/english-language-requirements",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -4999,6 +5179,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "95–105/120",
+        "ielts": "7–8",
+        "duolingo": "125",
+        "policy": "Score guidance",
+        "note": "Check alternative ways to demonstrate proficiency.",
+        "url": "https://www.wheaton.edu/admissions-cost-and-aid/undergraduate-admissions/apply-to-wheaton/apply-as-an-international-student",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -5103,6 +5292,15 @@
           "https://www.rhodes.edu/admission-aid/international-student-admission/international-student-financial-aid",
           "https://www.rhodes.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 95/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Recommended scores",
+        "note": "",
+        "url": "https://www.rhodes.edu/admission-aid/international-student-admission/international-application-checklist",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -5232,6 +5430,15 @@
           "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
           "https://new.sewanee.edu/"
         ]
+      },
+      "english": {
+        "toefl": "95/120",
+        "ielts": "7",
+        "duolingo": "115",
+        "policy": "Recommended scores",
+        "note": "",
+        "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/english-proficiency/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -5572,6 +5779,15 @@
         "status": "Optional",
         "summary": "For 2026–27, you may add a short essay to your personal statement.",
         "url": "https://www.coloradocollege.edu/admission/apply/first-year-students.html",
+        "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Request delivery directly from the testing agency.",
+        "url": "https://www.coloradocollege.edu/admission/apply/international-students.html",
         "checked": "2026-12-18"
       }
     },
@@ -6145,6 +6361,15 @@
           "https://www.gettysburg.edu/admissions-aid/financial-aid/options",
           "https://www.gettysburg.edu/"
         ]
+      },
+      "english": {
+        "toefl": "90/120",
+        "ielts": "7",
+        "duolingo": "120",
+        "policy": "Competitive scores",
+        "note": "",
+        "url": "https://www.gettysburg.edu/admissions-aid/admissions/international",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6252,6 +6477,15 @@
           "https://www.trincoll.edu/admissions/finaid/international-students/",
           "https://www.trincoll.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5.5/6",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Recommended scores",
+        "note": "Recommended section scores are 5.5 for TOEFL and 6.5 for IELTS.",
+        "url": "https://www.trincoll.edu/admissions/international-admissions/english-proficiency-exams/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6352,6 +6586,15 @@
           "https://www.dickinson.edu/info/20045/admissions/1179/international_scholarships_and_financial_aid",
           "https://www.dickinson.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 90/120",
+        "ielts": "7",
+        "duolingo": "120",
+        "policy": "Recommended scores",
+        "note": "Include the DET interview.",
+        "url": "https://www.dickinson.edu/info/20045/admissions/1176/international_student_admissions_information",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6453,6 +6696,15 @@
           "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students",
           "https://www.lakeforest.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6",
+        "ielts": "6.5",
+        "duolingo": "120",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.lakeforest.edu/admissions/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6557,6 +6809,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "4/6",
+        "ielts": "6",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://obu.edu/internationaladmissions.php",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6664,6 +6925,15 @@
           "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
           "https://www.brynmawr.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.brynmawr.edu/admissions-aid/apply/admissions-policies",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6762,6 +7032,15 @@
           "https://www.lawrence.edu/admissions-aid/apply/international/",
           "https://www.lawrence.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Historical 2023–24 catalog. Confirm current options before testing.",
+        "url": "https://www2.lawrence.edu/dept/registrar/hosted/catalog/2023-2024_Course_Catalog.pdf#page=806",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6883,6 +7162,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "93/120",
+        "ielts": "7",
+        "duolingo": "125",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.centre.edu/admission-aid/international-applicants/international-admission-requirements",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -6986,6 +7274,15 @@
           "https://www.stlawu.edu/admissions/financial-aid-scholarships/financial-aid/financial-aid-international-students",
           "https://www.stlawu.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "Required when English is neither your native language nor the language of your school.",
+        "url": "https://www.stlawu.edu/applying-st-lawrence/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7081,6 +7378,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.ncf.edu/admissions/international-students/international-freshman-admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7189,6 +7495,15 @@
         "summary": "Submit both the Common App personal essay and a Spelman supplement.",
         "url": "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html",
         "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "4/6",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "Official TOEFL required for students from non-English-speaking countries.",
+        "url": "https://www.spelman.edu/admissions/applying-to-spelman/international-students.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7286,6 +7601,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "4.5/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://allegheny.edu/apply/international-students/how-to-apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7392,6 +7716,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "4/6 or 79/120",
+        "ielts": "5.5",
+        "duolingo": "105",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://morris.umn.edu/admissions/apply/apply-international-student/english-language-proficiency",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7513,6 +7846,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6",
+        "duolingo": "115",
+        "policy": "Minimum scores",
+        "note": "Earlham recommends TOEFL 92, IELTS 7 or DET 125.",
+        "url": "https://catalog.earlham.edu/academic-catalog-2026-27/undergraduate-international-admissions",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -7950,6 +8292,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://millsaps.edu/apply-to-millsaps/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8050,6 +8401,15 @@
           "https://gustavus.edu/admission-aid/financial-aid/applying-for-financial-aid",
           "https://gustavus.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://gustavus.edu/admission-aid/apply/international-student-admission",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8150,6 +8510,15 @@
           "https://wooster.edu/admissions/financial-aid/international-students",
           "https://wooster.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Recommended scores",
+        "note": "Check equivalent scores directly with Wooster.",
+        "url": "https://wooster.edu/admissions/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8262,6 +8631,15 @@
         "summary": "A personal essay is listed, with no supplemental essay.",
         "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences",
         "checked": "2026-12-18"
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/first-year-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8372,6 +8750,15 @@
           "https://www.pugetsound.edu/admission/international-students/first-year-international-students",
           "https://www.pugetsound.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Recommended scores",
+        "note": "Check the language of instruction exception.",
+        "url": "https://www.pugetsound.edu/admission/international-students/first-year-international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8486,6 +8873,15 @@
           "https://www.vmi.edu/about/offices-a-z/financialaid/merit/",
           "https://www.vmi.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.vmi.edu/admissions/apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8598,6 +8994,15 @@
           "https://www.fandm.edu/apply/international-student-admission/",
           "https://www.fandm.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "PTE Academic is another option.",
+        "url": "https://www.fandm.edu/apply/international-student-admission/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8714,6 +9119,15 @@
           "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
           "https://www.conncoll.edu/"
         ]
+      },
+      "english": {
+        "toefl": "100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Typical scores",
+        "note": "Approximate scores.",
+        "url": "https://www.conncoll.edu/admission/international-applicants/faq/index.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8822,6 +9236,15 @@
           "https://www.augustana.edu/admissions/apply/international/procedure",
           "https://www.augustana.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.augustana.edu/admissions/apply/international/procedure/english",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -8936,6 +9359,15 @@
           "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
           "https://www.depauw.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4/6",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "TOEFL also requires 4 per section.",
+        "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/application-checklist/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -9641,6 +10073,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "The first-year international checklist asks for English proficiency testing. Confirm accepted exams with admissions.",
+        "url": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -9749,6 +10190,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "Non-native speakers must send official scores directly from the agency by the deadline, including students at English-medium schools.",
+        "url": "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -9861,6 +10311,15 @@
           "https://www.linfield.edu/financial-aid/financial-aid-policies/linfield-scholarships.html",
           "https://www.linfield.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "Full admission. Minimum writing scores are 4 on the new TOEFL, 20 on the old scale or 6.5 on IELTS.",
+        "url": "https://linfield.edu/ipo/international-students/elcp/test-score.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -10126,6 +10585,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "5/6",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Minimum scores",
+        "note": "Self-reported language scores are not accepted.",
+        "url": "https://www.scrippscollege.edu/admission/apply/international-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -10249,6 +10717,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Score guidance",
+        "note": "TOEFL 80 preferred. IELTS minimum 6.5 with no section below 5.5. DET minimum 115. TOEFL MyBest is excluded.",
+        "url": "https://www.juniata.edu/admission/apply/international-application-costs.php",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -10481,6 +10958,15 @@
           "https://www.csbsju.edu/admission/international-students/",
           "https://www.csbsju.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://catalog.csbsju.edu/catalog/campus-support-services/admission/admission.pdf#page=1",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -10707,6 +11193,15 @@
           "https://admission.kzoo.edu/how-to-apply-2/international-students/",
           "https://admission.kzoo.edu/"
         ]
+      },
+      "english": {
+        "toefl": "84/120",
+        "ielts": "6.5",
+        "duolingo": "130",
+        "policy": "Score guidance",
+        "note": "TOEFL 84 is recommended. IELTS bands should be at least 6. Check DET section thresholds and alternate placement rules.",
+        "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/english-language-proficiency/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -10812,6 +11307,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Drew considers waiver requests individually.",
+        "url": "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -10919,6 +11423,15 @@
           "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
           "https://www.claflin.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.claflin.edu/admissions-aid/how-to-apply/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -11029,6 +11542,15 @@
         "pages_retrieved": [
           "https://catalog.meredith.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "Required when English is not your first language.",
+        "url": "https://catalog.meredith.edu/sites/default/files/pdf/academic_page/traditional-admission-freshmen.pdf?1671215600=#page=1",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -11138,6 +11660,15 @@
           "https://www.csbsju.edu/admission/international-students/",
           "https://www.csbsju.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://catalog.csbsju.edu/catalog/campus-support-services/admission/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -11490,6 +12021,15 @@
           "https://www.maryvillecollege.edu/international/admissions/costs/",
           "https://www.maryvillecollege.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "TOEFL sections must be at least 18. DET sections must be at least 90.",
+        "url": "https://www.maryvillecollege.edu/international/admissions/LanguageProficiency/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -11596,6 +12136,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "Austin recommends TOEFL 100 or higher.",
+        "url": "https://www.austincollege.edu/admission/apply",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -11714,6 +12263,15 @@
           "https://college.lclark.edu/offices/admissions/international-students/financial-aid/",
           "https://college.lclark.edu/"
         ]
+      },
+      "english": {
+        "toefl": "91/120",
+        "ielts": "7",
+        "duolingo": "115",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.lclark.edu/offices/international/eng_prof/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -11917,6 +12475,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "4/6",
+        "ielts": "6.5",
+        "duolingo": "120",
+        "policy": "Score guidance",
+        "note": "IELTS Academic.",
+        "url": "https://www.umw.edu/admissions/international/checklist/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -12016,6 +12583,15 @@
           "https://www.owu.edu/admission/apply/international-students/how-to-apply/how-to-apply-first-year-students/",
           "https://www.owu.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4/6 or 79/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.owu.edu/admission/apply/international-students/english-language-proficiency/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -12115,6 +12691,15 @@
           "https://www.beloit.edu/admission/apply/application-deadlines/",
           "https://www.beloit.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Minimum scores",
+        "note": "Minimum 4 in each section on the new TOEFL.",
+        "url": "https://www.beloit.edu/admission/apply/international-applicants/english-proficiency/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -12429,6 +13014,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "71/120",
+        "ielts": "6",
+        "duolingo": "Unverified",
+        "policy": "Score guidance",
+        "note": "IELTS requires at least 5.5 per band. Check the country and school exemptions.",
+        "url": "https://central.edu/international/admission-requirements/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -12741,6 +13335,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "70/120",
+        "ielts": "6",
+        "duolingo": "100",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.lycoming.edu/admissions/apply/international/default.aspx",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -12843,6 +13446,15 @@
           "https://morehouse.edu/admissions",
           "https://morehouse.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://morehouse.edu/admissions/apply/international-freshmen",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -12939,6 +13551,15 @@
         "pages_retrieved": [
           "https://franklincollege.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://franklincollege.edu/admissions-aid/international-student-admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13039,6 +13660,15 @@
           "https://www.tougaloo.edu/admissions/admission-requirements",
           "https://www.tougaloo.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "Check the alternate proof route with admissions.",
+        "url": "https://www.tougaloo.edu/admissions/admission-requirements",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13246,6 +13876,15 @@
           "https://www.ic.edu/apply",
           "https://www.ic.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 79/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Recommended scores",
+        "note": "",
+        "url": "https://www.ic.edu/international/admissionrequirements",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13350,6 +13989,15 @@
           "https://www.bard.edu/sfs/international/",
           "https://www.bard.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "120",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.bard.edu/admission/applying/international/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13449,6 +14097,15 @@
           "https://www.ursinus.edu/admission/applying/",
           "https://www.ursinus.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.ursinus.edu/admission/applying/international-applicants/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13544,6 +14201,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.hollins.edu/admission-aid/international-students/first-year-international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13641,6 +14307,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.cornellcollege.edu/Admissions/apply-to-cornell/international/index.shtml",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13769,6 +14444,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "85/120",
+        "ielts": "6.5",
+        "duolingo": "125",
+        "policy": "Recommended scores",
+        "note": "Wheaton accepts TOEFL MyBest. Include the DET interview.",
+        "url": "https://www.wheatoncollege.edu/admission/international-students/international-faq/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13892,6 +14576,15 @@
           "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/faq",
           "https://www.saintmarys.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Score guidance",
+        "note": "Saint Mary’s says these figures are not minimums.",
+        "url": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/international-requirements",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -13989,6 +14682,15 @@
           "https://www.centenary.edu/admission/how-to-apply/",
           "https://www.centenary.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6",
+        "duolingo": "100",
+        "policy": "Minimum scores",
+        "note": "IELTS requires 6 in each area. A waiver may be requested.",
+        "url": "https://www.centenary.edu/admission/how-to-apply/international-students/degree-seeking/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -14105,6 +14807,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.susqu.edu/admission/apply/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -14204,6 +14915,15 @@
           "https://www.gordon.edu/admissions/apply",
           "https://www.gordon.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.gordon.edu/admissions/undergraduate/international",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -14304,6 +15024,15 @@
           "https://www.monmouthcollege.edu/admission/apply/",
           "https://www.monmouthcollege.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "100",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.monmouthcollege.edu/admission/apply/international-applicants/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -14504,6 +15233,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6",
+        "duolingo": "100",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://www.hartwick.edu/admissions/ways-to-apply/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -14601,6 +15339,15 @@
           "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply",
           "https://www.knox.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/international-frequently-asked-questions",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -14706,6 +15453,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "71/120",
+        "ielts": "6",
+        "duolingo": "95",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://www.hcc-nd.edu/international-applicants/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15023,6 +15779,15 @@
           "https://www.albion.edu/admission/international/",
           "https://www.albion.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 79/120",
+        "ielts": "6.5",
+        "duolingo": "100",
+        "policy": "Minimum scores",
+        "note": "Minimum subscores are TOEFL 4 (formerly 17), IELTS 6 or DET 85.",
+        "url": "https://www.albion.edu/admission/international/english-proficiency-requirements/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15232,6 +15997,15 @@
           "https://www.jcsu.edu/admissions/freshman-admissions",
           "https://www.jcsu.edu/"
         ]
+      },
+      "english": {
+        "toefl": "68/120",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "SAT reading and writing of 480 is another option.",
+        "url": "https://www.jcsu.edu/admissions/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15335,6 +16109,15 @@
           "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/",
           "https://www.agnesscott.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "TOEFL MyBest is accepted.",
+        "url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/application-requirements.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15430,6 +16213,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.presby.edu/admissions/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15899,6 +16691,15 @@
           "https://covenant.edu/admissions/deadlines.html",
           "https://covenant.edu/"
         ]
+      },
+      "english": {
+        "toefl": "90/120",
+        "ielts": "7",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "Applicants whose first language is not English may use TOEFL or IELTS instead of SAT, ACT or CLT.",
+        "url": "https://www.covenant.edu/admissions/international.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -15994,6 +16795,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6",
+        "duolingo": "105",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://www.wartburg.edu/admissions/global/global-apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16093,6 +16903,15 @@
           "https://aquinas.edu/admissions/dates-and-deadlines.html",
           "https://aquinas.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "DET 100 may supplement TOEFL. Standalone DET requires 105.",
+        "url": "https://go.aquinas.edu/_resources/images/2026-2027-Academic-Catalog.pdf#page=14",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16194,6 +17013,15 @@
           "https://www.guilford.edu/admissions/international-students/how-to-apply",
           "https://www.guilford.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://catalog.guilford.edu/catalog/admission-fees/international-student-applications/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16289,6 +17117,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.georgetowncollege.edu/admissions/get-started/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16388,6 +17225,15 @@
           "https://www.smcvt.edu/admission-aid/apply/first-year-students/",
           "https://www.smcvt.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.smcvt.edu/admission-aid/applysmc/languageproficiency/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16484,6 +17330,15 @@
         "pages_retrieved": [
           "https://www.cookman.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.cookman.edu/_migration/2026-04-06/admissionsaid/admissions/classifications/international.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16579,6 +17434,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://simpsonu.edu/admissions/international-student-admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16674,6 +17538,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "4/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://oglethorpe.edu/wp-content/uploads/2026/09/2026-2027-Bulletin-revised-Sept29-2026.pdf#page=72",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16877,6 +17750,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://ripon.edu/admission/apply/international-applicants/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -16977,6 +17859,15 @@
         "pages_retrieved": [
           "https://www.montclair.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4/6 or 70/120",
+        "ielts": "6",
+        "duolingo": "95",
+        "policy": "Score guidance",
+        "note": "Montclair first-year minimums. Confirm Bloomfield program eligibility separately.",
+        "url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/international-applicants/international-first-year-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -17076,6 +17967,15 @@
           "https://www.roanoke.edu/admissions/how_to_apply",
           "https://www.roanoke.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6",
+        "duolingo": "110",
+        "policy": "Recommended scores",
+        "note": "",
+        "url": "https://www.roanoke.edu/admissions/international_student_admissions/steps_to_apply_international",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -17388,6 +18288,15 @@
         "pages_retrieved": [
           "https://admission.randolphcollege.edu/apply/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "The catalog also lists SAT or ACT results.",
+        "url": "https://inside.randolphcollege.edu/Document_Repository/Registrar/Registrar_Site_Pages/Curriculum/academic_catalog.pdf#page=9",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -17596,6 +18505,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "ELS Language Center completion is another option.",
+        "url": "https://www.yhc.edu/admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -17931,6 +18849,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "",
+        "url": "https://www.wcmo.edu/admissions-aid/international/getting-started.html",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18030,6 +18957,15 @@
           "https://www.bennington.edu/admissions/apply/admissions-application-financial-aid-deadlines",
           "https://www.bennington.edu/"
         ]
+      },
+      "english": {
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Typical scores",
+        "note": "",
+        "url": "https://www.bennington.edu/admissions/apply/applying-international-student",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18129,6 +19065,15 @@
           "https://www.purchase.edu/admissions/apply-to-purchase/deadlines/",
           "https://www.purchase.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.purchase.edu/admissions/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18225,6 +19170,15 @@
         "pages_retrieved": [
           "https://catalog.oakwood.edu/admission-of-international-applicants"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Oakwood publishes proficiency bands. Confirm the admission threshold separately.",
+        "url": "https://catalog.oakwood.edu/admission-of-international-applicants",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18322,6 +19276,15 @@
           "https://www.mec.cuny.edu/admissions/international-applicant/f-1-students/",
           "https://www.mec.cuny.edu/"
         ]
+      },
+      "english": {
+        "toefl": "52/120",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.mec.cuny.edu/admissions/international-applicant/faqs/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18524,6 +19487,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.dillard.edu/admissions-aid/admission-requirements/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18621,6 +19593,15 @@
           "https://www.vuu.edu/admissions-at-union/international-students",
           "https://www.vuu.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://www.vuu.edu/admissions-at-union/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18716,6 +19697,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Score guidance",
+        "note": "",
+        "url": "https://www.houghton.edu/undergraduate/admission/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -18813,6 +19803,15 @@
           "https://www.hampshire.edu/offices/office-president/closure-information",
           "https://www.hampshire.edu/"
         ]
+      },
+      "english": {
+        "toefl": "4.5/6",
+        "ielts": "6.5",
+        "duolingo": "110",
+        "policy": "Testing policy",
+        "note": "Historical instructions only. College closure announced. Do not plan a fall 2027 application.",
+        "url": "https://www.hampshire.edu/admissions/apply-hampshire/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19020,6 +20019,15 @@
           "https://www.upg.pitt.edu/admissions/apply-now/international-students",
           "https://www.upg.pitt.edu/"
         ]
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.upg.pitt.edu/admissions/apply-now/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19121,6 +20129,15 @@
           "https://allenuniversity.edu/international-students",
           "https://allenuniversity.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "Official TOEFL scores required when English is not your primary language.",
+        "url": "https://allenuniversity.edu/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19220,6 +20237,15 @@
           "https://rustcollege.edu/admissions/",
           "https://rustcollege.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "Rust lists TOEFL 540 without an iBT equivalent or two notarized English proficiency letters.",
+        "url": "https://rustcollege.edu/admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19534,6 +20560,15 @@
         "pages_retrieved": [
           "https://cheyney.edu/"
         ]
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://cheyney.edu/admissions/international-admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19629,6 +20664,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Score guidance",
+        "note": "Exceptional applicants with lower scores may be required to arrange ESL tutoring.",
+        "url": "https://catalog.svu.edu/policies/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19724,6 +20768,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6",
+        "duolingo": "110",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.albright.edu/admission-and-aid/international",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19819,6 +20872,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "5–5.5/6 or 102–110/120",
+        "ielts": "7.5–8",
+        "duolingo": "130–140",
+        "policy": "Typical scores",
+        "note": "Northeastern university-wide estimates only. Confirm NYC requirements separately.",
+        "url": "https://admissions.northeastern.edu/application-information/international-applicants/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -19914,6 +20976,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "4.5/6 or 80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.batten.edu/enrollment-aid/international/admission-requirments",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -20009,6 +21080,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "120",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.eastwest.edu/admissions/international-admissions/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -20107,6 +21187,15 @@
         "pages_retrieved": [
           "https://www.lanecollege.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "Lane requires TOEFL for language proficiency. Confirm the accepted test format.",
+        "url": "https://www.lanecollege.edu/admissions/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -20300,6 +21389,15 @@
         "pages_retrieved": [
           "https://www.hillsdale.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Other equivalents are listed for students whose first language is not English.",
+        "url": "https://www.hillsdale.edu/admissions-aid/admissions-2/application-process-2/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -20944,6 +22042,15 @@
           "https://www.phc.edu/applying-to-phc",
           "https://www.phc.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Unverified",
+        "policy": "Accepted tests",
+        "note": "MELAB is also listed.",
+        "url": "https://www.phc.edu/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21040,6 +22147,15 @@
         "pages_retrieved": [
           "https://nsa.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "The school lists paper TOEFL 570 plus TWE 4.5 or computer-based section requirements. Confirm iBT eligibility.",
+        "url": "https://nsa.edu/admissions/transfer-international",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21137,6 +22253,15 @@
           "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
           "https://www.sjc.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Send DET results to the Annapolis listing.",
+        "url": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21234,6 +22359,15 @@
           "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/first-year-applicants",
           "https://www.sjc.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Accepted",
+        "ielts": "Accepted",
+        "duolingo": "Accepted",
+        "policy": "Accepted tests",
+        "note": "Santa Fe accepts DET reports through the Annapolis listing.",
+        "url": "https://www.sjc.edu/admissions-and-aid/undergraduate/apply/international-students",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21431,6 +22565,15 @@
         "pages_retrieved": [
           "https://machias.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "The international checklist asks for language test scores. Confirm accepted exams with Machias.",
+        "url": "https://machias.edu/admissions/apply/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21526,6 +22669,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "105",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://antiochcollege.edu/admission/apply/international-student-admission/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21730,6 +22882,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "79/120",
+        "ielts": "6.5",
+        "duolingo": "Unverified",
+        "policy": "Minimum scores",
+        "note": "",
+        "url": "https://www.salem.edu/admissions/international/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21829,6 +22990,15 @@
           "https://paine.edu/apply/international-students/",
           "https://paine.edu/"
         ]
+      },
+      "english": {
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "The school lists TOEFL 500 or an ESL score. Confirm the test format and current equivalent.",
+        "url": "https://paine.edu/apply/international-students/",
+        "checked": "2026-12-18"
       }
     },
     {
@@ -21924,6 +23094,15 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english": {
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "policy": "Testing policy",
+        "note": "Randall lists an English exam or an English language school transcript as proof. Check its native language and schooling rules.",
+        "url": "https://ru.edu/future-students/admissions/international-admissions/",
+        "checked": "2026-12-18"
       }
     }
   ]
