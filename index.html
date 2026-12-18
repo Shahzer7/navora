@@ -14,9 +14,9 @@
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="preload" href="navora-editorial.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261218-marks">
-  <script type="module" src="app.mjs?v=20261218-marks"></script>
-<link rel="stylesheet" href="marks.css?v=20261218-marks"></head>
+  <link rel="stylesheet" href="styles.css?v=20261218-profile">
+  <script type="module" src="app.mjs?v=20261218-profile"></script>
+<link rel="stylesheet" href="marks.css?v=20261218-profile"></head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
   <header class="masthead">
@@ -24,7 +24,7 @@
     <nav aria-label="Main navigation">
       <a href="#colleges" aria-current="page">Colleges</a>
       <a href="#deadlines">Deadlines</a>
-      <a href="#funding">International funding</a><a href="#data">CDS & SAT</a>
+      <a href="#funding">Funding</a><a href="#data">CDS & SAT</a>
       <a href="#shortlist">My applications <span id="saved-count">0</span></a>
     </nav>
   </header>
@@ -33,8 +33,8 @@
       <div class="intro-main">
         <p class="edition">200 liberal arts colleges · Fall 2027</p>
         <h1 id="page-title">Find your<br><em>college.</em></h1>
-        <p class="lede">Find your colleges. Plan your applications.</p>
-        <a href="#directory" class="browse-link">Explore colleges</a>
+
+
       </div>
       <aside class="hero-side">
         <div class="glass-garden" aria-label="Navora's glass tulip illustration">
@@ -48,7 +48,7 @@
       </aside>
     </section>
 
-    <div class="section-rule"><span>The college directory</span><span>200 institutions · Official sources linked</span></div>
+
     <section id="directory" class="directory" aria-labelledby="directory-title">
       <aside class="filters" aria-label="Filter colleges">
         <div class="filter-heading"><img src="navora-tulip-3d.png" width="31" height="31" alt=""><h2>Refine your search</h2></div>
@@ -68,13 +68,13 @@
         <label for="rank">Top rank</label>
         <select id="rank"><option value="">Top 200</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="75">Top 75</option><option value="100">Top 100</option><option value="150">Top 150</option></select>
         </div>
-        <div class="filter-field filter-city"><label for="city">City</label><select id="city"><option value="">All verified cities</option><option value="pending">Location not verified</option></select><small id="city-coverage"></small></div>
+        <div class="filter-field filter-city"><label for="city">City</label><select id="city"><option value="">All cities</option><option value="pending">Location not verified</option></select><small id="city-coverage"></small></div>
         <label class="checkbox"><input id="review" type="checkbox"><span>Show colleges with review notes</span></label>
         <label class="checkbox"><input id="cds-only" type="checkbox"><span>Show transcribed CDS figures</span></label><button id="reset" class="text-button" type="button">Reset filters</button>
 
       </aside>
       <div class="results-column">
-        <details class="research-note"><summary>Data coverage & source notes</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">15 international aid averages and 15 SAT records transcribed so far.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
+        <details class="research-note"><summary>Data coverage & source notes</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">25 international aid averages and 24 SAT records transcribed so far.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
         <div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div></div>
         <p id="view-description" class="view-description">Listed by Niche’s 2027 liberal arts ranking. Open a college for every application round and its funding details.</p>
         <div id="results" aria-busy="true"><div class="loading" role="status">Loading the college directory…</div></div>

@@ -1,4 +1,4 @@
-import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-marks';
+import {offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-profile';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,13 +49,13 @@ function cdsDetails(c){
 }
 function documentDetails(c){const x=c.documents;return `<h3>Application documents</h3><p class="detail-caption">${x.status==='not_reviewed'?'College-specific checklist not yet transcribed':x.status==='partial'?'Partial official checklist':'Official checklist reviewed'}</p><p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${x.source_urls.map((url,i)=>sourceLink(url,`Official checklist ${i+1}`)).join(' · ')}${['admission','financial','visa'].map(k=>x[k].length?`<h4>${({admission:'Admission materials',financial:'Financial aid / finances',visa:'Immigration documents'})[k]}</h4><ul>${x[k].map(item=>`<li>${esc(item)}</li>`).join('')}</ul>`:'').join('')}<p class="detail-caption">Check the official instructions for transcript translation, recommendations, English-proficiency testing, portfolios, financial evidence and any program-specific requirements.</p>`;}
 
-function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button><small class="college-location">${esc(locationLabel(c))}</small>${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
+function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button>${c.location.city?'<small class="college-location">'+esc(locationLabel(c))+'</small>':''}${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
 function render(){
   if(!colleges.length)return;
   const current=view(), matches=selectColleges(colleges,filters(),saved), pages=Math.max(1,Math.ceil(matches.length/25));
   page=Math.min(page,pages);
   const shown=matches.slice((page-1)*25,page*25);
-  const headings={colleges:['Explore','Find your college','Niche 2027 ranking · Open a college for requirements and sources.'],deadlines:['The application calendar','Application deadlines','Compare posted application deadlines. Open a college for cycle evidence, aid dates and international applicant exceptions.'],funding:['Paying for college','Scholarships & financial aid','Compare international merit scholarships and need-based aid. Eligibility and award amounts vary by college.'],data:['Read the reported data','International aid & SAT','SAT percentiles describe enrolled score submitters, across citizenships. H6 averages describe aided nonresident undergraduates, across class years. Missing means not transcribed; figures are historical.'],shortlist:['Your application planner','My applications','Choose a round and update your progress. Saved in this browser only; no portal sync or reminders.']};
+  const headings={colleges:['Niche 2027',matches.length+' colleges',''],deadlines:['The application calendar','Application deadlines','Compare posted application deadlines. Open a college for cycle evidence, aid dates and international applicant exceptions.'],funding:['Paying for college','Scholarships & financial aid','Compare international merit scholarships and need-based aid. Eligibility and award amounts vary by college.'],data:['Read the reported data','International aid & SAT','SAT percentiles describe enrolled score submitters, across citizenships. H6 averages describe aided nonresident undergraduates, across class years. Missing means not transcribed; figures are historical.'],shortlist:['Your application planner','My applications','Choose a round and update your progress. Saved in this browser only; no portal sync or reminders.']};
   $('view-kicker').textContent=headings[current][0];$('directory-title').textContent=headings[current][1];$('view-description').textContent=headings[current][2];
   $('saved-count').textContent=saved.size;
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -67,7 +67,18 @@ function render(){
     result=`<div class="tracker-summary"><span><strong>${matches.length}</strong> tracked</span><span><strong>${completed}</strong> submitted / results</span><span>Next personal due date <strong>${upcoming?esc(applications[upcoming.id].due):'Not set'}</strong></span></div><div class="tracker-list">${shown.map(trackerCard).join('')}</div>`;
   }
   else if(current==='data') result='<div class="table-scroll" role="region" aria-label="CDS aid and SAT comparison" tabindex="0"><table role="table" class="cds-table"><thead><tr><th scope="col">College</th><th scope="col">Avg international aid <span>H6 · aided undergraduates</span></th><th scope="col">SAT 25th</th><th scope="col">SAT 50th</th><th scope="col">SAT 75th</th><th scope="col">SAT entering cohort</th><th scope="col"><span class="sr-only">Shortlist</span></th></tr></thead><tbody>'+shown.map(c=>`<tr role="row"><th scope="row" role="rowheader"><div class="college-name">${titleCell(c)}</div></th><td role="cell" data-label="H6 average aid">${aidCell(c)}</td>${['p25','p50','p75'].map((p,i)=>`<td role="cell" data-label="SAT ${[25,50,75][i]}th">${score(c.cds.sat.composite[p])}</td>`).join('')}<td role="cell" data-label="SAT cohort">${esc(c.cds.sat.cohort||'Not transcribed')}</td><td role="cell" class="save-cell">${saveButton(c)}</td></tr>`).join('')+'</tbody></table></div>';
-  else if(current==='colleges') result='<div class="college-grid">'+shown.map(c=>`<article class="college-card"><div class="college-name">${titleCell(c)}</div><dl class="card-dates"><div><dt>${$('round').value?esc(applicationRounds[$('round').value]):'ED II deadline'}</dt><dd>${esc(shortDate(c[$('round').value||'ed_ii']))}</dd></div><div><dt>Regular decision</dt><dd>${esc(c.regular_or_other)}</dd></div><div><dt>Decision expected · ${esc(applicationRounds[$('round').value||'regular_or_other'])}</dt><dd>${esc(decision(c,$('round').value||'regular_or_other'))}</dd></div></dl><p class="card-merit">${esc(c.international_merit_status==='Available'?'International merit awards available':c.international_merit_status==='Not offered (general merit)'?'No general merit awards':'Merit eligibility needs checking')}</p><div class="card-bottom">${cdsLink(c)}${saveButton(c)}</div></article>`).join('')+'</div>';
+  else if(current==='colleges'){
+    const round=$('round').value||'ed_ii';
+    result='<div class="college-grid">'+shown.map(c=>{
+      const fields=round==='regular_or_other'?[round]:[round,'regular_or_other'];
+      const merit=c.international_merit_status;
+      return `<article class="college-card"><div class="college-name">${titleCell(c)}</div>
+        <dl class="card-dates">${fields.map(key=>`<div><dt>${applicationRounds[key]}</dt><dd>${esc(shortDate(c[key]))}</dd></div>`).join('')}
+        ${c.decision_dates[round]?`<div><dt>${applicationRounds[round]} result</dt><dd>${esc(decision(c,round))}</dd></div>`:''}</dl>
+        <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'International merit scholarships':merit==='Not offered (general merit)'?'No general merit awards':'Merit eligibility unverified'}</p>
+        <div class="card-bottom">${cdsLink(c)}${saveButton(c)}</div></article>`;
+    }).join('')+'</div>';
+  }
   else if(current==='funding') result='<div class="funding-list">'+shown.map(c=>`<article class="funding-row"><div class="college-name">${titleCell(c)}</div><div class="funding-copy"><p>${esc(c.international_funding)}</p><p class="aid-note"><strong>CDS H6:</strong> ${aidCell(c)}</p><p class="aid-note"><strong>Scholarship timing:</strong> ${esc(c.scholarship_priority_or_supplement_deadline)}</p><button class="details-link" data-college="${c.rank}">Funding details & sources</button></div>${saveButton(c)}</article>`).join('')+'</div>';
   else {
     const deadline=current==='deadlines';
@@ -101,22 +112,40 @@ document.addEventListener('change',event=>{
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
   $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
-  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><div class="applicant-guide">
-<details open><summary>Programs & eligibility</summary>
+  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>International funding</h3>
+<p>${esc(c.international_funding)}</p>
+${c.cds.average_institutional_aid_usd===null?'':`<div class="award">${aidCell(c)}<span>Average institutional aid per aided nonresident undergraduate, all class years</span></div>`}
+${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>
+<div class="applicant-guide">
+<details><summary>Estimate family costs</summary>
+<form id="family-cost"><label>Annual cost of attendance (USD)<input name="cost" type="number" min="1" required></label>
+<label>Confirmed grants and scholarships (USD)<input name="grants" type="number" min="0" required></label>
+<button class="save-button" type="submit">Calculate</button><output aria-live="polite"></output></form>
+<p>This estimates what remains after grants. The college calculates your family contribution using its own rules. Average aid includes other students’ awards.</p></details>
+<details><summary>Aid & scholarship deadlines</summary><dl class="detail-list"><div><dt>Financial aid deadline</dt><dd>${esc(c.financial_aid_deadline)}</dd></div><div><dt>Scholarship timing</dt><dd>${esc(c.scholarship_priority_or_supplement_deadline)}</dd></div></dl></details>
+<details><summary>Programs & eligibility</summary>
 <p>${c.operating_status.startsWith('Closure')?esc(c.operating_status):'Check that your intended major is offered and open to international first-year applicants for fall 2027.'}</p>
 ${sourceLink(c.deadline_source,'Admissions requirements ↗')} ${Object.entries(c.resources).filter(([k])=>!['Costs','CDS index'].includes(k)).map(([k,u])=>sourceLink(u,k+' ↗')).join(' · ')}</details>
-<details class="detail-section"><summary>Scholarships & need-based aid</summary><p>${sourceLink(c.international_aid_source,"Official funding instructions ↗")}</p><p>${esc(c.international_funding)}</p><dl class="detail-list"><div><dt>Financial aid deadline</dt><dd>${esc(c.financial_aid_deadline)}</dd></div><div><dt>Scholarship timing</dt><dd>${esc(c.scholarship_priority_or_supplement_deadline)}</dd></div></dl></details><details><summary>Annual cost & funding gap</summary>
+<details><summary>Annual cost & funding gap</summary>
 <p>${esc(c.cost_note||"Annual cost pending verification.")} ${sourceLink(c.resources.Costs,"Official costs ↗")}</p>
 <p>Confirm tuition, fees, housing, meals, health insurance, books and travel for your entry year. Subtract confirmed grants and available funds. Check which awards renew each year.</p>
 <p>${sourceLink(c.international_aid_source,'College funding page ↗')} · <a href="#budget" id="open-budget">Estimate my funding gap</a></p></details>
 <details open><summary>Deadlines & decisions</summary><h3>Application deadlines</h3><p class="detail-caption">Target entry: fall 2027. Dates without a year are shown as posted.</p><dl class="deadline-grid">${[['Early Decision I','ed_i'],['Early Decision II','ed_ii'],['Early Action I','ea_i'],['Early Action II','ea_ii'],['Regular / international route','regular_or_other']].map(([label,key])=>`<div><dt>${label}</dt><dd>${esc(shortDate(c[key]))}</dd></div>`).join('')}</dl><h3>Decision notification dates</h3><p class="detail-caption">Separate from application deadlines. Unversioned dates need confirmation for your entry year.</p><dl class="deadline-grid">${Object.entries(applicationRounds).map(([key,label])=>`<div><dt>${label}</dt><dd>${esc(decision(c,key))}</dd>${c.decision_dates[key]?`<small>${sourceLink(c.decision_dates[key].source_url,'Official calendar')} · checked ${esc(c.decision_dates[key].checked_date)}</small>`:''}</div>`).join('')}</dl></details>
 <details class="detail-section"><summary>Application & testing · ${c.documents.status==="partial"?"Partial checklist":c.documents.status==="verified"?"Reviewed":"Check with college"}</summary>${documentDetails(c)}<h4>After admission</h4><p>Ask the international office which financial documents it accepts and when to submit them for your I-20.</p></details></div><details class="detail-section"><summary>Common Data Set · aid & SAT</summary>${cdsDetails(c)}</details><details class="detail-section"><summary>Source notes & cycle evidence</summary><section class="source-note"><h3>What to confirm</h3><p>${esc(c.notes)}</p><p class="detail-caption">${esc(c.cycle_evidence)}. Admission/funding source check: ${esc(c.checked_date)}.</p></section><h3>Go to the source</h3><div class="source-links">${sourceLink(c.deadline_source,'Admissions & deadlines')}${sourceLink(c.international_aid_source,'International funding')}${(c.additional_official_sources||[]).map((u,i)=>sourceLink(u,`Additional official source ${i+1}`)).join('')}${sourceLink(c.ranking_source,'Niche ranking')}</div></details>`;
+  $('family-cost').onsubmit=event=>{
+    event.preventDefault();
+    const form=event.currentTarget;
+    form.querySelector('output').textContent='Annual amount to cover: '+usd(fundingGap(form.elements.cost.valueAsNumber,form.elements.grants.valueAsNumber));
+  };
+  $('family-cost').oninput=event=>event.currentTarget.querySelector('output').textContent='';
   $('open-budget').onclick=()=>{$('college-dialog').close();$('annual-cost').focus();};
-  if(open)$('college-dialog').showModal();
+  if(open){$('college-dialog').showModal();$('college-dialog').scrollTop=0;}
 }
 document.addEventListener('click',event=>{
   const detail=event.target.closest('[data-college]'),save=event.target.closest('[data-save]');
+  const card=event.target.closest('.college-card');
   if(detail)showCollege(Number(detail.dataset.college));
+  else if(card&&!event.target.closest('button,a')&&!window.getSelection().toString())card.querySelector('[data-college]').click();
   if(save)toggleSaved(Number(save.dataset.save));
   if(event.target.closest('[data-empty-reset]')){reset();if(view()==='shortlist'&&!saved.size)location.hash='colleges';}
 });
@@ -130,8 +159,8 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-marks');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
-  const citySelect=$('city');citySelect.innerHTML='<option value="">All verified cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
+  try {const response=await fetch('colleges.json?v=20261218-profile');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
 }

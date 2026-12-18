@@ -50,8 +50,8 @@
     },
     "cds_research": {
       "checked_date": "2026-12-18",
-      "aid_figures_count": 15,
-      "sat_figures_count": 15,
+      "aid_figures_count": 25,
+      "sat_figures_count": 24,
       "definition_source": "https://commondataset.org/",
       "status": "Two extraction batches published; remaining CDS records explicitly pending. Historical SAT data cover enrolled score submitters of all citizenships. No admission-guaranteeing family contribution is inferred.",
       "latest_batch": {
@@ -72,7 +72,7 @@
     "interface_review": {
       "checked_date": "2026-12-18",
       "location_count": 98,
-      "decision_calendar_count": 16,
+      "decision_calendar_count": 18,
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     }
   },
@@ -1356,7 +1356,8 @@
           "Application and personal / Wellesley essays; signed ED agreement if applying ED.",
           "Official academic records for the previous four years, English translations where needed, school report, and certified diplomas / examination certificates.",
           "Two academic instructor recommendations; one must assess English ability.",
-          "SAT/ACT optional for Fall 2027; English proficiency evidence strongly recommended in the circumstances specified on the official page."
+          "SAT/ACT optional for Fall 2027; English proficiency evidence strongly recommended in the circumstances specified on the official page.",
+          "Calendar for enrolling students lists July 6 for final transcripts. Confirm the entry year."
         ],
         "financial": [
           "Complete the Financial Aid Intent Form in the applicant portal. Submit CSS Profile only if instructed by Wellesley."
@@ -1870,9 +1871,9 @@
       "regular_or_other": "Jan 4",
       "international_funding": "Meets full demonstrated need of admitted international students; no institutional merit scholarships.",
       "international_merit_status": "Not offered (general merit)",
-      "financial_aid_deadline": "ED I Nov 15; ED II/RD Jan 15",
+      "financial_aid_deadline": "International CSS Profile: ED I Nov 15, ED II and RD Jan 15",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
-      "deadline_source": "https://afa.colby.edu/",
+      "deadline_source": "https://afa.colby.edu/apply/dates-and-deadlines/",
       "international_aid_source": "https://afa.colby.edu/apply/requirements/international-applicants/",
       "cycle_evidence": "Official posted month/day; fall 2027 year not independently established",
       "verification_status": "Official source located; check cycle label",
@@ -1921,15 +1922,17 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "School transcript and secondary school report, one counselor and two teacher recommendations.",
+          "If English is neither your first language nor your current language of instruction, submit TOEFL, IELTS Academic or DET results."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://afa.colby.edu/",
-          "https://afa.colby.edu/apply/requirements/international-applicants/"
+          "https://afa.colby.edu/apply/requirements/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -1943,7 +1946,26 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ed_i": {
+          "date": "By December 15",
+          "source_url": "https://afa.colby.edu/apply/dates-and-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year."
+        },
+        "ed_ii": {
+          "date": "By February 15",
+          "source_url": "https://afa.colby.edu/apply/dates-and-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year."
+        },
+        "regular_or_other": {
+          "date": "By April 1",
+          "source_url": "https://afa.colby.edu/apply/dates-and-deadlines/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year."
+        }
+      },
       "resources": {},
       "source_check": {
         "date": "2026-12-18",
@@ -2658,39 +2680,41 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.grinnell.edu/doc/grinnell-college-common-data-set-2024-2025",
+        "report_year": "2024–25",
+        "aid_year": "2024–25",
+        "aid_basis": "Estimated",
+        "aid_recipients": 243,
+        "average_institutional_aid_usd": 56853,
+        "total_institutional_aid_usd": 13815175,
+        "h6_pages": [
+          46
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 39. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.grinnell.edu/doc/grinnell-college-common-data-set-2024-2025",
+          "page": 17,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1430,
+            "p50": 1490,
+            "p75": 1520
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 700,
+            "p50": 730,
+            "p75": 750
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 710,
+            "p50": 760,
+            "p75": 790
           },
-          "submission_percent": null,
+          "submission_percent": 29,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -4005,17 +4029,19 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.pitzer.edu/documents/common-data-set-2025-2026",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 46,
+        "average_institutional_aid_usd": 81824,
+        "total_institutional_aid_usd": 3763914,
+        "h6_pages": [
+          30
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 26. H6 covers aided nonresident undergraduates.",
         "sat": {
           "status": "not_reviewed",
           "source_url": null,
@@ -4106,39 +4132,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://denison.edu/sites/default/files/forms/2026-08/cds_du_20252026_published_updated2026.08.14.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 358,
+        "average_institutional_aid_usd": 55613,
+        "total_institutional_aid_usd": 19909430,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 32. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://denison.edu/sites/default/files/forms/2026-08/cds_du_20252026_published_updated2026.08.14.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1270,
+            "p50": 1360,
+            "p75": 1420
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 640,
+            "p50": 680,
+            "p75": 720
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 630,
+            "p50": 660,
+            "p75": 710
           },
-          "submission_percent": null,
+          "submission_percent": 26.6,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -4423,39 +4452,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.rhodes.edu/sites/default/files/2026-02/CDS_2024-2025%20_Rhodes_College_.pdf",
+        "report_year": "2024–25",
+        "aid_year": "2023–24",
+        "aid_basis": "Final",
+        "aid_recipients": 89,
+        "average_institutional_aid_usd": 44787,
+        "total_institutional_aid_usd": 3986028,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 32. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.rhodes.edu/sites/default/files/2026-02/CDS_2024-2025%20_Rhodes_College_.pdf",
+          "page": 19,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1352.5,
+            "p50": 1420,
+            "p75": 1477.5
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 660,
+            "p50": 710,
+            "p75": 760
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 670,
+            "p50": 720,
+            "p75": 740
           },
-          "submission_percent": null,
+          "submission_percent": 17,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -4523,39 +4555,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://new.sewanee.edu/files/resources/sewanee-cds-2025-2026.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2024–25",
+        "aid_basis": "Final",
+        "aid_recipients": 57,
+        "average_institutional_aid_usd": 63559,
+        "total_institutional_aid_usd": 3622890,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 32. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://new.sewanee.edu/files/resources/sewanee-cds-2025-2026.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1210,
+            "p50": 1310,
+            "p75": 1360
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 615,
+            "p50": 670,
+            "p75": 700
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 575,
+            "p50": 630,
+            "p75": 690
           },
-          "submission_percent": null,
+          "submission_percent": 24,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -6997,39 +7032,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "reported_with_caveat",
+        "source_url": "https://www.hws.edu/offices/irp/pdf/cds-2526.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2024–25",
+        "aid_basis": "Final",
+        "aid_recipients": 104,
+        "average_institutional_aid_usd": 60266,
+        "total_institutional_aid_usd": 6327969,
+        "h6_pages": [
+          35,
+          36
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 32. H6 covers aided nonresident undergraduates. Count and mean do not reconcile with total.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.hws.edu/offices/irp/pdf/cds-2526.pdf",
+          "page": 19,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1185,
+            "p50": 1320,
+            "p75": 1380
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 600,
+            "p50": 670,
+            "p75": 710
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 580,
+            "p50": 630,
+            "p75": 675
           },
-          "submission_percent": null,
+          "submission_percent": 22.7,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -7409,39 +7447,42 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.oberlin.edu/media/37695/download?inline",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 292,
+        "average_institutional_aid_usd": 51631,
+        "total_institutional_aid_usd": 15076286,
+        "h6_pages": [
+          36,
+          37
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 33. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.oberlin.edu/media/37695/download?inline",
+          "page": 20,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1370,
+            "p50": 1420,
+            "p75": 1480
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 690,
+            "p50": 730,
+            "p75": 760
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 660,
+            "p50": 700,
+            "p75": 740
           },
-          "submission_percent": null,
+          "submission_percent": 34,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -7630,39 +7671,41 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.vmi.edu/wp-content/uploads/2026/06/CDS-2025-26-Tuition-Update.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2024–25",
+        "aid_basis": "Final",
+        "aid_recipients": 11,
+        "average_institutional_aid_usd": 32237,
+        "total_institutional_aid_usd": 354612,
+        "h6_pages": [
+          46
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 41. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.vmi.edu/wp-content/uploads/2026/06/CDS-2025-26-Tuition-Update.pdf",
+          "page": 23,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1090,
+            "p50": 1200,
+            "p75": 1280
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 550,
+            "p50": 610,
+            "p75": 640
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 520,
+            "p50": 580,
+            "p75": 620
           },
-          "submission_percent": null,
+          "submission_percent": 3.4,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -8783,15 +8826,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Transcript with updated grades, school report, counselor recommendation and one core academic teacher recommendation. Check English proficiency rules."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
           "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -9439,39 +9483,41 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.southwestern.edu/live/files/12110-sucds2025-2026031726pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 32,
+        "average_institutional_aid_usd": 36839,
+        "total_institutional_aid_usd": 1178863,
+        "h6_pages": [
+          21
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 18. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.southwestern.edu/live/files/12110-sucds2025-2026031726pdf",
+          "page": 8,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1170,
+            "p50": 1250,
+            "p75": 1340
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 590,
+            "p50": 640,
+            "p75": 690
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 560,
+            "p50": 610,
+            "p75": 670
           },
-          "submission_percent": null,
+          "submission_percent": 46,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -9911,15 +9957,18 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
-        "financial": [],
+        "status": "partial",
+        "admission": [
+          "Secondary transcript and English proficiency results. Drew considers waivers individually."
+        ],
+        "financial": [
+          "For limited need-based funding, submit the International Student Financial Aid Application."
+        ],
         "visa": [],
         "source_urls": [
-          "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/",
           "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -10676,15 +10725,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "High school transcript. After EA II, include fall grades or a midyear report when available."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://www.austincollege.edu/details/~board/admissions-aid/post/appropriate-deadlines",
-          "https://www.austincollege.edu/admission/apply"
+          "https://www.austincollege.edu/admission/apply/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -11479,15 +11529,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Submit official original transcripts or notarized attested copies."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://central.edu/international/apply/",
-          "https://central.edu/international/apply/"
+          "https://central.edu/international/admission-requirements/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -13581,16 +13632,16 @@
       "target_entry_term": "Fall 2027",
       "ed_i": "Not verified",
       "ed_ii": "Not verified",
-      "ea_i": "Not verified",
+      "ea_i": "Nov 1",
       "ea_ii": "Not verified",
-      "regular_or_other": "Not verified",
+      "regular_or_other": "Feb 15 priority (general first-year)",
       "international_funding": "International funding eligibility and current award terms have not yet been fully verified. Do not assume general scholarships apply to international students.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "Not verified",
       "scholarship_priority_or_supplement_deadline": "Not verified",
-      "deadline_source": "https://www.hcc-nd.edu/",
+      "deadline_source": "https://www.hcc-nd.edu/first-year-applicants/",
       "international_aid_source": "https://www.hcc-nd.edu/",
-      "cycle_evidence": "New expansion record. Listing position confirmed; a complete current-cycle admissions and funding review remains pending.",
+      "cycle_evidence": "First-year calendar checked December 18, 2026. Confirm international timing and entry year.",
       "verification_status": "Review — expansion research incomplete",
       "notes": "Niche listing position is shown, not an independently verified numeric ranking badge. Official source is a research starting point; missing dates and figures are not zero or evidence that a round or aid program is unavailable.",
       "checked_date": "2026-12-15",
@@ -13635,15 +13686,19 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
-        "financial": [],
+        "status": "partial",
+        "admission": [
+          "Official high school transcript. Check the international English proficiency and credential evaluation rules."
+        ],
+        "financial": [
+          "Certification of Finances with supporting evidence required. International admission is need-aware."
+        ],
         "visa": [],
         "source_urls": [
-          "https://www.hcc-nd.edu/",
-          "https://www.hcc-nd.edu/"
+          "https://www.hcc-nd.edu/international-applicants/",
+          "https://www.hcc-nd.edu/first-year-applicants/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -13657,7 +13712,14 @@
         "source_url": null,
         "checked_date": null
       },
-      "decision_dates": {},
+      "decision_dates": {
+        "ea_i": {
+          "date": "Before the end of November",
+          "source_url": "https://www.hcc-nd.edu/first-year-applicants/",
+          "checked_date": "2026-12-18",
+          "cycle_note": "Confirm entry year."
+        }
+      },
       "resources": {},
       "source_check": {
         "date": "2026-12-18",
@@ -14191,39 +14253,41 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "dates_transcribed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.agnesscott.edu/assets/documents/institutional-research/cds_2025_2026.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 12,
+        "average_institutional_aid_usd": 36568,
+        "total_institutional_aid_usd": 438821,
+        "h6_pages": [
+          25
+        ],
+        "checked_date": "2026-12-18",
+        "note": "H1 year selection on page 23. H6 covers aided nonresident undergraduates.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.agnesscott.edu/assets/documents/institutional-research/cds_2025_2026.pdf",
+          "page": 10,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1098,
+            "p50": 1220,
+            "p75": 1280
           },
           "reading_writing": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 570,
+            "p50": 645,
+            "p75": 673
           },
           "math": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 510,
+            "p50": 580,
+            "p75": 613
           },
-          "submission_percent": null,
+          "submission_percent": 29,
           "international_only_status": "Not independently published/verified in this research"
         }
       },
@@ -18339,15 +18403,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "Unofficial transcripts accepted for admission review. Arrange an official final transcript."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://svu.edu/",
-          "https://svu.edu/"
+          "https://svu.edu/admissions/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,
@@ -18528,15 +18593,16 @@
         }
       },
       "documents": {
-        "status": "not_reviewed",
-        "admission": [],
+        "status": "partial",
+        "admission": [
+          "University-wide guidance includes high school transcripts and applicable final examination results. Confirm NYC program eligibility and campus requirements separately."
+        ],
         "financial": [],
         "visa": [],
         "source_urls": [
-          "https://admissions.northeastern.edu/academics/specialized-entry-programs/admissions-deadlines-decisions/",
-          "https://admissions.northeastern.edu/academics/specialized-entry-programs/admissions-deadlines-decisions/"
+          "https://admissions.northeastern.edu/application-information/international-applicants/"
         ],
-        "note": "College-specific document checklist has not yet been fully transcribed. Use the linked official admission and international aid instructions; a general planning checklist is not a substitute."
+        "note": "Partial first-year requirements checked December 18, 2026. Check the source for exceptions."
       },
       "financial_planning": {
         "published_contribution_usd": null,

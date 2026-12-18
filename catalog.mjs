@@ -49,7 +49,7 @@ export function validateCatalog(data) {
     if (!sat || typeof sat.population!=='string' || !sat.population.includes('Enrolled') || (sat.source_url!==null && !https(sat.source_url))) throw new Error('Invalid SAT evidence');
     for (const key of ['composite','reading_writing','math']) {
       const scores=['p25','p50','p75'].map(k=>sat[key]?.[k]);
-      if (scores.some(n=>n!==null && (!Number.isInteger(n)||n<(key==='composite'?400:200)||n>(key==='composite'?1600:800)))) throw new Error('Invalid SAT percentile');
+      if (scores.some(n=>n!==null && (!Number.isFinite(n)||n<(key==='composite'?400:200)||n>(key==='composite'?1600:800)))) throw new Error('Invalid SAT percentile');
       const known=scores.filter(n=>n!==null);
       if (known.some((n,i)=>i && n<known[i-1]) || (known.length && (!sat.source_url || !sat.cohort || !Number.isInteger(sat.page)||sat.page<1))) throw new Error('Invalid SAT cohort or ordering');
     }

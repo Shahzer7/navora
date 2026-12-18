@@ -93,3 +93,42 @@ body{background:radial-gradient(ellipse 55% 600px at 90% 9%,#e9d6f375,transparen
 .applicant-guide summary+p{margin-top:12px}
 .applicant-guide a{font-size:13px}
 .applicant-guide .deadline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Directory and profile */
+.introduction{min-height:0;grid-template-columns:1fr 25%;padding:20px 0;gap:0}
+.introduction h1{font-size:clamp(40px,5vw,68px);margin:0}
+.introduction h1 br{display:none}
+.introduction h1 em{margin-left:.22em}
+.introduction .edition{margin:0 0 10px}
+.introduction .glass-garden{height:155px;width:100%}
+.introduction .glass-garden .sculpture{width:155px;height:155px;max-width:100%;object-fit:contain}
+.introduction .glass-disc,.introduction .garden-orbit{display:none}
+.directory{padding-top:15px}
+.results-column{display:flex;flex-direction:column;min-width:0}
+.results-column .research-note{order:4;margin-top:20px}
+.view-description:empty{display:none}
+.results-heading{margin-bottom:18px}
+.college-grid{gap:16px}
+.college-card{cursor:pointer;position:relative;background:#fff;border-radius:18px;padding:21px;border-color:#e5deed;box-shadow:0 3px 10px #402b6106}
+.college-card:is(:hover,:focus-within){border-color:#ac8dcc;box-shadow:0 8px 22px #45296712}
+.college-card .college-name{display:block;min-height:56px;padding:0 32px 0 57px}
+.college-card .rank{position:absolute;right:18px;top:20px;color:#735f87}
+.college-card .rank:before{content:'#'}
+.college-card .college-title{font-size:clamp(21px,1.8vw,26px);letter-spacing:-.4px;transform:none}
+.college-card .campus-mark{position:absolute;left:20px;top:21px;width:43px;height:43px;background-size:contain;border-radius:5px}
+.college-card .college-title{position:static}
+.college-card .college-location,.college-card .review-label,.college-card .card-merit,.card-bottom,.card-dates dt{font-size:12px}
+.college-card .review-label{margin:4px 0}
+.college-card .card-dates{margin:18px 0 14px;padding-top:15px;border-top:1px solid #eee9f3;gap:10px}
+.card-dates div:nth-child(2){grid-column:auto}
+.card-dates dd{font-weight:600}
+.college-card .card-bottom{border:0;padding-top:0}
+.funding-focus{background:#f2ebfc;padding:20px;border-radius:18px;margin:16px 0;line-height:1.65;font-size:14px}
+#college-content .funding-focus h3{margin:0 0 10px;font:26px 'Navora Editorial',Georgia,serif}
+.award{display:grid;gap:3px;padding:14px 0;margin-bottom:10px;border-top:1px solid #d9cae8;font-size:12px}
+.award strong{font:32px 'Navora Editorial',Georgia,serif;color:#553476}
+#family-cost{display:grid;gap:12px;margin:16px 0;font-size:14px}
+#family-cost input{display:block;width:100%;padding:11px;border:1px solid #cbb5dc;border-radius:10px;font-size:16px;margin-top:5px}
+#family-cost output{font-weight:600}
+#family-cost button{justify-self:start}
+@media(max-width:720px){.introduction h1 br{display:block}.introduction h1 em{margin:0}.introduction .glass-garden,.introduction .glass-garden .sculpture{height:116px}.introduction .hero-side{width:100%}.college-card .college-title{font-size:23px}.college-card{padding:18px}.college-card .college-name{padding-left:52px}.college-card .campus-mark{left:16px;width:40px;height:40px}.tracker-head{flex-wrap:wrap}.tracker-fields>*{min-width:0}}

@@ -50,7 +50,7 @@ assert.ok(fallback.includes('https://www.transy.edu/1780/2026/10/thinking-about-
 console.log('Passed: December 15 evidence, retained source conflicts, international ED II caveat and fallback source parity.');
 
 assert.equal(selectColleges(colleges,{...empty,shortlist:true},new Set([200])).map(c=>c.rank)[0],200);
-assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,15);
+assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,25);
 assert.equal(selectColleges(colleges,{...empty,query:'Knox'},new Set())[0].ea_ii,'Dec 1');
 assert.equal(colleges.find(c=>c.rank===128).regular_or_other,'Jan 15; then rolling');
 assert.equal(colleges.find(c=>c.rank===104).ea_ii,'Dec 1');
@@ -59,7 +59,7 @@ assert.equal(colleges.find(c=>c.rank===169).regular_or_other,'Not applicable —
 assert.equal(colleges.find(c=>c.rank===200).cds.average_institutional_aid_usd,null);
 assert.equal(colleges[0].cds.aid_year,'2025–26');
 assert.equal(colleges[0].cds.sat.cohort,'Fall 2026');
-assert.equal(usdCount(),15);
+assert.equal(usdCount(),25);
 function usdCount(){return colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length;}
 assert.equal(fundingGap(100000,20000,5000),75000);
 assert.equal(fundingGap(50000,60000),0);
@@ -104,3 +104,6 @@ console.log('Passed: verified city filtering, closure exclusion, safe tracker re
 
 assert.equal(colleges[10].cds.sat.composite.p50,1500);
 for(const c of colleges)for(const url of Object.values(c.resources))assert.equal(new URL(url).protocol,'https:');
+
+assert.equal(colleges[40].cds.sat.composite.p25,1352.5);
+assert.equal(aidMismatch(colleges[65].cds),true);
