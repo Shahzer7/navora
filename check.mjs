@@ -126,3 +126,14 @@ for(const {english:e} of englishProfiles){
 assert.equal(colleges.find(c=>c.rank===79).english.duolingo,'Not accepted');
 assert.equal(colleges.find(c=>c.rank===5).english.policy,'Optional testing');
 assert.equal(colleges.find(c=>c.rank===1).english.toefl,'5/6 or 100/120');
+
+assert.equal(englishProfiles.filter(c=>c.english.waiver).length,data.metadata.english_waiver_notes);
+for(const c of colleges){
+  const e=c.english||c.english_review;
+  assert.ok(e.checked && e.url);
+  for(const url of [e.url,e.waiver_url,e.additional_url].filter(Boolean))assert.equal(new URL(url).protocol,'https:');
+}
+assert.equal(colleges.find(c=>c.rank===106).english.duolingo,'Unverified');
+assert.equal(colleges.find(c=>c.rank===188).english.duolingo,'105');
+assert.match(colleges.find(c=>c.rank===143).english.note,/catalog/);
+assert.match(colleges.find(c=>c.rank===183).english.waiver,/Historical/);

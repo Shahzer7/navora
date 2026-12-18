@@ -75,7 +75,8 @@
       "decision_calendar_count": 42,
       "note": "Locations from official postal addresses. Notifications separate from application deadlines; unversioned calendar dates require entry-year confirmation."
     },
-    "english_profiles": 195
+    "english_profiles": 197,
+    "english_waiver_notes": 107
   },
   "colleges": [
     {
@@ -213,9 +214,10 @@
         "ielts": "7.5",
         "duolingo": "130",
         "policy": "Minimum scores",
-        "note": "IELTS Academic. DET must use the 160-point version. Check the English-medium school exception.",
+        "note": "IELTS Academic. DET must use the 160-point version.",
         "url": "https://www.hmc.edu/admission/apply/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Apply first. Harvey Mudd waives the requirement if English is your school’s primary teaching language."
       }
     },
     {
@@ -349,7 +351,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://emergency.pomona.edu/admissions/apply/international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing is required when English is not the primary teaching language at your school."
       }
     },
     {
@@ -498,7 +501,8 @@
         "policy": "Recommended scores",
         "note": "TOEFL Essentials is excluded.",
         "url": "https://claremontmckenna.edu/admission/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "CMC requires scores if English is not your first language or your school has not taught primarily in English for at least three years."
       }
     },
     {
@@ -635,7 +639,8 @@
         "policy": "Typical scores",
         "note": "These scores describe successful applicants. Other evidence is possible.",
         "url": "https://www.wlu.edu/admissions/apply/for-international-applicants/english-proficiency-policy",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants can demonstrate proficiency through other methods listed by Washington and Lee."
       }
     },
     {
@@ -777,7 +782,8 @@
         "policy": "Optional testing",
         "note": "Submitted scores cannot be removed.",
         "url": "https://www.bowdoin.edu/admissions/apply/international-students/index.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "English testing is optional. No waiver is needed."
       }
     },
     {
@@ -1122,7 +1128,8 @@
         "policy": "Recommended scores",
         "note": "Send DET through Duolingo. Have the testing agency or school counselor send IELTS or TOEFL results.",
         "url": "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Davidson lists three routes including a country where English is official, IB Diploma English A, or four years of high school in the US. SAT and ACT do not qualify."
       }
     },
     {
@@ -1257,7 +1264,8 @@
         "policy": "Recommended scores",
         "note": "Cambridge English C1 Advanced is another option.",
         "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "No test if English is your native language or all high school classes were in English for the full three or four years."
       }
     },
     {
@@ -1376,7 +1384,9 @@
         "policy": "Recommended scores",
         "note": "Strongly recommended for applicants required to provide proof. Use IELTS Academic.",
         "url": "https://www.amherst.edu/admission/apply/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Two most recent secondary years at an English-medium school can qualify. Use the Amherst supplement or applicant portal as directed.",
+        "waiver_url": "https://www.amherst.edu/admission/apply/international?a11y=1"
       }
     },
     {
@@ -1489,7 +1499,8 @@
         "policy": "Minimum scores",
         "note": "Hamilton recommends 5.5 on the newer TOEFL scale.",
         "url": "https://www.hamilton.edu/admission/apply/international/english-language-proficiency",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Use the applicant portal checklist to request a waiver based on English-medium secondary education. Hamilton may still request proof."
       }
     },
     {
@@ -1629,9 +1640,10 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Optional testing",
-        "note": "Wellesley does not require a language exam for admission.",
+        "note": "",
         "url": "https://www.wellesley.edu/admission-aid/faqs",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "No waiver needed for admission. English exams are optional."
       }
     },
     {
@@ -1870,7 +1882,8 @@
         "policy": "Accepted tests",
         "note": "Vassar excludes TOEFL Essentials.",
         "url": "https://www.vassar.edu/admission/apply/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit scores if English was not the primary language of instruction for the last three years of secondary school."
       }
     },
     {
@@ -2014,7 +2027,8 @@
         "policy": "Typical scores",
         "note": "Barnard does not consider TOEFL MyBest scores.",
         "url": "https://barnard.edu/admissions/internationalstudents",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Routes include English as a first language, English instruction throughout secondary school, an English-taught IB Diploma or A Levels, or SAT reading and writing of at least 700. ACT English or Reading 29 also qualifies."
       }
     },
     {
@@ -2154,7 +2168,8 @@
         "policy": "Recommended scores",
         "note": "TOEFL and IELTS may be self-reported in the Trinity application portal.",
         "url": "https://trinity.edu/admissions-and-aid/guides-and-resources/guide-international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Request in the portal. Routes include English as a first language and main home or national language, or four consecutive final school years in English. English support courses during those years disqualify applicants."
       }
     },
     {
@@ -2282,9 +2297,10 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Required in some cases",
-        "note": "Required if English is neither your first language nor your current teaching language. Self-reporting and TOEFL MyBest are accepted.",
+        "note": "Self-reporting and TOEFL MyBest are accepted.",
         "url": "https://afa.colby.edu/apply/requirements/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if neither your first language nor current teaching language is English."
       }
     },
     {
@@ -2419,7 +2435,8 @@
         "policy": "Competitive scores",
         "note": "Check the waiver criteria before booking a test.",
         "url": "https://www.admission.richmond.edu/process/international/english-proficiency.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Options include ACT English 28, SAT reading and writing 660, four rigorous English-medium secondary years, or qualifying AP, IB or A-level English grades."
       }
     },
     {
@@ -2570,9 +2587,10 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Required in some cases",
-        "note": "Required if English is neither your native language nor the primary language of secondary instruction. Submit official results.",
+        "note": "",
         "url": "https://www.bates.edu/admission/apply/optional-testing/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if English is neither your native language nor your secondary school’s main language of instruction."
       }
     },
     {
@@ -2713,9 +2731,10 @@
         "ielts": "7",
         "duolingo": "130",
         "policy": "Minimum scores",
-        "note": "Required if English is not the primary language of secondary instruction. The testing agency must send scores. SAT results do not qualify for a waiver.",
+        "note": "Scores must come directly from the testing agency.",
         "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "English-medium secondary instruction is the relevant exception. SAT results alone do not qualify."
       }
     },
     {
@@ -2837,7 +2856,9 @@
         "policy": "Minimum scores",
         "note": "Use IELTS Academic.",
         "url": "https://www.haverford.edu/admission/applying/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if English is not your first language and you have never attended an English-medium secondary school.",
+        "waiver_url": "https://www.haverford.edu/admission/applying/application-instructions"
       }
     },
     {
@@ -2980,7 +3001,8 @@
         "policy": "Recommended scores",
         "note": "Carleton describes these as preparation benchmarks.",
         "url": "https://www.carleton.edu/admissions/apply/steps/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit results if you neither speak English at home nor studied in English for the last four years."
       }
     },
     {
@@ -3087,7 +3109,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://www.wabash.edu/admissions/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Wabash reviews requests individually after receiving all other application materials and may still request scores."
       }
     },
     {
@@ -3215,7 +3238,9 @@
         "policy": "Typical scores",
         "note": "IELTS is preferred at 7 or above. DET shows the previous middle 50%, not a cutoff.",
         "url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Grinnell’s FAQ says it does not waive language scores when required.",
+        "waiver_url": "https://www.grinnell.edu/admission/apply/international/faq"
       }
     },
     {
@@ -3324,7 +3349,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/deadlines-requirements/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing is required unless English is the primary language of secondary instruction."
       }
     },
     {
@@ -3596,7 +3622,8 @@
         "policy": "Typical scores",
         "note": "Reed describes these as scores it typically sees.",
         "url": "https://www.reed.edu/admission-aid/how-to-apply/international.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Document attendance at an English-medium school or program to meet the requirement without testing."
       }
     },
     {
@@ -3705,7 +3732,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Have your counselor or school official email a written request to admissions@bucknell.edu. Approval is discretionary."
       }
     },
     {
@@ -3816,7 +3844,8 @@
         "policy": "Accepted tests",
         "note": "Smith also accepts PTE. Check its exemption criteria.",
         "url": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Possible exemptions include English as a first language or English-medium instruction throughout secondary school."
       }
     },
     {
@@ -4053,9 +4082,10 @@
         "ielts": "7",
         "duolingo": "130",
         "policy": "Typical scores",
-        "note": "Request a waiver form if English is your first language or you studied in English for the past three years.",
+        "note": "Email admissions@lafayette.edu to request the form.",
         "url": "https://admissions.lafayette.edu/apply/international-students/international-student-faq/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Request the waiver form from admissions if English is your first language or you studied in English for the last three years."
       }
     },
     {
@@ -4182,7 +4212,8 @@
         "policy": "Minimum scores",
         "note": "Cambridge Advanced 180 is another option.",
         "url": "https://www.furman.edu/admissions-aid/apply/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A signed school letter or school email can confirm English-medium instruction. Furman also lists citizenship exemptions."
       }
     },
     {
@@ -4290,9 +4321,10 @@
         "ielts": "6.5",
         "duolingo": "120",
         "policy": "Minimum scores",
-        "note": "Automatically waived if English is your first language or primary language of instruction.",
+        "note": "",
         "url": "https://wp.stolaf.edu/international-applications/checklist/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Automatic if English is your first language or main language of instruction."
       }
     },
     {
@@ -4421,7 +4453,8 @@
         "policy": "Typical scores",
         "note": "Mount Holyoke reports averages and sets no minimum.",
         "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission/english-proficiency-requirements",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Mount Holyoke considers US high school since grade 9 or English-medium high school abroad since grade 9. Bilingual academic instruction does not qualify under that route."
       }
     },
     {
@@ -4523,6 +4556,11 @@
           "https://www.thomasaquinas.edu/financialaid/how-apply-financial-aid/international-students",
           "https://www.thomasaquinas.edu/"
         ]
+      },
+      "english_review": {
+        "url": "https://www.thomasaquinas.edu/admissions/apply/standardized-testing",
+        "checked": "2026-12-18",
+        "note": "The standardized testing page did not establish English exam requirements. Ask admissions before booking a test."
       }
     },
     {
@@ -4660,7 +4698,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A waiver is possible for a first language of English or English-medium high school instruction."
       }
     },
     {
@@ -4809,7 +4848,9 @@
         "policy": "Minimum scores",
         "note": "Pitzer also lists a first-semester course requirement at TOEFL 5 (formerly 100), IELTS 7 or DET 130. Confirm placement with admissions.",
         "url": "https://www.pitzer.edu/admission-aid/how-apply/international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit Pitzer’s online waiver form with your reason and a PDF showing English skills, such as graded high school writing.",
+        "waiver_url": "https://www.pitzer.edu/admission-aid/how-apply/international-students/english-language-test-waiver-request"
       }
     },
     {
@@ -4924,13 +4965,15 @@
         "checked": "2026-12-18"
       },
       "english": {
-        "toefl": "Accepted",
-        "ielts": "Accepted",
-        "duolingo": "Accepted",
-        "policy": "Accepted tests",
+        "toefl": "80/120",
+        "ielts": "6.5",
+        "duolingo": "115",
+        "policy": "Score guidance",
         "note": "Denison also considers English instruction, native language and an admission interview.",
-        "url": "https://denison.edu/campus/admission/international-applicants",
-        "checked": "2026-12-18"
+        "url": "https://catalog.denison.edu/catalog/admission-costs-financial-aid/",
+        "checked": "2026-12-18",
+        "additional_url": "https://denison.edu/campus/admission/international-applicants",
+        "waiver": "Denison considers requests individually after application."
       }
     },
     {
@@ -5065,7 +5108,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.oxy.edu/admission-aid/international-students/english-language-requirements",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing is required if English is not the main teaching language at your school."
       }
     },
     {
@@ -5187,7 +5231,8 @@
         "policy": "Score guidance",
         "note": "Check alternative ways to demonstrate proficiency.",
         "url": "https://www.wheaton.edu/admissions-cost-and-aid/undergraduate-admissions/apply-to-wheaton/apply-as-an-international-student",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Native speakers with citizenship in the UK, Ireland, Australia, Canada, New Zealand or the British West Indies are exempt."
       }
     },
     {
@@ -5300,7 +5345,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://www.rhodes.edu/admission-aid/international-student-admission/international-application-checklist",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Rhodes may waive testing for English-medium secondary schooling."
       }
     },
     {
@@ -5438,7 +5484,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/english-proficiency/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Applicants can request a waiver. Confirm eligibility with Sewanee."
       }
     },
     {
@@ -5782,13 +5829,14 @@
         "checked": "2026-12-18"
       },
       "english": {
-        "toefl": "Accepted",
-        "ielts": "Accepted",
-        "duolingo": "Accepted",
-        "policy": "Accepted tests",
+        "toefl": "5/6 or 100/120",
+        "ielts": "7",
+        "duolingo": "130",
+        "policy": "Recommended scores",
         "note": "Request delivery directly from the testing agency.",
         "url": "https://www.coloradocollege.edu/admission/apply/international-students.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "If exams are unavailable, email admission@coloradocollege.edu after applying with your full name and birth date to request removal. Exam fees are separate."
       }
     },
     {
@@ -6148,7 +6196,8 @@
         "policy": "Minimum scores",
         "note": "Minimum subscores are 18 for TOEFL, 6 for IELTS and 100 for DET.",
         "url": "https://hope.edu/admissions/international-students.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Two or more years of English-medium secondary school may qualify. Hope may still require TOEFL or IELTS."
       }
     },
     {
@@ -6369,7 +6418,8 @@
         "policy": "Competitive scores",
         "note": "",
         "url": "https://www.gettysburg.edu/admissions-aid/admissions/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if English is not your first language or you have less than two years of classroom instruction in English."
       }
     },
     {
@@ -6485,7 +6535,8 @@
         "policy": "Recommended scores",
         "note": "Recommended section scores are 5.5 for TOEFL and 6.5 for IELTS.",
         "url": "https://www.trincoll.edu/admissions/international-admissions/english-proficiency-exams/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "One route is a final IB grade of 5 or higher in an SL or HL English class. See Trinity for other qualifying credentials."
       }
     },
     {
@@ -6594,7 +6645,8 @@
         "policy": "Recommended scores",
         "note": "Include the DET interview.",
         "url": "https://www.dickinson.edu/info/20045/admissions/1176/international_student_admissions_information",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A route requires three successful high school years with all subjects except modern languages taught in standard English. ESL classes do not qualify."
       }
     },
     {
@@ -6704,7 +6756,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.lakeforest.edu/admissions/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Submit a proficiency waiver request after applying.",
+        "waiver_url": "https://apply.lakeforest.edu/register/first-year-application"
       }
     },
     {
@@ -6933,7 +6987,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.brynmawr.edu/admissions-aid/apply/admissions-policies",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Request approval for native English or fully English-medium grades 9–12, except second languages. Bilingual and dual curricula do not qualify under this route."
       }
     },
     {
@@ -7170,7 +7225,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.centre.edu/admission-aid/international-applicants/international-admission-requirements",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "An English-taught high school curriculum such as IB or Cambridge A Levels may qualify on request."
       }
     },
     {
@@ -7280,9 +7336,10 @@
         "ielts": "Accepted",
         "duolingo": "Unverified",
         "policy": "Accepted tests",
-        "note": "Required when English is neither your native language nor the language of your school.",
+        "note": "",
         "url": "https://www.stlawu.edu/applying-st-lawrence/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if English is not your native language and you do not attend an English-speaking school."
       }
     },
     {
@@ -7501,9 +7558,10 @@
         "ielts": "Unverified",
         "duolingo": "Unverified",
         "policy": "Minimum scores",
-        "note": "Official TOEFL required for students from non-English-speaking countries.",
+        "note": "Official scores required.",
         "url": "https://www.spelman.edu/admissions/applying-to-spelman/international-students.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "The TOEFL requirement applies to students from non-English-speaking countries."
       }
     },
     {
@@ -7609,7 +7667,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://allegheny.edu/apply/international-students/how-to-apply/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "US high school attendance or English-medium secondary instruction may qualify.",
+        "waiver_url": "https://allegheny.edu/apply/international-students/"
       }
     },
     {
@@ -7724,7 +7784,8 @@
         "policy": "Score guidance",
         "note": "",
         "url": "https://morris.umn.edu/admissions/apply/apply-international-student/english-language-proficiency",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "The exam request applies to non-native English speakers."
       }
     },
     {
@@ -8069,7 +8130,8 @@
         "policy": "Minimum scores",
         "note": "IELTS requires 5 in each area. SAT 980 or ACT 19 can also satisfy the testing requirement.",
         "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "All applicants must submit an accepted test. SAT or ACT can satisfy the requirement instead of an English exam."
       }
     },
     {
@@ -8183,7 +8245,8 @@
         "policy": "Score guidance",
         "note": "TOEFL minimum 4 on the new scale, with 4.5 recommended. Check waiver eligibility in Optional Materials.",
         "url": "https://www2.hws.edu/admissions/apply/international-students.aspx",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "See the English Proficiency Waiver Request under Optional Materials."
       }
     },
     {
@@ -8409,7 +8472,8 @@
         "policy": "Score guidance",
         "note": "",
         "url": "https://gustavus.edu/admission-aid/apply/international-student-admission",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Check the published country and region list for native English speaker exemptions."
       }
     },
     {
@@ -8518,7 +8582,8 @@
         "policy": "Recommended scores",
         "note": "Check equivalent scores directly with Wooster.",
         "url": "https://wooster.edu/admissions/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Contact global@wooster.edu about alternatives such as predicted IB grades or three AP scores including English Language or Literature."
       }
     },
     {
@@ -8633,13 +8698,14 @@
         "checked": "2026-12-18"
       },
       "english": {
-        "toefl": "Accepted",
-        "ielts": "Accepted",
-        "duolingo": "Accepted",
-        "policy": "Accepted tests",
-        "note": "",
+        "toefl": "106–112/120",
+        "ielts": "7.5–8.5",
+        "duolingo": "120–140",
+        "policy": "Historical ranges",
+        "note": "Middle 50% of admitted international applicants on a page referencing fall 2025. These are not cutoffs.",
         "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/first-year-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Proof is required if English is not your first language or your secondary school does not teach primarily in English."
       }
     },
     {
@@ -8756,9 +8822,10 @@
         "ielts": "6.5",
         "duolingo": "105",
         "policy": "Recommended scores",
-        "note": "Check the language of instruction exception.",
+        "note": "",
         "url": "https://www.pugetsound.edu/admission/international-students/first-year-international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if English is not the main language of instruction."
       }
     },
     {
@@ -9002,7 +9069,8 @@
         "policy": "Accepted tests",
         "note": "PTE Academic is another option.",
         "url": "https://www.fandm.edu/apply/international-student-admission/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "One route is three years of schooling with English as the main language in every course. IB options are listed separately."
       }
     },
     {
@@ -9127,7 +9195,8 @@
         "policy": "Typical scores",
         "note": "Approximate scores.",
         "url": "https://www.conncoll.edu/admission/international-applicants/faq/index.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "After applying, request the form if you speak English natively at home or completed three full years at an English-medium high school."
       }
     },
     {
@@ -9367,7 +9436,8 @@
         "policy": "Minimum scores",
         "note": "TOEFL also requires 4 per section.",
         "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/application-checklist/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "DePauw grants automatic waivers for the listed countries and regions. Check the official list."
       }
     },
     {
@@ -9485,7 +9555,7 @@
       "english": {
         "toefl": "80/120",
         "ielts": "6",
-        "duolingo": "Unverified",
+        "duolingo": "105",
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.transy.edu/admission/international-student-applications/",
@@ -9967,7 +10037,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://snc.edu/admission/apply/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Provide a counselor letter or school profile confirming English as the teaching language."
       }
     },
     {
@@ -10196,9 +10267,10 @@
         "ielts": "Accepted",
         "duolingo": "Unverified",
         "policy": "Testing policy",
-        "note": "Non-native speakers must send official scores directly from the agency by the deadline, including students at English-medium schools.",
+        "note": "Official results must arrive directly from the agency by the admission deadline.",
         "url": "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Non-native speakers must submit scores even if they attend an English-medium school or live in the US."
       }
     },
     {
@@ -10319,7 +10391,9 @@
         "policy": "Minimum scores",
         "note": "Full admission. Minimum writing scores are 4 on the new TOEFL, 20 on the old scale or 6.5 on IELTS.",
         "url": "https://linfield.edu/ipo/international-students/elcp/test-score.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "At least two years of study entirely in English except foreign language classes can qualify.",
+        "waiver_url": "https://linfield.edu/admission/international/faqs.html"
       }
     },
     {
@@ -10455,7 +10529,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://willamette.edu/admissions/international/college",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Admissions may waive the exam for English-medium secondary or postsecondary study."
       }
     },
     {
@@ -10593,7 +10668,8 @@
         "policy": "Minimum scores",
         "note": "Self-reported language scores are not accepted.",
         "url": "https://www.scrippscollege.edu/admission/apply/international-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A first language of English or a school teaching primarily in English may qualify."
       }
     },
     {
@@ -11201,7 +11277,8 @@
         "policy": "Score guidance",
         "note": "TOEFL 84 is recommended. IELTS bands should be at least 6. Check DET section thresholds and alternate placement rules.",
         "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/english-language-proficiency/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Options include two years at a secondary school in an English-speaking country or a full IB diploma with predicted English A1 or A2 of 5 or above."
       }
     },
     {
@@ -11313,9 +11390,10 @@
         "ielts": "Accepted",
         "duolingo": "Accepted",
         "policy": "Accepted tests",
-        "note": "Drew considers waiver requests individually.",
+        "note": "",
         "url": "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Drew considers requests individually."
       }
     },
     {
@@ -11788,7 +11866,8 @@
         "policy": "Score guidance",
         "note": "New TOEFL requires 4.5 per section. Older section minimums are reading 20, listening 22, speaking 20 and writing 24. IELTS requires at least 6.5 per band.",
         "url": "https://www.smcm.edu/admissions/how-to-apply/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Native English or four consecutive secondary years in an English-speaking country with English instruction and no ESL or language support can qualify."
       }
     },
     {
@@ -11911,7 +11990,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.anselm.edu/admission/apply/international-applicants/international-first-year-applicants",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Proof is required if English is not your native language or the school’s main teaching language."
       }
     },
     {
@@ -12377,7 +12457,8 @@
         "policy": "Minimum scores",
         "note": "SAT 1000 is another option.",
         "url": "https://usa.blc.edu/admissions-en/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Transfer applicants from US colleges may qualify after transcript review."
       }
     },
     {
@@ -12591,7 +12672,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.owu.edu/admission/apply/international-students/english-language-proficiency/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Check the country list. Routes include English-medium instruction in a listed home country or four years of secondary school in a listed country."
       }
     },
     {
@@ -12699,7 +12781,8 @@
         "policy": "Minimum scores",
         "note": "Minimum 4 in each section on the new TOEFL.",
         "url": "https://www.beloit.edu/admission/apply/international-applicants/english-proficiency/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Request a waiver on the applicant status page after at least three years of English-medium instruction."
       }
     },
     {
@@ -12802,13 +12885,14 @@
         ]
       },
       "english": {
-        "toefl": "71/120",
+        "toefl": "4/6 or 71/120",
         "ielts": "6",
-        "duolingo": "Unverified",
+        "duolingo": "100",
         "policy": "Minimum scores",
         "note": "Standard admission.",
-        "url": "https://www.concordiacollege.edu/admission/international-students/how-to-apply/",
-        "checked": "2026-12-18"
+        "url": "https://www.concordiacollege.edu/admission/international-students/how-to-apply/english-proficiency/",
+        "checked": "2026-12-18",
+        "additional_url": "https://www.concordiacollege.edu/admission/international-students/how-to-apply/"
       }
     },
     {
@@ -12914,7 +12998,7 @@
         "ielts": "6",
         "duolingo": "Unverified",
         "policy": "Minimum scores",
-        "note": "Traditional BA program. IELTS requires at least 5.5 per section.",
+        "note": "Standard BA entry requires at least 5.5 per IELTS section. DET 90 applies only to the ELAB bridge route with required ESL courses.",
         "url": "https://www.coe.edu/admission-cost/international-students/admission-plans.html",
         "checked": "2026-12-18"
       }
@@ -13022,7 +13106,8 @@
         "policy": "Score guidance",
         "note": "IELTS requires at least 5.5 per band. Check the country and school exemptions.",
         "url": "https://central.edu/international/admission-requirements/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A test is not required if English is your country’s only official language. Check additional schooling exceptions."
       }
     },
     {
@@ -13454,7 +13539,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://morehouse.edu/admissions/apply/international-freshmen",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Check whether English is the primary teaching language in the country of your secondary education."
       }
     },
     {
@@ -13559,7 +13645,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://franklincollege.edu/admissions-aid/international-student-admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Substantial coursework in English or an approved English program may qualify.",
+        "waiver_url": "https://franklincollege.edu/admissions-aid/apply/how-to-apply-as-an-international-student/"
       }
     },
     {
@@ -13776,7 +13864,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.eckerd.edu/admissions/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "First-language English speakers are exempt after two semesters of university coursework in English."
       }
     },
     {
@@ -13884,7 +13973,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://www.ic.edu/international/admissionrequirements",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Illinois College reviews English-language program completion individually."
       }
     },
     {
@@ -13997,7 +14087,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.bard.edu/admission/applying/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A waiver can be requested as part of your application."
       }
     },
     {
@@ -14105,7 +14196,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.ursinus.edu/admission/applying/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Testing applies if either your native language or teaching language is not English."
       }
     },
     {
@@ -14209,7 +14301,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.hollins.edu/admission-aid/international-students/first-year-international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "The 2026–27 catalog lists SAT reading and writing 610 or ACT English 26 for a waiver.",
+        "waiver_url": "https://registrar.press.hollins.edu/wp-content/uploads/sites/47/2026/04/Undergraduate-Catalog-2026_2027.pdf#page=43"
       }
     },
     {
@@ -14452,7 +14546,9 @@
         "policy": "Recommended scores",
         "note": "Wheaton accepts TOEFL MyBest. Include the DET interview.",
         "url": "https://www.wheatoncollege.edu/admission/international-students/international-faq/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Four years of English-medium high school may qualify. All courses except foreign language must be in standard English, not ESL. Submit your application and credentials first.",
+        "waiver_url": "https://wheatoncollege.edu/admission/apply/firstyear/"
       }
     },
     {
@@ -14584,7 +14680,8 @@
         "policy": "Score guidance",
         "note": "Saint Mary’s says these figures are not minimums.",
         "url": "https://www.saintmarys.edu/admission-aid/first-year-students/international-students/international-requirements",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Possible routes include attending a US institution throughout secondary school or living in a country where English is the primary language."
       }
     },
     {
@@ -14690,7 +14787,8 @@
         "policy": "Minimum scores",
         "note": "IELTS requires 6 in each area. A waiver may be requested.",
         "url": "https://www.centenary.edu/admission/how-to-apply/international-students/degree-seeking/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Request after 30 transferable semester hours at a regionally accredited US institution, including six in English excluding ESL and remedial courses."
       }
     },
     {
@@ -14815,7 +14913,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.susqu.edu/admission/apply/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "SU ELL graduates or students taught in English throughout high school may qualify."
       }
     },
     {
@@ -15032,7 +15131,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.monmouthcollege.edu/admission/apply/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "English-medium high school attendance may qualify."
       }
     },
     {
@@ -15347,7 +15447,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/international-frequently-asked-questions",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "One route is two consecutive full-time years of high school or university in the US or another country where English is the sole official language. Official transcripts are required.",
+        "waiver_url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/what-we-consider"
       }
     },
     {
@@ -15461,7 +15563,8 @@
         "policy": "Score guidance",
         "note": "",
         "url": "https://www.hcc-nd.edu/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Three recent years of education primarily in English may qualify."
       }
     },
     {
@@ -15567,9 +15670,10 @@
         "ielts": "6.5",
         "duolingo": "105",
         "policy": "Minimum scores",
-        "note": "Waived if English was the teaching language at your secondary school.",
+        "note": "",
         "url": "https://www.goucher.edu/become/international-students/exceptional-education/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Waived for students whose secondary school taught in English."
       }
     },
     {
@@ -15679,7 +15783,9 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://bcrc.mcla.edu/admission-aid/undergraduate-admission/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Prior English-medium study may qualify for review.",
+        "waiver_url": "https://www.cs.mcla.edu/admission-aid/undergraduate-admission/international-students/"
       }
     },
     {
@@ -15787,7 +15893,8 @@
         "policy": "Minimum scores",
         "note": "Minimum subscores are TOEFL 4 (formerly 17), IELTS 6 or DET 85.",
         "url": "https://www.albion.edu/admission/international/english-proficiency-requirements/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Albion waives the requirement for listed countries. Check the official country list."
       }
     },
     {
@@ -16005,7 +16112,8 @@
         "policy": "Minimum scores",
         "note": "SAT reading and writing of 480 is another option.",
         "url": "https://www.jcsu.edu/admissions/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Two transferable English composition credits at an accredited institution may qualify for a TOEFL waiver."
       }
     },
     {
@@ -16330,7 +16438,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.unca.edu/admission/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Four years living in an English-speaking country or attending an English-speaking high school may qualify."
       }
     },
     {
@@ -16442,7 +16551,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.hanover.edu/admission/international/apply/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Request a waiver through international@hanover.edu."
       }
     },
     {
@@ -16911,7 +17021,9 @@
         "policy": "Minimum scores",
         "note": "DET 100 may supplement TOEFL. Standalone DET requires 105.",
         "url": "https://go.aquinas.edu/_resources/images/2026-2027-Academic-Catalog.pdf#page=14",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Two or more years at an international secondary school teaching entirely in English usually qualifies.",
+        "waiver_url": "https://aquinas.edu/admissions/undergraduate/requirements.html"
       }
     },
     {
@@ -17015,13 +17127,14 @@
         ]
       },
       "english": {
-        "toefl": "80/120",
+        "toefl": "79/120 or 80/120",
         "ielts": "6.5",
-        "duolingo": "Unverified",
-        "policy": "Minimum scores",
-        "note": "",
-        "url": "https://catalog.guilford.edu/catalog/admission-fees/international-student-applications/",
-        "checked": "2026-12-18"
+        "duolingo": "105",
+        "policy": "Conflicting TOEFL scores",
+        "note": "Admissions lists 79 and the catalog lists 80. Confirm with Guilford before relying on 79.",
+        "url": "https://www.guilford.edu/admissions/international-students",
+        "checked": "2026-12-18",
+        "additional_url": "https://catalog.guilford.edu/catalog/admission-fees/international-student-applications/"
       }
     },
     {
@@ -17233,7 +17346,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.smcvt.edu/admission-aid/applysmc/languageproficiency/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "The college considers IB Diploma enrollment or English-medium schooling."
       }
     },
     {
@@ -17338,7 +17452,8 @@
         "policy": "Accepted tests",
         "note": "",
         "url": "https://www.cookman.edu/_migration/2026-04-06/admissionsaid/admissions/classifications/international.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Significant academic coursework in English may qualify for review."
       }
     },
     {
@@ -17654,7 +17769,8 @@
         "policy": "Minimum scores",
         "note": "The school gives a DET proficiency level rather than a numeric cutoff.",
         "url": "https://www.whittier.edu/admission/applying/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Options include English as a first language, SAT verbal 550 or ACT Reading or English 24."
       }
     },
     {
@@ -18644,9 +18760,10 @@
         "ielts": "6.5",
         "duolingo": "120",
         "policy": "Minimum scores",
-        "note": "TOEFL may be waived after four years of US high school or English instruction in all subjects except foreign languages.",
+        "note": "",
         "url": "https://www.emmanuel.edu/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "TOEFL may be waived for four years of US high school or English instruction in every subject except foreign languages."
       }
     },
     {
@@ -18965,7 +19082,9 @@
         "policy": "Typical scores",
         "note": "",
         "url": "https://www.bennington.edu/admissions/apply/applying-international-student",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Three years at a school teaching primarily in English can satisfy the requirement.",
+        "waiver_url": "https://www.bennington.edu/admissions/apply/application-requirements"
       }
     },
     {
@@ -19386,13 +19505,14 @@
         ]
       },
       "english": {
-        "toefl": "79/120",
-        "ielts": "Unverified",
-        "duolingo": "Unverified",
-        "policy": "Minimum scores",
+        "toefl": "4.5/6 or 79/120",
+        "ielts": ">6.5",
+        "duolingo": "110",
+        "policy": "Score guidance",
         "note": "",
         "url": "https://www.wittenberg.edu/admission/international",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "SAT verbal 600 or above exempts you from TOEFL."
       }
     },
     {
@@ -19705,7 +19825,8 @@
         "policy": "Score guidance",
         "note": "",
         "url": "https://www.houghton.edu/undergraduate/admission/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "At least two years of English-medium high school can meet the requirement."
       }
     },
     {
@@ -20135,9 +20256,10 @@
         "ielts": "Unverified",
         "duolingo": "Unverified",
         "policy": "Testing policy",
-        "note": "Official TOEFL scores required when English is not your primary language.",
+        "note": "",
         "url": "https://allenuniversity.edu/international-students",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "TOEFL applies if your primary language is not English."
       }
     },
     {
@@ -20245,7 +20367,8 @@
         "policy": "Testing policy",
         "note": "Rust lists TOEFL 540 without an iBT equivalent or two notarized English proficiency letters.",
         "url": "https://rustcollege.edu/admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "TOEFL is waived for US high school graduates, native English speakers, students taught in English and qualifying transfers with at least a year at an English-language college."
       }
     },
     {
@@ -20351,7 +20474,8 @@
         "policy": "Recommended scores",
         "note": "",
         "url": "https://www.bethanywv.edu/admissions-aid/apply-now/international-application/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Proof applies when English is not your native language and your secondary school did not teach in English."
       }
     },
     {
@@ -20880,7 +21004,9 @@
         "policy": "Typical scores",
         "note": "Northeastern university-wide estimates only. Confirm NYC requirements separately.",
         "url": "https://admissions.northeastern.edu/application-information/international-applicants/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Northeastern considers requests through Application Status Check. One route requires four consecutive full-time years immediately before enrollment in English, except foreign language courses. Confirm NYC eligibility.",
+        "waiver_url": "https://admissions.northeastern.edu/application-information/first-year-applicants/"
       }
     },
     {
@@ -21292,6 +21418,16 @@
         "pages_retrieved": [
           "https://usna.edu/Admissions/Apply/International-Candidates.php"
         ]
+      },
+      "english": {
+        "policy": "Historical guidance only",
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "url": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=124597901#page=1",
+        "checked": "2026-12-18",
+        "note": "The 2017 nomination cycle instructions mention TOEFL. Confirm current requirements with the nominating authority.",
+        "waiver": "Historical only. The nominee instructions allow consideration without TOEFL if English is your primary language. Spoken English certification by the defense attaché or diplomatic representative still applies."
       }
     },
     {
@@ -21605,6 +21741,15 @@
           "https://www.westpoint.edu/admissions",
           "https://www.westpoint.edu/"
         ]
+      },
+      "english": {
+        "policy": "Historical guidance only",
+        "toefl": "Unverified",
+        "ielts": "Unverified",
+        "duolingo": "Unverified",
+        "url": "https://www.dami.army.pentagon.mil/g2Docs/DAMI-FL/USMAInternationalProgram_2014.pdf#page=15",
+        "checked": "2026-12-18",
+        "note": "The 2014 instructions mention TOEFL. Confirm current requirements with the nominating authority."
       }
     },
     {
@@ -21712,9 +21857,9 @@
         "toefl": "4/6 or 80/120",
         "ielts": "Unverified",
         "duolingo": "115",
-        "policy": "Minimum scores",
-        "note": "",
-        "url": "https://www.soka.edu/admissions-aid/how-apply",
+        "policy": "Preferred scores",
+        "note": "Undergraduate preferences. Confirm accepted formats with Soka.",
+        "url": "https://catalog.soka.edu/applying-for-undergraduate-admission",
         "checked": "2026-12-18"
       }
     },
@@ -21817,11 +21962,12 @@
       "english": {
         "toefl": "70/120",
         "ielts": "6",
-        "duolingo": "Unverified",
+        "duolingo": "105",
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.brynathyn.edu/admissions/applying-to-bryn-athyn/index.html",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Four years at a school where English is the main teaching language may qualify."
       }
     },
     {
@@ -21941,6 +22087,11 @@
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
+      },
+      "english_review": {
+        "url": "https://www.coa.edu/admissions/apply/",
+        "checked": "2026-12-18",
+        "note": "The test-optional policy covers SAT and ACT. It does not establish an English exam waiver."
       }
     },
     {
@@ -22467,6 +22618,11 @@
           "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid",
           "https://www.pillar.edu/"
         ]
+      },
+      "english_review": {
+        "url": "https://www.pillar.edu/admission-aid/requirement-for-admission",
+        "checked": "2026-12-18",
+        "note": "The writing assessment does not establish a TOEFL, IELTS or DET requirement. Confirm with admissions."
       }
     },
     {
@@ -22786,7 +22942,8 @@
         "policy": "Minimum scores",
         "note": "",
         "url": "https://www.sbc.edu/admissions/apply/international/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "You may qualify if English is your first language or you attended an exclusively English-speaking school for at least four years."
       }
     },
     {
@@ -22998,7 +23155,8 @@
         "policy": "Testing policy",
         "note": "The school lists TOEFL 500 or an ESL score. Confirm the test format and current equivalent.",
         "url": "https://paine.edu/apply/international-students/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "A sufficient SAT score may waive TOEFL. Confirm the cutoff with Paine."
       }
     },
     {
@@ -23100,9 +23258,10 @@
         "ielts": "Unverified",
         "duolingo": "Unverified",
         "policy": "Testing policy",
-        "note": "Randall lists an English exam or an English language school transcript as proof. Check its native language and schooling rules.",
+        "note": "Randall lists an English exam or an English language school transcript as proof.",
         "url": "https://ru.edu/future-students/admissions/international-admissions/",
-        "checked": "2026-12-18"
+        "checked": "2026-12-18",
+        "waiver": "Randall considers native language and whether you have attended an English-speaking school for at least one year. Confirm individual eligibility."
       }
     }
   ]

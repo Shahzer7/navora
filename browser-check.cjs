@@ -15,6 +15,31 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('.college-card').count(),25);
   assert.equal(await page.locator('[download]').count(),0);
   assert.deepEqual(await page.locator('.college-card').first().locator('dt').allTextContents(),['ED I','ED II','EA I','EA II','RD']);
+  const pomona=page.locator('[data-college="2"]');
+  await page.evaluate(()=>document.fonts.ready);
+  assert.ok(await page.evaluate(()=>[...document.fonts].some(f=>f.family.includes('Navora Tulip')&&f.style==='normal'&&f.status==='loaded')));
+  assert.equal(await pomona.locator('xpath=ancestor::article').locator('.card-dates .round-off').count(),2);
+  const checkedMarks=new Set();
+  const markOffset=button=>{
+    const name=button.getBoundingClientRect();
+    const logo=button.querySelector('.campus-mark').getBoundingClientRect();
+    return [logo.left-name.left,logo.top-name.top,logo.width,logo.height];
+  };
+  await page.addStyleTag({content:'html{scroll-behavior:auto!important}'});
+  for(;;){
+    for(const button of await page.locator('.college-card .college-title').all()){
+      const rank=await button.getAttribute('data-college');
+      const start=await button.evaluate(markOffset);
+      await button.hover();
+      assert.deepEqual(await button.evaluate(markOffset),start,'Logo moved on hover at rank '+rank);
+      assert.ok(start[0]+start[2]<=0,'Logo overlaps title at rank '+rank);
+      checkedMarks.add(rank);
+    }
+    if(await page.locator('#next').isDisabled())break;
+    await page.locator('#next').click();
+  }
+  assert.equal(checkedMarks.size,200);
+  console.log('Passed hover and logo spacing checks for all 200 colleges.');
   await page.locator('#city').selectOption('Lewiston');
   await page.waitForSelector('[data-college="19"]');assert.equal(await page.locator('.college-card').count(),1);
   await page.locator('.college-card .card-dates dd').first().click();
@@ -22,6 +47,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('.filters .motif').count(),4);
   await page.locator('.plan-english summary').click();
   assert.match(await page.locator('.plan-english').innerText(),/Duolingo/);
+  assert.match(await page.locator('.language-waiver').innerText(),/native language/);
   const visa=page.locator('summary').filter({hasText:'Visa & I-20'});
   await visa.click();
   assert.match(await visa.locator('..').innerText(),/international office/);
