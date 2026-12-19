@@ -12,11 +12,11 @@
   <meta property="og:url" content="https://shahzer7.github.io/navora/">
   <title>Navora | Colleges, deadlines & international funding</title>
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
-  <link rel="stylesheet" href="tulip.css?v=20261218-berry">
+  <link rel="stylesheet" href="tulip.css?v=finder1">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261218-berry2">
-  <script type="module" src="app.mjs?v=20261218-berry"></script>
-<link rel="stylesheet" href="marks.css?v=20261218-berry"><link rel="stylesheet" href="marks2.css?v=20261218-berry"></head>
+  <link rel="stylesheet" href="styles.css?v=finder1">
+  <script type="module" src="app.mjs?v=finder1"></script>
+<link rel="stylesheet" href="marks.css?v=finder1"><link rel="stylesheet" href="marks2.css?v=finder1"></head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
   <header class="masthead">
@@ -66,7 +66,12 @@
       </aside>
       <div class="results-column">
         <details class="research-note"><summary>Data coverage</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">29 international aid averages and 28 SAT records transcribed so far.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
-        <div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div></div>
+        <section class="finder" aria-label="College finder">
+<label>Intended major<select id="major"><option value="">All majors</option></select></label>
+<label>State<select id="region"><option value="">All states</option></select></label>
+<label>Average aid (USD)<select id="aidFloor"><option value="">Any amount</option><option value="20000">$20,000+</option><option value="40000">$40,000+</option><option value="60000">$60,000+</option></select></label>
+<small id="coverage"></small></section>
+<div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div></div>
         <p id="view-description" class="view-description"></p>
         <div id="results" aria-busy="true"><div class="loading" role="status">Loading the college directory…</div></div>
         <div id="pagination" class="pagination" hidden><p id="range" aria-live="polite"></p><div><button id="previous" type="button">Previous</button><span id="page-number"></span><button id="next" type="button">Next</button></div></div>

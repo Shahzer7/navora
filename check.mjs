@@ -147,3 +147,13 @@ for(const rank of [13,30])assert.equal(colleges.find(c=>c.rank===rank).english.p
 const medgar=colleges.find(c=>c.rank===164).english;
 assert.deepEqual([medgar.toefl,medgar.ielts,medgar.duolingo],['3.5/6 or 52/120','5.5','80']);
 assert.equal(colleges.find(c=>c.rank===163).english.policy,'Competitive benchmark');
+const {programs}=await import(new URL(directory+'majors.mjs',import.meta.url));
+for(const [id,record] of Object.entries(programs)){
+  assert.ok(colleges.some(c=>c.id===id));
+  assert.equal(new URL(record.source).protocol,'https:');
+}
+const finder=extra=>selectColleges(colleges,{...empty,...extra},new Set());
+assert.deepEqual(finder({major:'Computer Science',region:'California'}).map(c=>c.id),['harvey-mudd-college','pomona-college']);
+assert.equal(finder({major:'Unknown field'}).length,0);
+assert.ok(finder({aidFloor:'60000'}).length>0);
+assert.ok(finder({aidFloor:'60000'}).every(c=>c.cds.average_institutional_aid_usd>=60000));

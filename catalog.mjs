@@ -1,3 +1,4 @@
+import {programs} from './majors.mjs';
 export function offered(value) {
   return typeof value === 'string' && value.trim()!=='' && !/^(—|Not listed|Not verified|Not applicable)(?:$|[ —])/i.test(value);
 }
@@ -5,6 +6,9 @@ const normalized = value => value.normalize('NFKD').replace(/\p{M}/gu,'').toLowe
 export function selectColleges(colleges, filters, saved) {
   const query = normalized(filters.query);
   return colleges.filter(c =>
+    (!filters.major || programs[c.id]?.majors.includes(filters.major)) &&
+    (!filters.region || c.location?.state===filters.region) &&
+    (!filters.aidFloor || c.cds.average_institutional_aid_usd>=Number(filters.aidFloor)) &&
     (!query || normalized(`${c.college} ${c.international_funding} ${c.location?.city||''} ${c.location?.state||''}`).includes(query)) &&
     (!filters.round || offered(c[filters.round])) &&
     (!filters.merit || c.international_merit_status === filters.merit) &&

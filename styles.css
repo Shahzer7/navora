@@ -315,3 +315,17 @@ dialog::backdrop{background:#30244299}
  .results-heading>div,#results{min-width:0}
  .results-heading h2,.table-scroll td,.table-scroll th{overflow-wrap:anywhere;white-space:normal}
 }
+
+.finder,.match-table{margin:14px 0;padding:16px;border:1px solid #fff;border-radius:20px;background:linear-gradient(120deg,#efe5ffd9,#fff6fbba);backdrop-filter:blur(18px);box-shadow:0 5px 20px #5128680d;color:#302442}
+.finder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.finder label{font-size:14px;font-weight:600;min-width:0}
+.finder select{display:block;width:100%;min-height:46px;margin-top:6px;padding:8px;border:1px solid #dac8e6;background:#ffffffdb;color:#302442;border-radius:12px;font:inherit;font-weight:400}
+.finder select:focus-visible,.match-table summary:focus-visible{outline:2px solid #a21d68;outline-offset:2px}
+.finder small{grid-column:1/-1;color:#564466;line-height:1.5}
+.match-table summary,.programs a{color:#92185c;font-weight:600;cursor:pointer}
+.match-table>div{overflow:auto}
+.match-table table{border-collapse:collapse;width:100%;font-size:14px}
+.match-table :is(td,th){padding:10px;border-bottom:1px solid #dbcde4;text-align:left;vertical-align:top;min-width:155px;white-space:normal}
+.match-table tr>:first-child{position:sticky;left:0;background:#f6efff;min-width:94px}
+.programs{line-height:1.55;font-size:14px}
+@media(max-width:800px){.finder{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:9px}.finder label:first-child{grid-column:1/-1}.finder select{font-size:16px;padding:5px}.finder label{font-size:13px}}

@@ -1,4 +1,5 @@
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=20261218-ept2';
+import {programs} from './majors.mjs';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=finder1';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -64,15 +65,15 @@ function persistSaved(){
 
 function notice(message){$('storage-notice').textContent=message;$('storage-notice').hidden=false;}
 function view(){const key=location.hash.slice(1);return ['deadlines','funding','data','shortlist'].includes(key)?key:'colleges';}
-function filters(){return {query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,review:$('review').checked,cds:$('cds-only').checked,shortlist:view()==='shortlist'};}
+function filters(){return {query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked,cds:$('cds-only').checked,shortlist:view()==='shortlist'};}
 function restoreFilters(){
   const params=new URL(location.href).searchParams;
   $('search').value=(params.get('q')||'').slice(0,150);
-  for(const id of ['round','merit','rank','city']){const value=params.get(id)||'';$(id).value=[...$(id).options].some(option=>option.value===value)?value:'';}
+  for(const id of ['round','merit','rank','city','major','region','aidFloor']){const value=params.get(id)||'';$(id).value=[...$(id).options].some(option=>option.value===value)?value:'';}
   $('review').checked=params.get('review')==='1';$('cds-only').checked=params.get('cds')==='1';
 }
 function syncFilterUrl(){
-  const url=new URL(location.href),values={q:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,review:$('review').checked?'1':'',cds:$('cds-only').checked?'1':''};
+  const url=new URL(location.href),values={q:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked?'1':'',cds:$('cds-only').checked?'1':''};
   for(const [key,value] of Object.entries(values)){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
   history.replaceState(null,'',url);
 }
@@ -99,14 +100,36 @@ function cdsDetails(c){
 function documentDetails(c){const x=c.documents;return `<p class="detail-caption">${x.status==='not_reviewed'?'College-specific checklist not yet transcribed':x.status==='partial'?'Partial official checklist':'Official checklist reviewed'}</p><p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${x.source_urls.map((url,i)=>sourceLink(url,`Official checklist ${i+1}`)).join(' · ')}${['admission','financial'].map(k=>x[k].length?`<h4>${({admission:'Admission materials',financial:'Financial aid / finances',visa:'Immigration documents'})[k]}</h4><ul>${x[k].map(item=>`<li>${esc(item)}</li>`).join('')}</ul>`:'').join('')}`;}
 
 function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button>${c.location.city?'<small class="college-location">'+esc(locationLabel(c))+'</small>':''}${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
+function compare(list){
+  if(list.length<2)return '';
+  const group=list.slice(0,5);
+  const rows=[
+    ['Location',locationLabel],
+    ['Indexed majors',c=>programs[c.id]?.majors.join(', ')],
+    ['Merit aid',c=>c.international_merit_status],
+    ['Average aid',c=>c.cds.average_institutional_aid_usd==null?'':usd(c.cds.average_institutional_aid_usd)+' · '+c.cds.aid_year],
+    ['SAT middle 50%',c=>{const x=c.cds.sat.composite;return x.p25&&x.p75?x.p25+'–'+x.p75:''}],
+    ...['ed_i','ed_ii','ea_i','ea_ii','regular_or_other'].map((key,i)=>[['ED I','ED II','EA I','EA II','Regular / other'][i],c=>c[key]])
+  ];
+  return `<details class="match-table"><summary>Compare ${list.length>5?'first ':''}${group.length} tracked colleges</summary>
+  <p>Use filters to narrow the list. Aid covers aided nonresident undergraduates. SAT covers enrolled score submitters of all nationalities.</p>
+  <div tabindex="0" role="region" aria-label="College comparison"><table><thead><tr><th>College</th>${group.map(c=>'<th scope="col">'+esc(c.college)+'</th>').join('')}</tr></thead>
+  <tbody>${rows.map(([label,get])=>'<tr><th scope="row">'+label+'</th>'+group.map(c=>'<td>'+esc(get(c)||'Unknown')+'</td>').join('')+'</tr>').join('')}</tbody></table></div></details>`;
+}
 function render(){
   if(!colleges.length)return;
   const current=view(), matches=selectColleges(colleges,filters(),saved), pages=Math.max(1,Math.ceil(matches.length/25));
+  const {major,aidFloor,region}=filters();
+  $('coverage').textContent=[
+    major ? major+' · Overall college order. Only indexed programs appear. Confirm availability in the linked catalog.' : 'Selected majors indexed at '+Object.keys(programs).length+' of '+colleges.length+' colleges.',
+    aidFloor ? 'Historical averages for aided nonresident undergraduates. Missing averages excluded. Individual awards vary.' : '',
+    region ? 'Only confirmed state matches appear.' : ''
+  ].join(' ');
   page=Math.min(page,pages);
   const shown=matches.slice((page-1)*25,page*25);
   const headings={colleges:['Niche 2027 ranking',matches.length+(matches.length===1?' college':' colleges'),''],deadlines:['Fall 2027','Application deadlines',''],funding:['International applicants','Scholarships & financial aid',''],data:['Common Data Set','International aid & SAT','SAT covers enrolled test submitters of all nationalities. Aid averages cover nonresident recipients across class years.'],shortlist:['Tracker','My applications','Saved in this browser only. No reminders or portal sync.']};
   $('view-kicker').textContent=headings[current][0];$('directory-title').textContent=headings[current][1];$('view-description').textContent=headings[current][2];
-  const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked);
+  const count=['round','merit','rank','city','major','region','aidFloor'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked);
   $('filter-toggle').textContent=count?'Filters ('+count+')':'Filters';
   $('saved-count').textContent=saved.size;
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -117,7 +140,7 @@ function render(){
     const now=new Date();
     const today=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
     const upcoming=matches.filter(c=>applications[c.id]?.due>=today && ['Planning','Preparing'].includes(applications[c.id].stage)).sort((a,b)=>applications[a.id].due.localeCompare(applications[b.id].due))[0];
-    result=`<div class="tracker-summary"><span><strong>${matches.length}</strong> tracked</span><span><strong>${completed}</strong> submitted / results</span><span>Next personal due date <strong>${upcoming?esc(applications[upcoming.id].due):'Not set'}</strong></span></div><div class="tracker-list">${shown.map(trackerCard).join('')}</div>`;
+    result=`${compare(matches)}<div class="tracker-summary"><span><strong>${matches.length}</strong> tracked</span><span><strong>${completed}</strong> submitted / results</span><span>Next personal due date <strong>${upcoming?esc(applications[upcoming.id].due):'Not set'}</strong></span></div><div class="tracker-list">${shown.map(trackerCard).join('')}</div>`;
   }
   else if(current==='data') result='<div class="table-scroll" role="region" aria-label="CDS aid and SAT comparison" tabindex="0"><table role="table" class="cds-table"><thead><tr><th scope="col">College</th><th scope="col">Avg international aid <span>H6 · aided undergraduates</span></th><th scope="col">SAT 25th</th><th scope="col">SAT 50th</th><th scope="col">SAT 75th</th><th scope="col">SAT entering cohort</th><th scope="col"><span class="sr-only">Shortlist</span></th></tr></thead><tbody>'+shown.map(c=>`<tr role="row"><th scope="row" role="rowheader"><div class="college-name">${titleCell(c)}</div></th><td role="cell" data-label="H6 average aid">${aidCell(c)}</td>${['p25','p50','p75'].map((p,i)=>`<td role="cell" data-label="SAT ${[25,50,75][i]}th">${score(c.cds.sat.composite[p])}</td>`).join('')}<td role="cell" data-label="SAT cohort">${esc(c.cds.sat.cohort||'Not transcribed')}</td><td role="cell" class="save-cell">${saveButton(c)}</td></tr>`).join('')+'</tbody></table></div>';
   else if(current==='colleges'){
@@ -140,7 +163,7 @@ function render(){
   $('range').textContent=matches.length?`${(page-1)*25+1}–${Math.min(page*25,matches.length)} of ${matches.length} colleges`:'';
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
-function reset(){for(const id of ['search','round','merit','rank','city'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
+function reset(){for(const id of ['search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
 function track(rank,remove){
  const c=colleges.find(c=>c.rank===rank);
  if(remove){saved.delete(rank);persistSaved();render();$('directory-title').focus();return;}
@@ -166,7 +189,7 @@ document.addEventListener('change',event=>{
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
   $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
-  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2><div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
+  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programs[c.id]?'<p class="programs">'+sourceLink(programs[c.id].source,'Academic programs ↗')+' · '+esc(programs[c.id].majors.join(', '))+'</p>':''}<div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
 <p>${esc(c.international_funding)}</p>
 ${c.cds.average_institutional_aid_usd===null?'':`<div class="award">${aidCell(c)}<span>Average institutional aid per aided nonresident undergraduate, all class years</span></div>`}
 ${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>
@@ -209,7 +232,7 @@ document.addEventListener('click',event=>{
   if(save)track(Number(save.dataset.save),save.hasAttribute('data-remove'));
   if(event.target.closest('[data-empty-reset]')){reset();if(view()==='shortlist'&&!saved.size)location.hash='colleges';}
 });
-for(const id of ['search','round','merit','rank','city','review','cds-only'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
+for(const id of ['search','round','merit','rank','city','major','region','aidFloor','review','cds-only'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
 $('filter-toggle').onclick=event=>{
   const button=event.currentTarget;
   button.setAttribute('aria-expanded',String(button.getAttribute('aria-expanded')!=='true'));
@@ -224,6 +247,11 @@ window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
   try {const response=await fetch('colleges.json?v=20261218-ept2');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  for(const [id,values] of [['major',Object.values(programs).flatMap(p=>p.majors)],['region',colleges.map(c=>c.location?.state).filter(Boolean)]]){
+    const select=$(id);
+    select.length=1;
+    for(const value of [...new Set(values)].sort())select.add(new Option(value,value));
+  }
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
