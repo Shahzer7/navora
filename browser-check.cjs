@@ -40,6 +40,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   }
   assert.equal(checkedMarks.size,200);
   console.log('Passed hover and logo spacing checks for all 200 colleges.');
+  await page.locator('#filter-toggle').click();
   await page.locator('#city').selectOption('Lewiston');
   await page.waitForSelector('[data-college="19"]');assert.equal(await page.locator('.college-card').count(),1);
   await page.locator('.college-card .card-dates dd').first().click();
@@ -61,7 +62,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.ok(await page.locator('.detail-actions a').filter({hasText:'Common Data Set'}).count());
   await page.keyboard.press('Escape');
   await page.locator('#reset').click();
-  await page.locator('.personal summary').click();
+  await page.locator('[aria-controls="profile-panel"]').click();
   await page.fill('#my-profile [name=gpa]','4');
   await page.check('#my-profile [name=strict]');
   await page.click('#my-profile [type=submit]');
@@ -69,9 +70,9 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.match(await page.innerText('#match-count'),/^37 meet all benchmarks/);
   assert.ok(!page.url().includes('gpa'));
   await page.click('#my-profile [type=reset]');
-  await page.locator('.personal summary').click();
+  await page.locator('[aria-controls="profile-panel"]').click();
   assert.ok(await page.locator('#subject-search').isHidden());
-  await page.locator('.finder summary').click();
+  await page.locator('[aria-controls="major-panel"]').click();
   await page.fill('#subject-search','computer sci');
   await page.locator('#major').selectOption('Computer Science');
   assert.ok(await page.locator('[data-college="1"]').count());

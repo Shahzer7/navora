@@ -347,49 +347,39 @@ dialog::backdrop{background:#30244299}
 .finder .subjects label:last-child{display:block;min-width:0}
 @media(max-width:800px){.finder .subjects label:last-child{grid-column:1/-1}}
 
-/* Campus masthead and search tools */
-main .introduction{
- display:grid;grid-template-columns:minmax(0,54%);align-content:center;gap:19px;
- min-height:230px;margin:20px 0 14px;padding:26px 3%;
- background:url(quad.svg) right bottom/auto 96% no-repeat,linear-gradient(110deg,#f4ebff 15%,#efdcff 58%,#ffdeed);
- border-radius:22px;isolation:isolate
-}
-.introduction .intro-main,.introduction .filter-search{grid-area:auto;min-width:0;width:100%}
-main .introduction h1{font-size:clamp(36px,4.1vw,60px);line-height:1.1;margin:0}
-main .introduction .edition{margin:0 0 9px;color:#694879}
-.introduction .filter-search{max-width:490px}
-.introduction #search{border:1px solid #fff;border-radius:14px;background:#fffffff2;box-shadow:0 4px 14px #60326c12;width:100%;padding-right:12px;font-size:16px}
-.introduction #search:focus{outline:2px solid var(--berry);outline-offset:2px}
-.search-tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-.search-tools details{display:block;min-width:0;background:#fffafc;border:1px solid #e7d9ec;border-radius:13px;box-shadow:none;padding:0;margin:0}
-.search-tools summary{cursor:pointer;display:flex;gap:10px;align-items:center;min-height:48px;color:#6e265b;font:600 14px/1.4 'Navora Text',sans-serif;padding:10px 17px;list-style:none}
-.search-tools summary::-webkit-details-marker{display:none}
-.search-tools summary:after{content:'';margin-left:auto;border:solid currentColor;border-width:0 1.5px 1.5px 0;width:7px;height:7px;transform:rotate(45deg);flex:none}
-.search-tools details[open] summary:after{transform:rotate(225deg)}
-.search-tools details[open]{grid-column:1/-1;background:#f9f3ff}
-.search-tools summary:hover{color:var(--berry)}
-.finder-fields,.search-tools .personal form{padding:0 17px 16px}
-.finder-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-#finder-count{font-weight:400;color:#65506d;overflow-wrap:anywhere}
-#match-count:not(:empty){margin:0 17px 16px}
+/* Directory header and shared filter toolbar */
+main .introduction{display:grid;grid-template-columns:1fr minmax(310px,40%);align-items:center;gap:20px;padding:28px 0;min-height:0}
+main .introduction h1{margin:0;font-size:clamp(35px,4vw,54px);line-height:1.1}
+main .introduction .edition{margin:0 0 7px}
+.introduction .filter-search{width:100%;min-width:0}
+.introduction #search{width:100%;border-radius:14px;background:white;font-size:16px;box-shadow:0 2px 6px #46286008}
+.directory .filters,.directory .filters:focus-within{padding:5px;border-radius:15px;box-shadow:inset 0 1px 1px white,0 3px 12px #51376a08}
+.filters .toolbar{display:flex;align-items:center;gap:4px}
+.toolbar button,.toolbar #filter-toggle,.toolbar #reset{display:flex;align-items:center;justify-content:center;width:auto;min-height:44px;padding:0 16px;border:0;border-radius:10px;background:transparent;color:#483451;font:600 14px/1.3 'Navora Text',sans-serif;cursor:pointer}
+.toolbar button[aria-controls]:after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 0 0 10px}
+.toolbar button[aria-expanded=true]:after{transform:rotate(225deg);margin-top:4px}
+.toolbar button:is(:hover,[aria-expanded=true]),.toolbar #filter-toggle:is(:hover,[aria-expanded=true]){background:#ffffffda;color:var(--berry)}
+.toolbar #reset{margin-left:auto;color:var(--berry);text-decoration:none;font-weight:400}
+.toolbar #reset:hover{text-decoration:underline}
+.filters #filter-fields[hidden],.filters [hidden]{display:none}
+.filters #filter-fields,.filters .finder,.filters .personal{padding:16px 12px 10px;margin:4px 0 0;border:0;border-top:1px solid #ffffffbd;background:none;box-shadow:none;border-radius:0;backdrop-filter:none}
+.filters #filter-fields{position:relative}
+.filters .finder,.filters .personal{font-size:14px}
+.filters .personal form{padding:0}
 .results-heading{margin:23px 0 5px}
-#results .column-head{background:#f0e7fa;border:0;border-radius:10px;color:#583e6a;font-weight:600}
+#results .column-head{background:#f4eff8;border:0;border-radius:8px;color:#583e6a;font-weight:600}
 .college-grid article.college-card{transition:background-color .16s ease}
-@media(max-width:1100px){
- main .introduction{background-size:50% auto,cover;min-height:195px}
-}
-@media(max-width:760px){
- main .introduction{margin:12px 0;grid-template-columns:100%;min-height:0;gap:22px;padding:20px 14px 14px;background-position:right top,center;background-size:45% auto,cover;border-radius:16px}
- main .introduction h1{font-size:clamp(29px,7vw,40px);max-width:52%}
- main .introduction h1 em{display:block}
- main .introduction .edition{font-size:9px;letter-spacing:.05em}
- .introduction .filter-search{max-width:none}
+@media(max-width:800px){
+ main .introduction{grid-template-columns:minmax(0,1fr);gap:14px;padding:20px 0 12px}
+ main .introduction h1{font-size:clamp(30px,8vw,42px)}
  .introduction #search{padding-left:40px}
  .introduction .filter-search:before{left:12px}
  .introduction .filter-search:after{left:25px}
- .search-tools,.finder-fields{grid-template-columns:minmax(0,1fr);gap:8px}
- .search-tools summary{padding:9px 14px;min-height:44px;flex-wrap:wrap}
- #finder-count:not(:empty){order:3;flex-basis:100%}
- .finder-fields,.search-tools .personal form{padding:0 12px 14px}
- .college-grid article.college-card{background:#fff;border:1px solid #ecdfef;border-radius:15px;padding:16px 12px;margin-bottom:12px}
+ .filters .toolbar{gap:0;justify-content:space-between}
+ .toolbar button,.toolbar #filter-toggle,.toolbar #reset{padding:0 5px;font-size:clamp(11px,3.1vw,14px)}
+ .toolbar #reset{margin-left:0}
+ .toolbar button[aria-controls]:after{display:none}
+ .filters .finder,.filters .personal form{grid-template-columns:minmax(0,1fr)}
+ .college-grid article.college-card{padding:17px 2px;gap:12px 6px}
+ .college-grid .college-card .card-dates{padding:10px 6px;background:#f7f2fa;border-radius:9px;text-align:center}
 }

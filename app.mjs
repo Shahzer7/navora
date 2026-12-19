@@ -155,7 +155,9 @@ function render(){
   $('match-count').textContent=active?passed.length+' meet all benchmarks · '+covered+' of '+pool.length+' have all requested figures. Profile stays on this page.':'';
   const pages=Math.max(1,Math.ceil(matches.length/25));
   const {major,aidFloor,region}=filters();
-  $('finder-count').textContent=[major,region,aidFloor?'$'+Number(aidFloor).toLocaleString('en-US')+'+':''].filter(Boolean).join(' · ');
+  const extraCount=[major,region,aidFloor].filter(Boolean).length;
+  $('finder-count').textContent=extraCount?' ('+extraCount+')':'';
+  $('profile-state').textContent=active?' •':'';
   $('coverage').textContent=[
     major ? major+' · '+colleges.filter(c=>programs[c.id]?.majors.includes(major)).length+' indexed before other filters. Overall college order.' : 'Selected programs at '+Object.values(programs).filter(p=>p.majors.length).length+' colleges · Hampshire closure noted.',
     'Partial lists. A missing match may still offer your major. Check the program link for your entry year.',
@@ -166,7 +168,7 @@ function render(){
   const shown=matches.slice((page-1)*25,page*25);
   const headings={colleges:['Niche 2027 ranking',matches.length+(matches.length===1?' college':' colleges'),''],deadlines:['Fall 2027','Application deadlines',''],funding:['International applicants','Scholarships & financial aid',''],data:['Common Data Set','International aid & SAT','SAT covers enrolled test submitters of all nationalities. Aid averages cover nonresident recipients across class years.'],shortlist:['Tracker','My applications','Saved in this browser only. No reminders or portal sync.']};
   $('view-kicker').textContent=headings[current][0];$('directory-title').textContent=headings[current][1];$('view-description').textContent=headings[current][2];
-  const count=['round','merit','rank','city','major','region','aidFloor'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked);
+  const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked);
   $('filter-toggle').textContent=count?'Filters ('+count+')':'Filters';
   $('saved-count').textContent=saved.size;
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -271,9 +273,14 @@ document.addEventListener('click',event=>{
   if(event.target.closest('[data-empty-reset]')){reset();if(view()==='shortlist'&&!saved.size)location.hash='colleges';}
 });
 for(const id of ['search','round','merit','rank','city','major','region','aidFloor','review','cds-only'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
-$('filter-toggle').onclick=event=>{
-  const button=event.currentTarget;
-  button.setAttribute('aria-expanded',String(button.getAttribute('aria-expanded')!=='true'));
+const controls=document.querySelectorAll('.toolbar [aria-controls]');
+for(const button of controls)button.onclick=()=>{
+  const opening=button.getAttribute('aria-expanded')==='false';
+  for(const control of controls){
+    const expanded=opening&&control===button;
+    control.setAttribute('aria-expanded',String(expanded));
+    $(control.getAttribute('aria-controls')).hidden=!expanded;
+  }
 };
 $('reset').addEventListener('click',reset);
 $('show-review').addEventListener('click',()=>{$('review').checked=true;page=1;syncFilterUrl();render();$('directory-title').focus({preventScroll:true});});
