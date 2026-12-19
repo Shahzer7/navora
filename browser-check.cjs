@@ -65,10 +65,11 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.fill('#my-profile [name=gpa]','4');
   await page.check('#my-profile [name=strict]');
   await page.click('#my-profile [type=submit]');
-  assert.equal(await page.locator('.college-card').count(),5);
+  assert.equal(await page.locator('.college-card').count(),22);
   assert.ok(!page.url().includes('gpa'));
   await page.click('#my-profile [type=reset]');
   await page.locator('.personal summary').click();
+  await page.fill('#subject-search','computer sci');
   await page.locator('#major').selectOption('Computer Science');
   assert.ok(await page.locator('[data-college="1"]').count());
   await page.locator('#reset').click();

@@ -1,6 +1,6 @@
-import {comparisons} from './profile.mjs';
-import {programs} from './majors.mjs?v=match4';
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=match4';
+import {comparisons} from './profile.mjs?v=cds5';
+import {programs} from './majors.mjs?v=cds5';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=cds5';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -68,6 +68,7 @@ function notice(message){$('storage-notice').textContent=message;$('storage-noti
 function view(){const key=location.hash.slice(1);return ['deadlines','funding','data','shortlist'].includes(key)?key:'colleges';}
 function filters(){return {query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked,cds:$('cds-only').checked,shortlist:view()==='shortlist'};}
 function restoreFilters(){
+  $('subject-search').value='';$('subject-search').oninput?.();
   const params=new URL(location.href).searchParams;
   $('search').value=(params.get('q')||'').slice(0,150);
   for(const id of ['round','merit','rank','city','major','region','aidFloor']){const value=params.get(id)||'';$(id).value=[...$(id).options].some(option=>option.value===value)?value:'';}
@@ -96,7 +97,7 @@ const pdfLink=(url,page,label)=>url?sourceLink(url.split('#')[0]+(page?'#page='+
 function aidCell(c){const x=c.cds;return x.average_institutional_aid_usd===null?'<span class="muted">Not transcribed</span>':`<strong>${usd(x.average_institutional_aid_usd)}</strong><small class="data-caption">${esc(x.aid_year)} · ${esc(x.aid_basis)}${x.status==='reported_with_caveat'?' · See caveat':''}</small>`;}
 function cdsDetails(c){
  const x=c.cds,s=x.sat,f=c.financial_planning;
- return `<h3>Common Data Set: international aid</h3><p>${aidCell(c)}</p><p class="detail-caption">H6: institutional aid per aided nonresident undergraduate, across class years. This is not the average for every international applicant or a promised first-year award.</p>${x.average_institutional_aid_usd!==null?`<dl class="detail-list"><div><dt>CDS report</dt><dd>${esc(x.report_year)}</dd></div><div><dt>Aid recipients</dt><dd>${x.aid_recipients}</dd></div><div><dt>Total institutional aid reported</dt><dd>${x.total_institutional_aid_usd===null?'Not transcribed':usd(x.total_institutional_aid_usd)}</dd></div></dl>`:''}<p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${aidMismatch(x)?'<p class="data-warning">Reported count, mean and total do not reconcile within normal rounding. Values are shown as published; confirm with the college.</p>':''}${pdfLink(x.source_url,x.h6_pages[0],'Official CDS / H6 source')}<h3>SAT percentiles</h3><p class="detail-caption">${esc(s.cohort||'Cohort not transcribed')} · ${esc(s.population)}. These are not international-only accepted-student scores or minimum requirements.</p><div class="sat-scores">${['p25','p50','p75'].map((p,i)=>`<div><span>${[25,50,75][i]}th percentile</span><strong>${score(s.composite[p])}</strong></div>`).join('')}</div>${s.composite.p25!==null?`<p>Reading & writing: ${score(s.reading_writing.p25)} / ${score(s.reading_writing.p50)} / ${score(s.reading_writing.p75)}<br>Math: ${score(s.math.p25)} / ${score(s.math.p50)} / ${score(s.math.p75)}</p>`:''}${s.submission_percent!==null?`<p class="detail-caption">${s.submission_percent}% of the entering cohort submitted SAT scores.</p>`:''}${pdfLink(s.source_url,s.page,'Official C9 SAT source')}<h3>Family contribution & affordability</h3><p>${esc(f.note)}</p>${f.published_contribution_usd!==null?`<p><strong>${usd(f.published_contribution_usd)} annually</strong> — ${esc(f.contribution_basis)}.</p>${sourceLink(f.source_url,'Published financial expectation')}`:''}<p class="detail-caption">Use your actual resources and the college’s current cost of attendance. Historical H6 averages do not establish your net cost or an admissions-safe contribution.</p>`;
+ return `<h3>Common Data Set: international aid</h3><p>${aidCell(c)}</p><p class="detail-caption">H6: institutional aid per aided nonresident undergraduate, across class years. This is not the average for every international applicant or a promised first-year award.</p>${x.average_institutional_aid_usd!==null?`<dl class="detail-list"><div><dt>CDS report</dt><dd>${esc(x.report_year)}</dd></div><div><dt>Aid recipients</dt><dd>${x.aid_recipients}</dd></div><div><dt>Total institutional aid reported</dt><dd>${x.total_institutional_aid_usd===null?'Not transcribed':usd(x.total_institutional_aid_usd)}</dd></div></dl>`:''}<p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${aidMismatch(x)?'<p class="data-warning">Reported count, mean and total do not reconcile within normal rounding. Values are shown as published; confirm with the college.</p>':''}${pdfLink(x.source_url,x.h6_pages[0],'Official CDS / H6 source')}<h3>Average high school GPA</h3><p>${x.gpa?esc(x.gpa.average)+' · '+esc(x.gpa.cohort)+' · Enrolled first-year GPA submitters. '+pdfLink(x.gpa.source_url,x.gpa.page,'CDS C12 ↗'):'No verified average'}</p><h3>SAT percentiles</h3><p class="detail-caption">${esc(s.cohort||'Cohort not transcribed')} · ${esc(s.population)}. These are not international-only accepted-student scores or minimum requirements.</p><div class="sat-scores">${['p25','p50','p75'].map((p,i)=>`<div><span>${[25,50,75][i]}th percentile</span><strong>${score(s.composite[p])}</strong></div>`).join('')}</div>${s.composite.p25!==null?`<p>Reading & writing: ${score(s.reading_writing.p25)} / ${score(s.reading_writing.p50)} / ${score(s.reading_writing.p75)}<br>Math: ${score(s.math.p25)} / ${score(s.math.p50)} / ${score(s.math.p75)}</p>`:''}${s.submission_percent!==null?`<p class="detail-caption">${s.submission_percent}% of the entering cohort submitted SAT scores.</p>`:''}${pdfLink(s.source_url,s.page,'Official C9 SAT source')}<h3>Family contribution & affordability</h3><p>${esc(f.note)}</p>${f.published_contribution_usd!==null?`<p><strong>${usd(f.published_contribution_usd)} annually</strong> — ${esc(f.contribution_basis)}.</p>${sourceLink(f.source_url,'Published financial expectation')}`:''}<p class="detail-caption">Use your actual resources and the college’s current cost of attendance. Historical H6 averages do not establish your net cost or an admissions-safe contribution.</p>`;
 }
 function documentDetails(c){const x=c.documents;return `<p class="detail-caption">${x.status==='not_reviewed'?'College-specific checklist not yet transcribed':x.status==='partial'?'Partial official checklist':'Official checklist reviewed'}</p><p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${x.source_urls.map((url,i)=>sourceLink(url,`Official checklist ${i+1}`)).join(' · ')}${['admission','financial'].map(k=>x[k].length?`<h4>${({admission:'Admission materials',financial:'Financial aid / finances',visa:'Immigration documents'})[k]}</h4><ul>${x[k].map(item=>`<li>${esc(item)}</li>`).join('')}</ul>`:'').join('')}`;}
 
@@ -134,6 +135,7 @@ function compare(list){
     ['Indexed majors',c=>programs[c.id]?.majors.join(', ')||programs[c.id]?.note],
     ['Merit aid',c=>c.international_merit_status],
     ['Average aid',c=>c.cds.average_institutional_aid_usd==null?'':usd(c.cds.average_institutional_aid_usd)+' · '+c.cds.aid_year],
+    ['Average GPA',c=>c.cds.gpa?c.cds.gpa.average+' · '+c.cds.gpa.cohort:''],
     ['SAT middle 50%',c=>{const x=c.cds.sat.composite;return x.p25&&x.p75?x.p25+'–'+x.p75:''}],
     ...['ed_i','ed_ii','ea_i','ea_ii','regular_or_other'].map((key,i)=>[['ED I','ED II','EA I','EA II','Regular / other'][i],c=>c[key]])
   ];
@@ -196,7 +198,7 @@ function render(){
   $('range').textContent=matches.length?`${(page-1)*25+1}–${Math.min(page*25,matches.length)} of ${matches.length} colleges`:'';
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
-function reset(){personal.reset();for(const id of ['search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
+function reset(){personal.reset();$('subject-search').value='';$('subject-search').oninput?.();for(const id of ['search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
 function track(rank,remove){
  const c=colleges.find(c=>c.rank===rank);
  if(remove){saved.delete(rank);persistSaved();render();$('directory-title').focus();return;}
@@ -279,7 +281,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=20261218-ept2');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=cds5');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   for(const [id,values] of [['major',Object.values(programs).flatMap(p=>p.majors)],['region',colleges.map(c=>c.location?.state).filter(Boolean)]]){
     const select=$(id);
     select.length=1;
@@ -289,7 +291,17 @@ async function load(){
     }
   }
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
-  $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
+  const majorOptions=[...$('major').options].slice(1);
+  $('subject-search').oninput=()=>{
+    const term=$('subject-search').value.trim().toLowerCase();
+    const selected=$('major').value;
+    const available=majorOptions.filter(o=>o.value.toLowerCase().includes(term));
+    const visible=majorOptions.filter(o=>o.value===selected||available.includes(o));
+    $('major').replaceChildren($('major').options[0],...visible);
+    $('major').value=selected;
+    $('subject-count').textContent=term?available.length+' matching subjects. Choose a major below.':'';
+  };
+  $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} dated international aid averages, ${data.metadata.cds_research.gpa_figures_count} GPA averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
 }
 restoreFilters();

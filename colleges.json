@@ -49,11 +49,11 @@
       "status": "Research in progress. Not a fully verified application-ready list. All missing deadlines, aid and SAT figures remain explicitly marked."
     },
     "cds_research": {
-      "checked_date": "2026-12-18",
-      "aid_figures_count": 29,
-      "sat_figures_count": 28,
+      "checked_date": "2026-12-19",
+      "aid_figures_count": 34,
+      "sat_figures_count": 55,
       "definition_source": "https://commondataset.org/",
-      "status": "Two extraction batches published; remaining CDS records explicitly pending. Historical SAT data cover enrolled score submitters of all citizenships. No admission-guaranteeing family contribution is inferred.",
+      "status": "Partial coverage across historical reports. Only aid figures with confirmed reporting periods enter matching.",
       "latest_batch": {
         "checked_date": "2026-12-15",
         "colleges": [
@@ -67,7 +67,8 @@
         "sat_added": 5,
         "partial_checklists_added": 3,
         "document_checklists_count": 13
-      }
+      },
+      "gpa_figures_count": 22
     },
     "interface_review": {
       "checked_date": "2026-12-18",
@@ -1678,26 +1679,28 @@
       "admissions_review_status": "previously_reviewed",
       "cds": {
         "status": "source_located",
-        "source_url": "https://www.wesleyan.edu/ir/common-data-sets.html",
-        "report_year": null,
+        "source_url": "https://www.wesleyan.edu/ir/data-sets/CDS_2022-2023.pdf",
+        "report_year": "2022–23",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": "2026-12-15",
-        "note": "Official CDS index located; H6 and C9 values have not yet been fully verified. Dynamic or blocked documents are not evidence of zero aid.",
+        "h6_pages": [
+          25
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The 2022–23 CDS reports $83,185 per aided nonresident undergraduate (84 recipients). The H1 aid year is unconfirmed. Excluded from matching.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.wesleyan.edu/ir/data-sets/CDS_2022-2023.pdf",
+          "page": 11,
+          "cohort": "Fall 2022",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1310,
+            "p50": 1430,
+            "p75": 1505
           },
           "reading_writing": {
             "p25": null,
@@ -2345,15 +2348,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionC.pdf",
+          "page": 7,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1420,
+            "p50": 1440,
+            "p75": 1490
           },
           "reading_writing": {
             "p25": null,
@@ -2767,27 +2770,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
+        "status": "source_located",
+        "source_url": "https://www.haverford.edu/sites/default/files/Office/President/CDS-2025-26.pdf",
+        "report_year": "2025–26",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "h6_pages": [
+          23
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The 2025–26 CDS reports $92,126 per aided nonresident undergraduate (55 recipients). The H1 aid year is unconfirmed. Excluded from matching.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.haverford.edu/sites/default/files/Office/President/CDS-2025-26.pdf",
+          "page": 11,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1460,
+            "p50": 1490,
+            "p75": 1530
           },
           "reading_writing": {
             "p25": null,
@@ -3285,15 +3290,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.kenyon.edu/files/resources/kenyon-cds-202425.pdf",
+          "page": 5,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1370,
+            "p50": 1420,
+            "p75": 1473
           },
           "reading_writing": {
             "p25": null,
@@ -3307,6 +3312,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.9,
+          "page": 6,
+          "cohort": "Fall 2024",
+          "source_url": "https://www.kenyon.edu/files/resources/kenyon-cds-202425.pdf"
         }
       },
       "documents": {
@@ -3527,15 +3538,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.reed.edu/ir/cds/cds2526/CDS_secC_202526.pdf",
+          "page": 4,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1320,
+            "p50": 1410,
+            "p75": 1490
           },
           "reading_writing": {
             "p25": null,
@@ -3549,6 +3560,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 4,
+          "page": 5,
+          "cohort": "Fall 2025",
+          "source_url": "https://www.reed.edu/ir/cds/cds2526/CDS_secC_202526.pdf"
         }
       },
       "documents": {
@@ -3657,27 +3674,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "reported_with_caveat",
+        "source_url": "https://www.bucknell.edu/sites/default/files/institutional-research/common_data_set_2025-26.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2025–26",
+        "aid_basis": "Estimated",
+        "aid_recipients": 130,
+        "average_institutional_aid_usd": 71387,
+        "total_institutional_aid_usd": 9280357,
+        "h6_pages": [
+          21
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The PDF header reads 2024–25. C9 specifies fall 2025 and H1 marks the 2025–26 estimate. H6 covers aided nonresident undergraduates across all class years.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.bucknell.edu/sites/default/files/institutional-research/common_data_set_2025-26.pdf",
+          "page": 9,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1170,
+            "p50": 1270,
+            "p75": 1360
           },
           "reading_writing": {
             "p25": null,
@@ -3691,6 +3710,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.58,
+          "page": 10,
+          "cohort": "Fall 2025",
+          "source_url": "https://www.bucknell.edu/sites/default/files/institutional-research/common_data_set_2025-26.pdf"
         }
       },
       "documents": {
@@ -3769,27 +3794,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
+        "status": "source_located",
+        "source_url": "https://www1.smith.edu/sites/default/files/2025-02/2024-2025-CDS-Smith-PUB19Dec24%20v2.pdf",
+        "report_year": "2024–25",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "h6_pages": [
+          45
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The 2024–25 CDS reports $83,285 per aided nonresident undergraduate (164 recipients). The H1 aid year is unconfirmed. Excluded from matching.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www1.smith.edu/sites/default/files/2025-02/2024-2025-CDS-Smith-PUB19Dec24%20v2.pdf",
+          "page": 18,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1450,
+            "p50": 1480,
+            "p75": 1520
           },
           "reading_writing": {
             "p25": null,
@@ -4038,6 +4065,12 @@
           },
           "submission_percent": 27,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.56,
+          "page": 13,
+          "source_url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/01/CDS2025-2026.pdf",
+          "cohort": "Fall 2025"
         }
       },
       "documents": {
@@ -4260,15 +4293,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-C.pdf",
+          "page": 3,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1320,
+            "p50": 1380,
+            "p75": 1440
           },
           "reading_writing": {
             "p25": null,
@@ -4282,6 +4315,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.75,
+          "page": 5,
+          "cohort": "Fall 2025",
+          "source_url": "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-C.pdf"
         }
       },
       "documents": {
@@ -4632,6 +4671,12 @@
           },
           "submission_percent": 9,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.69,
+          "page": 11,
+          "source_url": "https://www.whitman.edu/documents/offices/institutional-research/2024/whitman-cds-2024-2025.pdf",
+          "cohort": "Fall 2024"
         }
       },
       "documents": {
@@ -5021,15 +5066,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_C_2526.pdf",
+          "page": 2,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1400,
+            "p50": 1460,
+            "p75": 1510
           },
           "reading_writing": {
             "p25": null,
@@ -5043,6 +5088,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.64,
+          "page": 3,
+          "cohort": "Fall 2025",
+          "source_url": "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_C_2526.pdf"
         }
       },
       "documents": {
@@ -5629,17 +5680,19 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
+        "status": "source_located",
+        "source_url": "https://www.union.edu/sites/default/files/institutional-research/202505/common-data-set-2024-2025-final-website-march-2025.pdf",
+        "report_year": "2024–25",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "h6_pages": [
+          31
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The 2024–25 CDS reports $57,884 per aided nonresident undergraduate (206 recipients). The H1 aid year is unconfirmed. Excluded from matching.",
         "sat": {
           "status": "not_reviewed",
           "source_url": null,
@@ -5888,15 +5941,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.skidmore.edu/ir/facts/common/cds-2025-26.pdf",
+          "page": 9,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1360,
+            "p50": 1400,
+            "p75": 1460
           },
           "reading_writing": {
             "p25": null,
@@ -6479,15 +6532,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.trincoll.edu/asic/wp-content/uploads/sites/125/2025/12/CDS-2024-2025-Trinity-College.pdf",
+          "page": 10,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1340,
+            "p50": 1385,
+            "p75": 1453
           },
           "reading_writing": {
             "p25": null,
@@ -7494,15 +7547,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.spelman.edu/_1_Docs-and-Files/about/institutional-research/common-data-set/cds_2025-2026_spelman_college_1.26.2026.pdf",
+          "page": 13,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1100,
+            "p50": 1220,
+            "p75": 1300
           },
           "reading_writing": {
             "p25": null,
@@ -7516,6 +7569,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.96,
+          "page": 14,
+          "cohort": "Fall 2025",
+          "source_url": "https://www.spelman.edu/_1_Docs-and-Files/about/institutional-research/common-data-set/cds_2025-2026_spelman_college_1.26.2026.pdf"
         }
       },
       "documents": {
@@ -7836,15 +7895,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://earlham.edu/wp-content/uploads/2022/03/CDS_2021-2022_final-version.pdf",
+          "page": 10,
+          "cohort": "Fall 2021",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
+            "p25": 1110,
             "p50": null,
-            "p75": null
+            "p75": 1320
           },
           "reading_writing": {
             "p25": null,
@@ -7955,27 +8014,30 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.luther.edu/wp-content/uploads/2025/06/CDS_2023_2024-HEDS-1.pdf",
+        "report_year": "2023–24",
+        "aid_year": "2023–24",
+        "aid_basis": "Estimated",
+        "aid_recipients": 184,
+        "average_institutional_aid_usd": 42606,
+        "total_institutional_aid_usd": 7839554,
+        "h6_pages": [
+          28,
+          29
+        ],
+        "checked_date": "2026-12-19",
+        "note": "H6 covers aided nonresident undergraduates across all class years.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.luther.edu/wp-content/uploads/2025/06/CDS_2023_2024-HEDS-1.pdf",
+          "page": 12,
+          "cohort": "Fall 2023",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1095,
+            "p50": 1210,
+            "p75": 1305
           },
           "reading_writing": {
             "p25": null,
@@ -7989,6 +8051,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.6,
+          "page": 13,
+          "cohort": "Fall 2023",
+          "source_url": "https://www.luther.edu/wp-content/uploads/2025/06/CDS_2023_2024-HEDS-1.pdf"
         }
       },
       "documents": {
@@ -8209,6 +8277,12 @@
           },
           "submission_percent": 22.7,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.83,
+          "page": 21,
+          "source_url": "https://www.hws.edu/offices/irp/pdf/cds-2526.pdf",
+          "cohort": "Fall 2025"
         }
       },
       "documents": {
@@ -8913,6 +8987,12 @@
           },
           "submission_percent": 3.4,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.6,
+          "page": 26,
+          "source_url": "https://www.vmi.edu/wp-content/uploads/2026/06/CDS-2025-26-Tuition-Update.pdf",
+          "cohort": "Fall 2025"
         }
       },
       "documents": {
@@ -9002,27 +9082,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
+        "status": "source_located",
+        "source_url": "https://www.fandm.edu/_resources/pdfs/IR_CDS%202024-25.pdf",
+        "report_year": "2024–25",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "h6_pages": [
+          23
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The 2024–25 CDS reports $58,920 per aided nonresident undergraduate (152 recipients). The H1 aid year is unconfirmed. Excluded from matching.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.fandm.edu/_resources/pdfs/IR_CDS%202024-25.pdf",
+          "page": 10,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1330,
+            "p50": 1380,
+            "p75": 1430
           },
           "reading_writing": {
             "p25": null,
@@ -9139,15 +9221,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.conncoll.edu/media/Common-Data-Set-2025-26.pdf",
+          "page": 11,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1160,
+            "p50": 1280,
+            "p75": 1370
           },
           "reading_writing": {
             "p25": null,
@@ -9367,27 +9449,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
+        "status": "source_located",
+        "source_url": "https://www.depauw.edu/files/resources/depauw-cds-all-sections-2526.pdf",
+        "report_year": "2025–26",
         "aid_year": null,
         "aid_basis": null,
         "aid_recipients": null,
         "average_institutional_aid_usd": null,
         "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "h6_pages": [
+          23
+        ],
+        "checked_date": "2026-12-19",
+        "note": "The 2025–26 CDS reports $41,241 per aided nonresident undergraduate (385 recipients). The H1 aid year is unconfirmed. Excluded from matching.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.depauw.edu/files/resources/depauw-cds-all-sections-2526.pdf",
+          "page": 9,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1170,
+            "p50": 1290,
+            "p75": 1390
           },
           "reading_writing": {
             "p25": null,
@@ -9401,6 +9485,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.9,
+          "page": 10,
+          "cohort": "Fall 2025",
+          "source_url": "https://www.depauw.edu/files/resources/depauw-cds-all-sections-2526.pdf"
         }
       },
       "documents": {
@@ -9749,15 +9839,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://safety.westmont.edu/sites/default/files/CDS_2022_23%20MASTER.pdf",
+          "page": 13,
+          "cohort": "Fall 2022",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1220,
+            "p50": 1300,
+            "p75": 1420
           },
           "reading_writing": {
             "p25": null,
@@ -9771,6 +9861,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.63,
+          "page": 14,
+          "cohort": "Fall 2022",
+          "source_url": "https://safety.westmont.edu/sites/default/files/CDS_2022_23%20MASTER.pdf"
         }
       },
       "documents": {
@@ -10895,6 +10991,12 @@
           },
           "submission_percent": 46,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.5,
+          "page": 9,
+          "source_url": "https://www.southwestern.edu/live/files/12110-sucds2025-2026031726pdf",
+          "cohort": "Fall 2025"
         }
       },
       "documents": {
@@ -11113,15 +11215,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.washcoll.edu/people_departments/offices/institutional-research/common_data_sets_cds/common-data-set-2024-2025.pdf",
+          "page": 18,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1155,
+            "p50": 1290,
+            "p75": 1340
           },
           "reading_writing": {
             "p25": null,
@@ -11218,27 +11320,30 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://ir.kzoo.edu/wp-content/uploads/sites/120/2023/10/CDS_2022-2023_Accessible.pdf",
+        "report_year": "2022–23",
+        "aid_year": "2022–23",
+        "aid_basis": "Estimated",
+        "aid_recipients": 51,
+        "average_institutional_aid_usd": 48063,
+        "total_institutional_aid_usd": 2451234,
+        "h6_pages": [
+          48,
+          49
+        ],
+        "checked_date": "2026-12-19",
+        "note": "H6 covers aided nonresident undergraduates across all class years.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://ir.kzoo.edu/wp-content/uploads/sites/120/2023/10/CDS_2022-2023_Accessible.pdf",
+          "page": 24,
+          "cohort": "Fall 2022",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1200,
+            "p50": 1280,
+            "p75": 1370
           },
           "reading_writing": {
             "p25": null,
@@ -11252,6 +11357,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.75,
+          "page": 27,
+          "cohort": "Fall 2022",
+          "source_url": "https://ir.kzoo.edu/wp-content/uploads/sites/120/2023/10/CDS_2022-2023_Accessible.pdf"
         }
       },
       "documents": {
@@ -13090,6 +13201,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.56,
+          "page": 11,
+          "cohort": "Fall 2024",
+          "source_url": "https://departments.central.edu/registrar/files/2025/05/2024-25-CDS-FINAL-Central-College-IA.pdf"
         }
       },
       "documents": {
@@ -13393,15 +13510,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.lycoming.edu/institutional-research/pdfs/cds-2025.pdf",
+          "page": 12,
+          "cohort": "Fall 2025",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1070,
+            "p50": 1140,
+            "p75": 1255
           },
           "reading_writing": {
             "p25": null,
@@ -13415,6 +13532,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.47,
+          "page": 14,
+          "cohort": "Fall 2025",
+          "source_url": "https://www.lycoming.edu/institutional-research/pdfs/cds-2025.pdf"
         }
       },
       "documents": {
@@ -14374,15 +14497,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.cornellcollege.edu/institutional-research/pdf/2024-25-Common-Data-Set.pdf",
+          "page": 14,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1130,
+            "p50": 1230,
+            "p75": 1260
           },
           "reading_writing": {
             "p25": null,
@@ -14396,6 +14519,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.6,
+          "page": 16,
+          "cohort": "Fall 2024",
+          "source_url": "https://www.cornellcollege.edu/institutional-research/pdf/2024-25-Common-Data-Set.pdf"
         }
       },
       "documents": {
@@ -14621,15 +14750,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.saintmarys.edu/files/2024/04/CDS_2022-2023%20v3.pdf",
+          "page": 10,
+          "cohort": "Fall 2022",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1080,
+            "p50": 1150,
+            "p75": 1200
           },
           "reading_writing": {
             "p25": null,
@@ -14643,6 +14772,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.84,
+          "page": 11,
+          "cohort": "Fall 2022",
+          "source_url": "https://www.saintmarys.edu/files/2024/04/CDS_2022-2023%20v3.pdf"
         }
       },
       "documents": {
@@ -17304,27 +17439,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "dates_transcribed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.smcvt.edu/wp-content/uploads/2025/04/CDS-2023-2024-PublicFinal20240308.pdf",
+        "report_year": "2023–24",
+        "aid_year": "2023–24",
+        "aid_basis": "Estimated",
+        "aid_recipients": 45,
+        "average_institutional_aid_usd": 38666,
+        "total_institutional_aid_usd": 1739978,
+        "h6_pages": [
+          25
+        ],
+        "checked_date": "2026-12-19",
+        "note": "H6 covers aided nonresident undergraduates across all class years.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.smcvt.edu/wp-content/uploads/2025/04/CDS-2023-2024-PublicFinal20240308.pdf",
+          "page": 10,
+          "cohort": "Fall 2023",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
+            "p25": 1150,
             "p50": null,
-            "p75": null
+            "p75": 1310
           },
           "reading_writing": {
             "p25": null,
@@ -17553,6 +17690,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.3,
+          "page": 21,
+          "cohort": "Fall 2022",
+          "source_url": "https://simpsonu.edu/wp-content/uploads/2024/04/Common-Data-Set-22-23-Read-Only.pdf"
         }
       },
       "documents": {
@@ -18594,27 +18737,29 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "retrieval_limited",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.yhc.edu/wp-content/uploads/Common-Data-Set-2022-2023.pdf",
+        "report_year": "2022–23",
+        "aid_year": "2022–23",
+        "aid_basis": "Estimated",
+        "aid_recipients": 54,
+        "average_institutional_aid_usd": 27216,
+        "total_institutional_aid_usd": 1469683,
+        "h6_pages": [
+          31
+        ],
+        "checked_date": "2026-12-19",
+        "note": "H6 covers aided nonresident undergraduates across all class years.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.yhc.edu/wp-content/uploads/Common-Data-Set-2022-2023.pdf",
+          "page": 14,
+          "cohort": "Fall 2022",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1000,
+            "p50": 1100,
+            "p75": 1240
           },
           "reading_writing": {
             "p25": null,
@@ -18628,6 +18773,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.456,
+          "page": 16,
+          "cohort": "Fall 2022",
+          "source_url": "https://www.yhc.edu/wp-content/uploads/Common-Data-Set-2022-2023.pdf"
         }
       },
       "documents": {
@@ -19058,15 +19209,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.bennington.edu/sites/default/files/sources/docs/cds_bennington_2024-2025_final.pdf",
+          "page": 19,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1308,
+            "p50": 1335,
+            "p75": 1375
           },
           "reading_writing": {
             "p25": null,
@@ -22069,15 +22220,15 @@
         "checked_date": null,
         "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
         "sat": {
-          "status": "not_reviewed",
-          "source_url": null,
-          "page": null,
-          "cohort": null,
+          "status": "verified",
+          "source_url": "https://www.coa.edu/wp-content/uploads/2025/11/cds-2024-2025coafinalpdf.pdf",
+          "page": 17,
+          "cohort": "Fall 2024",
           "population": "Enrolled first-year students who submitted SAT scores; all citizenships",
           "composite": {
-            "p25": null,
-            "p50": null,
-            "p75": null
+            "p25": 1260,
+            "p50": 1360,
+            "p75": 1410
           },
           "reading_writing": {
             "p25": null,
@@ -22091,6 +22242,12 @@
           },
           "submission_percent": null,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.8,
+          "page": 19,
+          "cohort": "Fall 2024",
+          "source_url": "https://www.coa.edu/wp-content/uploads/2025/11/cds-2024-2025coafinalpdf.pdf"
         }
       },
       "documents": {

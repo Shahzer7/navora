@@ -340,3 +340,9 @@ dialog::backdrop{background:#30244299}
 #match-count:not(:empty){margin-top:12px}
 .benchmark{display:block;font-size:13px;line-height:1.45;margin:5px 0;overflow-wrap:anywhere;white-space:normal}
 @media(max-width:760px){.personal form{grid-template-columns:1fr}}
+.finder .subjects{display:contents}
+.finder .subjects label:first-child,.finder #subject-count{grid-column:1/-1}
+.finder #subject-search{display:block;box-sizing:border-box;width:100%;min-height:46px;font:inherit;font-size:16px;padding:9px 12px;margin-top:6px;background:#ffffffdb;border:1px solid #dac8e6;border-radius:12px;color:#302442}
+.finder #subject-count:empty{display:none}
+.finder .subjects label:last-child{display:block;min-width:0}
+@media(max-width:800px){.finder .subjects label:last-child{grid-column:1/-1}}

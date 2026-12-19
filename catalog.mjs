@@ -1,4 +1,4 @@
-import {programs} from './majors.mjs?v=match4';
+import {programs} from './majors.mjs?v=cds5';
 export function offered(value) {
   return typeof value === 'string' && value.trim()!=='' && !/^(—|Not listed|Not verified|Not applicable)(?:$|[ —])/i.test(value);
 }
@@ -46,6 +46,8 @@ export function validateCatalog(data) {
   const https=url=>typeof url==='string' && new URL(url).protocol==='https:';
   for (const c of data.colleges) {
     const x=c.cds;
+    const g=x?.gpa;
+    if(g && (!Number.isFinite(g.average)||g.average<=0||g.average>4||!Number.isInteger(g.page)||g.page<1||!https(g.source_url)||!/^Fall 20[0-9]{2}$/.test(g.cohort))) throw new Error('Invalid GPA evidence');
     if (!x || !['not_reviewed','source_located','verified','reported_with_caveat'].includes(x.status) || typeof x.note!=='string' || (x.source_url!==null && !https(x.source_url)) || !Array.isArray(x.h6_pages) || x.h6_pages.some(n=>!Number.isInteger(n)||n<1)) throw new Error('Invalid CDS metadata');
     for (const k of ['aid_recipients','average_institutional_aid_usd','total_institutional_aid_usd']) if (x[k]!==null && (typeof x[k]!=='number'||!Number.isFinite(x[k])||x[k]<0)) throw new Error('Invalid aid figure');
     if (x.average_institutional_aid_usd!==null && (!x.source_url || !x.aid_year || !['Estimated','Final'].includes(x.aid_basis) || !Number.isInteger(x.aid_recipients) || x.aid_recipients<1 || !x.h6_pages.length)) throw new Error('Aid figure lacks cohort evidence');
