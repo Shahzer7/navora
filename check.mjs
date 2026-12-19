@@ -50,7 +50,7 @@ assert.ok(fallback.includes('https://www.transy.edu/1780/2026/10/thinking-about-
 console.log('Passed: December 15 evidence, retained source conflicts, international ED II caveat and fallback source parity.');
 
 assert.equal(selectColleges(colleges,{...empty,shortlist:true},new Set([200])).map(c=>c.rank)[0],200);
-assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,56);
+assert.equal(selectColleges(colleges,{...empty,cds:true},new Set()).length,72);
 assert.equal(selectColleges(colleges,{...empty,query:'Knox'},new Set())[0].ea_ii,'Dec 1');
 assert.equal(colleges.find(c=>c.rank===128).regular_or_other,'Jan 15; then rolling');
 assert.equal(colleges.find(c=>c.rank===104).ea_ii,'Dec 1');
@@ -59,7 +59,7 @@ assert.equal(colleges.find(c=>c.rank===169).regular_or_other,'Not applicable —
 assert.equal(colleges.find(c=>c.rank===200).cds.average_institutional_aid_usd,null);
 assert.equal(colleges[0].cds.aid_year,'2025–26');
 assert.equal(colleges[0].cds.sat.cohort,'Fall 2026');
-assert.equal(usdCount(),34);
+assert.equal(usdCount(),46);
 function usdCount(){return colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length;}
 assert.equal(fundingGap(100000,20000,5000),75000);
 assert.equal(fundingGap(50000,60000),0);
@@ -159,9 +159,9 @@ assert.ok(finder({aidFloor:'60000'}).length>0);
 assert.ok(finder({aidFloor:'60000'}).every(c=>c.cds.average_institutional_aid_usd>=60000));
 const {comparisons}=await import(new URL(directory+'profile.mjs',import.meta.url));
 const matched=p=>colleges.filter(c=>comparisons(c,p).every(r=>r.meets===true));
-assert.equal(matched({gpa:4}).length,23);
-assert.equal(matched({sat:1600}).length,55);
-assert.equal(matched({need:0}).length,34);
+assert.equal(matched({gpa:4}).length,37);
+assert.equal(matched({sat:1600}).length,68);
+assert.equal(matched({need:0}).length,46);
 assert.equal(matched({gpa:0}).length,0);
 assert.equal(matched({sat:400}).length,0);
 assert.equal(matched({need:999999}).length,0);
@@ -188,7 +188,7 @@ assert.equal(data.metadata.cds_research.gpa_figures_count,colleges.filter(c=>c.c
 assert.equal(colleges[27].cds.gpa.average,3.58);
 assert.equal(colleges[27].cds.aid_basis,'Estimated');
 assert.equal(colleges[62].cds.sat.composite.p50,null);
-assert.equal(colleges[20].cds.average_institutional_aid_usd,null);
+assert.equal(colleges[20].cds.average_institutional_aid_usd,84407);
 assert.equal(comparisons(colleges[106],{gpa:3.56})[0].meets,true);
 assert.ok(finder({major:'Statistics'}).some(c=>c.id==='middlebury-college'));
 assert.ok(!finder({major:'Correlate Sequences'}).length);
@@ -198,3 +198,13 @@ assert.ok(!programs['colgate-university'].majors.includes('Architecture'));
 assert.ok(programs['colgate-university'].majors.includes('Applied Mathematics'));
 assert.ok(!programs['centenary-college-of-louisiana'].majors.includes('Computer Science'));
 for(const p of Object.values(programs))for(const m of p.majors)assert.ok(m.trim()===m && m.length>1 && !/[|{}]|Crawled:|not offered after/.test(m),m);
+assert.equal(colleges[21].cds.sat.composite.p50,null);
+assert.equal(colleges[21].cds.sat.cohort,'Fall 2019');
+assert.equal(colleges[20].cds.aid_year,'2023–24');
+assert.ok(aidMismatch(colleges[20].cds));
+assert.ok(colleges[20].cds.additional_h6.url.startsWith('https://'));
+assert.equal(colleges[99].cds.average_institutional_aid_usd,47203.98);
+assert.ok(!programs['hillsdale-college'].majors.includes('Computer Science'));
+assert.ok(!programs['pitzer-college'].majors.includes('Portuguese'));
+assert.ok(programs['carleton-college'].majors.length===33);
+assert.ok(Object.values(programs).every(p=>p.majors.length!==1||['integrated','individualized'].includes(p.structure)));

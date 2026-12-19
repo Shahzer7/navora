@@ -1,4 +1,4 @@
-// Selected programs only. Per-program links override the college-wide source.
+// Source-linked selections. Individual links override the base program page.
 export const programs = {
   "harvey-mudd-college": {
     "source": "https://www.hmc.edu/academics/majors/",
@@ -281,8 +281,19 @@ export const programs = {
   "barnard-college": {
     "source": "https://barnard.edu/computerscience",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "History",
+      "Chemistry",
+      "Economics",
+      "Applied Mathematics"
+    ],
+    "links": {
+      "History": "https://catalog.barnard.edu/barnard-college/courses-instruction/history/history.pdf#page=1",
+      "Chemistry": "https://barnard.edu/faq",
+      "Economics": "https://barnard.edu/economics-major-economics-track",
+      "Applied Mathematics": "https://catalogue.barnard.edu/barnard-college/courses-instruction/appliedmathematics/"
+    },
+    "note": "Programs may have specific track requirements."
   },
   "trinity-university": {
     "source": "https://trinity.edu/biology/programs/biology",
@@ -297,8 +308,19 @@ export const programs = {
   "colby-college": {
     "source": "https://cs.colby.edu/curriculum.php",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "Biology",
+      "History",
+      "Chemistry",
+      "Economics"
+    ],
+    "links": {
+      "Biology": "https://www.colby.edu/wp-content/uploads/2023/05/Biology-Major-Requirements.pdf#page=1",
+      "History": "https://www.colby.edu/wp-content/uploads/2024/03/Checklist-History-Major-Requirements-for-the-class-of-2026-and-on.pdf#page=1",
+      "Chemistry": "https://www.colby.edu/wp-content/uploads/2023/08/2023-24-Course-Catalogue.pdf#page=77",
+      "Economics": "https://www.colby.edu/wp-content/uploads/2023/08/2023-24-Course-Catalogue.pdf#page=105"
+    },
+    "note": "Some fields reference the 2023–24 catalog. Confirm current requirements."
   },
   "university-of-richmond": {
     "source": "https://catalog.richmond.edu/deptsandprograms/as/as",
@@ -317,10 +339,47 @@ export const programs = {
     ]
   },
   "bates-college": {
-    "source": "https://www.bates.edu/psychology/",
+    "source": "https://www.bates.edu/admission/explore-bates/academics/",
     "majors": [
-      "Psychology"
-    ]
+      "Africana Studies",
+      "American Studies",
+      "Anthropology",
+      "Asian Studies",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Chinese",
+      "Classical and Medieval Studies",
+      "Dance",
+      "Digital and Computational Studies",
+      "Earth and Climate Sciences",
+      "Economics",
+      "English",
+      "Environmental Studies",
+      "European Studies",
+      "French and Francophone Studies",
+      "Gender and Sexuality Studies",
+      "German",
+      "Hispanic Studies",
+      "History",
+      "History and Criticism of Art and Visual Culture",
+      "Individual Interdisciplinary Major",
+      "Japanese",
+      "Latin American and Latinx Studies",
+      "Mathematics",
+      "Music",
+      "Neuroscience",
+      "Philosophy",
+      "Physics",
+      "Politics",
+      "Psychology",
+      "Religious Studies",
+      "Rhetoric, Film, and Screen Studies",
+      "Sociology",
+      "Studio Art",
+      "Theater"
+    ],
+    "note": "Engineering is a combined plan with a partner institution."
   },
   "colgate-university": {
     "source": "https://explore.colgate.edu/academics/",
@@ -400,11 +459,43 @@ export const programs = {
     ]
   },
   "carleton-college": {
-    "source": "https://cdn.carleton.edu/uploads/sites/848/2024/10/Carleton_AcademicCatalog_2024-25_v2.pdf#page=222",
+    "source": "https://cdn.carleton.edu/uploads/sites/848/2024/09/Carleton_AcademicCatalog_2024-25-1.pdf#page=7",
     "majors": [
-      "Computer Science"
+      "Africana Studies",
+      "American Studies",
+      "Art History",
+      "Art (Studio)",
+      "Asian Studies",
+      "Biology",
+      "Chemistry",
+      "Cinema & Media Studies",
+      "Classics",
+      "Cognitive Science",
+      "Computer Science",
+      "Economics",
+      "English",
+      "Environmental Studies",
+      "French & Francophone Studies",
+      "Gender, Women’s & Sexuality Studies",
+      "Geology",
+      "German",
+      "History",
+      "Latin American Studies",
+      "Linguistics",
+      "Mathematics",
+      "Music",
+      "Philosophy",
+      "Physics",
+      "Political Science and International Relations",
+      "Psychology",
+      "Religion",
+      "Russian",
+      "Sociology/Anthropology",
+      "Spanish",
+      "Statistics",
+      "Theater Arts"
     ],
-    "note": "2024–25 catalog. Check the current requirements."
+    "note": "2024–25 catalog, pp. 7–8. Special majors require separate approval."
   },
   "wabash-college": {
     "source": "https://www.wabash.edu/academics/",
@@ -589,21 +680,123 @@ export const programs = {
     ]
   },
   "smith-college": {
-    "source": "https://new.smith.edu/academics/computer-science",
+    "source": "https://www1.smith.edu/academics/departments-programs-courses",
     "majors": [
-      "Computer Science"
+      "Africana Studies",
+      "American Studies",
+      "Anthropology",
+      "Art: Architecture & Urbanism",
+      "Art: History of Art",
+      "Art: Studio Art",
+      "Astronomy",
+      "Biochemistry",
+      "Biological Sciences",
+      "Chemistry",
+      "Classical Studies",
+      "Classics",
+      "Computer Science",
+      "Dance",
+      "East Asian Languages & Cultures",
+      "Economics",
+      "Education & Child Study",
+      "Engineering",
+      "English Language & Literature",
+      "Environmental Science & Policy",
+      "Film & Media Studies",
+      "French Studies",
+      "Geosciences",
+      "German Studies",
+      "Government",
+      "Greek",
+      "History",
+      "Italian Studies",
+      "Jewish Studies",
+      "Latin",
+      "Latin American & Latino/a Studies",
+      "Mathematics",
+      "Mathematical Statistics",
+      "Medieval Studies",
+      "Middle East Studies",
+      "Music",
+      "Neuroscience",
+      "Philosophy",
+      "Physics",
+      "Portuguese-Brazilian Studies",
+      "Psychology",
+      "Quantitative Economics",
+      "Religion",
+      "Russian, East European & Eurasian Studies",
+      "Sociology",
+      "Spanish",
+      "Statistical & Data Sciences",
+      "Theatre",
+      "Women & Gender Studies",
+      "World Literatures"
     ]
   },
   "macalester-college": {
     "source": "https://www.macalester.edu/mscs/majorsminors/",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "Biology",
+      "History",
+      "Chemistry",
+      "Economics",
+      "Mathematics"
+    ],
+    "links": {
+      "Biology": "https://www.macalester.edu/biology/majorsminors/",
+      "History": "https://www.macalester.edu/history/about/",
+      "Chemistry": "https://www.macalester.edu/chemistry/majorsminors/",
+      "Economics": "https://www.macalester.edu/economics/majorsminors/",
+      "Mathematics": "https://www.macalester.edu/mscs/majorsminors/mathematics/"
+    }
   },
   "lafayette-college": {
-    "source": "https://compsci.lafayette.edu/program/requirements-of-major/",
+    "source": "https://academics.lafayette.edu/departments-programs/",
     "majors": [
-      "Computer Science"
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Electrical and Computer Engineering",
+      "Mechanical Engineering",
+      "Integrative Engineering",
+      "Engineering and International Studies",
+      "Engineering Studies",
+      "Art",
+      "English",
+      "French",
+      "Film and Media Studies",
+      "German",
+      "Music",
+      "Philosophy",
+      "Religious Studies",
+      "Spanish",
+      "Theater",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Geology",
+      "Mathematics",
+      "Neuroscience",
+      "Physics",
+      "Psychology",
+      "Anthropology and Sociology",
+      "Economics",
+      "Government and Law",
+      "Government and Law & Foreign Language",
+      "History",
+      "Africana Studies",
+      "Asian Studies",
+      "Environmental Science",
+      "Environmental Studies",
+      "International Affairs",
+      "Latin American and Caribbean Studies",
+      "Mathematics-Economics",
+      "Policy Studies",
+      "Religion and Politics",
+      "Russian and East European Studies",
+      "Women's, Gender, and Sexuality Studies"
     ]
   },
   "furman-university": {
@@ -722,7 +915,9 @@ export const programs = {
     "source": "https://www.thomasaquinas.edu/admissions/faqs",
     "majors": [
       "Liberal Arts"
-    ]
+    ],
+    "note": "Students follow one integrated liberal arts curriculum.",
+    "structure": "integrated"
   },
   "whitman-college": {
     "source": "https://catalog.whitman.edu/more/overview-of-academic-programs",
@@ -793,10 +988,50 @@ export const programs = {
     ]
   },
   "pitzer-college": {
-    "source": "https://www.pitzer.edu/academics/programs/psychology",
+    "source": "https://www.pitzer.edu/documents/pitzer-college-viewbook-2025-2026#page=12",
     "majors": [
-      "Psychology"
-    ]
+      "Africana Studies",
+      "American Studies",
+      "Anthropology",
+      "Art",
+      "Asian American Studies",
+      "Biochemistry",
+      "Biology",
+      "Biophysics",
+      "Chemistry",
+      "Chicanx Latinx Studies",
+      "Classics",
+      "Cognitive Science",
+      "Critical Global Studies",
+      "Economics",
+      "English and World Literature",
+      "Environmental Analysis",
+      "Gender and Feminist Studies",
+      "History",
+      "Human Biology",
+      "International Political Economy",
+      "Linguistics",
+      "Management Engineering",
+      "Mathematical Economics",
+      "Mathematics",
+      "Media Studies",
+      "Molecular Biology",
+      "Neuroscience",
+      "Organismal Biology",
+      "Organizational Studies",
+      "Philosophy",
+      "Physics",
+      "Political Studies",
+      "Psychology",
+      "Religious Studies",
+      "Science Management",
+      "Science, Technology and Society",
+      "Secular Studies",
+      "Sociology",
+      "Spanish",
+      "Spanish and Portuguese"
+    ],
+    "note": "2025–26 viewbook. Check course access and department approval for joint programs."
   },
   "denison-university": {
     "source": "https://catalog.denison.edu/catalog/academic-program/academic-majors/",
@@ -871,9 +1106,52 @@ export const programs = {
     ]
   },
   "rhodes-college": {
-    "source": "https://cs.rhodes.edu/curriculum/major-and-minor.html",
+    "source": "https://www.rhodes.edu/academics/majors-minors",
     "majors": [
-      "Computer Science"
+      "Africana Studies",
+      "Ancient Mediterranean Studies",
+      "Anthropology and Sociology",
+      "Art and Art History",
+      "Biochemistry and Molecular Biology",
+      "Biology",
+      "Biomathematics",
+      "Business",
+      "Chemistry",
+      "Chinese Studies",
+      "Computer Science",
+      "Data Analytics",
+      "Economics",
+      "Economics and Business",
+      "Economics and International Studies",
+      "Educational Studies",
+      "Environmental Studies and Sciences",
+      "French and Francophone Studies",
+      "German Studies",
+      "Health Equity",
+      "History",
+      "History and International Studies",
+      "International Studies",
+      "Latin American and Latinx Studies",
+      "Mathematics",
+      "Mathematics and Economics",
+      "Mathematics and Statistics",
+      "Media Studies",
+      "Modern Languages and Literatures",
+      "Music",
+      "Music and Psychology",
+      "Neuroscience",
+      "Philosophy",
+      "Philosophy, Politics and Economics",
+      "Physics",
+      "Political Science",
+      "Political Science and International Studies",
+      "Politics and Law",
+      "Psychology",
+      "Religious Studies",
+      "Russian Studies",
+      "Russian Studies and International Studies",
+      "Spanish Studies",
+      "Urban Studies"
     ]
   },
   "sewanee-the-university-of-the-south": {
@@ -1164,13 +1442,50 @@ export const programs = {
   "lawrence-university": {
     "source": "https://www.lawrence.edu/academics/majors-programs/computer-science/",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "Biology",
+      "Chemistry",
+      "Economics"
+    ],
+    "links": {
+      "Biology": "https://www.lawrence.edu/articles/haller-finds-her-fit-three-majors-study-abroad-and-softball/",
+      "Chemistry": "https://www.lawrence.edu/academics/majors-programs/chemistry/",
+      "Economics": "https://www.lawrence.edu/academics/majors-programs/economics/"
+    }
   },
   "centre-college": {
-    "source": "https://centre.edu/academics/majors-minors-programs/computer-science",
+    "source": "https://www.centre.edu/academics/majors-minors-programs",
     "majors": [
-      "Computer Science"
+      "Anthropology / Sociology",
+      "Art (Studio)",
+      "Art History",
+      "Biochemistry & Molecular Biology",
+      "Biology",
+      "Business",
+      "Chemical Physics",
+      "Chemistry",
+      "Chinese",
+      "Classical Studies",
+      "Computer Science",
+      "Data Science",
+      "Economics & Finance",
+      "Engineering",
+      "English",
+      "Environmental Studies",
+      "French",
+      "German Studies",
+      "History",
+      "International Studies",
+      "Mathematics",
+      "Music",
+      "Neuroscience",
+      "Philosophy",
+      "Physics",
+      "Politics",
+      "Psychology",
+      "Religion",
+      "Spanish",
+      "Theatre"
     ]
   },
   "st-lawrence-university": {
@@ -1387,8 +1702,20 @@ export const programs = {
   "gustavus-adolphus-college": {
     "source": "https://gustavus.edu/academics/majors-minors/computer-science",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "Biology",
+      "History",
+      "Chemistry",
+      "Economics",
+      "Mathematics"
+    ],
+    "links": {
+      "Biology": "https://gustavus.edu/academics/majors-minors/biology",
+      "History": "https://gustavus.edu/academics/majors-minors/history",
+      "Chemistry": "https://catalog.gustavus.edu/programs/AC2.CHEM1",
+      "Economics": "https://gustavus.edu/academics/majors-minors/economics",
+      "Mathematics": "https://catalog.gustavus.edu/programs/AC2.MATH1"
+    }
   },
   "college-of-wooster": {
     "source": "https://wooster.edu/academics/areas-of-study",
@@ -1655,8 +1982,14 @@ export const programs = {
   "muhlenberg-college": {
     "source": "https://www.muhlenberg.edu/program/computer-science/",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "History",
+      "Chemistry"
+    ],
+    "links": {
+      "History": "https://www.muhlenberg.edu/academics/program-mission-and-goals/",
+      "Chemistry": "https://www.muhlenberg.edu/program/chemistry/"
+    }
   },
   "linfield-university": {
     "source": "https://catalog.linfield.edu/programs-az/",
@@ -1818,8 +2151,17 @@ export const programs = {
   "meredith-college": {
     "source": "https://catalog.meredith.edu/sites/default/files/pdf/pdf_generator/undergraduate-catalogue-20262027.pdf?v=1797341991#page=158",
     "majors": [
-      "Computer Science"
-    ]
+      "Computer Science",
+      "Biology",
+      "Economics",
+      "Mathematics"
+    ],
+    "links": {
+      "Biology": "https://catalog.meredith.edu/sites/default/files/pdf/pdf_generator/undergraduate-catalogue-20242025.pdf?1730403284=#page=104",
+      "Economics": "https://catalog.meredith.edu/sites/default/files/pdf/pdf_generator/undergraduate-catalogue-20262027.pdf?v=1797341991#page=104",
+      "Mathematics": "https://catalog.meredith.edu/sites/default/files/pdf/pdf_generator/undergraduate-catalogue-20262027.pdf?v=1797341991#page=154"
+    },
+    "note": "Biology references the 2024–25 catalog."
   },
   "college-of-saint-benedict": {
     "source": "https://catalog.csbsju.edu/catalog/academic-programs-policies-regulations/programs-study/",
@@ -2179,16 +2521,87 @@ export const programs = {
     ]
   },
   "university-of-science-arts-of-oklahoma": {
-    "source": "https://usao.edu/news/computer-science.html",
+    "source": "https://www.usao.edu/academics/programs.html",
     "majors": [
-      "Computer Science"
+      "Art",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Communication",
+      "Computer Science",
+      "Deaf Education",
+      "Early Childhood Education",
+      "Economics",
+      "Elementary Education",
+      "English",
+      "Environmental Science",
+      "History",
+      "Kinesiology",
+      "Mathematics",
+      "Multidisciplinary Studies",
+      "Music",
+      "Physical Education",
+      "Physics",
+      "Psychology",
+      "Public Service & Economic Leadership",
+      "Sociology",
+      "Speech-Language Pathology",
+      "Theatre Arts"
     ]
   },
   "lycoming-college": {
-    "source": "https://www.lycoming.edu/biology/",
+    "source": "https://www.lycoming.edu/catalog/pdfs/2025-2026-catalog-v2.pdf#page=51",
     "majors": [
-      "Biology"
-    ]
+      "Accounting",
+      "American Studies",
+      "Anthropology",
+      "Applied Computer Science",
+      "Archaeology",
+      "Art History",
+      "Astronomy",
+      "Biblical Studies",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Communication and Media Studies",
+      "Creative Writing",
+      "Criminal Justice",
+      "Criminology",
+      "Economics",
+      "English (Literature)",
+      "Environmental Science",
+      "Film and Video Arts",
+      "Finance",
+      "French & Francophone Studies",
+      "Gender, Sexuality, and Women’s Studies",
+      "German",
+      "History",
+      "International Studies",
+      "Legal Studies",
+      "Mathematical Finance",
+      "Mathematics",
+      "Medieval Studies",
+      "Music",
+      "Performing Arts Management",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Religion",
+      "Sociology",
+      "Spanish",
+      "Studio Art",
+      "Theatre",
+      "Actuarial Science",
+      "Applied and Engineering Physics",
+      "Astrophysics",
+      "Biochemistry",
+      "Biophysics",
+      "Computational Physics",
+      "Data Science",
+      "Neuroscience"
+    ],
+    "note": "2025–26 catalog, pp. 51–52."
   },
   "morehouse-college": {
     "source": "https://morehouse.edu/academics/majors/biology",
@@ -2298,15 +2711,86 @@ export const programs = {
     ]
   },
   "hollins-university": {
-    "source": "https://www.hollins.edu/programs/biology/",
+    "source": "https://registrar.press.hollins.edu/wp-content/uploads/sites/47/2025/11/2025_26-Undergraduate-Catalog.pdf#page=9",
     "majors": [
-      "Biology"
-    ]
+      "Art History",
+      "Art, Studio",
+      "Biology",
+      "Business",
+      "Chemistry",
+      "Classical Studies",
+      "Communication Studies",
+      "Economics",
+      "Elementary Education",
+      "English and Creative Writing",
+      "Environmental Studies",
+      "Film",
+      "French",
+      "Gender and Women’s Studies",
+      "History",
+      "Interdisciplinary",
+      "International Studies",
+      "Mathematics",
+      "Music",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Public Health",
+      "Sociology",
+      "Spanish",
+      "Theatre",
+      "Environmental Science"
+    ],
+    "note": "2025–26 undergraduate catalog."
   },
   "cornell-college": {
-    "source": "https://www.cornellcollege.edu/academics/",
+    "source": "https://www.cornellcollege.edu/academics/a-zindex.shtml",
     "majors": [
-      "Engineering"
+      "Archaeology",
+      "Art: Studio",
+      "Art History",
+      "Biochemistry and Molecular Biology",
+      "Biology",
+      "Business: Actuarial Science",
+      "Business: Analytics",
+      "Business: Finance",
+      "Business: Management",
+      "Chemistry",
+      "Computer Science",
+      "Contemporary and Commercial Music",
+      "Data Science",
+      "Ecology and Evolutionary Biology",
+      "Economics and Business",
+      "Education: Elementary",
+      "Engineering",
+      "Engineering Sciences (B.A.)",
+      "English: Creative Writing",
+      "English: Literature & Society",
+      "English: Multimedia & Digital Writing",
+      "Environmental Justice and Sustainability",
+      "Environmental Science and Sustainability",
+      "Environmental Studies",
+      "Gender, Sexuality, and Women's Studies",
+      "Geology",
+      "History",
+      "International Relations",
+      "Kinesiology: Exercise Science",
+      "Kinesiology: Health and Physical Education",
+      "Kinesiology: Physical Activity and Health Promotion",
+      "Latin American Studies",
+      "Mathematics & Statistics",
+      "Medieval & Early Modern Studies",
+      "Philosophy",
+      "Politics",
+      "Psychology: Behavioral Neuroscience",
+      "Psychology Specialist",
+      "Psychological Services",
+      "Race, Ethnicity, and Social Justice",
+      "Spanish",
+      "Statistics (Applied)",
+      "Theatre and Dance",
+      "Community Public Health"
     ]
   },
   "wheaton-college-massachusetts": {
@@ -2318,9 +2802,41 @@ export const programs = {
     ]
   },
   "saint-marys-college-indiana": {
-    "source": "https://catalog.saintmarys.edu/undergraduate/programs/biology/",
+    "source": "https://www.saintmarys.edu/academics/undergraduates/majors",
     "majors": [
-      "Biology"
+      "Accounting",
+      "Art",
+      "Art Education",
+      "Art History",
+      "Studio Art",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Communication Studies",
+      "Communicative Sciences and Disorders",
+      "Economics",
+      "Education, Elementary",
+      "English Literature",
+      "English Writing",
+      "English Writing & Literature",
+      "Gender and Women's Studies",
+      "Global Studies",
+      "History",
+      "Humanistic Studies",
+      "Management Information Systems",
+      "Mathematics",
+      "Music",
+      "Music Education",
+      "Nursing",
+      "Philosophy",
+      "Political Science",
+      "Psychology",
+      "Religious Studies",
+      "Social Work",
+      "Sociology",
+      "Spanish",
+      "Student-Designed major",
+      "Theatre"
     ]
   },
   "centenary-college-of-louisiana": {
@@ -2359,7 +2875,62 @@ export const programs = {
   "susquehanna-university": {
     "source": "https://catalog.susqu.edu/curriculumandlearning/majorsandminors",
     "majors": [
-      "Computer Science"
+      "Art History",
+      "Creative Writing",
+      "Graphic Design",
+      "Music",
+      "Studio Art",
+      "Theatre",
+      "Acting",
+      "Theatre Management",
+      "Communications",
+      "English - Literature",
+      "English - Publishing & Editing",
+      "English - Professional and Civic Writing",
+      "French Studies",
+      "German Studies",
+      "History",
+      "Philosophy",
+      "Professional Sales",
+      "Religious Studies",
+      "Spanish Studies",
+      "Studies in Early Education",
+      "Early Childhood Education (PreK-4)",
+      "Special Education PreK-12",
+      "Anthropology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Legal Studies",
+      "Mathematical Economics",
+      "Mathematics",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Sociology",
+      "Biochemistry",
+      "Biology",
+      "Biomedical Sciences",
+      "Chemical Physics",
+      "Chemistry-Management",
+      "Data Science",
+      "Earth & Environmental Sciences",
+      "Exercise Science",
+      "Accounting",
+      "Business Analytics",
+      "Entrepreneurship and Corporate Innovation",
+      "Finance",
+      "International Business",
+      "Luxury Brand Management & Marketing",
+      "Management",
+      "Marketing",
+      "Real Estate",
+      "Criminal Justice",
+      "Environmental Studies",
+      "International Studies",
+      "Public Policy",
+      "Ecology",
+      "Neuroscience"
     ]
   },
   "gordon-college": {
@@ -2529,10 +3100,38 @@ export const programs = {
     }
   },
   "university-of-north-carolina-asheville": {
-    "source": "https://www.unca.edu/cs/program/",
+    "source": "https://www.unca.edu/academics/advising/degree-plans/",
     "majors": [
-      "Computer Science"
-    ]
+      "Accounting",
+      "Anthropology",
+      "Art",
+      "Art History",
+      "Astronomy",
+      "Atmospheric Sciences",
+      "Biology",
+      "Business",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Engineering",
+      "English",
+      "Environmental Studies",
+      "Health Sciences",
+      "History",
+      "Interdisciplinary Studies",
+      "Languages & Literatures: Spanish",
+      "Mass Communications",
+      "Mathematics",
+      "Music",
+      "Music Technology",
+      "New Media",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Sociology",
+      "Women, Gender, Sexuality Studies"
+    ],
+    "note": "Degree plans can include teaching options and concentrations. Check current availability."
   },
   "hanover-college": {
     "source": "https://www.hanover.edu/academics/programs/",
@@ -2657,9 +3256,47 @@ export const programs = {
     ]
   },
   "georgetown-college": {
-    "source": "https://www.georgetowncollege.edu/academics/academic-programs/biology/",
+    "source": "https://catalog.georgetowncollege.edu/course-offerings",
     "majors": [
-      "Biology"
+      "American Studies",
+      "Art",
+      "Communication and Media Studies",
+      "Economics",
+      "Engineering Mathematics",
+      "English",
+      "European Studies",
+      "History",
+      "International Business and Culture",
+      "Language and International Studies",
+      "Mathematics",
+      "Philosophy",
+      "Political Science",
+      "Psychology",
+      "Religion",
+      "Security Studies",
+      "Sociology",
+      "Spanish",
+      "Sports Administration",
+      "Theatre and Film",
+      "Web Design",
+      "Accounting",
+      "Allied Health",
+      "Biochemistry",
+      "Biology",
+      "Biomedical Sciences",
+      "Business Administration",
+      "Certified Financial Planning",
+      "Chemistry",
+      "Elementary Education",
+      "Environmental Studies",
+      "Exercise Science",
+      "Finance",
+      "Healthcare Administration",
+      "Health and Wellness Promotion",
+      "Information Technology",
+      "Management",
+      "Marketing",
+      "Project Management"
     ]
   },
   "saint-michaels-college": {
@@ -2678,8 +3315,16 @@ export const programs = {
   "bethune-cookman-university": {
     "source": "https://www.cookman.edu/nursing-health-sciences/health-sciences/psychology.html",
     "majors": [
-      "Psychology"
-    ]
+      "Psychology",
+      "Mathematics",
+      "Gerontology",
+      "Health & Exercise Science"
+    ],
+    "links": {
+      "Mathematics": "https://www.cookman.edu/_migration/2026-04-17/cnhsem/ssem.html",
+      "Gerontology": "https://www.cookman.edu/_migration/2026-04-06/conh/school-of-health-sciences/hs-bachelors.html",
+      "Health & Exercise Science": "https://www.cookman.edu/_migration/2026-04-06/conh/school-of-health-sciences/hs-bachelors.html"
+    }
   },
   "simpson-university": {
     "source": "https://simpsonu.edu/academics/undergraduate-majors/",
@@ -2730,8 +3375,12 @@ export const programs = {
   "bloomfield-college-of-montclair-state-university": {
     "source": "https://www.montclair.edu/academics/programs/ba-psychology-bloomfield",
     "majors": [
-      "Psychology"
-    ]
+      "Psychology",
+      "Applied Biological Sciences"
+    ],
+    "links": {
+      "Applied Biological Sciences": "https://www.montclair.edu/academics/programs/bs-biology-bloomfield"
+    }
   },
   "roanoke-college": {
     "source": "https://www.roanoke.edu/majors/biology",
@@ -2744,9 +3393,36 @@ export const programs = {
     }
   },
   "bridgewater-college": {
-    "source": "https://www.bridgewater.edu/academics/divisions/biology-environmental-science/biology-major/",
+    "source": "https://www.bridgewater.edu/academics/program-finder/",
     "majors": [
-      "Biology"
+      "Art",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Criminology",
+      "Data Science and Analytics",
+      "Digital Media Arts",
+      "Economics",
+      "Engineering",
+      "English",
+      "Environmental Science",
+      "Game Design",
+      "Health and Exercise Science",
+      "Health and Physical Education",
+      "History and Political Science",
+      "History",
+      "Human Development and Family Science",
+      "International Security and Diplomacy",
+      "Music",
+      "Political Science",
+      "Professional Writing",
+      "Psychology",
+      "Sociology",
+      "Spanish",
+      "Strategic Communications",
+      "Theatre"
     ]
   },
   "fisk-university": {
@@ -2763,9 +3439,37 @@ export const programs = {
     ]
   },
   "randolph-college": {
-    "source": "https://inside.randolphcollege.edu/Document_Repository/Registrar/Registrar_Documents/Academic_Catalogs/Catalog_2019-2020.pdf#page=184",
+    "source": "https://inside.randolphcollege.edu/Document_Repository/Registrar/Registrar_Site_Pages/Curriculum/academic_catalog.pdf",
     "majors": [
-      "Psychology"
+      "Art History",
+      "Biology",
+      "Business",
+      "Chemistry",
+      "Classics",
+      "Communication Studies",
+      "Dance",
+      "Economics",
+      "Engineering Physics",
+      "English",
+      "Environmental Studies",
+      "French",
+      "Global Studies",
+      "History",
+      "Liberal Studies",
+      "Mathematics",
+      "Museum and Heritage Studies",
+      "Music",
+      "Philosophy",
+      "Physics",
+      "Physics Education",
+      "Political Science",
+      "Psychology",
+      "Religious Studies",
+      "Sociology",
+      "Spanish",
+      "Sport and Exercise Studies",
+      "Studio Art",
+      "Theatre"
     ]
   },
   "lyon-college": {
@@ -2818,8 +3522,19 @@ export const programs = {
   "emmanuel-college-massachusetts": {
     "source": "https://www.emmanuel.edu/academics/academic-study/schools/school-science-health/undergraduate-programs/biology/biology",
     "majors": [
-      "Biology"
-    ]
+      "Biology",
+      "History",
+      "Economics",
+      "Chemistry",
+      "Mathematics"
+    ],
+    "links": {
+      "History": "https://www.emmanuel.edu/academics/academic-study/schools/school-humanities-social-sciences/undergraduate-programs/history",
+      "Economics": "https://www.emmanuel.edu/sites/default/files/2025-10/25-26_academiccatalog_web.pdf#page=95",
+      "Chemistry": "https://chemistryandphysics.blogs.emmanuel.edu/majors-and-minors/",
+      "Mathematics": "https://www.emmanuel.edu/academics/academic-study/schools/school-science-health/undergraduate-programs/mathematics/mathematics"
+    },
+    "note": "Economics references the 2025–26 catalog."
   },
   "ave-maria-university": {
     "source": "https://www.avemaria.edu/academics/majors-minors?date=desc",
@@ -2844,9 +3559,40 @@ export const programs = {
     ]
   },
   "westminster-college-missouri": {
-    "source": "https://www.wcmo.edu/academics/resources/registrar/files/Campus-Catalog.pdf#page=95",
+    "source": "https://www.wcmo.edu/academics/programs/index.html",
     "majors": [
-      "Biology"
+      "Accounting",
+      "Business Administration",
+      "Psychology",
+      "Organizational Leadership",
+      "Finance",
+      "Financial Planning",
+      "General Studies",
+      "Biology",
+      "Chemistry",
+      "Computer Systems Analysis",
+      "Digital Media",
+      "English",
+      "Environmental Science",
+      "Global and Transnational Studies",
+      "History",
+      "Mathematics",
+      "Museum Studies",
+      "Philosophy and Religious Studies",
+      "Physics",
+      "Political Science",
+      "Security Studies",
+      "Spanish",
+      "Biochemistry",
+      "Business Communication",
+      "Education",
+      "Exercise Science",
+      "Health Education K-12",
+      "Health & Wellness",
+      "Mathematical Data Science",
+      "One Health",
+      "Self-Designed",
+      "Sport and Fitness Management"
     ]
   },
   "bennington-college": {
@@ -2854,7 +3600,8 @@ export const programs = {
     "majors": [
       "Individualized study"
     ],
-    "note": "Students develop a plan with faculty instead of choosing a conventional major."
+    "note": "Students develop a plan with faculty instead of choosing a conventional major.",
+    "structure": "individualized"
   },
   "suny-purchase-college": {
     "source": "https://www.purchase.edu/academics/majors-and-minors/",
@@ -2868,7 +3615,25 @@ export const programs = {
   "oakwood-university": {
     "source": "https://catalog.oakwood.edu/undergraduate-degrees",
     "majors": [
-      "Computer Science"
+      "Interdisciplinary Studies",
+      "General Studies",
+      "Child Development and Family Studies",
+      "Computer Networks",
+      "Computer Science",
+      "English",
+      "Mathematics",
+      "Music",
+      "Pre-Music Therapy",
+      "Music Composition and Recording Arts",
+      "Pedagogy of Music",
+      "Vocal Performance and Pedagogy",
+      "Psychology",
+      "Biology",
+      "Biomedical Sciences",
+      "Business Administration",
+      "Church Leadership",
+      "General Psychology",
+      "Information Technology"
     ]
   },
   "cuny-medgar-evers-college": {
@@ -2958,19 +3723,36 @@ export const programs = {
     "majors": [
       "Individualized study"
     ],
-    "note": "Students design an individual course of study."
+    "note": "Students design an individual course of study.",
+    "structure": "individualized"
   },
   "university-of-pittsburgh-at-greensburg": {
     "source": "https://www.greensburg.pitt.edu/academics/degree-finder/psychology/tailoring-your-psychology-major",
     "majors": [
-      "Psychology"
-    ]
+      "Psychology",
+      "Biology",
+      "History",
+      "Chemistry"
+    ],
+    "links": {
+      "Biology": "https://www.greensburg.pitt.edu/sites/default/files/assets/UPG%20WCCC%20Major%20by%20Major%20Guide%20%28New%20Course%20Codes%29.pdf#page=20",
+      "History": "https://www.greensburg.pitt.edu/sites/default/files/assets/Academics/2025-2026/History%20Major%20program%20sheet%202261%20w%20QR.pdf#page=1",
+      "Chemistry": "https://www.greensburg.pitt.edu/sites/default/files/assets/UPG%20WCCC%20Major%20by%20Major%20Guide%20%28New%20Course%20Codes%29.pdf#page=22"
+    }
   },
   "allen-university": {
-    "source": "https://allenuniversity.edu/academics-biology",
+    "source": "https://allenuniversity.edu/s/AllenUniversity-ACADEMICMAJORSANDCONCENTRATIONSDEGREEOFFERINGS2024-2025-C.pdf#page=1",
     "majors": [
-      "Biology"
-    ]
+      "Religion",
+      "Social Science",
+      "Biology",
+      "Business Administration",
+      "Sports Management",
+      "Mathematics",
+      "Criminal Justice",
+      "Elementary Education"
+    ],
+    "note": "2024–25 degree offerings. Computer Science appears as a Mathematics concentration."
   },
   "rust-college": {
     "source": "https://rustcollege.edu/academics/",
@@ -3036,9 +3818,18 @@ export const programs = {
     ]
   },
   "cheyney-university-of-pennsylvania": {
-    "source": "https://cheyney.edu/academics/programs/natural-and-applied-sciences/",
+    "source": "https://cheyney.edu/academics/programs/",
     "majors": [
-      "Biology"
+      "Business Administration",
+      "Recreation and Leisure Management",
+      "Hotel, Restaurant, and Tourism Management",
+      "Early Childhood Education",
+      "Early Childhood Education (PreK-4) and Special Education (PreK-8)",
+      "Biology",
+      "Social Relations",
+      "Psychology",
+      "Communication Arts",
+      "Liberal Studies"
     ]
   },
   "southern-virginia-university": {
@@ -3077,11 +3868,15 @@ export const programs = {
     ]
   },
   "northeastern-university-new-york-city": {
-    "source": "https://camd.northeastern.edu/programs/theatre-ba-nyc/",
+    "source": "https://camd.northeastern.edu/nyc/programs/",
     "majors": [
+      "Acting",
+      "Dance",
+      "Musical Theatre",
+      "Theatre Design, Technology and Stage Management",
       "Theatre"
     ],
-    "note": "New York City campus."
+    "note": "Programs at the New York City campus."
   },
   "batten-university": {
     "source": "https://www.batten.edu/academics/majors/",
@@ -3180,9 +3975,42 @@ export const programs = {
     ]
   },
   "hillsdale-college": {
-    "source": "https://www.hillsdale.edu/majors-minors/biology/",
+    "source": "https://www.hillsdale.edu/about/college-profile/",
     "majors": [
-      "Biology"
+      "Accounting",
+      "Applied Mathematics",
+      "Art",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Classics",
+      "Economics",
+      "English",
+      "Exercise Science",
+      "Financial Management",
+      "French",
+      "German",
+      "Greek",
+      "History",
+      "Latin",
+      "Marketing",
+      "Mathematics",
+      "Music",
+      "Philosophy",
+      "Philosophy and Theology",
+      "Physical Education",
+      "Physics",
+      "Politics",
+      "Psychology",
+      "Rhetoric and Media",
+      "Spanish",
+      "Sport Management",
+      "Theatre",
+      "Theology",
+      "American Studies",
+      "International Studies in Business and Foreign Language",
+      "Political Economy",
+      "Sociology and Social Thought"
     ]
   },
   "principia-college": {
@@ -3199,15 +4027,21 @@ export const programs = {
   "united-states-military-academy-at-west-point": {
     "source": "https://catalog.westpoint.edu/programs/csc1/2027/",
     "majors": [
-      "Computer Science"
+      "Computer Science",
+      "History: United States"
     ],
-    "note": "Class of 2027 curriculum. Check your entering class."
+    "note": "Class of 2027 curriculum. Confirm the requirements for your entering class.",
+    "links": {
+      "History: United States": "https://catalog.westpoint.edu/programs/hus3/2027/"
+    }
   },
   "soka-university-of-america": {
     "source": "https://catalog.soka.edu/undergraduate-concentrations-and-programs",
     "majors": [
       "Liberal Arts"
-    ]
+    ],
+    "note": "One BA in Liberal Arts with concentrations.",
+    "structure": "integrated"
   },
   "bryn-athyn-college-of-the-new-church": {
     "source": "https://brynathyn.edu/academics/undergraduate/majors.html",
@@ -3225,7 +4059,9 @@ export const programs = {
     "source": "https://www.coa.edu/about/why-coa/",
     "majors": [
       "Human Ecology"
-    ]
+    ],
+    "note": "Students design their own course of study in Human Ecology.",
+    "structure": "integrated"
   },
   "patrick-henry-college": {
     "source": "https://www.phc.edu/learnphc/how-to-find-your-major",
@@ -3245,39 +4081,59 @@ export const programs = {
     "source": "https://nsa.edu/academics/undergraduate",
     "majors": [
       "Liberal Arts and Culture"
-    ]
+    ],
+    "note": "Undergraduate BA in Liberal Arts and Culture.",
+    "structure": "integrated"
   },
   "st-johns-college-annapolis": {
     "source": "https://www.sjc.edu/academic-programs/frequently-asked-questions-about-triple-major-designation",
     "majors": [
       "Philosophy, Literature, and the Natural Sciences"
     ],
-    "note": "One integrated program. Subjects cannot be selected separately."
+    "note": "One integrated program. Subjects cannot be selected separately.",
+    "structure": "integrated"
   },
   "st-johns-college-santa-fe": {
     "source": "https://www.sjc.edu/academic-programs/frequently-asked-questions-about-triple-major-designation",
     "majors": [
       "Philosophy, Literature, and the Natural Sciences"
     ],
-    "note": "One integrated program. Subjects cannot be selected separately."
+    "note": "One integrated program. Subjects cannot be selected separately.",
+    "structure": "integrated"
   },
   "pillar-college": {
-    "source": "https://www.pillar.edu/academics/academic-programs/psychology-counseling",
+    "source": "https://www.pillar.edu/accreditation",
     "majors": [
+      "Biblical Studies",
+      "Business Administration and Management",
+      "Intercultural Communication",
+      "Elementary Education",
+      "Organizational Leadership",
       "Psychology and Counseling"
     ]
   },
   "university-of-maine-at-machias": {
-    "source": "https://machias.edu/biology/",
+    "source": "https://machias.edu/admissions/find-a-major/",
     "majors": [
-      "Integrative Biology"
+      "Integrative Biology",
+      "College Studies",
+      "Creative Arts",
+      "Rural Education",
+      "Marine Biology",
+      "Psychology and Community Studies",
+      "Outdoor Recreation and Leadership"
     ]
   },
   "antioch-college": {
     "source": "https://antiochcollege.edu/academics/psychology/",
     "majors": [
-      "Psychology"
-    ]
+      "Psychology",
+      "Individualized study"
+    ],
+    "links": {
+      "Individualized study": "https://antiochcollege.edu/admission/discover/"
+    },
+    "note": "Students can design an individual major around one or more areas of study."
   },
   "sweet-briar-college": {
     "source": "https://www.sbc.edu/academics/majors-minors/",
@@ -3327,19 +4183,39 @@ export const programs = {
   "paine-college": {
     "source": "https://www.paine.edu/c/document_library/get_file?groupId=10217&uuid=3c6798b6-a5a7-4553-b95b-c611c6026653#page=94",
     "majors": [
-      "Psychology"
-    ]
+      "Psychology",
+      "Biology",
+      "History"
+    ],
+    "links": {
+      "Biology": "https://www.paine.edu/c/document_library/get_file?groupId=10217&uuid=3c6798b6-a5a7-4553-b95b-c611c6026653#page=84",
+      "History": "https://wcms.paine.edu/c/document_library/get_file?groupId=10217&uuid=3c6798b6-a5a7-4553-b95b-c611c6026653#page=79"
+    }
   },
   "randall-university": {
     "source": "https://ru.edu/undergraduate-degrees/",
     "majors": [
-      "Psychology"
+      "Biology",
+      "Business Administration",
+      "Christian Ministry",
+      "Exercise Science",
+      "History",
+      "Intercultural Studies",
+      "Ministry and Business",
+      "Multidisciplinary Studies",
+      "Psychology",
+      "Teacher Education",
+      "Worship and Music Studies"
     ]
   },
   "washington-jefferson-college": {
     "source": "https://embed-rech-01.dialog.cm/washjeff/docs/w_j_viewbook_2026",
     "majors": [
-      "Biology"
+      "Biology",
+      "Chemistry",
+      "Business Administration",
+      "Biochemistry",
+      "Art History"
     ],
     "note": "College admissions viewbook, 2026 edition."
   }

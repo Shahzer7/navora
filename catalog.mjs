@@ -1,4 +1,4 @@
-import {programs} from './majors.mjs?v=nav6';
+import {programs} from './majors.mjs?v=catalog7';
 export function offered(value) {
   return typeof value === 'string' && value.trim()!=='' && !/^(—|Not listed|Not verified|Not applicable)(?:$|[ —])/i.test(value);
 }

@@ -65,7 +65,8 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.fill('#my-profile [name=gpa]','4');
   await page.check('#my-profile [name=strict]');
   await page.click('#my-profile [type=submit]');
-  assert.equal(await page.locator('.college-card').count(),23);
+  assert.equal(await page.locator('.college-card').count(),25);
+  assert.match(await page.innerText('#match-count'),/^37 meet all benchmarks/);
   assert.ok(!page.url().includes('gpa'));
   await page.click('#my-profile [type=reset]');
   await page.locator('.personal summary').click();
