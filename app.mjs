@@ -1,5 +1,6 @@
-import {programs} from './majors.mjs';
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=finder1';
+import {comparisons} from './profile.mjs';
+import {programs} from './majors.mjs?v=match2';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=match2';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -99,7 +100,22 @@ function cdsDetails(c){
 }
 function documentDetails(c){const x=c.documents;return `<p class="detail-caption">${x.status==='not_reviewed'?'College-specific checklist not yet transcribed':x.status==='partial'?'Partial official checklist':'Official checklist reviewed'}</p><p>${esc(x.note)}</p>${x.checked_date?`<p class="detail-caption">CDS evidence checked ${esc(x.checked_date)}.</p>`:''}${x.source_urls.map((url,i)=>sourceLink(url,`Official checklist ${i+1}`)).join(' · ')}${['admission','financial'].map(k=>x[k].length?`<h4>${({admission:'Admission materials',financial:'Financial aid / finances',visa:'Immigration documents'})[k]}</h4><ul>${x[k].map(item=>`<li>${esc(item)}</li>`).join('')}</ul>`:'').join('')}`;}
 
-function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button>${c.location.city?'<small class="college-location">'+esc(locationLabel(c))+'</small>':''}${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
+let profile={};
+const personal=$('my-profile');
+personal.onsubmit=e=>{
+ e.preventDefault();
+ profile={strict:personal.elements.strict.checked};
+ for(const key of ['sat','gpa','need']){
+   const field=personal.elements[key];
+   if(field.value!=='')profile[key]=field.valueAsNumber;
+ }
+ page=1;render();
+};
+personal.onreset=()=>{profile={};page=1;render();};
+function matchText(c){
+ return comparisons(c,profile).map(r=>'<small class="benchmark">'+(r.value?sourceLink(r.url,r.label+' · '+r.value):r.label+' · No data')+'</small>').join('');
+}
+function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button>${matchText(c)}${c.location.city?'<small class="college-location">'+esc(locationLabel(c))+'</small>':''}${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
 function compare(list){
   if(list.length<2)return '';
   const group=list.slice(0,5);
@@ -118,7 +134,13 @@ function compare(list){
 }
 function render(){
   if(!colleges.length)return;
-  const current=view(), matches=selectColleges(colleges,filters(),saved), pages=Math.max(1,Math.ceil(matches.length/25));
+  const current=view(), pool=selectColleges(colleges,filters(),saved);
+  const active=comparisons(colleges[0],profile).length>0;
+  const passed=active?pool.filter(c=>comparisons(c,profile).every(r=>r.meets===true)):[];
+  const covered=active?pool.filter(c=>comparisons(c,profile).every(r=>r.meets!==null)).length:0;
+  const matches=active&&profile.strict?passed:pool;
+  $('match-count').textContent=active?passed.length+' meet all benchmarks · '+covered+' of '+pool.length+' have all requested figures. Profile stays on this page.':'';
+  const pages=Math.max(1,Math.ceil(matches.length/25));
   const {major,aidFloor,region}=filters();
   $('coverage').textContent=[
     major ? major+' · Overall college order. Only indexed programs appear. Confirm availability in the linked catalog.' : 'Selected majors indexed at '+Object.keys(programs).length+' of '+colleges.length+' colleges.',
@@ -163,14 +185,14 @@ function render(){
   $('range').textContent=matches.length?`${(page-1)*25+1}–${Math.min(page*25,matches.length)} of ${matches.length} colleges`:'';
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
-function reset(){for(const id of ['search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
+function reset(){personal.reset();for(const id of ['search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
 function track(rank,remove){
  const c=colleges.find(c=>c.rank===rank);
  if(remove){saved.delete(rank);persistSaved();render();$('directory-title').focus();return;}
  saved.add(rank);persistSaved();
  if($('college-dialog').open)$('college-dialog').close();
  if(view()!=='shortlist')history.pushState(null,'','#shortlist');
- const list=selectColleges(colleges,filters(),saved);
+ const list=selectColleges(colleges,filters(),saved).filter(c=>!profile.strict||comparisons(c,profile).every(r=>r.meets===true));
  page=Math.max(1,1+Math.floor(list.indexOf(c)/25));
  render();
  const plan=$('plan-'+c.id);

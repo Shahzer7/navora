@@ -153,7 +153,17 @@ for(const [id,record] of Object.entries(programs)){
   assert.equal(new URL(record.source).protocol,'https:');
 }
 const finder=extra=>selectColleges(colleges,{...empty,...extra},new Set());
-assert.deepEqual(finder({major:'Computer Science',region:'California'}).map(c=>c.id),['harvey-mudd-college','pomona-college']);
+assert.deepEqual(finder({major:'Computer Science',region:'California',rank:'2'}).map(c=>c.id),['harvey-mudd-college','pomona-college']);
 assert.equal(finder({major:'Unknown field'}).length,0);
 assert.ok(finder({aidFloor:'60000'}).length>0);
 assert.ok(finder({aidFloor:'60000'}).every(c=>c.cds.average_institutional_aid_usd>=60000));
+const {comparisons}=await import(new URL(directory+'profile.mjs',import.meta.url));
+const matched=p=>colleges.filter(c=>comparisons(c,p).every(r=>r.meets===true));
+assert.equal(matched({gpa:4}).length,5);
+assert.equal(matched({sat:1600}).length,28);
+assert.equal(matched({need:0}).length,29);
+assert.equal(matched({gpa:0}).length,0);
+assert.equal(matched({sat:400}).length,0);
+assert.equal(matched({need:999999}).length,0);
+assert.equal(matched({}).length,200);
+for(const c of colleges)for(const r of comparisons(c,{gpa:3,sat:1200,need:20000}))if(r.value)assert.ok(r.url?.startsWith('https://'));

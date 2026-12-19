@@ -61,6 +61,17 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.ok(await page.locator('.detail-actions a').filter({hasText:'Common Data Set'}).count());
   await page.keyboard.press('Escape');
   await page.locator('#reset').click();
+  await page.locator('.personal summary').click();
+  await page.fill('#my-profile [name=gpa]','4');
+  await page.check('#my-profile [name=strict]');
+  await page.click('#my-profile [type=submit]');
+  assert.equal(await page.locator('.college-card').count(),5);
+  assert.ok(!page.url().includes('gpa'));
+  await page.click('#my-profile [type=reset]');
+  await page.locator('.personal summary').click();
+  await page.locator('#major').selectOption('Computer Science');
+  assert.ok(await page.locator('[data-college="1"]').count());
+  await page.locator('#reset').click();
   await page.locator('[data-save="1"]').click();
   await page.waitForSelector('.tracker-card');
   assert.equal(new URL(page.url()).hash,'#shortlist');
