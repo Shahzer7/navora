@@ -155,6 +155,7 @@ function render(){
   $('match-count').textContent=active?passed.length+' meet all benchmarks · '+covered+' of '+pool.length+' have all requested figures. Profile stays on this page.':'';
   const pages=Math.max(1,Math.ceil(matches.length/25));
   const {major,aidFloor,region}=filters();
+  $('finder-count').textContent=[major,region,aidFloor?'$'+Number(aidFloor).toLocaleString('en-US')+'+':''].filter(Boolean).join(' · ');
   $('coverage').textContent=[
     major ? major+' · '+colleges.filter(c=>programs[c.id]?.majors.includes(major)).length+' indexed before other filters. Overall college order.' : 'Selected programs at '+Object.values(programs).filter(p=>p.majors.length).length+' colleges · Hampshire closure noted.',
     'Partial lists. A missing match may still offer your major. Check the program link for your entry year.',

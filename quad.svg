@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" fill="none">
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff6ee"/><stop offset="1" stop-color="#e0b1d6"/></linearGradient>
+ <g id="bay" fill="#775490"><path d="M0 0h10v21H0zM0 31h10v23H0z"/><path stroke="#ffdfe4" d="M5 0v54M0 9h10M0 40h10"/></g>
+ <g id="wing"><path fill="#8662a1" d="M0 0l18-27h124v27z"/><path fill="url(#wall)" d="M0 0h142v72H0z"/><path stroke="#fff8ed" stroke-width="5" d="M-3 0h145M0 32h142"/>
+ <use href="#bay" x="11" y="6"/><use href="#bay" x="33" y="6"/><use href="#bay" x="55" y="6"/><use href="#bay" x="77" y="6"/><use href="#bay" x="99" y="6"/><use href="#bay" x="121" y="6"/></g>
+ <g id="tree"><path fill="currentColor" d="M0 0C-51 4-58-41-35-56C-38-107 16-122 25-73C63-68 55 0 0 0"/><path stroke="#693e76" stroke-width="3" d="M0 28V-60M0-12l-20-25M0-28l18-19"/></g>
+</defs>
+<circle cx="390" cy="105" r="87" fill="#fff4dc"/>
+<path fill="#d3b6ed" d="M0 209Q90 92 199 134T409 130Q505 58 600 71V230H0"/>
+<path fill="#b995da" d="M50 230Q140 120 305 168T600 98V230"/>
+<use href="#wing" x="182" y="117"/><use href="#wing" transform="translate(560 117) scale(-1 1)"/>
+<path fill="#674282" d="M343 92V53l28-31 28 31v39z"/><path stroke="#674282" stroke-width="2" d="M371 28V7"/><path fill="#b42d78" d="M372 7l24 6-24 6"/>
+<path fill="#fff4e8" d="M345 55h52v43h-52z"/><circle cx="371" cy="73" r="14" fill="#805387"/><path stroke="#fff" stroke-width="2" d="M371 63v10l6 3"/>
+<path fill="#76508b" d="M302 117l69-34 69 34v71H302z"/><path fill="#f5c9df" stroke="#fff5ee" stroke-width="6" d="M302 117l69-34 69 34z"/>
+<path fill="url(#wall)" d="M312 121h9v60h-9z"/><path fill="url(#wall)" d="M333 121h9v60h-9z"/><path fill="url(#wall)" d="M354 121h9v60h-9z"/><path fill="url(#wall)" d="M381 121h9v60h-9z"/><path fill="url(#wall)" d="M402 121h9v60h-9z"/><path fill="url(#wall)" d="M423 121h9v60h-9z"/>
+<path stroke="#fff3ef" stroke-width="5" d="M301 181h140M295 189h152"/>
+<path fill="#9864ad" d="M0 230Q141 179 300 190T600 174v56"/>
+<path fill="#ffdae8" d="M338 193h66l52 37H238z"/>
+<use href="#tree" x="177" y="171" color="#d780ae"/><use href="#tree" transform="translate(120 194) scale(.68)" color="#ac699f"/><use href="#tree" transform="translate(551 176) scale(1.33)" color="#c1609c"/>
+<path fill="#744483" d="M0 230Q125 162 302 230M420 230q111-55 180-38v38"/>
+<path stroke="#81518e" stroke-width="2" d="M185 50q8-2 13 6 4-8 13-9m12-15q6-2 11 4 4-6 10-7"/>
+</svg>

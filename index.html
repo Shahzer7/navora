@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=catalog8">
-  <script type="module" src="app.mjs?v=catalog8"></script>
+  <link rel="stylesheet" href="styles.css?v=quad1">
+  <script type="module" src="app.mjs?v=quad1"></script>
 <link rel="stylesheet" href="marks.css?v=catalog8"><link rel="stylesheet" href="marks2.css?v=catalog8"></head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -38,7 +38,7 @@
       </div>
       <div class="filter-field filter-search">
         <label class="sr-only" for="search">Search colleges</label>
-        <input type="search" id="search" maxlength="150" placeholder="Search by college, city or scholarship" autocomplete="off">
+        <input type="search" id="search" maxlength="150" placeholder="College, city or scholarship" autocomplete="off">
         </div>
     </section>
 
@@ -66,11 +66,12 @@
       </aside>
       <div class="results-column">
         <details class="research-note"><summary>Data coverage</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">29 international aid averages and 28 SAT records transcribed so far.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
-        <section class="finder" aria-label="College finder">
+        <div class="search-tools"><details class="finder"><summary>Major, state &amp; aid <span id="finder-count"></span></summary><div class="finder-fields">
 <div class="subjects"><label>Find a subject<input type="search" id="subject-search" placeholder="e.g. Economics" autocomplete="off"></label><small id="subject-count" role="status"></small><label>Intended major<select id="major"><option value="">All majors</option></select></label></div>
 <label>State<select id="region"><option value="">All states</option></select></label>
 <label>Average aid (USD)<select id="aidFloor"><option value="">Any amount</option><option value="20000">$20,000+</option><option value="40000">$40,000+</option><option value="60000">$60,000+</option></select></label>
-<details class="personal"><summary>Compare my SAT, GPA &amp; aid needs</summary>
+<small id="coverage"></small></div></details>
+<details class="personal"><summary>Compare my SAT, GPA &amp; aid</summary>
 <form id="my-profile" autocomplete="off">
 <label>SAT total<input type="number" name="sat" min="400" max="1600" step="10" placeholder="400–1600"></label>
 <label>GPA on a 4.0 scale<input type="number" name="gpa" min="0" max="4" step="0.01" placeholder="0–4.00"></label>
@@ -78,8 +79,8 @@
 <p>Historical figures go back to 2019. Compare with enrolled students’ SAT middle 50% and mean reported GPA, and average aid for nonresident recipients. GPA scales vary. These figures cannot predict admission or awards.</p>
 <label class="strict"><input name="strict" type="checkbox"> Only show colleges with data meeting every entered benchmark (SAT ≥ 25th percentile, GPA ≥ average, average aid ≥ target).</label>
 <button type="submit">Compare</button><button type="reset">Clear profile</button>
-</form><p id="match-count" role="status"></p></details>
-<small id="coverage"></small></section>
+</form><p id="match-count" role="status"></p></details></div>
+
 <div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div></div>
         <p id="view-description" class="view-description"></p>
         <div id="results" aria-busy="true"><div class="loading" role="status">Loading the college directory…</div></div>
