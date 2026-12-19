@@ -167,3 +167,17 @@ assert.equal(matched({sat:400}).length,0);
 assert.equal(matched({need:999999}).length,0);
 assert.equal(matched({}).length,200);
 for(const c of colleges)for(const r of comparisons(c,{gpa:3,sat:1200,need:20000}))if(r.value)assert.ok(r.url?.startsWith('https://'));
+assert.equal(Object.keys(programs).length,200);
+for(const c of colleges){
+ const record=programs[c.id];
+ assert.ok(record, c.college);
+ assert.equal(record.majors.length===0,c.operating_status.startsWith('Closure'),c.id);
+ assert.equal(record.majors.length,new Set(record.majors).size,c.id);
+ for(const [subject,url] of Object.entries(record.links||{})){
+  assert.ok(record.majors.includes(subject));
+  assert.equal(new URL(url).protocol,'https:');
+ }
+ for(const subject of record.majors)assert.ok(finder({major:subject}).includes(c));
+}
+assert.ok(!finder({major:'Computer Science'}).some(c=>c.id==='claremont-mckenna-college'));
+assert.deepEqual(finder({major:'Human Ecology'}).map(c=>c.id),['college-of-the-atlantic']);

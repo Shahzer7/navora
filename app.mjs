@@ -1,6 +1,6 @@
 import {comparisons} from './profile.mjs';
-import {programs} from './majors.mjs?v=match2';
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=match2';
+import {programs} from './majors.mjs?v=match3';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=match3';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -115,13 +115,23 @@ personal.onreset=()=>{profile={};page=1;render();};
 function matchText(c){
  return comparisons(c,profile).map(r=>'<small class="benchmark">'+(r.value?sourceLink(r.url,r.label+' · '+r.value):r.label+' · No data')+'</small>').join('');
 }
-function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button>${matchText(c)}${c.location.city?'<small class="college-location">'+esc(locationLabel(c))+'</small>':''}${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
+function programLine(c){
+ const p=programs[c.id],major=$('major').value;
+ return major&&p?.majors.includes(major)?'<small class="benchmark">'+sourceLink(p.links?.[major]||p.source,major+' ↗')+'</small>':'';
+}
+function programDetails(c){
+ const p=programs[c.id];
+ if(!p)return '';
+ const links=p.majors.map(field=>sourceLink(p.links?.[field]||p.source,field)).join(' · ');
+ return '<div class="programs"><strong>'+(links?'Selected programs':'College status')+'</strong><br>'+(links||sourceLink(p.source,'Closure information ↗'))+(p.note?'<p>'+esc(p.note)+'</p>':'')+'</div>';
+}
+function titleCell(c){return `<span class="rank">${String(c.rank).padStart(2,'0')}</span><div><button class="college-title" data-college="${c.rank}"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</button>${programLine(c)}${matchText(c)}${c.location.city?'<small class="college-location">'+esc(locationLabel(c))+'</small>':''}${c.verification_status.startsWith('Review')?'<span class="review-label">Review note</span>':''}</div>`;}
 function compare(list){
   if(list.length<2)return '';
   const group=list.slice(0,5);
   const rows=[
     ['Location',locationLabel],
-    ['Indexed majors',c=>programs[c.id]?.majors.join(', ')],
+    ['Indexed majors',c=>programs[c.id]?.majors.join(', ')||programs[c.id]?.note],
     ['Merit aid',c=>c.international_merit_status],
     ['Average aid',c=>c.cds.average_institutional_aid_usd==null?'':usd(c.cds.average_institutional_aid_usd)+' · '+c.cds.aid_year],
     ['SAT middle 50%',c=>{const x=c.cds.sat.composite;return x.p25&&x.p75?x.p25+'–'+x.p75:''}],
@@ -143,7 +153,8 @@ function render(){
   const pages=Math.max(1,Math.ceil(matches.length/25));
   const {major,aidFloor,region}=filters();
   $('coverage').textContent=[
-    major ? major+' · Overall college order. Only indexed programs appear. Confirm availability in the linked catalog.' : 'Selected majors indexed at '+Object.keys(programs).length+' of '+colleges.length+' colleges.',
+    major ? major+' · '+colleges.filter(c=>programs[c.id]?.majors.includes(major)).length+' indexed before other filters. Overall college order.' : 'Selected programs at '+Object.values(programs).filter(p=>p.majors.length).length+' colleges · Hampshire closure noted.',
+    'Partial lists. A missing match may still offer your major. Check the program link for your entry year.',
     aidFloor ? 'Historical averages for aided nonresident undergraduates. Missing averages excluded. Individual awards vary.' : '',
     region ? 'Only confirmed state matches appear.' : ''
   ].join(' ');
@@ -211,7 +222,7 @@ document.addEventListener('change',event=>{
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
   $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
-  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programs[c.id]?'<p class="programs">'+sourceLink(programs[c.id].source,'Academic programs ↗')+' · '+esc(programs[c.id].majors.join(', '))+'</p>':''}<div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
+  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programDetails(c)}<div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
 <p>${esc(c.international_funding)}</p>
 ${c.cds.average_institutional_aid_usd===null?'':`<div class="award">${aidCell(c)}<span>Average institutional aid per aided nonresident undergraduate, all class years</span></div>`}
 ${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>
@@ -272,7 +283,10 @@ async function load(){
   for(const [id,values] of [['major',Object.values(programs).flatMap(p=>p.majors)],['region',colleges.map(c=>c.location?.state).filter(Boolean)]]){
     const select=$(id);
     select.length=1;
-    for(const value of [...new Set(values)].sort())select.add(new Option(value,value));
+    for(const value of [...new Set(values)].sort()){
+      const label=id==='major'?value+' ('+values.filter(v=>v===value).length+')':value;
+      select.add(new Option(label,value));
+    }
   }
   const citySelect=$('city');citySelect.innerHTML='<option value="">All cities</option>'+[...new Set(colleges.map(c=>c.location?.city).filter(Boolean))].sort().map(city=>`<option value="${esc(city)}">${esc(city)}</option>`).join('')+'<option value="pending">Location not verified</option>';
   $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} international aid averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();}
