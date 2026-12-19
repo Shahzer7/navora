@@ -181,3 +181,6 @@ for(const c of colleges){
 }
 assert.ok(!finder({major:'Computer Science'}).some(c=>c.id==='claremont-mckenna-college'));
 assert.deepEqual(finder({major:'Human Ecology'}).map(c=>c.id),['college-of-the-atlantic']);
+for(const [id,field] of [['berea-college','Neuroscience'],['centenary-college-of-louisiana','Computer Science'],['albright-college','Political Science']]){
+ assert.ok(!programs[id].majors.includes(field));
+}

@@ -785,7 +785,6 @@ export const programs = {
       "English",
       "History",
       "Mathematics",
-      "Neuroscience",
       "Physics",
       "Political Science",
       "Psychology",
@@ -918,7 +917,6 @@ export const programs = {
       "Computer Science",
       "Economics",
       "Mathematics",
-      "Physics",
       "Political Science",
       "Psychology"
     ]
@@ -1447,7 +1445,6 @@ export const programs = {
     "majors": [
       "Biology",
       "Chemistry",
-      "Computer Science",
       "Economics",
       "English",
       "History",
@@ -1978,7 +1975,6 @@ export const programs = {
       "Biology",
       "Chemistry",
       "Computer Science",
-      "Political Science",
       "Psychology"
     ]
   },
@@ -2125,11 +2121,11 @@ export const programs = {
       "Biology",
       "Chemistry",
       "Economics",
-      "English",
       "History",
       "Mathematics",
       "Political Science",
-      "Psychology"
+      "Psychology",
+      "English and Creative Writing"
     ]
   },
   "salem-college": {

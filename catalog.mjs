@@ -1,4 +1,4 @@
-import {programs} from './majors.mjs?v=match3';
+import {programs} from './majors.mjs?v=match4';
 export function offered(value) {
   return typeof value === 'string' && value.trim()!=='' && !/^(—|Not listed|Not verified|Not applicable)(?:$|[ —])/i.test(value);
 }
