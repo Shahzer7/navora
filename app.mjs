@@ -1,6 +1,6 @@
-import {comparisons} from './profile.mjs?v=catalog7';
-import {programs} from './majors.mjs?v=catalog7';
-import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=catalog7';
+import {comparisons} from './profile.mjs?v=catalog8';
+import {programs} from './majors.mjs?v=catalog8';
+import {englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=catalog8';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -186,7 +186,7 @@ function render(){
       return `<article class="college-card"><div class="college-name">${titleCell(c)}</div>
         <dl class="card-dates">${fields.map(key=>`<div class="${key===$('round').value?'chosen':''}"><dt>${key==='regular_or_other'?'RD':applicationRounds[key]}</dt><dd>${dateCell(compactDate(c[key]))}</dd></div>`).join('')}</dl>
         <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'Merit awards available':merit==='Not offered (general merit)'?'No general merit awards':'Merit status unverified'}</p>
-        <div class="card-bottom">${c.cds.source_url||c.resources['CDS index']?cdsLink(c).replace('Common Data Set ↗','CDS ↗'):'<span class="muted">Pending</span>'}</div>${saveButton(c)}</article>`;
+        <div class="card-bottom">${c.cds.source_url||c.cds.sat.source_url||c.resources['CDS index']?cdsLink(c).replace('Common Data Set ↗','CDS ↗'):'<span class="muted">Pending</span>'}</div>${saveButton(c)}</article>`;
     }).join('')+'</div>';
   }
   else if(current==='funding') result='<div class="funding-list">'+shown.map(c=>`<article class="funding-row"><div class="college-name">${titleCell(c)}</div><div class="funding-copy"><p>${esc(c.international_funding)}</p><p class="aid-note"><strong>CDS H6:</strong> ${aidCell(c)}</p><p class="aid-note"><strong>Scholarship timing:</strong> ${esc(c.scholarship_priority_or_supplement_deadline)}</p><button class="details-link" data-college="${c.rank}">Funding details & sources</button></div>${saveButton(c)}</article>`).join('')+'</div>';
@@ -225,7 +225,7 @@ document.addEventListener('change',event=>{
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
   $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
-  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programLine(c)}<div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
+  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programLine(c)}<div class="detail-actions">${saveButton(c)}${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}${c.resources["CDS index"]&&c.cds.source_url&&c.resources["CDS index"]!==c.cds.source_url?sourceLink(c.resources["CDS index"],"All CDS reports ↗"):""}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
 <p>${esc(c.international_funding)}</p>
 ${c.cds.average_institutional_aid_usd===null?'':`<div class="award">${aidCell(c)}<span>Average institutional aid per aided nonresident undergraduate, all class years</span></div>`}
 ${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>
@@ -283,7 +283,7 @@ $('college-dialog').addEventListener('click',event=>{if(event.target===$('colleg
 window.addEventListener('hashchange',()=>{page=1;render();});
 window.addEventListener('popstate',()=>{restoreFilters();page=1;render();});
 async function load(){
-  try {const response=await fetch('colleges.json?v=catalog7');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
+  try {const response=await fetch('colleges.json?v=catalog8');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   for(const [id,values] of [['major',Object.values(programs).flatMap(p=>p.majors)],['region',colleges.map(c=>c.location?.state).filter(Boolean)]]){
     const select=$(id);
     select.length=1;

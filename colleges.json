@@ -50,7 +50,7 @@
     },
     "cds_research": {
       "checked_date": "2026-12-19",
-      "aid_figures_count": 46,
+      "aid_figures_count": 47,
       "sat_figures_count": 68,
       "definition_source": "https://commondataset.org/",
       "status": "Partial coverage across historical reports. Only aid figures with confirmed reporting periods enter matching.",
@@ -4251,7 +4251,8 @@
       "decision_dates": {},
       "resources": {
         "Costs": "https://www.furman.edu/admissions-aid/tuition-fees/",
-        "International students": "https://www.furman.edu/admissions-aid/apply/international-students/"
+        "International students": "https://www.furman.edu/admissions-aid/apply/international-students/",
+        "CDS index": "https://www.furman.edu/offices-services/institutional-research/office-of-institutional-assessment-research/data/"
       },
       "source_check": {
         "date": "2026-12-18",
@@ -5081,17 +5082,19 @@
       "operating_status": "Not independently verified",
       "admissions_review_status": "previously_reviewed",
       "cds": {
-        "status": "not_reviewed",
-        "source_url": null,
-        "report_year": null,
-        "aid_year": null,
-        "aid_basis": null,
-        "aid_recipients": null,
-        "average_institutional_aid_usd": null,
-        "total_institutional_aid_usd": null,
-        "h6_pages": [],
-        "checked_date": null,
-        "note": "CDS H6 has not yet been verified for this record. Missing is not zero.",
+        "status": "verified",
+        "source_url": "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_H_2526.pdf",
+        "report_year": "2025–26",
+        "aid_year": "2024–25",
+        "aid_basis": "Final",
+        "aid_recipients": 51,
+        "average_institutional_aid_usd": 36111,
+        "total_institutional_aid_usd": 1841686,
+        "h6_pages": [
+          6
+        ],
+        "checked_date": "2026-12-19",
+        "note": "H1 (page 2) specifies final 2024–25 data. H6 covers aided degree-seeking nonresident undergraduates.",
         "sat": {
           "status": "verified",
           "source_url": "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_C_2526.pdf",
@@ -5794,7 +5797,9 @@
           "cycle_note": "Confirm entry year and applicant category."
         }
       },
-      "resources": {},
+      "resources": {
+        "CDS index": "https://www.union.edu/institutional-research/common-data-set-cds"
+      },
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": [
@@ -7431,7 +7436,8 @@
       "resources": {
         "Programs": "https://www.stlawu.edu/majors-and-minors",
         "Costs": "https://www.stlawu.edu/admissions/tuition-and-fees",
-        "International students": "https://www.stlawu.edu/applying-st-lawrence/international-students"
+        "International students": "https://www.stlawu.edu/applying-st-lawrence/international-students",
+        "CDS index": "https://www.stlawu.edu/offices/institutional-research/common-data-set-cds"
       },
       "source_check": {
         "date": "2026-12-18",
@@ -10972,7 +10978,9 @@
           "cycle_note": "Confirm the entry year with admissions."
         }
       },
-      "resources": {},
+      "resources": {
+        "CDS index": "https://www.juniata.edu/offices/research/common-data-set.php"
+      },
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": []
@@ -12560,7 +12568,8 @@
       },
       "decision_dates": {},
       "resources": {
-        "International students": "https://college.lclark.edu/offices/admissions/international-students/"
+        "International students": "https://college.lclark.edu/offices/admissions/international-students/",
+        "CDS index": "https://www.lclark.edu/offices/institutional_research/common_data_set/"
       },
       "source_check": {
         "date": "2026-12-18",
@@ -15693,7 +15702,9 @@
         "checked_date": null
       },
       "decision_dates": {},
-      "resources": {},
+      "resources": {
+        "CDS index": "https://www.knox.edu/academics/academic-resources-and-support/institutional-research/data-resources"
+      },
       "source_check": {
         "date": "2026-12-18",
         "pages_retrieved": [
@@ -17613,7 +17624,8 @@
       },
       "decision_dates": {},
       "resources": {
-        "Programs": "https://www.smcvt.edu/majors-minors-and-curriculum/"
+        "Programs": "https://www.smcvt.edu/majors-minors-and-curriculum/",
+        "CDS index": "https://www.smcvt.edu/offices-and-services/institutional-research/"
       },
       "source_check": {
         "date": "2026-12-18",
@@ -20340,7 +20352,8 @@
       },
       "decision_dates": {},
       "resources": {
-        "International students": "https://www.sarahlawrence.edu/admission/apply/international/index.html"
+        "International students": "https://www.sarahlawrence.edu/admission/apply/international/index.html",
+        "CDS index": "https://www.sarahlawrence.edu/about/data-reporting/cds.html"
       },
       "source_check": {
         "date": "2026-12-18",

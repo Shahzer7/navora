@@ -59,7 +59,7 @@ assert.equal(colleges.find(c=>c.rank===169).regular_or_other,'Not applicable —
 assert.equal(colleges.find(c=>c.rank===200).cds.average_institutional_aid_usd,null);
 assert.equal(colleges[0].cds.aid_year,'2025–26');
 assert.equal(colleges[0].cds.sat.cohort,'Fall 2026');
-assert.equal(usdCount(),46);
+assert.equal(usdCount(),47);
 function usdCount(){return colleges.filter(c=>c.cds.average_institutional_aid_usd!==null).length;}
 assert.equal(fundingGap(100000,20000,5000),75000);
 assert.equal(fundingGap(50000,60000),0);
@@ -161,7 +161,7 @@ const {comparisons}=await import(new URL(directory+'profile.mjs',import.meta.url
 const matched=p=>colleges.filter(c=>comparisons(c,p).every(r=>r.meets===true));
 assert.equal(matched({gpa:4}).length,37);
 assert.equal(matched({sat:1600}).length,68);
-assert.equal(matched({need:0}).length,46);
+assert.equal(matched({need:0}).length,47);
 assert.equal(matched({gpa:0}).length,0);
 assert.equal(matched({sat:400}).length,0);
 assert.equal(matched({need:999999}).length,0);
