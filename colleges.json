@@ -68,7 +68,7 @@
         "partial_checklists_added": 3,
         "document_checklists_count": 13
       },
-      "gpa_figures_count": 22
+      "gpa_figures_count": 23
     },
     "interface_review": {
       "checked_date": "2026-12-18",
@@ -2675,6 +2675,12 @@
           },
           "submission_percent": 23,
           "international_only_status": "Not independently published/verified in this research"
+        },
+        "gpa": {
+          "average": 3.85,
+          "cohort": "Fall 2024",
+          "source_url": "https://www.colgate.edu/sites/default/files/2025-07/Colgate%202024-25%20CDS%20for%20Website_0.pdf",
+          "page": 11
         }
       },
       "documents": {

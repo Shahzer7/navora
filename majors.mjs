@@ -258,8 +258,24 @@ export const programs = {
   "wellesley-college": {
     "source": "https://www.wellesley.edu/programs-of-study",
     "majors": [
+      "Africana Studies",
+      "American Studies",
+      "Anthropology",
+      "Architecture",
+      "Art History",
+      "Astronomy",
+      "Astrophysics",
+      "Biochemistry",
+      "Biological Sciences",
+      "Chemical Physics",
       "Chemistry",
-      "Computer Science"
+      "Cinema and Media Studies",
+      "Classical Civilization",
+      "Classics",
+      "Cognitive and Linguistic Sciences",
+      "Comparative Literary Studies",
+      "Computer Science",
+      "Data Science"
     ]
   },
   "barnard-college": {
@@ -307,9 +323,64 @@ export const programs = {
     ]
   },
   "colgate-university": {
-    "source": "https://www.colgate.edu/academics/departments-programs/department-computer-science/academic-program/computer-science-major",
+    "source": "https://explore.colgate.edu/academics/",
     "majors": [
-      "Computer Science"
+      "Africana and Latin American Studies",
+      "Anthropology",
+      "Applied Mathematics",
+      "Art and Art History",
+      "Asian Studies",
+      "Astrogeophysics",
+      "Astronomy/Physics",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Chinese",
+      "Classical Studies",
+      "Classics",
+      "Computer Science",
+      "Computer Science/Mathematics",
+      "Economics",
+      "Educational Studies",
+      "English",
+      "Environmental Biology",
+      "Environmental Economics",
+      "Environmental Geography",
+      "Environmental Geology",
+      "Environmental Studies",
+      "Film and Media Studies",
+      "French",
+      "Geography",
+      "Geology",
+      "German",
+      "Greek",
+      "History",
+      "Humanities",
+      "International Relations",
+      "Japanese",
+      "Latin",
+      "Mathematics",
+      "Mathematical Economics",
+      "Middle Eastern and Islamic Studies",
+      "Molecular Biology",
+      "Music",
+      "Native American Studies",
+      "Natural Sciences",
+      "Neuroscience",
+      "Peace and Conflict Studies",
+      "Philosophy",
+      "Philosophy and Religion",
+      "Physical Science",
+      "Physics",
+      "Political Science",
+      "Psychological Science",
+      "Religion",
+      "Russian and Eurasian Studies",
+      "Social Sciences",
+      "Sociology",
+      "Spanish",
+      "Theater",
+      "Women’s Studies"
     ]
   },
   "haverford-college": {
@@ -371,17 +442,34 @@ export const programs = {
   "grinnell-college": {
     "source": "https://www.grinnell.edu/academics/majors-concentrations",
     "majors": [
+      "Anthropology",
+      "Art History",
+      "Biological Chemistry",
       "Biology",
       "Chemistry",
+      "Chinese and Japanese",
+      "Classics",
       "Computer Science",
       "Economics",
       "English",
+      "French and Arabic",
+      "Gender, Women’s, and Sexuality Studies (GWSS)",
+      "General Science",
+      "German Studies",
       "History",
       "Mathematics",
+      "Music",
       "Neuroscience",
+      "Philosophy",
       "Physics",
       "Political Science",
-      "Psychology"
+      "Psychology",
+      "Religious Studies",
+      "Russian",
+      "Sociology",
+      "Spanish",
+      "Studio Art",
+      "Theatre, Dance, and Performance Studies"
     ]
   },
   "kenyon-college": {
@@ -430,9 +518,44 @@ export const programs = {
     ]
   },
   "college-of-the-holy-cross": {
-    "source": "https://www.holycross.edu/academics/program/computer-science-program",
+    "source": "https://www.holycross.edu/academics/programs",
     "majors": [
-      "Computer Science"
+      "Accounting",
+      "Africana Studies",
+      "Anthropology",
+      "Architectural Studies",
+      "Art History",
+      "Biology",
+      "Chemistry",
+      "Chinese Studies",
+      "Classics",
+      "Computer Science",
+      "Critical Race and Ethnic Studies",
+      "Deaf Studies & Sign Languages",
+      "Economics",
+      "English",
+      "Environmental Studies",
+      "French and Francophone Studies",
+      "Gender, Sexuality, and Women’s Studies",
+      "German Studies",
+      "History",
+      "Italian Studies",
+      "Latin American, Latinx, & Caribbean Studies",
+      "Mathematics",
+      "Music",
+      "Neuroscience",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Religious Studies",
+      "Russian Studies",
+      "Sociology",
+      "Spanish",
+      "Statistics and Data Science",
+      "Studies in World Literatures",
+      "Studio Art",
+      "Theatre"
     ]
   },
   "reed-college": {
@@ -552,15 +675,47 @@ export const programs = {
   "mount-holyoke-college": {
     "source": "https://www.mtholyoke.edu/academics/find-your-program",
     "majors": [
+      "Anthropology",
+      "Architectural Studies",
+      "Art History",
+      "Art Studio",
+      "Astronomy",
+      "Biochemistry",
+      "Biological Sciences",
       "Chemistry",
+      "Classical Studies",
       "Computer Science",
+      "Critical Race and Political Economy",
+      "Dance",
+      "Data Science",
+      "East Asian Studies",
       "Economics",
       "English",
+      "Environmental Studies",
+      "Film Media Theater",
+      "French",
+      "Gender Studies",
+      "Geography",
+      "Geology",
       "History",
+      "International Relations",
+      "Italian Studies",
       "Mathematics",
+      "Middle Eastern Studies",
+      "Music",
+      "Neuroscience and Behavior",
+      "Philosophy",
       "Physics",
+      "Politics",
       "Psychology",
-      "Data Science"
+      "Psychology and Education",
+      "Religion",
+      "Romance Languages and Cultures",
+      "Sociology",
+      "South Asian Studies",
+      "Spanish (Hispanophone Studies)",
+      "Special (Self-Designed) Major",
+      "Statistics"
     ]
   },
   "thomas-aquinas-college": {
@@ -1306,11 +1461,17 @@ export const programs = {
   "virginia-military-institute": {
     "source": "https://www.vmi.edu/academics/majors/",
     "majors": [
+      "Applied Mathematics",
       "Biology",
       "Chemistry",
+      "Civil Engineering",
       "Computer Science",
+      "Economics and Business",
+      "Electrical and Computer Engineering",
       "English",
       "History",
+      "Mechanical Engineering",
+      "Modern Languages and Cultures",
       "Physics",
       "Psychology"
     ]
@@ -1472,6 +1633,12 @@ export const programs = {
   "university-of-new-hampshire-at-manchester": {
     "source": "https://manchester.unh.edu/programs-of-study",
     "majors": [
+      "Biological Sciences",
+      "Biotechnology",
+      "Business",
+      "Communication Arts",
+      "Computer Engineering Technology",
+      "Computer Information Systems",
       "Computer Science"
     ]
   },
@@ -1506,9 +1673,12 @@ export const programs = {
   "willamette-university": {
     "source": "https://willamette.edu/academics/all-programs?programTypes=undergraduate&school=college",
     "majors": [
+      "Biochemistry and Molecular Biology",
       "Biology",
+      "Business",
       "Chemistry",
       "Computer Science",
+      "Data Science",
       "Economics"
     ]
   },
@@ -1552,19 +1722,33 @@ export const programs = {
   "saint-john-s-university-minnesota": {
     "source": "https://catalog.csbsju.edu/catalog/academic-programs-policies-regulations/programs-study/",
     "majors": [
+      "Accounting",
+      "Biochemistry",
       "Biology",
       "Chemistry",
+      "Computing",
+      "Data Science",
       "Economics",
+      "Elementary Education",
       "English",
+      "Environmental Studies",
+      "Exercise and Health Science",
+      "Global Business Leadership",
+      "Hispanic Studies",
       "History",
       "Mathematics",
+      "Music",
+      "Nursing",
+      "Nutrition",
+      "Philosophy",
       "Physics",
       "Political Science",
-      "Computer Science"
+      "Psychology",
+      "Sociology and Anthropology",
+      "Strategic Communication Studies",
+      "Theology"
     ],
-    "links": {
-      "Computer Science": "https://www.csbsju.edu/computer-science/curriculum/computer-science-major/"
-    }
+    "note": "Computer Science is a concentration within the Computing major in this catalog."
   },
   "washington-college": {
     "source": "https://www.washcoll.edu/academics/programs.php",
@@ -1640,19 +1824,33 @@ export const programs = {
   "college-of-saint-benedict": {
     "source": "https://catalog.csbsju.edu/catalog/academic-programs-policies-regulations/programs-study/",
     "majors": [
+      "Accounting",
+      "Biochemistry",
       "Biology",
       "Chemistry",
+      "Computing",
+      "Data Science",
       "Economics",
+      "Elementary Education",
       "English",
+      "Environmental Studies",
+      "Exercise and Health Science",
+      "Global Business Leadership",
+      "Hispanic Studies",
       "History",
       "Mathematics",
+      "Music",
+      "Nursing",
+      "Nutrition",
+      "Philosophy",
       "Physics",
       "Political Science",
-      "Computer Science"
+      "Psychology",
+      "Sociology and Anthropology",
+      "Strategic Communication Studies",
+      "Theology"
     ],
-    "links": {
-      "Computer Science": "https://www.csbsju.edu/computer-science/curriculum/computer-science-major/"
-    }
+    "note": "Computer Science is a concentration within the Computing major in this catalog."
   },
   "st-mary-s-college-of-maryland": {
     "source": "https://www.smcm.edu/academics/majors-minors-concentrations/",
@@ -1679,7 +1877,9 @@ export const programs = {
       "Public Policy",
       "Sociology",
       "Student Designed",
-      "Women, Gender & Sexuality Studies"
+      "Women, Gender & Sexuality Studies",
+      "Performing Arts",
+      "International Languages and Cultures"
     ]
   },
   "saint-anselm-college": {
@@ -1910,11 +2110,19 @@ export const programs = {
   "beloit-college": {
     "source": "https://www.beloit.edu/academics/majors-minors/",
     "majors": [
+      "Cognitive Science",
       "Computer Science",
+      "Creative Writing",
+      "Critical Identity Studies",
+      "Data Analytics",
+      "Data Science",
       "Economics",
+      "Performing and Applied Arts",
+      "Philosophy",
       "Physics",
       "Political Science",
-      "Psychology"
+      "Psychology",
+      "Quantitative Economics"
     ]
   },
   "concordia-college-moorhead": {
@@ -2059,11 +2267,34 @@ export const programs = {
   "ursinus-college": {
     "source": "https://www.ursinus.edu/academics/majors-and-minors/",
     "majors": [
+      "Allied Health",
+      "Anthropology and Sociology",
+      "Applied Sustainability",
+      "Art and Art History",
+      "Biochemistry and Molecular Biology",
       "Biology",
+      "Business Administration",
+      "Business Analytics",
       "Chemistry",
       "Computer Science",
+      "Creative Writing",
+      "Cybersecurity",
       "Mathematics",
-      "Physics"
+      "Media and Communication Studies",
+      "Music",
+      "Music Technology",
+      "Neuroscience",
+      "Performing and Visual Arts Design and Technology",
+      "Philosophy",
+      "Physics",
+      "Politics",
+      "Public Health",
+      "Religious Studies",
+      "Sociology",
+      "Spanish",
+      "Sports Management",
+      "Statistics",
+      "Theater"
     ]
   },
   "hollins-university": {
@@ -2152,16 +2383,42 @@ export const programs = {
   "randolph-macon-college": {
     "source": "https://catalog.rmc.edu/programs/",
     "majors": [
+      "Accounting",
+      "Applied Mathematics",
+      "Archaeology",
+      "Arts Management",
+      "Asian Studies",
+      "Behavioral Neuroscience",
       "Biology",
+      "Black Studies",
       "Chemistry",
+      "Classics",
+      "Communication Studies",
       "Computer Science",
+      "Criminology",
+      "Cybersecurity",
+      "Data Science",
       "Economics",
+      "Education",
+      "Education Studies",
+      "Elementary Education",
+      "Engineering",
+      "Engineering Physics",
       "English",
+      "Environmental Studies",
+      "Exceptional Education",
+      "Hispanic Studies",
       "History",
       "Mathematics",
+      "Music",
+      "Nursing",
       "Physics",
       "Political Science",
-      "Psychology"
+      "Psychology",
+      "Religious Studies",
+      "Sociology and Anthropology",
+      "Studio Arts",
+      "Theatre"
     ]
   },
   "hartwick-college": {
@@ -2292,9 +2549,28 @@ export const programs = {
     ]
   },
   "stonehill-college": {
-    "source": "https://www.stonehill.edu/programs/computer-science/",
+    "source": "https://www.stonehill.edu/programs/",
     "majors": [
-      "Computer Science"
+      "Accounting",
+      "Actuarial Mathematics",
+      "Art & Visual Culture",
+      "Astronomy",
+      "Biochemistry",
+      "Biology",
+      "Business Analytics",
+      "Chemistry",
+      "Communication & Media Studies",
+      "Communication Sciences & Disorders",
+      "Computer Science",
+      "Criminology",
+      "Data Science",
+      "Digital Media Production",
+      "Earth & Planetary Sciences",
+      "Economics",
+      "Education Studies (Non-Licensure)",
+      "Education: Early Childhood Education",
+      "Education: Elementary Education",
+      "Education: Secondary Education"
     ]
   },
   "covenant-college": {
@@ -2313,9 +2589,50 @@ export const programs = {
     ]
   },
   "wartburg-college": {
-    "source": "https://www.wartburg.edu/academics/biology/",
+    "source": "https://www.wartburg.edu/academics/",
     "majors": [
-      "Biology"
+      "Accounting",
+      "Actuarial Science",
+      "American History Education",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Information Systems",
+      "Computer Science",
+      "Criminology/Sociology",
+      "Economics",
+      "Elementary Education",
+      "Engineering (B.S.)",
+      "Engineering Science (B.A.)",
+      "English",
+      "Environmental Science & Studies",
+      "Exercise Science",
+      "German Studies",
+      "Graphic Design",
+      "History",
+      "International Relations",
+      "Kinesiology",
+      "Mathematics",
+      "Media Production",
+      "Multimedia Journalism",
+      "Music (B.A.)",
+      "Music Ed. (B.M.E. K-12)/Music Therapy (B.M.T.)",
+      "Music Education (B.M.E. K-12)",
+      "Music Performance (B.M.)",
+      "Music Therapy (B.M.T.)",
+      "Neuroscience",
+      "Physical Education",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Religion",
+      "Secondary Education",
+      "Social Work",
+      "Spanish",
+      "Sports Media",
+      "Strategic Communication & Public Relations",
+      "World History Education"
     ]
   },
   "aquinas-college-michigan": {
@@ -2507,11 +2824,23 @@ export const programs = {
   "ave-maria-university": {
     "source": "https://www.avemaria.edu/academics/majors-minors?date=desc",
     "majors": [
+      "Accounting",
+      "Applied Chemistry",
+      "Biochemistry",
       "Biology",
+      "Business Administration",
       "Computer Science",
       "Economics",
+      "Finance",
+      "Global Affairs",
+      "Managerial Economics & Strategic Analysis",
+      "Marketing",
       "Mathematics",
-      "Physics"
+      "Mechanical Engineering",
+      "Physics",
+      "Political Economy & Government",
+      "Politics",
+      "Quantitative Economics"
     ]
   },
   "westminster-college-missouri": {
@@ -2574,9 +2903,35 @@ export const programs = {
     }
   },
   "virginia-union-university": {
-    "source": "https://www.vuu.edu/academics-at-union/academic-degrees-programs",
+    "source": "https://www.vuu.edu/academics-at-union/academic-schools/school-of-arts-and-sciences",
     "majors": [
-      "Biology"
+      "Biology",
+      "Biology: Secondary Education",
+      "Chemistry",
+      "Chemistry and Chemical Engineering",
+      "Chemistry: Secondary Education",
+      "Computer Information Systems",
+      "Criminology and Criminal Justice",
+      "Computer Science",
+      "Computer Science with Cyber Security",
+      "English",
+      "English: Secondary Education",
+      "History/Political Science",
+      "History/Social Science: Secondary Education",
+      "Mass Communications",
+      "Mathematics",
+      "Mathematics with Data Science",
+      "Mathematics: Secondary Education",
+      "Music",
+      "Physics",
+      "Physics and Engineering",
+      "Political Science",
+      "Psychology",
+      "Religious Studies",
+      "Sacred Music",
+      "Social Work",
+      "Theatre",
+      "Visual Arts"
     ]
   },
   "houghton-university": {
@@ -2629,9 +2984,43 @@ export const programs = {
     ]
   },
   "bethany-college-west-virginia": {
-    "source": "https://catalogue.bethanywv.edu/biology/major/biology-bachelor-of-science",
+    "source": "https://www.bethanywv.edu/academics/programs/",
     "majors": [
-      "Biology"
+      "Accounting",
+      "Biology",
+      "Certified Financial Planning",
+      "Chemistry",
+      "Communication & Media Arts",
+      "Computer Science",
+      "Criminal Justice",
+      "Cybersecurity",
+      "Computer Science and Accounting",
+      "Digital Marketing",
+      "Economics",
+      "Economics and Mathematics",
+      "English",
+      "Environmental Science",
+      "Esport Gaming Management",
+      "Exercise Science",
+      "Game Development",
+      "German Studies",
+      "Healthcare Administration",
+      "History",
+      "Interdisciplinary Studies Teacher Education Partnership",
+      "Interdisciplinary Studies Nursing Partnership",
+      "International Studies",
+      "Management",
+      "Marketing",
+      "Mathematics",
+      "Music Technology",
+      "Psychology",
+      "Psychology and Social Work",
+      "Psychology, Religion and Culture",
+      "Political Science",
+      "Religious Studies",
+      "Social Work",
+      "Spanish",
+      "Sport Studies"
     ]
   },
   "warren-wilson-college": {
@@ -2665,10 +3054,26 @@ export const programs = {
   "albright-college": {
     "source": "https://www.albright.edu/academics/undergraduate-programs",
     "majors": [
+      "Accounting",
+      "Accounting, Economics & Finance",
+      "Allied Health",
+      "Art",
+      "Artificial Intelligence",
+      "Biochemistry",
       "Biology",
+      "Business Administration",
       "Chemistry",
+      "Child & Family Studies",
+      "Communications",
       "Computer Science",
-      "Psychology"
+      "Crime & Justice",
+      "Criminology",
+      "Cyber Criminology",
+      "Music Industry Studies",
+      "Psychobiology",
+      "Psychology",
+      "Sociology",
+      "Theatre"
     ]
   },
   "northeastern-university-new-york-city": {
@@ -2744,9 +3149,34 @@ export const programs = {
     ]
   },
   "united-states-naval-academy": {
-    "source": "https://usna.edu/Academics/Majors-and-Courses/Majors/Computer-Science.php",
+    "source": "https://usna.edu/BlueAndGoldBook/academic.php",
     "majors": [
-      "Computer Science"
+      "Aerospace Engineering",
+      "Arabic",
+      "Chemistry",
+      "Chinese",
+      "Computer Science",
+      "Computer Engineering",
+      "Cyber Operations",
+      "Data Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Foreign Area Studies",
+      "General Engineering",
+      "General Science",
+      "History",
+      "Mathematics",
+      "Mechanical and Nuclear Engineering",
+      "Naval Architecture and Marine Engineering",
+      "Nuclear Engineering",
+      "Ocean Engineering",
+      "Ocean and Atmospheric Sciences",
+      "Operations Research",
+      "Physics",
+      "Political Science",
+      "Quantitative Economics",
+      "Systems Engineering"
     ]
   },
   "hillsdale-college": {
@@ -2798,10 +3228,18 @@ export const programs = {
     ]
   },
   "patrick-henry-college": {
-    "source": "https://www.phc.edu/government-major",
+    "source": "https://www.phc.edu/learnphc/how-to-find-your-major",
     "majors": [
-      "Government"
-    ]
+      "Classical Liberal Arts",
+      "Economics & Business Analytics",
+      "Journalism",
+      "History",
+      "Government",
+      "English",
+      "Strategic Intelligence in National Security",
+      "Environmental Science & Stewardship"
+    ],
+    "note": "Based on the college’s 2023 overview. Check the current catalog."
   },
   "new-saint-andrews-college": {
     "source": "https://nsa.edu/academics/undergraduate",
@@ -2867,7 +3305,23 @@ export const programs = {
   "salem-college": {
     "source": "https://www.salem.edu/academics/academic-programs/",
     "majors": [
-      "Biology"
+      "Arts: Visual and Performing Arts",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Business Administration (Online)",
+      "Chemistry",
+      "Communication and Media Studies",
+      "Computer Science",
+      "Design",
+      "Education: Teaching, Schools, and Society",
+      "English and Writing Studies",
+      "Exercise Science",
+      "Health Advocacy and Humanitarian Systems",
+      "Health Communication",
+      "Health Humanities",
+      "Health Science",
+      "History"
     ]
   },
   "paine-college": {
