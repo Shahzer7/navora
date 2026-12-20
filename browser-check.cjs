@@ -13,7 +13,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   for(const width of [1366,390]){
    const live=await browser.newPage({viewport:{width,height:850},isMobile:width<600,hasTouch:width<600,deviceScaleFactor:width<600?1:0.68,reducedMotion:'reduce'});
    await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
-   for(let attempt=0;attempt<15&&!await live.locator('script[src*="live1"]').count();attempt++){
+   for(let attempt=0;attempt<15&&!await live.locator('script[src*="live2"]').count();attempt++){
     await live.waitForTimeout(5000);
     await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
    }
@@ -42,6 +42,11 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('.college-card').count(),25);
   assert.equal(await page.locator('[download]').count(),0);
   assert.deepEqual(await page.locator('.college-card').first().locator('dt').allTextContents(),['ED I','ED II','EA I','EA II','RD']);
+  await page.click('nav a[href="#shortlist"]');
+  await page.waitForSelector('.empty-tracker');
+  assert.ok(await page.locator('#order').isHidden());
+  await page.click('[data-empty-reset]');
+  await page.waitForSelector('.college-card');
   const pomona=page.locator('[data-college="2"]');
   await page.evaluate(()=>document.fonts.ready);
   assert.ok(await page.evaluate(()=>[...document.fonts].some(f=>f.family.includes('Navora Tulip')&&f.style==='normal'&&f.status==='loaded')));

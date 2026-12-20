@@ -216,6 +216,7 @@ function render(){
     $('page-title').innerHTML=titles[current];
     $('page-title').dataset.view=current;
   }
+  document.querySelector('main').classList.toggle('empty-tracker',current==='shortlist'&&!saved.size);
   $('spread').hidden=current!=='colleges'||matches.length<2;
   $('view-kicker').textContent=current==='colleges'&&!$('order').value?'Niche 2027 ranking':'';
   $('directory-title').textContent=matches.length+(current==='shortlist'?' tracked':matches.length===1?' college':' colleges');
@@ -226,7 +227,7 @@ function render(){
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   let result='';
-  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Select Track beside a college to save it here.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button></div>`;
+  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Use Track beside a college to plan deadlines and keep notes on this device.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button></div>`;
   else if(current==='shortlist') {
     const completed=matches.filter(c=>['Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined'].includes(applications[c.id]?.stage)).length;
     const now=new Date();
@@ -248,7 +249,7 @@ function render(){
   else if(current==='funding') result='<div class="funding-list">'+shown.map(c=>`<article class="funding-row"><div class="college-name">${titleCell(c)}</div><div class="funding-copy"><p>${esc(c.international_funding)}</p><p class="aid-note"><strong>Average international aid</strong> · ${aidCell(c)}</p><p class="aid-note"><strong>Scholarship timing:</strong> ${esc(c.scholarship_priority_or_supplement_deadline)}</p><button class="details-link" data-college="${c.rank}">Funding details ↗</button></div>${saveButton(c)}</article>`).join('')+'</div>';
   else {
     const key=$('round').value||'regular_or_other';
-    result=roundKey+`<div class="table-scroll" tabindex="0"><table class="deadlines-table"><thead><tr><th>College</th>${rounds.map(([,label])=>`<th>${label}</th>`).join('')}<th>${applicationRounds[key]} result</th><th>Sources</th><th>Plan</th></tr></thead><tbody>${shown.map(c=>`<tr><th scope="row"><div class="college-name">${titleCell(c)}</div></th>${rounds.map(([k,label])=>`<td data-label="${label}">${dateCell(c[k])}</td>`).join('')}<td data-label="${applicationRounds[key]} result">${c[key]==='—'?roundOff:esc(decision(c,key))}</td><td data-label="Sources">${cdsLink(c)}</td><td class="save-cell">${saveButton(c)}</td></tr>`).join('')}</tbody></table></div>`;
+    result=roundKey+`<div class="table-scroll" tabindex="0"><table class="deadlines-table"><thead><tr><th>College</th>${rounds.map(([,label])=>`<th>${label}</th>`).join('')}<th>${key==='regular_or_other'?'RD':applicationRounds[key]} result</th><th>Sources</th><th>Plan</th></tr></thead><tbody>${shown.map(c=>`<tr><th scope="row"><div class="college-name">${titleCell(c)}</div></th>${rounds.map(([k,label])=>`<td data-label="${label}">${dateCell(c[k])}</td>`).join('')}<td data-label="${applicationRounds[key]} result">${c[key]==='—'?roundOff:esc(decision(c,key))}</td><td data-label="Sources">${cdsLink(c).replace('Common Data Set ↗','CDS ↗')}</td><td class="save-cell">${saveButton(c)}</td></tr>`).join('')}</tbody></table></div>`;
   }
   $('results').innerHTML=result;$('results').setAttribute('aria-busy','false');
   $('pagination').hidden=!matches.length;$('previous').disabled=page===1;$('next').disabled=page===pages;
