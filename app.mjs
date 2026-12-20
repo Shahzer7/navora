@@ -260,6 +260,11 @@ function render(){
 function reset(){personal.reset();$('subject-search').value='';$('subject-search').oninput?.();for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('complete').checked=false;$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
 let guest,session,ready=false;
 const moveGuest=$('move-guest');
+$('account').addEventListener('click',event=>{
+ if(session?.pending&&event.target.matches('#logout,#delete-account')&&!confirm('Your tracker is still saving. Unsynced changes could be lost. Continue?')){
+  event.stopPropagation();
+ }
+},true);
 function syncMessage(text){
  $('sync-state').textContent=text;
  $('sync-state').hidden=!text;
@@ -270,7 +275,7 @@ function refreshTracker(){
  if(button)button.outerHTML=saveButton(colleges.find(c=>c.rank===Number(button.dataset.save)));
 }
 function switchTracker(user,service){
- clearTimeout(notesTimer);
+ clearTimeout(notesTimer);notesTimer=null;
  session?.stop();
  comparing.clear();
  moveGuest.hidden=true;
@@ -327,7 +332,7 @@ async function write(current,action){
  }
 }
 window.addEventListener('beforeunload',event=>{
- if(session?.pending){event.preventDefault();event.returnValue=true}
+ if(session?.pending||notesTimer){event.preventDefault();event.returnValue=true}
 });
 function initialPlan(id){
  return cleanApplications({[id]:{}},new Set([id]))[id];
@@ -358,7 +363,7 @@ async function track(rank,remove){
  const current=session;
  const c=colleges.find(c=>c.rank===rank);
  if(remove){
-  if(applications[c.id]&&!confirm('Remove '+c.college+' and delete its checklist, dates and notes '+(current?'on all devices?':'from this browser?')))return;
+  if((current||applications[c.id])&&!confirm('Remove '+c.college+' and delete its checklist, dates and notes '+(current?'on all devices?':'from this browser?')))return;
   if(current){
    await write(current,()=>current.service.drop(current.user,c.id));
    return;
@@ -384,9 +389,10 @@ let notesTimer;
 document.addEventListener('input',event=>{
  const area=event.target;
  if(!session||area.dataset.track!=='notes')return;
- clearTimeout(notesTimer);
+ clearTimeout(notesTimer);notesTimer=null;
  const current=session;
  notesTimer=setTimeout(()=>{
+  notesTimer=null;
   if(current===session&&area.isConnected)area.dispatchEvent(new Event('change',{bubbles:true}));
  },500);
 });
@@ -399,7 +405,7 @@ document.addEventListener('change',event=>{
  const target=event.target.closest('[data-track]');if(!target)return;
  const c=colleges.find(c=>c.id===target.dataset.id);if(!c||!saved.has(c.rank))return;
  if(target.dataset.track==='notes'){
-  clearTimeout(notesTimer);
+  clearTimeout(notesTimer);notesTimer=null;
   if(applications[c.id]?.notes===target.value)return;
  }
  const fieldValue=target.dataset.track==='tasks'?[...target.closest('fieldset').querySelectorAll(':checked')].map(input=>input.value):target.value;

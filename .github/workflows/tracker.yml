@@ -26,7 +26,7 @@ jobs:
           npm install --no-audit --no-fund firebase-tools@15 firebase@12 @firebase/rules-unit-testing@5
           ./node_modules/.bin/firebase emulators:exec --project demo-navora --only firestore "node sync-rules.cjs"
   tracker-browser:
-    if: github.ref == 'refs/heads/codex/tracker-sync'
+    if: github.event_name == 'push' && github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
