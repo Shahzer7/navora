@@ -287,3 +287,12 @@ assert.doesNotMatch(recommendation,/meets that minimum/);
 assert.doesNotMatch(answer('Pomona scholarships',personalChat,{})[1].text,/CDS index|H6|not separately transcribed/);
 assert.doesNotMatch(answer('Pomona ED2 deadline',personalChat,{})[1].text,/EA I|Regular decision/);
 assert.equal(answer('Brainstorm essay ideas',personalChat,chatMemory)[0].urls.length,0);
+for(const [question,keys] of [['best college for EA',['ea_i','ea_ii']],['best colleges for EA2',['ea_ii']],['best colleges for early decision II',['ed_ii']]]){
+ const choices=answer(question,chatContext,{}).slice(1);
+ assert.ok(choices.length);
+ for(const choice of choices){
+  const c=colleges.find(c=>choice.text.startsWith(c.college+'\n'));
+  assert.ok(keys.some(key=>offered(c[key])&&choice.text.includes(c[key])));
+  assert.ok(choice.urls.includes(c.deadline_source));
+ }
+}

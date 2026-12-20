@@ -1,4 +1,4 @@
-import {applicationTasks,applicationRounds} from './catalog.mjs?v=atelier1';
+import {offered,applicationTasks,applicationRounds} from './catalog.mjs?v=atelier1';
 import {programs} from './majors.mjs?v=catalog8';
 import {comparisons} from './profile.mjs?v=explore1';
 
@@ -164,15 +164,20 @@ export function answer(question,ctx,memory){
   })];
  }
  if(!names.length&&suggestions){
-  if(!major&&/\b(colleges|schools|universities) for /.test(q)&&!topics.includes('aid'))return [card('I couldn’t match that subject. Try a name from the major finder.')];
+  const early=/\b(ea|early action|ed|early decision) ?(ii|2|i|1)?\b/.exec(q);
+  const family=early&&['ea','early action'].includes(early[1])?'ea':'ed';
+  const rounds=early?Object.keys(applicationRounds).filter(k=>k.startsWith(family)&&(!early[2]||k===family+(['ii','2'].includes(early[2])?'_ii':'_i'))):[];
+  const available=c=>rounds.filter(k=>offered(c[k])&&c.deadline_source);
+  if(!early&&!major&&/\b(colleges|schools|universities) for /.test(q)&&!topics.includes('aid'))return [card('I couldn’t match that subject. Try a name from the major finder.')];
   if(!major&&q.includes('my major'))return [card('Which subject interests you? Try “Find colleges for Economics” or add your major to your account.')];
-  const pool=ctx.colleges.filter(c=>c.operating_status==='Not independently verified'&&(!major||programs[c.id]?.majors.some(m=>normalize(m)===normalize(major))));
+  const pool=ctx.colleges.filter(c=>(!early||available(c).length)&&c.operating_status==='Not independently verified'&&(!major||programs[c.id]?.majors.some(m=>normalize(m)===normalize(major))));
   const ranked=pool.map(c=>{
    const rows=comparisons(c,ctx.profile);
    return {c,rows,score:rows.reduce((s,r)=>s+(r.meets===true?1:r.meets===false?-1:0),0)};
   }).filter(({c})=>merit?c.international_merit_status==='Available':!funding||c.cds.average_institutional_aid_usd>0).sort((a,b)=>b.score-a.score).slice(0,3);
   memory.ids=ranked.map(r=>r.c.id);
   if(!ranked.length)return [card('I couldn’t verify a match. Try the full subject name from the major finder or broaden your filters.')];
+  if(early)return [card('These colleges offer '+(family==='ea'?'Early Action':'Early Decision')+(major?' for students interested in '+major:'')+'. Check the dates for your entry year.'),...ranked.map(({c})=>card([c.college,...available(c).map(k=>applicationRounds[k]+' · '+c[k]),merit||funding?c.international_funding:''].filter(Boolean).join('\n'),c.deadline_source,(merit||funding)&&c.international_aid_source))];
   return [card('I’d look at these colleges first'+(major?' for '+major:'')+(merit?' with listed merit awards':funding?' with reported international aid':'')+'. '+(scoreLine?'Using '+scoreLine+'. ':'')+'I used your preferences, then directory rank. This won’t predict admission.'),...ranked.map(({c,rows})=>card([c.college,...rows.map(r=>r.label+' — '+(r.value||'Unverified')),c.international_funding].join('\n'),programs[c.id]?.source,c.international_aid_source,...rows.map(r=>r.url)))];
  }
  if(!names.length&&/\b(brainstorm|feedback|review my|improve my|essay ideas|help with my essay)\b/.test(q))return [card(guides.essay)];

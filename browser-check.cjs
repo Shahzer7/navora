@@ -240,7 +240,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await student.evaluate(()=>localStorage.getItem('navora-shortlist')),'[]');
   await student.evaluate(()=>Object.defineProperty(window,'LanguageModel',{configurable:true,value:{
    availability:async()=>'available',
-   create:async()=>({async *promptStreaming(question){window.coachPrompt=question;yield 'Absolutely! **Test coaching**';await new Promise(done=>window.finishReply=done);yield ' reply'},destroy(){window.destroyed=true}})
+   create:async()=>({async *promptStreaming(question){window.coachPrompt=question;yield 'Absolutely! **Test coaching**';await new Promise(done=>window.finishReply=done);yield ' reply';yield '{"review_focus":"example"}'},destroy(){window.destroyed=true}})
   }}));
   await student.click('#ask-booboo');
   await student.getByText(/Hi Alex!.*Biology/).waitFor();
@@ -255,12 +255,16 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    assert.equal(await student.locator(selector).first().evaluate(el=>getComputedStyle(el).fontSize),'12px');
   }
   await student.check('#booboo-coach input');
-  await student.fill('#booboo textarea','Brainstorm essay ideas');
+  await student.fill('#booboo textarea','can u help to review my essay');
+  await student.press('#booboo textarea','Enter');
+  await student.getByText(/Paste your draft here/).waitFor();
+  await student.fill('#booboo textarea','My first attempt to grow basil failed. I went back to the garden each morning and kept a notebook about the soil.');
+
   await student.press('#booboo textarea','Enter');
   await student.getByText(/Test coaching/).waitFor();
   await student.evaluate(()=>window.finishReply());
   await student.getByText(/Test coaching reply/).waitFor();
-  assert.doesNotMatch(await student.innerText('#booboo-log'),/Absolutely!|On-device AI ·|\*\*|Pick a moment when/);
+  assert.doesNotMatch(await student.innerText('#booboo-log'),/review_focus|Absolutely!|On-device AI ·|\*\*|Pick a moment when/);
   const promptText=await student.evaluate(()=>window.coachPrompt);
   assert.match(promptText,/Biology/);
   assert.doesNotMatch(promptText,/Account only|Alex|example.org/);

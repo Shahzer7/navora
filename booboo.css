@@ -30,3 +30,4 @@
  #booboo[open]{animation:booboo-in .22s ease-out}
  @keyframes booboo-in{from{opacity:0;transform:translateY(14px)}}
 }
+.boo-cat{border-radius:50%;object-fit:cover;flex:none}#booboo header{gap:6px;padding-inline:10px}#booboo #booboo-clear{font-size:12px}
