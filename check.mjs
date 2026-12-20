@@ -227,3 +227,10 @@ for(let i=0;i<8;i++){
  }
 }
 console.log('Passed: logo batches, search aliases, sorting, source evidence, English comparisons and checklist validation.');
+for(const c of colleges){
+ const profilePage=await readFile(new URL(directory+'colleges/'+c.id+'/index.html',import.meta.url),'utf8');
+ assert.ok(profilePage.includes('?college='+c.id+'"'));
+ assert.ok(profilePage.includes('<h1>')&&profilePage.includes('Official admissions')&&profilePage.includes(c.checked_date));
+ assert.ok(!profilePage.includes('href="undefined"'));
+}
+console.log('Passed: all 200 standalone college profiles.');

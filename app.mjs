@@ -274,6 +274,7 @@ function restoreCollege(){
 }
 $('college-dialog').addEventListener('close',()=>{
  if($('college-dialog').open)return;
+ $('college-content').replaceChildren();
  document.title=originalTitle;
  const url=new URL(location.href);url.searchParams.delete('college');
  history.replaceState(null,'',url);
@@ -282,13 +283,13 @@ function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
   loadMarks(c);
   document.title=c.college+' · Navora';
-  const permalink=new URL(location.pathname,location.origin);permalink.searchParams.set('college',c.id);
+  const permalink=new URL('colleges/'+c.id+'/',location.href);
   const facts=evidence(c).map(m=>{
     const value=m.label==='SAT'?c.cds.sat.composite.p25+'–'+c.cds.sat.composite.p75:m.label==='GPA'?c.cds.gpa?.average:usd(c.cds.average_institutional_aid_usd);
     return '<div><dt>'+m.label+'</dt><dd>'+(m.known?esc(value)+'<small>'+pdfLink(m.url,m.page,m.year+' ↗')+'</small>':'<small>Unverified</small>')+'</dd></div>';
   }).join('');
   $('dialog-rank').textContent=`Niche 2027 · ${c.ranking_position_only?'List position':'Rank'} ${c.rank}`;
-  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programLine(c)}<div class="detail-actions">${saveButton(c)}<a href="${esc(permalink.href)}" target="_blank" rel="noopener">Profile link ↗</a>${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}${c.resources["CDS index"]&&c.cds.source_url&&c.resources["CDS index"]!==c.cds.source_url?sourceLink(c.resources["CDS index"],"All CDS reports ↗"):""}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><dl class="facts">${facts}</dl><p class="detail-caption">SAT middle 50% and average GPA for enrolled students. Aid is the historical average for aided nonresident undergraduates.</p><p class="cycle-note">${esc(c.verification_status)} · Checked ${esc(c.checked_date)}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
+  $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>${programLine(c)}<div class="detail-actions">${saveButton(c)}<a href="${esc(permalink.href)}" target="_blank" rel="noopener">Full profile ↗</a>${sourceLink(c.deadline_source,'Official admissions')}${cdsLink(c)}${c.resources["CDS index"]&&c.cds.source_url&&c.resources["CDS index"]!==c.cds.source_url?sourceLink(c.resources["CDS index"],"All CDS reports ↗"):""}</div><p class="detail-caption">${esc(locationLabel(c))} ${c.location?.source_url?sourceLink(c.location.source_url,'Location source'):''}</p><dl class="facts">${facts}</dl><p class="detail-caption">SAT middle 50% and average GPA for enrolled students. Aid is the historical average for aided nonresident undergraduates.</p><p class="cycle-note">${esc(c.verification_status)} · Checked ${esc(c.checked_date)}</p><section class="funding-focus"><h3>${icon('funding')}International funding</h3>
 <p>${esc(c.international_funding)}</p>
 ${c.cds.average_institutional_aid_usd===null?'':`<div class="award">${aidCell(c)}<span>Average institutional aid per aided nonresident undergraduate, all class years</span></div>`}
 ${sourceLink(c.international_aid_source,'Funding requirements ↗')}</section>

@@ -150,6 +150,10 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    await page.waitForSelector('dialog[open]');
    assert.ok(await page.locator('dialog').evaluate(d=>d.scrollWidth<=d.clientWidth+1),'Mobile profile overflow');
    await page.keyboard.press('Escape');
+   await page.goto('http://127.0.0.1:8765/colleges/pomona-college/');
+   assert.match(await page.locator('h1').innerText(),/Pomona College/);
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Standalone profile overflow');
+   await page.goto('http://127.0.0.1:8765/#colleges');await page.waitForSelector('.college-card');
    await page.screenshot({path:`navora-mobile-${width}.png`,fullPage:true});
   }
   assert.match(await page.locator('.filters').evaluate(e=>getComputedStyle(e).backdropFilter),/blur\(18px\)/);
