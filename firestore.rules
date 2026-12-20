@@ -1,3 +1,5 @@
+// navoraProfiles/{uid}: name, country, major and entry year.
+// applications/{college}: document presence means tracked. Only its owner may list it.
 rules_version = '2';
 service cloud.firestore {
  match /databases/{database}/documents {
@@ -13,6 +15,20 @@ service cloud.firestore {
       && p.country is string && p.country.size() <= 80
       && p.major is string && p.major.size() <= 100
       && p.year is string && (p.year == '' || p.year.matches('20[0-9]{2}'));
+   }
+   match /applications/{college} {
+    function validPlan(p) {
+     return college.matches('[a-z0-9-]{1,160}')
+       && p.keys().hasOnly(['stage','round','due','notes','tasks'])
+       && p.stage in ['Planning','Preparing','Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined','Withdrawn']
+       && p.round in ['','ed_i','ed_ii','ea_i','ea_ii','regular_or_other']
+       && p.due is string && (p.due == '' || p.due.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}'))
+       && p.notes is string && p.notes.size() <= 500
+       && p.tasks is list && p.tasks.size() <= 6
+       && p.tasks.hasOnly(['Transcript','Recommendations','Essays','English test or waiver','Aid forms','Application submitted']);
+    }
+    allow get, list, delete: if owner();
+    allow create, update: if owner() && validPlan(request.resource.data);
    }
    allow get, delete: if owner();
    allow create, update: if owner() && valid(request.resource.data);
