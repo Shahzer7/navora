@@ -242,15 +242,17 @@ if(process.env.GITHUB_ACTIONS==='true' && process.env.GITHUB_REPOSITORY?.toLower
  const {execFileSync}=await import('node:child_process');
  const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:64*1024*1024});
  if(git('rev-parse','--is-shallow-repository').trim()==='true')git('fetch','--quiet','--unshallow','origin');
- const pattern=/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[a-z0-9]{36}|github_pat_[a-z0-9_]{40,}|ya29\.[\w-]{20,}|GOCSPX-[\w-]{20,}|AKIA[0-9A-Z]{16}|["'](?:private_key|client_secret|refresh_token)["']\s*:\s*["'][^"']{8,}|[\w.+-]+@(?:gmail|hotmail|outlook|yahoo)\.com\b/i;
+ const pattern=/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[a-z0-9]{36}|github_pat_[a-z0-9_]{40,}|ya29\.[\w-]{20,}|GOCSPX-[\w-]{20,}|["'](?:private_key|client_secret|refresh_token)["']\s*:\s*["'][^"']{8,}|[\w.+-]+@(?:gmail|hotmail|outlook|yahoo)\.com\b/i;
  const history=git('log','--all','--format=','-G','BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[a-zA-Z0-9]{36}|github_pat_[a-zA-Z0-9_]{40,}|ya29[.][a-zA-Z0-9_-]{20,}|GOCSPX-[a-zA-Z0-9_-]{20,}|AKIA[0-9A-Z]{16}|[[:alnum:]._%+-]+@(gmail|hotmail|outlook|yahoo)[.]com|"(private_key|client_secret|refresh_token)"[[:space:]]*:', '--name-only');
  const current=git('ls-files','-z').split('\0').filter(Boolean);
  const hits=[];
  for(const file of current){
    const body=await readFile(file,'utf8');
-   if(pattern.test(body)||(/AIza[\w-]{35}/.test(body)&&file!=='firebase-config.mjs'))hits.push(file);
+   if(pattern.test(body)||/\bAKIA[0-9A-Z]{16}\b/.test(body)||(/AIza[\w-]{35}/.test(body)&&file!=='firebase-config.mjs'))hits.push(file);
  }
- const authors=git('log','--all','--format=%ae %ce %B');
- console.log('Privacy scan:',current.length,'files,',git('rev-list','--count','--all').trim(),'commits. Current flags:',hits.length,'history flags:',!!history.trim(),'personal email in metadata:',pattern.test(authors));
+ const authors=git('log','--all','--format=%ae %ce').trim().split('\n');
+ const mail=/@(gmail|outlook|hotmail|yahoo)\.com\b/i;
+ console.log('Commits with personal author/committer domain:',authors.filter(line=>mail.test(line)).length,'latest:',mail.test(authors[0]),'email in messages:',mail.test(git('log','--all','--format=%B')));
+ console.log('Privacy scan:',current.length,'files,',git('rev-list','--count','--all').trim(),'commits. Current flags:',hits.length,'history flags:',!!history.trim(),'personal email in metadata:',authors.some(line=>mail.test(line)));
  assert.equal(hits.length,0,'Possible credential or personal email in tracked files');
 }
