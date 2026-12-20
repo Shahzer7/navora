@@ -13,6 +13,11 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   for(const width of [1366,390]){
    const live=await browser.newPage({viewport:{width,height:850},isMobile:width<600,hasTouch:width<600,deviceScaleFactor:width<600?1:0.68,reducedMotion:'reduce'});
    await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
+   for(let attempt=0;attempt<15&&!await live.locator('script[src*="live1"]').count();attempt++){
+    await live.waitForTimeout(5000);
+    await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
+   }
+   console.log('Public revision',await live.locator('script[type=module]').first().getAttribute('src'));
    await live.waitForSelector('.college-card');
    await live.evaluate(()=>document.fonts.ready);
    async function capture(label){
@@ -27,7 +32,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
     await live.locator('nav a[href="#'+id+'"]').click();
     await live.waitForSelector('nav a[href="#'+id+'"][aria-current]');
     console.log('WIDTH',width,id,await live.evaluate(()=>document.documentElement.scrollWidth));
-    if(id==='funding'||id==='data')await capture(id);
+    await capture(id);
    }
    await live.close();
   }
@@ -127,7 +132,8 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.goto('http://127.0.0.1:8765/?college=pomona-college');
   await page.waitForSelector('dialog[open]');
   assert.match(await page.title(),/Pomona College/);
-  assert.equal(await page.locator('.facts dt').count(),3);
+  assert.equal(await page.locator('.facts dt').count(),0);
+  assert.match(await page.innerText('.missing-data'),/SAT, GPA, International aid/);
   await page.keyboard.press('Escape');
   await page.waitForFunction(()=>!location.search.includes('college='));
   await page.keyboard.press('Control+k');
@@ -164,6 +170,10 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
      await page.goto('http://127.0.0.1:8765/'+path);
      await page.waitForSelector(path==='directory.html'?'article':'#results[aria-busy="false"]');
      await page.evaluate(()=>document.fonts.ready);
+     if(path==='#data'||path==='#funding'){
+       const logo=page.locator('#results .college-title .campus-mark').first();
+       assert.ok(await logo.evaluate(el=>el.offsetWidth>=32 && el.offsetHeight>=32));
+     }
      const overflow=await page.evaluate(()=>{
        if(document.documentElement.scrollWidth<=innerWidth)return [];
        return [...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1)
@@ -173,6 +183,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,path+' overflow at '+width);
    }
    await page.goto('http://127.0.0.1:8765/#shortlist');await page.waitForSelector('.tracker-card');
+   assert.ok(await page.locator('#saved-count').evaluate(el=>getComputedStyle(el).position==='static'));
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Tracker overflow at ${width}`);
    await page.goto('http://127.0.0.1:8765/#colleges');await page.waitForSelector('.college-card');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Directory overflow at ${width}`);
