@@ -207,9 +207,13 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await student.route('**/firebase-config.mjs*',route=>route.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
   await student.route('**/firebase-account.mjs*',route=>route.fulfill({contentType:'text/javascript',body:`
     export function connect(){
-      let notify,record;
+      let notify,record,receive;const plans={};
       return {
         observe(fn){notify=fn;fn(null)},
+        watch(user,callback){receive=callback;receive(plans,false);return ()=>{receive=null}},
+        async add(user,id,plan){if(plans[id])return false;plans[id]=plan;receive(plans,false);return true},
+        async edit(user,id,patch){Object.assign(plans[id],patch);receive(plans,false)},
+        async drop(user,id){delete plans[id];receive(plans,false)},
         login(){return notify({uid:'test',displayName:'Alex',email:'alex@example.org'})},
         async read(){return record},
         async save(user,data){record=data},
@@ -227,9 +231,25 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await student.fill('#student-profile [name=major]','Biology');
   await student.click('#student-profile [type=submit]');
   await student.getByText('Profile saved.').waitFor();
+  await student.click('#account-close');
+  await student.click('[data-save="1"]');
+  await student.fill('[data-track=notes]','Account only');
+  await student.locator('[data-track=notes]').blur();
+  await student.selectOption('[data-track=stage]','Submitted');
+  assert.equal(await student.evaluate(()=>localStorage.getItem('navora-applications')),null);
+  assert.equal(await student.evaluate(()=>localStorage.getItem('navora-shortlist')),'[]');
+  await student.click('#account-launch');
   await student.click('#logout');
+  assert.equal(await student.locator('.tracker-card').count(),0);
   await student.click('#google-login');
   assert.equal(await student.inputValue('#student-profile [name=major]'),'Biology');
+  assert.equal(await student.inputValue('[data-track=notes]'),'Account only');
+  assert.equal(await student.inputValue('[data-track=stage]'),'Submitted');
+  await student.click('#account-close');
+  student.once('dialog',prompt=>prompt.accept());
+  await student.click('[data-remove]');
+  await student.waitForSelector('.empty-tracker');
+  await student.click('#account-launch');
   await student.fill('#student-profile [name=name]','Alexandra');
   await student.click('#student-profile [type=submit]');
   await student.getByText('Profile saved.').waitFor();

@@ -1,6 +1,8 @@
 # Navora Google accounts
 
-Use a Firebase project dedicated to Navora. Deleting an account removes the Firebase Auth user for the entire project. The local tracker is separate and stays on the device.
+Use a Firebase project dedicated to Navora. Deleting an account removes the Firebase Auth user for the entire project. Signed-in plans live under navoraProfiles/{uid}/applications/{college}. Each document represents one saved college. Account deletion removes these records before removing the Auth user. Sign out on shared devices.
+
+Guest plans stay in browser storage. Account → Move guest plans imports them with confirmation. Existing cloud entries are skipped. Edits sync per field when controls change (leave the notes box to save). Concurrent edits to the same field use the last committed value. Wait for saving to finish before leaving.
 
 1. Register a web app in Project settings. Enable Google in Authentication → Sign-in method. Add shahzer7.github.io under Authentication → Settings → Authorized domains.
 2. Create the default Cloud Firestore database in production mode. Publish firestore.rules for a new database. For an existing database, merge the navoraProfiles match block into the current rules. Check for broader permissions that would allow other users to access these documents.

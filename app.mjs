@@ -1,3 +1,4 @@
+import {observeAccount} from './account.mjs?v=sync1';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
 import {applicationTasks,evidence,englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=atelier1';
@@ -79,8 +80,8 @@ try {
   if(current!==null){const ids=JSON.parse(current);if(!Array.isArray(ids))throw new Error('Invalid shortlist');storedIds=ids.filter(id=>typeof id==='string');}
   else{const legacy=JSON.parse(localStorage.getItem('atlas-shortlist')||'[]');if(Array.isArray(legacy))saved=new Set(legacy.filter(n=>Number.isInteger(n)&&n>=1&&n<=200));}
 } catch { notice('Your saved colleges could not be restored. You can still make a shortlist during this visit.'); }
-function persistSaved(){
-  try{localStorage.setItem('navora-shortlist',JSON.stringify(colleges.filter(c=>saved.has(c.rank)).map(c=>c.id)));}
+function persistSaved(ranks=saved){
+  try{localStorage.setItem('navora-shortlist',JSON.stringify(colleges.filter(c=>ranks.has(c.rank)).map(c=>c.id)));}
   catch{notice('Your shortlist could not be saved to this browser. Changes will last for this visit only.');}
 }
 
@@ -101,7 +102,7 @@ function syncFilterUrl(){
 }
 function saveButton(c,remove=false){
  const label=remove?'Remove':saved.has(c.rank)?'Tracking':'Track';
- return `<button class="save-button ${saved.has(c.rank)?'saved':''}" data-save="${c.rank}" ${remove?'data-remove':''} aria-label="${label} ${esc(c.college)}">${label}</button>`;
+ return `<button class="save-button ${saved.has(c.rank)?'saved':''}" data-save="${c.rank}" ${ready?"":"disabled"} ${remove?'data-remove':''} aria-label="${label} ${esc(c.college)}">${label}</button>`;
 }
 const locationLabel=c=>c.location?.city?`${c.location.city}, ${c.location.state}`:'Location not verified';
 function cdsLink(c){return c.resources['CDS index']&&!c.cds.source_url?sourceLink(c.resources['CDS index'],'CDS index ↗'):c.cds.source_url?sourceLink(c.cds.source_url,'Common Data Set ↗'):c.cds.sat.source_url?sourceLink(c.cds.sat.source_url,'Common Data Set ↗'):'<span class="muted">CDS not yet located</span>';}
@@ -220,7 +221,7 @@ function render(){
   $('spread').hidden=current!=='colleges'||matches.length<2;
   $('view-kicker').textContent=current==='colleges'&&!$('order').value?'Niche 2027 ranking':'';
   $('directory-title').textContent=matches.length+(current==='shortlist'?' tracked':matches.length===1?' college':' colleges');
-  $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?'Saved in this browser only.':'';
+  $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?(session?'Private to your account.':ready?'Guest plans are saved in this browser only.':'Connecting…'):'';
   const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
   $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
   $('saved-count').textContent=saved.size||'';
@@ -257,14 +258,116 @@ function render(){
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
 function reset(){personal.reset();$('subject-search').value='';$('subject-search').oninput?.();for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('complete').checked=false;$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
-function track(rank,remove){
+let guest,session,ready=false;
+const moveGuest=$('move-guest');
+function syncMessage(text){
+ $('sync-state').textContent=text;
+ $('sync-state').hidden=!text;
+}
+function refreshTracker(){
+ render();
+ const button=$('college-dialog').querySelector('[data-save]');
+ if(button)button.outerHTML=saveButton(colleges.find(c=>c.rank===Number(button.dataset.save)));
+}
+function switchTracker(user,service){
+ session?.stop();
+ comparing.clear();
+ moveGuest.hidden=true;
+ ready=!user;
+ saved=user?new Set():guest.saved;
+ applications=user?{}:guest.applications;
+ session=null;
+ syncMessage(user?'Loading your tracker…':'');
+ refreshTracker();
+ if(!user)return;
+ const current=session={user,service,pending:0};
+ const ids=new Set(colleges.map(c=>c.id));
+ current.stop=service.watch(user,(records,cached)=>{
+  if(session!==current)return;
+  if(cached){syncMessage('Waiting for a connection…');return}
+  if(!current.pending&&!current.failed)syncMessage('');
+  moveGuest.hidden=!guest.saved.size;
+  const next=cleanApplications(records,ids);
+  if(ready&&JSON.stringify(next)===JSON.stringify(applications))return;
+  ready=true;
+  const active=document.activeElement;
+  const draft=active.dataset.track==='notes'&&active.value!==applications[active.dataset.id]?.notes;
+  applications=next;
+  saved=new Set(colleges.filter(c=>Object.hasOwn(next,c.id)).map(c=>c.rank));
+  refreshTracker();
+  if(draft){
+   const area=$('plan-'+active.dataset.id)?.querySelector('textarea');
+   if(area){
+    area.value=active.value;
+    area.focus({preventScroll:true});
+    area.setSelectionRange(active.selectionStart,active.selectionEnd);
+   }
+  }
+ },()=>{
+  if(session!==current)return;
+  ready=false;moveGuest.hidden=true;
+  saved.clear();applications={};refreshTracker();
+  syncMessage('Tracker unavailable. Reload to reconnect.');
+ });
+}
+async function write(current,action){
+ current.pending++;
+ syncMessage('Saving…');
+ try{
+  await action();
+  return session===current;
+ }catch{
+  current.failed=true;
+  return false;
+ }finally{
+  current.pending--;
+  if(session===current&&!current.pending)syncMessage(current.failed?'Some changes did not sync. Copy unsaved notes before reloading.':'');
+ }
+}
+window.addEventListener('beforeunload',event=>{
+ if(session?.pending){event.preventDefault();event.returnValue=true}
+});
+function initialPlan(id){
+ return cleanApplications({[id]:{}},new Set([id]))[id];
+}
+moveGuest.onclick=async()=>{
+ const current=session;
+ if(!current||!ready||!confirm('Move guest colleges and their notes into your account? Only do this on your own device. Existing account plans will be skipped and kept in guest storage.'))return;
+ moveGuest.disabled=true;
+ const ok=await write(current,async()=>{
+  for(const c of colleges){
+   if(current!==session)return;
+   if(!guest.saved.has(c.rank))continue;
+   if(!await current.service.add(current.user,c.id,guest.applications[c.id]||initialPlan(c.id)))continue;
+   if(current!==session)return;
+   guest.saved.delete(c.rank);
+   delete guest.applications[c.id];
+   localStorage.setItem('navora-applications',JSON.stringify(guest.applications));
+   persistSaved(guest.saved);
+  }
+ });
+ moveGuest.disabled=false;
+ if(session!==current)return;
+ moveGuest.hidden=!guest.saved.size;
+ $('account-status').textContent=!ok?'Move incomplete. Check your tracker.':guest.saved.size?'Duplicates stayed in guest storage.':'Guest plans moved.';
+};
+async function track(rank,remove){
+ if(!ready)return;
+ const current=session;
  const c=colleges.find(c=>c.rank===rank);
  if(remove){
-  if(applications[c.id]&&!confirm('Remove '+c.college+' and delete its saved checklist, dates and notes from this browser?'))return;
+  if(applications[c.id]&&!confirm('Remove '+c.college+' and delete its checklist, dates and notes '+(current?'on all devices?':'from this browser?')))return;
+  if(current){
+   await write(current,()=>current.service.drop(current.user,c.id));
+   return;
+  }
   delete applications[c.id];
   try{localStorage.setItem('navora-applications',JSON.stringify(applications));}catch{notice('Could not erase the saved application. Check browser storage.');return;}
   comparing.delete(c.id);saved.delete(rank);persistSaved();render();$('directory-title').focus();return;}
- saved.add(rank);persistSaved();
+ if(current){
+  if(!saved.has(rank)&&!await write(current,()=>current.service.add(current.user,c.id,initialPlan(c.id))))return;
+  saved.add(rank);
+ }else{saved.add(rank);persistSaved();}
  if($('college-dialog').open)$('college-dialog').close();
  const destination=new URL(location.href);destination.searchParams.delete('college');destination.hash='shortlist';
  if(view()!=='shortlist')history.pushState(null,'',destination);
@@ -286,7 +389,11 @@ document.addEventListener('change',event=>{
  const fieldValue=target.dataset.track==='tasks'?[...target.closest('fieldset').querySelectorAll(':checked')].map(input=>input.value):target.value;
  const value={...(applications[c.id]||{}),[target.dataset.track]:fieldValue};
  applications[c.id]=cleanApplications({[c.id]:value},new Set([c.id]))[c.id];
- try{localStorage.setItem('navora-applications',JSON.stringify(applications));}catch{notice('Tracker changes could not be saved to this browser. They remain available during this visit.');}
+ if(session){
+  const current=session,field=target.dataset.track;
+  const patch={[field]:applications[c.id][field]};
+  write(current,()=>current.service.edit(current.user,c.id,patch));
+ }else try{localStorage.setItem('navora-applications',JSON.stringify(applications));}catch{notice('Tracker changes could not be saved to this browser. They remain available during this visit.');}
  if(target.dataset.track==='round'||target.dataset.track==='due'||target.dataset.track==='stage'){
   const field=target.dataset.track;render();document.querySelector(`[data-id="${c.id}"][data-track="${field}"]`)?.focus({preventScroll:true});
  }
@@ -433,7 +540,10 @@ async function load(){
     $('major').value=selected;
     $('subject-count').textContent=term?(available.length?available.length+' matching subjects. Choose a major below.':'No indexed subject matches. Try a shorter search.'):'';
   };
-  $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;const rows=colleges.map(evidence);
+  $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();
+  guest={saved,applications};
+  saved=new Set();applications={};
+  observeAccount(switchTracker);$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;const rows=colleges.map(evidence);
   $('coverage-note').textContent=rows.filter(row=>row.every(m=>m.known)).length+' colleges have all three figures. Years vary.';
   $('metric-coverage').innerHTML=rows[0].map((metric,i)=>{
     const n=rows.filter(row=>row[i].known).length;

@@ -2,7 +2,11 @@ import {firebaseConfig} from './firebase-config.mjs?v=2';
 const byId=id=>document.getElementById(id);
 const launch=byId('account-launch'), dialog=byId('account'), form=byId('student-profile');
 const message=byId('account-status'), google=byId('google-login'), logout=byId('logout');
-let service,user;
+let service,user,observer;
+export function observeAccount(callback){
+ observer=callback;
+ if(user!==undefined)callback(user,service);
+}
 
 function busy(value){
  for(const button of dialog.querySelectorAll('button:not([data-close])'))button.disabled=value;
@@ -12,6 +16,7 @@ function failure(error){
  message.textContent=cancelled?'Sign-in canceled.':error.code==='auth/popup-blocked'?'Allow pop-ups for Navora and try again.':'Unable to complete this request. Check your connection and try again.';
 }
 async function loadProfile(next){
+ if(user!==next)observer?.(next,service);
  user=next;
  form.reset();
  form.hidden=true;
@@ -64,15 +69,18 @@ form.onsubmit=event=>{
  },'Profile saved.');
 };
 byId('delete-account').onclick=()=>{
- if(confirm('Permanently delete your Navora profile and sign-in? Your Google account and local tracker will stay unchanged.'))run(()=>service.remove(user));
+ if(confirm('Permanently delete your profile, saved colleges, notes and application tracker on all devices? Your Google account and guest tracker will stay unchanged.'))run(()=>service.remove(user));
 };
-if(firebaseConfig){
+async function start(){
+ if(!firebaseConfig)return loadProfile(null);
  launch.hidden=false;
  busy(true);
  message.textContent='Connecting…';
  try{
-  const {connect}=await import('./firebase-account.mjs');
+  const {connect}=await import('./firebase-account.mjs?v=sync1');
   service=connect(firebaseConfig);
   service.observe(loadProfile);
- }catch{message.textContent='Sign-in unavailable. Reload the page to retry.'}
+ }catch{await loadProfile(null);google.disabled=true;message.textContent='Sign-in unavailable. Reload the page to retry.'}
 }
+
+start();

@@ -17,3 +17,6 @@
  .masthead nav{grid-row:2;grid-column:1/-1}
  #account-launch{grid-area:1/2;padding-inline:10px}
 }
+#sync-state{font-size:14px;color:#65436c;margin:6px 0 14px}
+#account #move-guest{display:block;text-align:left;text-decoration:underline}
+#account #move-guest[hidden]{display:none}
