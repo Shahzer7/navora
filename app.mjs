@@ -275,6 +275,7 @@ function refreshTracker(){
  if(button)button.outerHTML=saveButton(colleges.find(c=>c.rank===Number(button.dataset.save)));
 }
 function switchTracker(user,service){
+ document.dispatchEvent(new Event('navora-identity'));
  clearTimeout(notesTimer);notesTimer=null;
  session?.stop();
  comparing.clear();
@@ -586,3 +587,16 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 document.querySelectorAll('.path-card').forEach(link=>link.addEventListener('click',()=>requestAnimationFrame(()=>$('directory').scrollIntoView({block:'start'}))));
 
 $('budget-form').addEventListener('submit',event=>{event.preventDefault();try{const cost=Number($('annual-cost').value),family=Number($('family-budget').value),other=Number($('other-funding').value);const gap=fundingGap(cost,family,other);$('budget-result').textContent=`Annual funding still needed: ${usd(gap)}. This is an arithmetic budget gap, not an expected scholarship or admission prediction.`;}catch{$('budget-result').textContent='Enter a positive annual cost and nonnegative funding amounts.';}});
+
+const ask=$('ask-buubuu');
+ask.hidden=false;
+ask.onclick=async()=>{
+ try{
+  const {openChat}=await import('./buubuu-chat.mjs?v=1');
+  openChat(()=>{
+   const fields=$('student-profile');
+   const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';
+   return {colleges,saved,applications,profile,ready,name:value('name'),year:value('year'),major:$('major').value||value('major')};
+  });
+ }catch{notice('Buubuu could not load. Check your connection and try again.')}
+};

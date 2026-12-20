@@ -256,3 +256,20 @@ if(process.env.GITHUB_ACTIONS==='true' && process.env.GITHUB_REPOSITORY?.toLower
  console.log('Privacy scan:',current.length,'files,',git('rev-list','--count','--all').trim(),'commits. Current flags:',hits.length,'history flags:',!!history.trim(),'personal email in metadata:',authors.some(line=>mail.test(line)));
  assert.equal(hits.length,0,'Possible credential or personal email in tracked files');
 }
+
+const {answer}=await import(new URL(directory+'buubuu.mjs',import.meta.url));
+const chatContext={colleges,ready:true,profile:{sat:1440},saved:new Set([2]),applications:{[colleges[1].id]:{notes:'DO NOT INCLUDE',due:'2027-01-04'}}};
+for(const c of colleges){
+ const result=answer(c.college+' deadlines',chatContext,{});
+ assert.equal(result[0].text,c.college+' · '+c.target_entry_term);
+ assert.ok(result.length>=2);
+}
+const chatMemory={};
+answer('Pomona deadlines',chatContext,chatMemory);
+assert.ok(answer('What about IELTS?',chatContext,chatMemory)[1].text.includes('IELTS — '+colleges[1].english.ielts));
+const taskResult=JSON.stringify(answer('What should I do next?',chatContext,{}));
+assert.match(taskResult,/2027-01-04/);
+assert.doesNotMatch(taskResult,/DO NOT INCLUDE/);
+assert.match(answer('Find colleges for my major',{...chatContext,major:'Biology'},{} )[0].text,/Biology/);
+assert.match(answer('Find colleges for CS',chatContext,{} )[0].text,/Computer Science/);
+console.log('Passed Buubuu college lookup, follow-ups, matching and tracker privacy.');
