@@ -9,33 +9,6 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
  try{
   for(let i=0;i<50;i++){try{await fetch('http://127.0.0.1:8765');break;}catch{await new Promise(r=>setTimeout(r,100));}}
   browser=await chromium.launch();
-  // Temporary visual audit of the public Pages deployment, using fresh contexts.
-  for(const width of [1366,390]){
-   const live=await browser.newPage({viewport:{width,height:850},isMobile:width<600,hasTouch:width<600,deviceScaleFactor:width<600?1:0.68,reducedMotion:'reduce'});
-   await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
-   for(let attempt=0;attempt<15&&!await live.locator('script[src*="live2"]').count();attempt++){
-    await live.waitForTimeout(5000);
-    await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
-   }
-   console.log('Public revision',await live.locator('script[type=module]').first().getAttribute('src'));
-   await live.waitForSelector('.college-card');
-   await live.evaluate(()=>document.fonts.ready);
-   async function capture(label){
-    const shot=await live.screenshot({type:'jpeg',quality:65,animations:'disabled'});
-    console.log('VIEW'+width+label+' '+shot.toString('base64'));
-   }
-   await capture('home');
-   await live.locator('[data-college="2"]').click();
-   await capture('profile');
-   await live.keyboard.press('Escape');
-   for(const id of ['funding','data','deadlines','shortlist']){
-    await live.locator('nav a[href="#'+id+'"]').click();
-    await live.waitForSelector('nav a[href="#'+id+'"][aria-current]');
-    console.log('WIDTH',width,id,await live.evaluate(()=>document.documentElement.scrollWidth));
-    await capture(id);
-   }
-   await live.close();
-  }
   const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage(),errors=[];
   page.on('pageerror',error=>errors.push(error.message));
   await page.goto('http://127.0.0.1:8765');await page.waitForSelector('.college-card');
@@ -46,6 +19,19 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.waitForSelector('.empty-tracker');
   assert.ok(await page.locator('#order').isHidden());
   await page.click('[data-empty-reset]');
+  await page.waitForSelector('.college-card');
+  await page.locator('[data-college="1"]').click();
+  assert.deepEqual(await page.locator('.facts dt').allTextContents(),['SAT','International aid']);
+  await page.keyboard.press('Escape');
+  await page.click('nav a[href="#deadlines"]');
+  await page.waitForSelector('.deadlines-table');
+  const firstDate=page.locator('.deadlines-table tbody td').first();
+  assert.ok(await firstDate.evaluate(el=>{
+    const range=document.createRange();
+    range.selectNodeContents(el);
+    return range.getClientRects().length===1;
+  }),'Short dates should fit one line');
+  await page.click('nav a[href="#colleges"]');
   await page.waitForSelector('.college-card');
   const pomona=page.locator('[data-college="2"]');
   await page.evaluate(()=>document.fonts.ready);
