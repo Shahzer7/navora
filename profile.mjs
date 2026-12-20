@@ -12,7 +12,13 @@ export function comparisons(c,p){
  if(p.need!=null){
    const avg=c.cds.average_institutional_aid_usd;
    const money=n=>'$'+Math.round(n).toLocaleString('en-US');
-   add('Aid',avg==null?'':`${money(avg)} · ${c.cds.aid_year} · ${avg>=p.need?'average covers target':money(p.need-avg)+' below target'}${c.cds.status==='reported_with_caveat'?' · see caveat':''}`,avg==null?null:avg>=p.need,c.cds.source_url);
+   add('Aid',avg==null?'':`${money(avg)} · ${c.cds.aid_year} · ${avg>=p.need?'historical average ≥ target':money(p.need-avg)+' below target'}${c.cds.status==='reported_with_caveat'?' · see caveat':''}`,avg==null?null:avg>=p.need,c.cds.source_url);
+ }
+ for(const [key,label,field] of [['ielts','IELTS','ielts'],['det','Duolingo','duolingo']]){
+   if(p[key]==null)continue;
+   const e=c.english,minimum=e?.policy==='Minimum scores'&&/^\d+(?:\.\d+)?$/.test(e[field])?Number(e[field]):null;
+   const known=minimum!=null&&minimum>0&&minimum<=(key==='ielts'?9:160);
+   add(label,known?'Minimum '+minimum+' · '+(p[key]>=minimum?'met':'below minimum'):'',known?p[key]>=minimum:null,e?.url);
  }
  return results;
 }

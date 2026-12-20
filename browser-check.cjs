@@ -86,11 +86,34 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.locator('[data-track="due"]').blur();
   await page.locator('[data-track="notes"]').fill('Check scholarship essay');
   await page.locator('[data-track="notes"]').blur();
+  await page.locator('[data-track="tasks"]').first().check();
   await page.reload();await page.waitForSelector('.tracker-card');
   assert.equal(await page.locator('[data-track="stage"]').inputValue(),'Submitted');
   assert.equal(await page.locator('[data-track="round"]').inputValue(),'regular_or_other');
   assert.equal(await page.locator('[data-track="due"]').inputValue(),'2027-01-01');
   assert.equal(await page.locator('[data-track="notes"]').inputValue(),'Check scholarship essay');
+  assert.ok(await page.locator('[data-track="tasks"]').first().isChecked());
+  await page.goto('http://127.0.0.1:8765/?college=pomona-college');
+  await page.waitForSelector('dialog[open]');
+  assert.match(await page.title(),/Pomona College/);
+  assert.equal(await page.locator('.facts dt').count(),3);
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(()=>!location.search.includes('college='));
+  await page.fill('#search','CS Pomona');
+  await page.locator('[data-save="2"]').click();
+  await page.locator('#reset').click();
+  await page.locator('[data-compare]').first().check();
+  await page.locator('[data-compare]').last().check();
+  assert.equal(await page.locator('.match-table thead th').count(),3);
+  await page.locator('.masthead a[href="#colleges"]').last().click();
+  await page.waitForSelector('.college-card');
+  await page.selectOption('#order','name');
+  assert.ok(new URL(page.url()).searchParams.get('order')==='name');
+  await page.click('#filter-toggle');
+  await page.selectOption('#rank','25');
+  await page.click('[data-clear="rank"]');
+  assert.equal(await page.inputValue('#rank'),'');
+  await page.click('#reset');
   const colorOf=(selector,prop='color')=>page.locator(selector).first().evaluate(async(e,k)=>{
     await Promise.all(e.getAnimations().filter(a=>a instanceof CSSTransition).map(a=>a.finished));
     return getComputedStyle(e)[k];
@@ -123,6 +146,10 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    assert.equal(await colorOf('#filter-toggle'),berry);
    assert.ok(await page.locator('.college-card .save-button').first().evaluate(e=>e.offsetHeight>=44));
    await page.locator('#filter-toggle').click();
+   await page.locator('[data-college="2"]').click();
+   await page.waitForSelector('dialog[open]');
+   assert.ok(await page.locator('dialog').evaluate(d=>d.scrollWidth<=d.clientWidth+1),'Mobile profile overflow');
+   await page.keyboard.press('Escape');
    await page.screenshot({path:`navora-mobile-${width}.png`,fullPage:true});
   }
   assert.match(await page.locator('.filters').evaluate(e=>getComputedStyle(e).backdropFilter),/blur\(18px\)/);

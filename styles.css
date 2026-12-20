@@ -383,3 +383,38 @@ main .introduction .edition{margin:0 0 7px}
  .college-grid article.college-card{padding:17px 2px;gap:12px 6px}
  .college-grid .college-card .card-dates{padding:10px 6px;background:#f7f2fa;border-radius:9px;text-align:center}
 }
+
+/* Discovery, source summaries and personal planning */
+#applied:not(:empty),.picker{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+#applied button,.picker label{font:500 13px/1.45 'Navora Text',sans-serif;color:#5a3267;background:#f1e9fc;border:1px solid #e2d1f1;border-radius:12px;padding:7px 12px;cursor:pointer;overflow-wrap:anywhere}
+#applied button:hover,.picker label:has(:checked){color:#81194f;background:#fce6f1;border-color:#dc96bf}
+.picker{min-width:0;border:0;padding:8px 0 16px}
+.picker legend{font-size:14px;color:var(--ink);font-weight:600;padding:0}
+.picker label{display:flex;align-items:center;gap:7px;min-height:40px;max-width:100%}
+.picker label input[type=checkbox]{margin:0;padding:0;width:17px;height:17px;min-height:0;flex:none;accent-color:var(--berry)}
+.results-column .results-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.order{display:flex;gap:7px;align-items:center;font-size:13px;color:#614b70}
+.order select{background:transparent;color:var(--ink);font:600 14px 'Navora Text',sans-serif;border:1px solid #ded3e9;padding:8px;border-radius:10px;min-height:40px}
+#college-dialog{width:min(920px,96vw);max-height:94dvh}
+#college-dialog .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;border-radius:16px;overflow:hidden;background:#e8dcef;margin:18px 0 8px}
+.facts>div{background:#f7f1fd;padding:16px}
+.facts dt{font-size:13px;line-height:1.4;color:#634b71}
+.facts dd{margin:5px 0 0;font-size:22px;font-weight:600;overflow-wrap:anywhere}
+.facts small{display:block;font:400 13px/1.6 'Navora Text',sans-serif;color:#594564}
+.facts a{color:#891755}
+.cycle-note{font-size:14px;line-height:1.5;padding:8px 12px;border-left:3px solid #a976c6;background:#fbf6fd}
+#college-dialog .detail-actions{flex-wrap:wrap}
+#college-dialog .detail-actions a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:720px){
+ .order select{font-size:16px;min-height:44px}
+ .picker label,#applied button{min-height:44px}
+ #college-dialog{margin:auto;width:100%;max-width:100vw;max-height:100dvh;border-radius:16px 16px 0 0}
+ #college-dialog .facts{grid-template-columns:1fr}
+ .facts>div,.facts dd{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
+ .facts>div{padding:9px 12px}
+ .facts dd{font-size:16px;margin:0}
+ .facts small{font-size:12px}
+ .results-column .results-heading>div{flex-direction:column-reverse;gap:3px}
+ .results-heading .order{font-size:0;gap:0}
+ .order select{width:126px}
+}

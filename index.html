@@ -14,17 +14,17 @@
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=clean1">
-  <script type="module" src="app.mjs?v=clean1"></script>
-<link rel="stylesheet" href="marks.css?v=catalog8"><link rel="stylesheet" href="marks2.css?v=catalog8"></head>
+  <link rel="stylesheet" href="styles.css?v=explore1">
+  <script type="module" src="app.mjs?v=explore1"></script>
+<link rel="stylesheet" href="logos-0.css?v=explore1"></head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
   <header class="masthead">
     <a class="wordmark" href="#colleges"><span class="brand-lockup"><img class="brand-tulip" src="navora-tulip-3d.png" width="48" height="48" alt=""><img class="brand-logo" src="navora-wordmark.svg" width="160" height="46" alt="Navora"></span></a>
     <nav aria-label="Main navigation">
-      <a href="#colleges" aria-current="page">Colleges</a>
+      <a href="#colleges" aria-current="page">Explore</a>
       <a href="#deadlines">Deadlines</a>
-      <a href="#funding">Funding</a><a href="#data">CDS & SAT</a>
+      <a href="#funding">Funding</a><a href="#data">Data</a>
       <a href="#shortlist">Tracker <span id="saved-count">0</span></a>
     </nav>
   </header>
@@ -38,7 +38,7 @@
       </div>
       <div class="filter-field filter-search">
         <label class="sr-only" for="search">Search colleges</label>
-        <input type="search" id="search" maxlength="150" placeholder="College, city or scholarship" autocomplete="off">
+        <input type="search" id="search" maxlength="150" placeholder="College, major, city or scholarship" autocomplete="off">
         </div>
     </section>
 
@@ -47,7 +47,7 @@
       <aside class="filters" aria-label="Filter colleges">
         <div class="toolbar"><button type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-fields">Filters</button>
 <button type="button" aria-expanded="false" aria-controls="major-panel">Major &amp; aid<span id="finder-count"></span></button>
-<button type="button" aria-expanded="false" aria-controls="profile-panel">My profile<span id="profile-state"></span></button>
+<button type="button" aria-expanded="false" aria-controls="profile-panel">My fit<span id="profile-state"></span></button>
 <button id="reset" class="text-button" type="button">Reset</button></div>
 <div id="filter-fields" hidden>
         
@@ -72,16 +72,18 @@
 <label>State<select id="region"><option value="">All states</option></select></label>
 <label>Average aid (USD)<select id="aidFloor"><option value="">Any amount</option><option value="20000">$20,000+</option><option value="40000">$40,000+</option><option value="60000">$60,000+</option></select></label>
 <small id="coverage"></small></div><div class="personal" id="profile-panel" hidden><form id="my-profile" autocomplete="off">
+<label>IELTS Academic<input type="number" name="ielts" min="0" max="9" step="0.5" placeholder="0–9"></label>
+<label>Duolingo English Test<input type="number" name="det" min="10" max="160" step="5" placeholder="10–160"></label>
 <label>SAT total<input type="number" name="sat" min="400" max="1600" step="10" placeholder="400–1600"></label>
 <label>GPA on a 4.0 scale<input type="number" name="gpa" min="0" max="4" step="0.01" placeholder="0–4.00"></label>
 <label>Annual aid needed (USD)<input type="number" name="need" min="0" max="1000000" placeholder="e.g. 45000"></label>
-<p>Historical figures go back to 2019. Compare with enrolled students’ SAT middle 50% and mean reported GPA, and average aid for nonresident recipients. GPA scales vary. These figures cannot predict admission or awards.</p>
-<label class="strict"><input name="strict" type="checkbox"> Only show colleges with data meeting every entered benchmark (SAT ≥ 25th percentile, GPA ≥ average, average aid ≥ target).</label>
+<p>English comparisons use explicit numeric minimums only. Check waivers and section requirements. Historical figures go back to 2019. Compare with enrolled students’ SAT middle 50% and mean reported GPA, and average aid for nonresident recipients. GPA scales vary. These figures cannot predict admission or awards.</p>
+<label class="strict"><input name="strict" type="checkbox"> Only show colleges with data meeting every entered benchmark (SAT ≥ 25th percentile, GPA ≥ average, average aid ≥ target, English scores ≥ minimums).</label>
 <button type="submit">Compare</button><button type="reset">Clear profile</button>
 </form><p id="match-count" role="status"></p></div></aside>
       <div class="results-column">
         <details class="research-note"><summary>Data coverage</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">29 international aid averages and 28 SAT records transcribed so far.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
-        <div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div></div>
+        <div id="applied"></div><div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div><label class="order">Sort by <select id="order"><option value="">Rank</option><option value="name">College name</option><option value="aid">Average aid ↓</option><option value="sat">SAT 25th ↑</option></select></label></div>
         <p id="view-description" class="view-description"></p>
         <div id="results" aria-busy="true"><div class="loading" role="status">Loading the college directory…</div></div>
         <div id="pagination" class="pagination" hidden><p id="range" aria-live="polite"></p><div><button id="previous" type="button">Previous</button><span id="page-number"></span><button id="next" type="button">Next</button></div></div>

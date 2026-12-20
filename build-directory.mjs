@@ -23,3 +23,15 @@ const exportRows=colleges.map(c=>({position:c.rank,college:c.college,target_entr
 const columns=Object.keys(exportRows[0]);
 const csvCell=value=>'"'+String(value??'').replace(/"/g,'""')+'"';
 await writeFile(new URL(directory+'navora-200-research.csv',import.meta.url),[columns.map(csvCell).join(','),...exportRows.map(row=>columns.map(key=>csvCell(row[key])).join(','))].join('\n')+'\n');
+
+// Keep the complete fallback directory intact. The interactive view loads 25 marks at a time.
+const styles=(await Promise.all(['marks.css','marks2.css'].map(name=>readFile(new URL(directory+name,import.meta.url),'utf8')))).join('\n').split('\n');
+for(let start=0;start<colleges.length;start+=25){
+ const rules=colleges.slice(start,start+25).map(c=>{
+  const rule=styles.find(line=>line.startsWith('.campus-mark.'+c.id+'{background-image:'));
+  if(!rule)throw Error('Missing logo '+c.id);
+  return rule;
+ });
+ if(!start)rules.unshift(styles[0]);
+ await writeFile(new URL(directory+'logos-'+(start/25)+'.css',import.meta.url),rules.join('\n')+'\n');
+}

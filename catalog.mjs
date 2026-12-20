@@ -3,13 +3,30 @@ export function offered(value) {
   return typeof value === 'string' && value.trim()!=='' && !/^(—|Not listed|Not verified|Not applicable)(?:$|[ —])/i.test(value);
 }
 const normalized = value => value.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/&/g,'and').replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const index=new WeakMap();
+function searchText(c){
+ if(!index.has(c)){
+  const names=programs[c.id]?.majors||[];
+  index.set(c,normalized([c.college,c.international_funding,c.location?.city,c.location?.state,...names].join(' ')).replace(/\bst\b/g,'saint'));
+ }
+ return index.get(c);
+}
+export function evidence(c){
+ const x=c.cds;
+ return [
+  ['SAT',x.sat.composite.p25,x.sat.cohort,x.sat.source_url,x.sat.page],
+  ['GPA',x.gpa?.average,x.gpa?.cohort,x.gpa?.source_url,x.gpa?.page],
+  ['International aid',x.average_institutional_aid_usd,x.aid_year,x.source_url,x.h6_pages?.[0]]
+ ].map(([label,value,year,url,page])=>({label,known:value!=null,year,url,page}));
+}
 export function selectColleges(colleges, filters, saved) {
-  const query = normalized(filters.query);
+  const query=normalized(filters.query).replace(/\bst\b/g,'saint').replace(/\bcs\b/g,'computer science');
+  const terms=query.split(' ').filter(Boolean);
   return colleges.filter(c =>
     (!filters.major || programs[c.id]?.majors.includes(filters.major)) &&
     (!filters.region || c.location?.state===filters.region) &&
     (!filters.aidFloor || c.cds.average_institutional_aid_usd>=Number(filters.aidFloor)) &&
-    (!query || normalized(`${c.college} ${c.international_funding} ${c.location?.city||''} ${c.location?.state||''}`).includes(query)) &&
+    (!query || terms.every(term=>searchText(c).includes(term))) &&
     (!filters.round || offered(c[filters.round])) &&
     (!filters.merit || c.international_merit_status === filters.merit) &&
     (!filters.city || (filters.city==='pending' ? !c.location?.city : c.location?.city===filters.city)) &&
@@ -17,12 +34,20 @@ export function selectColleges(colleges, filters, saved) {
     (!filters.review || c.verification_status.startsWith('Review')) &&
     (!filters.cds || c.cds.average_institutional_aid_usd!==null || c.cds.sat.composite.p25!==null) &&
     (!filters.shortlist || saved.has(c.rank))
-  );
+  ).sort((a,b)=>{
+    if(filters.order==='name')return a.college.localeCompare(b.college);
+    if(filters.order==='aid')return (b.cds.average_institutional_aid_usd??-1)-(a.cds.average_institutional_aid_usd??-1);
+    if(filters.order==='sat')return (a.cds.sat.composite.p25??2000)-(b.cds.sat.composite.p25??2000);
+    return 0;
+  });
 }
 export function validateCatalog(data) {
   const keys=['id','verification_status','cycle_evidence','financial_aid_deadline','scholarship_priority_or_supplement_deadline','checked_date','international_merit_status','college','ed_i','ed_ii','ea_i','ea_ii','regular_or_other','international_funding','deadline_source','international_aid_source','notes'];
   if (!data || !Array.isArray(data.colleges) || data.colleges.length !== 200 || new Set(data.colleges.map(c=>c.rank)).size !== 200 || new Set(data.colleges.map(c=>c.id)).size !== 200) throw new Error('Invalid college directory');
   for (const c of data.colleges) {
+    for(const metric of evidence(c)){
+      if(metric.known&&(!metric.year||!metric.url?.startsWith('https://')))throw new Error('Missing evidence: '+c.id+' '+metric.label);
+    }
     if (!Number.isInteger(c.rank) || c.rank < 1 || c.rank > 200 || keys.some(k=>typeof c[k] !== 'string')) throw new Error('Invalid college record');
     if (!/^[a-z0-9-]+$/.test(c.id) || typeof c.ranking_position_only!=='boolean' || !/^\d{4}-\d{2}-\d{2}$/.test(c.checked_date) || !Array.isArray(c.additional_official_sources)) throw new Error('Invalid college metadata');
     for (const key of ['deadline_source','international_aid_source','ranking_source']) if (new URL(c[key]).protocol !== 'https:') throw new Error('Invalid official source');
@@ -82,6 +107,7 @@ export function aidMismatch(cds) {
 }
 
 // Only recognized fields enter browser storage; stable college IDs survive ranking changes.
+export const applicationTasks=['Transcript','Recommendations','Essays','English test or waiver','Aid forms','Application submitted'];
 export const applicationStages=['Planning','Preparing','Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined','Withdrawn'];
 export const applicationRounds={ed_i:'ED I',ed_ii:'ED II',ea_i:'EA I',ea_ii:'EA II',regular_or_other:'Regular decision'};
 export function cleanApplications(value, ids){
@@ -89,6 +115,7 @@ export function cleanApplications(value, ids){
  return Object.fromEntries(entries.filter(([id,v])=>ids.has(id) && v && typeof v==='object').map(([id,v])=>[id,{
   stage:applicationStages.includes(v.stage)?v.stage:'Planning',round:Object.hasOwn(applicationRounds,v.round)?v.round:'',
   due:/^\d{4}-\d{2}-\d{2}$/.test(v.due||'') && Number.isFinite(Date.parse(v.due+'T00:00:00Z')) && new Date(v.due+'T00:00:00Z').toISOString().slice(0,10)===v.due?v.due:'',
+  tasks:Array.isArray(v.tasks)?applicationTasks.filter(k=>v.tasks.includes(k)):[],
   notes:typeof v.notes==='string'?v.notes.slice(0,500):''
  }]));
 }

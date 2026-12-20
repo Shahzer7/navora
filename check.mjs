@@ -208,3 +208,22 @@ assert.ok(!programs['hillsdale-college'].majors.includes('Computer Science'));
 assert.ok(!programs['pitzer-college'].majors.includes('Portuguese'));
 assert.ok(programs['carleton-college'].majors.length===33);
 assert.ok(Object.values(programs).every(p=>p.majors.length!==1||['integrated','individualized'].includes(p.structure)));
+
+const {evidence,applicationTasks}=await import(new URL(directory+'catalog.mjs',import.meta.url));
+assert.ok(finder({query:'CS Pomona'}).some(c=>c.rank===2));
+assert.ok(finder({query:'Saint Olaf'}).some(c=>c.college==='St. Olaf College'));
+assert.ok(finder({query:'Illinois Wheaton'}).every(c=>!c.college.includes('Massachusetts')));
+assert.equal(finder({order:'aid'}).at(-1).cds.average_institutional_aid_usd,null);
+assert.equal(finder({order:'sat'}).at(-1).cds.sat.composite.p25,null);
+assert.deepEqual(comparisons(colleges[0],{ielts:7,det:130}).map(m=>m.meets),[false,true]);
+assert.equal(comparisons({cds:colleges[0].cds,english:{policy:'Recommended scores',ielts:'7'}},{ielts:8})[0].meets,null);
+assert.deepEqual(cleanApplications({x:{tasks:['bogus',applicationTasks[0]]}},new Set(['x'])).x.tasks,[applicationTasks[0]]);
+for(let i=0;i<8;i++){
+ const shard=await readFile(new URL(directory+'logos-'+i+'.css',import.meta.url),'utf8');
+ assert.ok(shard.length<300000);
+ for(const c of colleges.slice(i*25,i*25+25)){
+  assert.ok(shard.includes('.campus-mark.'+c.id+'{background-image:url(data:image/png;base64,'));
+  assert.equal(evidence(c).length,3);
+ }
+}
+console.log('Passed: logo batches, search aliases, sorting, source evidence, English comparisons and checklist validation.');
