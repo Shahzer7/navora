@@ -1,4 +1,4 @@
-import {firebaseConfig} from './firebase-config.mjs?v=1';
+import {firebaseConfig} from './firebase-config.mjs?v=2';
 const byId=id=>document.getElementById(id);
 const launch=byId('account-launch'), dialog=byId('account'), form=byId('student-profile');
 const message=byId('account-status'), google=byId('google-login'), logout=byId('logout');
