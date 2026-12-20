@@ -240,7 +240,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await student.evaluate(()=>localStorage.getItem('navora-shortlist')),'[]');
   await student.evaluate(()=>Object.defineProperty(window,'LanguageModel',{configurable:true,value:{
    availability:async()=>'available',
-   create:async()=>({async *promptStreaming(question){window.coachPrompt=question;yield 'Test coaching';await new Promise(done=>window.finishReply=done);yield ' reply'},destroy(){window.destroyed=true}})
+   create:async()=>({async *promptStreaming(question){window.coachPrompt=question;yield 'Absolutely! **Test coaching**';await new Promise(done=>window.finishReply=done);yield ' reply'},destroy(){window.destroyed=true}})
   }}));
   await student.click('#ask-booboo');
   await student.getByText(/Hi Alex!.*Biology/).waitFor();
@@ -257,6 +257,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await student.getByText(/Test coaching/).waitFor();
   await student.evaluate(()=>window.finishReply());
   await student.getByText(/Test coaching reply/).waitFor();
+  assert.doesNotMatch(await student.innerText('#booboo-log'),/Absolutely!|On-device AI ·|\*\*|Pick a moment when/);
   const promptText=await student.evaluate(()=>window.coachPrompt);
   assert.match(promptText,/Biology/);
   assert.doesNotMatch(promptText,/Account only|Alex|example.org/);

@@ -1,4 +1,4 @@
-import {answer} from './booboo.mjs?v=1';
+import {answer} from './booboo.mjs?v=2';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
 const coach=$('coach').querySelector('input'),send=form.querySelector('button');
@@ -6,7 +6,7 @@ let context,memory={},generation=0,model,loading;
 function prepare(){
  if(!loading){
   const version=generation;
-  loading=LanguageModel.create({initialPrompts:[{role:'system',content:'You are Booboo. Coach US college applicants in concise English. Give a concrete next step. Help brainstorm, do not write an essay for submission. Never invent school facts, scores, deadlines, chances, costs or URLs. Refer visa, financial or policy questions to official sources. Use plain text under 65 words.'}]}).then(instance=>{
+  loading=LanguageModel.create({initialPrompts:[{role:'system',content:'You are Booboo. Use a warm, feminine mentoring voice. Write like a thoughtful older sister helping with US applications. Be candid, gentle and specific. Start with the answer or one vivid detail the student shared. Use contractions and short paragraphs. Skip praise, pep talks, pet names, introductions, emojis, headings, markdown, and generic sign-offs. Never assume gender or invent personal details. If useful, ask just one question. Respond to the question in the JSON and use subject or entry year only when relevant. Help brainstorm, do not write an essay for submission. Never invent school facts, scores, deadlines, chances, costs or URLs. Refer visa, financial or policy questions to official sources. Use plain text under 65 words.'}]}).then(instance=>{
    if(version!==generation){instance.destroy();return}
    model=instance;
    return instance;
@@ -18,8 +18,8 @@ coach.onchange=()=>{if(coach.checked)prepare()};
 function welcome(){
  const {name,major,year,saved,ready}=context();
  $('greeting').textContent=(name?'Hi '+name+'! ':'Hi! ')+
-  (major?'Let’s explore '+major+(year?' for '+year:'')+'. ':'I’m Booboo, your US college application guide. ')+
-  (ready&&saved.size?'You’re tracking '+saved.size+' '+(saved.size===1?'college.':'colleges.'):'Ask about deadlines, funding or application requirements.');
+  (major?'What’s on your mind about applying for '+major+(year?' in '+year:'')+'?':
+   ready&&saved.size?'Want to go through your shortlist together?':'What part of your application are you working on?');
 }
 function reset(){
  generation++;
@@ -44,7 +44,12 @@ function bubble(text,question=false,urls=[]){
  if(urls.length)p.append(document.createElement('br'));
  for(const url of urls){
   const a=document.createElement('a');
-  try{a.textContent=new URL(url).hostname.replace(/^www\./,'')+' ↗'}catch{continue}
+  try{
+   const link=new URL(url),path=link.pathname;
+   const label=/common.data.set|cds/i.test(path)?'Common Data Set':/scholarship|financial.aid|afford/i.test(path)?'Funding':/english|language/i.test(path)?'English policy':/international/i.test(path)?'International applicants':/admission|apply/i.test(path)?'Admissions':link.hostname.replace(/^www\./,'');
+   a.textContent=label+' ↗';
+   a.title=link.hostname;
+  }catch{continue}
   a.href=url;a.target='_blank';a.rel='noopener noreferrer';
   p.append(a);
  }
@@ -52,7 +57,7 @@ function bubble(text,question=false,urls=[]){
  return p;
 }
 async function advice(q,ctx,version){
- const pending=bubble('Thinking on this device…');
+ const pending=bubble('…');
  try{
   pending.scrollIntoView({block:'nearest'});
   const instance=await prepare();
@@ -65,7 +70,8 @@ async function advice(q,ctx,version){
    const pane=log.parentElement;
    const follow=pane.scrollHeight-pane.scrollTop-pane.clientHeight<45;
    reply+=chunk;
-   pending.textContent='On-device AI · '+reply;
+   pending.textContent=reply.replace(/^(?:sure|absolutely|of course|alright|great question)[!,.:\s]+/i,'')
+    .replace(/^#{1,6}\s+|\*\*|__/gm,'').replace(/^\s*[*-]\s+/gm,'• ').trimStart();
    if(follow)pane.scrollTop=pane.scrollHeight;
   }
  }catch{
@@ -84,11 +90,14 @@ form.onsubmit=async e=>{
  try{
   const ctx=context();
   const cards=answer(q,ctx,memory);
-  for(const c of cards)bubble(c.text,false,c.urls);
+
   const creative=/\b(brainstorm|feedback|review|ideas|draft|improve|plan my|help with my essay)\b/i.test(q);
+  const writing=creative&&!cards.some(c=>c.urls.length);
+  const useCoach=coach.checked&&(!cards.length||writing)&&! /\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q);
+  if(!useCoach)for(const c of cards)bubble(c.text,false,c.urls);
   mine.scrollIntoView({block:'start'});
-  if(coach.checked&&(!cards.length||creative)&&!/\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q))await advice(q,{...ctx,major:memory.major||ctx.major},version);
-  else if(!cards.length)bubble('Could you name a college and the detail you need? Try “Bowdoin application documents” or “Find colleges for Biology”.');
+  if(useCoach)await advice(q,{...ctx,major:memory.major||ctx.major},version);
+  else if(!cards.length)bubble('Which college are you thinking of? You can ask me something like “Does Bowdoin require IELTS?”');
  }catch{bubble('I couldn’t check that information. Please try the directory or the college’s admissions page.')}
  finally{
   if(version===generation){

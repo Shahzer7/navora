@@ -266,7 +266,7 @@ for(const c of colleges){
 }
 const chatMemory={};
 answer('Pomona deadlines',chatContext,chatMemory);
-assert.ok(answer('What about IELTS?',chatContext,chatMemory)[1].text.includes('IELTS — '+colleges[1].english.ielts));
+assert.ok(answer('What about IELTS?',chatContext,chatMemory)[1].text.includes(colleges[1].english.ielts+' as its minimum IELTS score'));
 const taskResult=JSON.stringify(answer('What should I do next?',chatContext,{}));
 assert.match(taskResult,/2027-01-04/);
 assert.doesNotMatch(taskResult,/DO NOT INCLUDE/);
@@ -278,3 +278,12 @@ answer('I have a 1450 SAT and GPA of 3.8',chatContext,scoreMemory);
 assert.match(answer('Find colleges for Biology',chatContext,scoreMemory)[0].text,/SAT 1450, GPA 3.8/);
 assert.match(answer('Find colleges with financial aid',chatContext,{})[0].text,/reported international aid/);
 assert.match(answer('What is ED2?',chatContext,{})[0].text,/binding/);
+
+const personalChat={...chatContext,profile:{ielts:7.5}};
+assert.match(answer('Pomona IELTS',personalChat,{})[1].text,/Your 7.5 meets that minimum/);
+const recommendation=answer('Davidson IELTS',personalChat,{})[1].text;
+assert.match(recommendation,/recommended/);
+assert.doesNotMatch(recommendation,/meets that minimum/);
+assert.doesNotMatch(answer('Pomona scholarships',personalChat,{})[1].text,/CDS index|H6|not separately transcribed/);
+assert.doesNotMatch(answer('Pomona ED2 deadline',personalChat,{})[1].text,/EA I|Regular decision/);
+assert.equal(answer('Brainstorm essay ideas',personalChat,chatMemory)[0].urls.length,0);

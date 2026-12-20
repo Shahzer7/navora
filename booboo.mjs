@@ -53,21 +53,69 @@ function facts(c,topic,ctx){
  if(c.operating_status.startsWith('Closure'))return card(c.operating_status,c.deadline_source);
  const rows=comparisons(c,ctx.profile);
  switch(topic){
- case 'aid':return card([c.international_funding,'Aid deadline — '+(c.financial_aid_deadline||'Confirm with admissions'),'Scholarship priority — '+(c.scholarship_priority_or_supplement_deadline||'Check award terms'),
- x.average_institutional_aid_usd!=null?'Average institutional aid for nonresident recipients ('+x.aid_year+') — '+money(x.average_institutional_aid_usd)+'. This is historical, not a personal offer.':'Average international aid unverified.',
- rows.find(r=>r.label==='Aid')?.value,x.note].filter(Boolean).join('\n'),c.international_aid_source,x.source_url);
- case 'english':return card([e.policy,...['toefl','ielts','duolingo'].map(k=>k.toUpperCase()+' — '+(e[k]||'Unverified')),e.waiver,e.note,...rows.filter(r=>['IELTS','Duolingo'].includes(r.label)&&r.value).map(r=>r.label+' '+r.value)].filter(Boolean).join('\n'),e.url);
+ case 'aid':{
+  const average=x.average_institutional_aid_usd;
+  const amount=/\b(average|much|amount|cost|afford|budget)\b/.test(ctx.q)||ctx.profile.need!=null;
+  const policy=c.international_funding.replace('Meets full demonstrated need of admitted international students','Meets the full demonstrated need of admitted international students').replace(/^Meets /,c.college+' meets ').replace(/; no merit or athletic scholarships\.?$/,'. It doesn’t offer merit or athletic scholarships.');
+  const lines=[policy];
+  if(amount){
+   if(average==null)lines.push('I couldn’t confirm an average award for international students.');
+   else{
+    lines.push('In '+x.aid_year+', international students who received institutional aid averaged '+money(average)+'. Your offer could be different.');
+    if(ctx.profile.need!=null&&ctx.profile.need>average)lines.push('That’s '+money(ctx.profile.need-average)+' below the amount you said you’d need.');
+    if(x.status==='reported_with_caveat'&&x.note)lines.push(x.note);
+   }
+  }
+  if(/\b(deadline|when|due|priority|date)\b/.test(ctx.q)){
+   for(const [label,value] of [['Financial aid',c.financial_aid_deadline],['Scholarships',c.scholarship_priority_or_supplement_deadline]]){
+    if(value&&!/not separately transcribed|^see individual award rules|^not verified/i.test(value))lines.push(label+' · '+value);
+   }
+   if(!lines.some(l=>l.includes(' · ')))lines.push('I couldn’t confirm a separate aid deadline. Check the college’s aid page before you apply.');
+  }
+  return card(lines.join('\n\n'),c.international_aid_source||c.deadline_source,amount&&x.source_url);
+ }
+ case 'english':{
+  const tests={ielts:'IELTS',toefl:'TOEFL',duolingo:'Duolingo'};
+  const asked=Object.keys(tests).filter(k=>includes(ctx.q,k)||(k==='duolingo'&&includes(ctx.q,'det')));
+  const lines=[];
+  for(const k of asked.length?asked:Object.keys(tests)){
+   const score=e[k],label=tests[k];
+   const level={'Minimum scores':'minimum','Recommended scores':'recommended','Typical scores':'typical','Competitive scores':'competitive'}[e.policy];
+   if(!score||/^(?:not verified|unverified|—)$/i.test(score))lines.push('I couldn’t confirm the '+label+' score.');
+   else if(asked.length===1&&level&&/^\d+(\.\d+)?$/.test(score)){
+    lines.push(c.college+' lists '+score+' as its '+level+' '+label+' score.');
+    const yours=ctx.profile[k==='duolingo'?'det':k];
+    if(yours!=null&&level==='minimum')lines.push('Your '+yours+(yours>=Number(score)?' meets that minimum.':' falls below that minimum.'));
+   }else lines.push(label+' · '+score);
+  }
+  if(e.policy&&lines.some(l=>l.includes(' · ')))lines.unshift(e.policy);
+  return card([...lines,e.waiver,e.note].filter(Boolean).join('\n'),e.url||c.deadline_source);
+ }
  case 'essay':return card(w?.summary||'Supplemental prompts unverified. Check the current application.',w?.url||c.deadline_source);
- case 'docs':return card([...d.admission,...d.financial,d.note||'Confirm the full list with admissions.'].join('\n'),...d.source_urls,c.deadline_source);
- case 'major':return card(ctx.major?(p?.majors.some(m=>normalize(m)===normalize(ctx.major))?ctx.major+' is indexed for this college.':'I can’t verify '+ctx.major+' in my index. Check the department catalog.'):p?.majors.length?'Indexed majors include '+p.majors.slice(0,10).join(', ')+'. Check the catalog for the full list.':'Check the academic catalog for available programs.',p?.source);
+ case 'docs':{
+  const items=[...d.admission,...d.financial];
+  if(!items.length)return card('I don’t have the full checklist for '+c.college+'. Start with the admissions page and check whether international applicants need extra forms.',c.deadline_source,...d.source_urls);
+  return card([...items,d.note||'Confirm the full list with admissions.'].join('\n'),...d.source_urls,c.deadline_source);
+ }
+ case 'major':return card(ctx.major?(p?.majors.some(m=>normalize(m)===normalize(ctx.major))?c.college+' offers '+ctx.major+'.':'I couldn’t confirm '+ctx.major+' here. The department may use a different name.'):p?.majors.length?'Indexed majors include '+p.majors.slice(0,10).join(', ')+'. Check the catalog for the full list.':'Check the academic catalog for available programs.',p?.source);
  case 'stats':{
   const sat=x.sat.composite;
   return card([sat.p25?'SAT middle 50% — '+sat.p25+'–'+sat.p75+' ('+x.sat.cohort+')':'SAT range unverified.',x.gpa?.average?'Average GPA — '+x.gpa.average:'Average GPA unverified.',...rows.filter(r=>['SAT','GPA'].includes(r.label)&&r.value).map(r=>r.label+' '+r.value),'These are enrollment figures, not international admission odds.'].join('\n'),x.sat.source_url,x.gpa?.source_url);
  }
- default:return card([c.target_entry_term,...Object.entries(applicationRounds).map(([key,label])=>{
+ default:{
+  const round=/\b(ed|ea|early decision|early action) ?(ii|2|i|1)?\b/.exec(ctx.q);
+  const key=round?((round[1]==='ea'||round[1]==='early action')?'ea':'ed')+(round[2]==='ii'||round[2]==='2'?'_ii':'_i'):/\b(regular|rd)\b/.test(ctx.q)?'regular_or_other':'';
+  if(round?.[2]||key==='regular_or_other'){
+   const date=c.decision_dates?.[key];
+   const label=applicationRounds[key];
+   const line=c[key]==='—'?c.college+' doesn’t offer '+label+'.':!c[key]||/^Not /.test(c[key])?'I couldn’t confirm the '+label+' deadline.':label+' applications are due '+c[key]+'.';
+   return card([line,date?.date?'Decision timing · '+date.date:'','Check the dates for your entry year before submitting.'].filter(Boolean).join('\n'),c.deadline_source,date?.source_url);
+  }
+  return card([...Object.entries(applicationRounds).map(([key,label])=>{
   const date=c.decision_dates?.[key]?.date;
   return label+' — '+(c[key]==='—'?'Not offered':c[key]||'Unverified')+(date?' · decision '+date:'');
- }),c.cycle_evidence,'Confirm dates for your entry year before applying.'].join('\n'),c.deadline_source);
+ }).filter((_,i)=>!round||Object.keys(applicationRounds)[i].startsWith(key.slice(0,2))), 'Confirm dates for your entry year before applying.'].join('\n'),c.deadline_source);
+ }
  }
 }
 const subjects=[...new Set(Object.values(programs).flatMap(p=>p.majors))].sort((a,b)=>b.length-a.length).map(name=>({name,key:normalize(name)}));
@@ -91,7 +139,13 @@ export function answer(question,ctx,memory){
  const merit=includes(q,'merit');
  const funding=topics.includes('aid')&&!merit;
  const suggestions=subject||/\b(recommend|suggest|find|best|fit|match|options|colleges|schools|universities|my major|college recommendations)\b/.test(q);
+ if(/^(hi|hello|hey|hey there|hi booboo|hello booboo)$/.test(q))return [card(ctx.name?'Hi '+ctx.name+'! What’s on your mind?':'Hey! How’s your application going?')];
+ if(/^(thanks|thank you|thank you so much|thanks booboo)$/.test(q))return [card(ctx.name?'You’re welcome, '+ctx.name+'.':'You’re welcome!')];
  const detail=topics.filter(k=>!['match','plan'].includes(k));
+ if(detail.includes('english')&&!/\b(gpa|sat|transcript|documents)\b/.test(q)){
+  for(const key of ['stats','docs'])if(detail.includes(key))detail.splice(detail.indexOf(key),1);
+ }
+ if(detail.includes('aid')&&detail.includes('dates')&&!/\b(admission|application|ed|ea|rd)\b/.test(q))detail.splice(detail.indexOf('dates'),1);
  if(/\b(visa|sevis|immigration|i 20)\b/.test(q))return [card('For visa or I-20 questions, contact the college’s international student office and check the official student visa instructions.','https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html')];
  if(!names.length&&/\b(what is|meaning|explain|difference|what does|should i apply)\b/.test(q)&&/\b(ed|ed1|ed2|ea|ea1|ea2|early action|early decision|rd)\b/.test(q)){
   return [card('Early Decision (ED I or II) is a binding commitment. ED II is the later round. Early Action (EA) usually lets you compare offers, though some colleges restrict other early applications. Regular Decision (RD) follows the standard timeline. If comparing aid packages matters to you, review the ED agreement before committing.','https://bigfuture.collegeboard.org/plan-for-college/apply-to-college/early-decision-and-early-action-calendar-faq')];
@@ -104,7 +158,7 @@ export function answer(question,ctx,memory){
   if(!ctx.ready)return [card('Your tracker is still connecting. Try again when it finishes.')];
   const plans=ctx.colleges.filter(c=>ctx.saved.has(c.rank)).map(c=>({c,p:ctx.applications[c.id]||{}})).sort((a,b)=>(a.p.due||'9999').localeCompare(b.p.due||'9999'));
   if(!plans.length)return [card('Choose Track on a college first. Add your round and personal due date, then ask me what’s next.')];
-  return [card('Your first '+Math.min(5,plans.length)+' of '+plans.length+' tracked plans, ordered by personal due date.'),...plans.slice(0,5).map(({c,p})=>{
+  return [card(plans.length===1?'Here’s where you left off.':'I’d start with the dates you set. Here are the first '+Math.min(5,plans.length)+'.'),...plans.slice(0,5).map(({c,p})=>{
    const tasks=applicationTasks.filter(t=>!p.tasks?.includes(t));
    return card([c.college,p.stage||'Planning',p.due?'Your date — '+p.due:'Set a personal due date',p.round?applicationRounds[p.round]+' — '+c[p.round]:'Choose an application round',tasks.length?'Unchecked — '+tasks.join(', '):'Checklist complete'].join('\n'),c.deadline_source);
   })];
@@ -119,8 +173,9 @@ export function answer(question,ctx,memory){
   }).filter(({c})=>merit?c.international_merit_status==='Available':!funding||c.cds.average_institutional_aid_usd>0).sort((a,b)=>b.score-a.score).slice(0,3);
   memory.ids=ranked.map(r=>r.c.id);
   if(!ranked.length)return [card('I couldn’t verify a match. Try the full subject name from the major finder or broaden your filters.')];
-  return [card('Starting points'+(major?' for '+major:'')+(merit?' with listed merit awards':funding?' with reported international aid':'')+'. '+(scoreLine?'Using '+scoreLine+'. ':'')+'Ordered by matching indicators, then directory rank. These are not admission predictions.'),...ranked.map(({c,rows})=>card([c.college,...rows.map(r=>r.label+' — '+(r.value||'Unverified')),c.international_funding].join('\n'),programs[c.id]?.source,c.international_aid_source,...rows.map(r=>r.url)))];
+  return [card('I’d look at these colleges first'+(major?' for '+major:'')+(merit?' with listed merit awards':funding?' with reported international aid':'')+'. '+(scoreLine?'Using '+scoreLine+'. ':'')+'I used your preferences, then directory rank. This won’t predict admission.'),...ranked.map(({c,rows})=>card([c.college,...rows.map(r=>r.label+' — '+(r.value||'Unverified')),c.international_funding].join('\n'),programs[c.id]?.source,c.international_aid_source,...rows.map(r=>r.url)))];
  }
+ if(!names.length&&/\b(brainstorm|feedback|review my|improve my|essay ideas|help with my essay)\b/.test(q))return [card(guides.essay)];
  if(!names.length&&/\b(at|about) [a-z]+/.test(q)&&!/(about|for) (its|their|the|my|me|international|financial|scholarships|aid|ed|ea|rd|ielts|sat|english|deadlines|essays|duolingo|toefl|documents|gpa)\b/.test(q)){
   return [card('I couldn’t identify that college. Please use its full name from the Navora directory.')];
  }
@@ -130,7 +185,7 @@ export function answer(question,ctx,memory){
   if(subject&&!detail.includes('major'))detail.unshift('major');
   const keys=detail.length?detail.slice(0,2):[memory.topic||'dates'];
   memory.topic=keys[0];
-  return targets.slice(0,3).flatMap(c=>[card(c.college+' · '+c.target_entry_term,c.deadline_source),...keys.map(k=>facts(c,k,{...ctx,major}))]);
+  return targets.slice(0,3).flatMap(c=>[card(c.college+' · '+c.target_entry_term),...keys.map(k=>facts(c,k,{...ctx,major,q}))]);
  }
  if(scoreLine&&/\b(sat|gpa|ielts|det|duolingo)\b/.test(q))return [card('For this chat I’ll use '+scoreLine+'. Which major or college would you like to explore?')];
  if(guides[detail[0]]){memory.topic=detail[0];return [card(guides[detail[0]])]}
