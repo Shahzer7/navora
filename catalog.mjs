@@ -23,6 +23,7 @@ export function selectColleges(colleges, filters, saved) {
   const query=normalized(filters.query).replace(/\bst\b/g,'saint').replace(/\bcs\b/g,'computer science');
   const terms=query.split(' ').filter(Boolean);
   return colleges.filter(c =>
+    (!filters.complete || evidence(c).every(m=>m.known)) &&
     (!filters.major || programs[c.id]?.majors.includes(filters.major)) &&
     (!filters.region || c.location?.state===filters.region) &&
     (!filters.aidFloor || c.cds.average_institutional_aid_usd>=Number(filters.aidFloor)) &&

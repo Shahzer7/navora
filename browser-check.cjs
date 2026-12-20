@@ -99,6 +99,8 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('.facts dt').count(),3);
   await page.keyboard.press('Escape');
   await page.waitForFunction(()=>!location.search.includes('college='));
+  await page.keyboard.press('Control+k');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'search');
   await page.fill('#search','CS Pomona');
   await page.locator('[data-save="2"]').click();
   await page.locator('#reset').click();
@@ -110,6 +112,9 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.selectOption('#order','name');
   assert.ok(new URL(page.url()).searchParams.get('order')==='name');
   await page.click('#filter-toggle');
+  await page.check('#complete');
+  assert.equal(await page.locator('.college-card').count(),17);
+  await page.click('[data-clear="complete"]');
   await page.selectOption('#rank','25');
   await page.click('[data-clear="rank"]');
   assert.equal(await page.inputValue('#rank'),'');

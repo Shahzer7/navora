@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=explore1">
-  <script type="module" src="app.mjs?v=explore2"></script>
+  <link rel="stylesheet" href="styles.css?v=atelier1">
+  <script type="module" src="app.mjs?v=atelier1"></script>
 <link rel="stylesheet" href="logos-0.css?v=explore1"></head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -31,23 +31,23 @@
   <main>
     <section class="introduction" aria-labelledby="page-title">
       <div class="intro-main">
-        <p class="edition">United States &nbsp; / &nbsp; Fall 2027</p>
-        <h1 id="page-title">Liberal arts <em>colleges</em></h1>
+        <p class="edition">United States <span aria-hidden="true">·</span> Fall 2027</p>
+        <h1 id="page-title">Liberal arts <em>colleges<svg class="flourish" aria-hidden="true" viewBox="0 0 200 14" fill="none"><path d="M3 11Q82 -3 196 7Q119 4 22 13Z" fill="currentColor"/></svg></em></h1>
 
 
       </div>
       <div class="filter-field filter-search">
         <label class="sr-only" for="search">Search colleges</label>
-        <input type="search" id="search" maxlength="150" placeholder="College, major, city or scholarship" autocomplete="off">
+        <input type="search" id="search" aria-keyshortcuts="Control+k Meta+k" maxlength="150" placeholder="College, major, city or scholarship" autocomplete="off"><kbd aria-hidden="true" id="shortcut">Ctrl K</kbd>
         </div>
     </section>
 
 
     <section id="directory" class="directory" aria-labelledby="directory-title">
       <aside class="filters" aria-label="Filter colleges">
-        <div class="toolbar"><button type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-fields">Filters</button>
-<button type="button" aria-expanded="false" aria-controls="major-panel">Major &amp; aid<span id="finder-count"></span></button>
-<button type="button" aria-expanded="false" aria-controls="profile-panel">My fit<span id="profile-state"></span></button>
+        <div class="toolbar"><button type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-fields"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m6 0h8M3 17h9m6 0h3"/><circle cx="10" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg><span id="filter-label">Filters</span></button>
+<button type="button" aria-expanded="false" aria-controls="major-panel"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5zM6 11v5q6 5 12 0v-5M22 8v8"/></svg>Major &amp; aid<span id="finder-count"></span></button>
+<button type="button" aria-expanded="false" aria-controls="profile-panel"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>My fit<span id="profile-state"></span></button>
 <button id="reset" class="text-button" type="button">Reset</button></div>
 <div id="filter-fields" hidden>
         
@@ -65,7 +65,7 @@
         </div>
         <div class="filter-field filter-city"><label for="city">City</label><select id="city"><option value="">All cities</option><option value="pending">Location not verified</option></select><small id="city-coverage"></small></div>
         <label class="checkbox"><input id="review" type="checkbox"><span>Needs review</span></label>
-        <label class="checkbox"><input id="cds-only" type="checkbox"><span>Has aid or SAT data</span></label></div>
+        <label class="checkbox"><input id="cds-only" type="checkbox"><span>Has aid or SAT data</span></label><label class="checkbox"><input id="complete" type="checkbox"><span>Has SAT, GPA and aid</span></label></div>
 
       <div class="finder-fields finder" id="major-panel" hidden>
 <div class="subjects"><label>Find a subject<input type="search" id="subject-search" placeholder="e.g. Economics" autocomplete="off"></label><small id="subject-count" role="status"></small><label>Intended major<select id="major"><option value="">All majors</option></select></label></div>
@@ -82,7 +82,7 @@
 <button type="submit">Compare</button><button type="reset">Clear profile</button>
 </form><p id="match-count" role="status"></p></div></aside>
       <div class="results-column">
-        <details class="research-note"><summary>Data coverage</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">Coverage varies by college.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
+        <details class="research-note"><summary>Data coverage</summary><p><strong>Research in progress</strong> · Updated <time id="research-checked" datetime="2026-12-15">2026-12-15</time>. 200 publisher listings; current-cycle evidence varies. <span id="coverage-note">Coverage varies by college.</span> Missing values are not zero. <a href="https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md" target="_blank" rel="noopener noreferrer">See coverage and source notes</a>.</p><div id="metric-coverage"></div><button id="show-review" type="button">Show <span id="review-count">137</span> records with review notes</button></details>
         <div id="applied"></div><div class="results-heading"><div><p id="view-kicker" class="section-kicker">The college index</p><h2 id="directory-title" tabindex="-1">All 200 colleges</h2></div><label class="order">Sort by <select id="order"><option value="">Rank</option><option value="name">College name</option><option value="aid">Average aid ↓</option><option value="sat">SAT 25th ↑</option></select></label></div>
         <p id="view-description" class="view-description"></p>
         <div id="results" aria-busy="true"><div class="loading" role="status">Loading the college directory…</div></div>

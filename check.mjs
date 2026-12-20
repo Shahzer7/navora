@@ -234,3 +234,5 @@ for(const c of colleges){
  assert.ok(!profilePage.includes('href="undefined"'));
 }
 console.log('Passed: all 200 standalone college profiles.');
+assert.equal(finder({complete:true}).length,17);
+assert.ok(finder({complete:true}).every(c=>evidence(c).every(m=>m.known)));

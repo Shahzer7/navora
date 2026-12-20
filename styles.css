@@ -418,3 +418,57 @@ main .introduction .edition{margin:0 0 7px}
  .results-heading .order{font-size:0;gap:0}
  .order select{width:126px}
 }
+
+/* Editorial titles, quiet navigation and an aligned deadline ledger */
+.masthead{border-bottom:1px solid #57327018}
+.masthead nav a[aria-current]{background:#f1e6fb;border-radius:12px}
+.masthead nav a[aria-current]::after{display:none}
+main .introduction{padding-block:34px 30px}
+main .introduction h1{font-family:'Navora Tulip',Georgia,serif;font-weight:400;letter-spacing:-.047em}
+.introduction h1 em{position:relative;display:inline-block}
+.flourish{position:absolute;left:1%;bottom:-.12em;width:100%;color:#ce81af;pointer-events:none}
+.introduction .edition span{display:inline-block;margin-inline:.65em;color:var(--berry)}
+.filter-search kbd{position:absolute;right:14px;top:50%;transform:translateY(-50%);padding:4px 7px;border:1px solid #e6deeb;border-radius:6px;font:500 12px 'Navora Text',sans-serif;background:#f9f6fb;color:#6a5879;pointer-events:none}
+#search:focus+kbd,#search:not(:placeholder-shown)+kbd{display:none}
+.toolbar .tool-icon{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;margin-right:8px}
+.directory .filters,.directory .filters:focus-within{border:1px solid #e3d4ef;background:linear-gradient(112deg,#faf7ffcc,#ede2ffad 42%,#ffeaf499);box-shadow:inset 0 1px 1px white,0 5px 18px #3d195307}
+.toolbar button[aria-expanded=true]{box-shadow:0 2px 6px #5433730c}
+#results .column-head{background:#f0eafa;color:#5a446b;letter-spacing:.035em}
+.column-head .plan-column{text-align:center}
+.college-grid .college-title{font-family:'Navora Tulip',Georgia,serif;font-weight:400;line-height:1.21}
+.college-grid .card-dates dd,.college-grid .rank,.facts dd,.round-table td{font-variant-numeric:tabular-nums}
+.college-grid .college-card .save-button{border-radius:12px;min-height:44px}
+.college-grid article.college-card:focus-within{box-shadow:inset 3px 0 #a32668}
+@media(min-width:971px){
+ .masthead nav{gap:6px}
+ .masthead nav a{padding-inline:14px;min-height:44px}
+ .introduction #search:placeholder-shown:not(:focus){padding-right:75px}
+ .college-grid .card-dates dd{font-size:14px}
+ .college-grid .college-card .card-dates>div.chosen{background:#f7eaf3;border-radius:8px;padding:8px 3px}
+ .college-grid .college-card .card-dates>div,.column-head span:nth-child(n+2):nth-child(-n+6){text-align:center}
+}
+@media(max-width:970px){
+ .filter-search kbd{display:none}
+ .masthead nav a[aria-current]{background:transparent}
+ .masthead nav a[aria-current]::after{display:block}
+ main .introduction{padding-block:19px 14px}
+ .college-grid .card-dates>div{background:transparent}
+ .college-grid .card-dates dt{color:#725b80;font-weight:500}
+ .college-grid .card-dates dd{font-weight:600}
+}
+@media(max-width:540px){
+ .toolbar .tool-icon{display:none}
+ .masthead nav a{min-height:44px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .filters>div:not(.toolbar):not([hidden]),#college-content .facts{animation:unfold .18s ease-out}
+ .flourish{animation:ink-in .55s ease-out both}
+ @keyframes unfold{from{opacity:0;transform:translateY(-3px)}}
+ @keyframes ink-in{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+}
+@media(prefers-reduced-transparency:reduce){.directory .filters,.directory .filters:focus-within{background:#f1e8ff;backdrop-filter:none}}
+.filters .filter-city small{position:static;min-height:0;margin-top:4px}
+#metric-coverage{display:grid;gap:8px;margin-block:15px;max-width:540px}
+#metric-coverage label{display:grid;grid-template-columns:100px 1fr auto;gap:10px;align-items:center;font-size:12px}
+#metric-coverage progress{width:100%;height:8px;accent-color:#99275f}
+#metric-coverage span{font-variant-numeric:tabular-nums}

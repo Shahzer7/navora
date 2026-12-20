@@ -1,6 +1,6 @@
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
-import {applicationTasks,evidence,englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=explore1';
+import {applicationTasks,evidence,englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=atelier1';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -63,7 +63,7 @@ function loadMarks(c){
 }
 function activeFilters(){
  const chips=[];
- for(const id of ['round','merit','rank','city','major','region','aidFloor','review','cds-only']){
+ for(const id of ['round','merit','rank','city','major','region','aidFloor','review','cds-only','complete']){
   const el=$(id),check=el.type==='checkbox';
   if(check?!el.checked:!el.value)continue;
   const label=check?el.parentElement.textContent.trim():el.selectedOptions[0].textContent;
@@ -86,16 +86,16 @@ function persistSaved(){
 
 function notice(message){$('storage-notice').textContent=message;$('storage-notice').hidden=false;}
 function view(){const key=location.hash.slice(1);return ['deadlines','funding','data','shortlist'].includes(key)?key:'colleges';}
-function filters(){return {order:$('order').value,query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked,cds:$('cds-only').checked,shortlist:view()==='shortlist'};}
+function filters(){return {order:$('order').value,query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked,complete:$('complete').checked,cds:$('cds-only').checked,shortlist:view()==='shortlist'};}
 function restoreFilters(){
   $('subject-search').value='';$('subject-search').oninput?.();
   const params=new URL(location.href).searchParams;
   $('search').value=(params.get('q')||'').slice(0,150);
   for(const id of ['order','round','merit','rank','city','major','region','aidFloor']){const value=params.get(id)||'';$(id).value=[...$(id).options].some(option=>option.value===value)?value:'';}
-  $('review').checked=params.get('review')==='1';$('cds-only').checked=params.get('cds')==='1';
+  $('complete').checked=params.get('complete')==='1';$('review').checked=params.get('review')==='1';$('cds-only').checked=params.get('cds')==='1';
 }
 function syncFilterUrl(){
-  const url=new URL(location.href),values={order:$('order').value,q:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked?'1':'',cds:$('cds-only').checked?'1':''};
+  const url=new URL(location.href),values={order:$('order').value,q:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked?'1':'',complete:$('complete').checked?'1':'',cds:$('cds-only').checked?'1':''};
   for(const [key,value] of Object.entries(values)){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
   history.replaceState(null,'',url);
 }
@@ -195,8 +195,8 @@ function render(){
   shown.forEach(loadMarks);activeFilters();
   const headings={colleges:['Niche 2027 ranking',matches.length+(matches.length===1?' college':' colleges'),''],deadlines:['Fall 2027','Application deadlines',''],funding:['International applicants','Scholarships & financial aid',''],data:['Common Data Set','International aid & SAT','SAT covers enrolled test submitters of all nationalities. Aid averages cover nonresident recipients across class years.'],shortlist:['Tracker','My applications','Saved in this browser only. No reminders or portal sync.']};
   $('view-kicker').textContent=headings[current][0];$('directory-title').textContent=headings[current][1];$('view-description').textContent=headings[current][2];
-  const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked);
-  $('filter-toggle').textContent=count?'Filters ('+count+')':'Filters';
+  const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
+  $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
   $('saved-count').textContent=saved.size;
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -212,11 +212,11 @@ function render(){
   else if(current==='data') result='<div class="table-scroll" role="region" aria-label="CDS aid and SAT comparison" tabindex="0"><table role="table" class="cds-table"><thead><tr><th scope="col">College</th><th scope="col">Avg international aid <span>H6 · aided undergraduates</span></th><th scope="col">SAT 25th</th><th scope="col">SAT 50th</th><th scope="col">SAT 75th</th><th scope="col">SAT entering cohort</th><th scope="col"><span class="sr-only">Shortlist</span></th></tr></thead><tbody>'+shown.map(c=>`<tr role="row"><th scope="row" role="rowheader"><div class="college-name">${titleCell(c)}</div></th><td role="cell" data-label="H6 average aid">${aidCell(c)}</td>${['p25','p50','p75'].map((p,i)=>`<td role="cell" data-label="SAT ${[25,50,75][i]}th">${score(c.cds.sat.composite[p])}</td>`).join('')}<td role="cell" data-label="SAT cohort">${esc(c.cds.sat.cohort||'Not transcribed')}</td><td role="cell" class="save-cell">${saveButton(c)}</td></tr>`).join('')+'</tbody></table></div>';
   else if(current==='colleges'){
     const fields=Object.keys(applicationRounds);
-    result=roundKey+`<div class="college-grid"><div class="column-head" aria-hidden="true"><span>College</span><span>ED I</span><span>ED II</span><span>EA I</span><span>EA II</span><span>RD</span><span>Sources</span></div>`+shown.map(c=>{
+    result=roundKey+`<div class="college-grid"><div class="column-head" aria-hidden="true"><span>College</span><span>ED I</span><span>ED II</span><span>EA I</span><span>EA II</span><span>RD</span><span>Source</span><span class="plan-column">Plan</span></div>`+shown.map(c=>{
       const merit=c.international_merit_status;
       return `<article class="college-card"><div class="college-name">${titleCell(c)}</div>
         <dl class="card-dates">${fields.map(key=>`<div class="${key===$('round').value?'chosen':''}"><dt>${key==='regular_or_other'?'RD':applicationRounds[key]}</dt><dd>${dateCell(compactDate(c[key]))}</dd></div>`).join('')}</dl>
-        <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'Merit awards available':merit==='Not offered (general merit)'?'No general merit awards':'Merit status unverified'}</p>
+        <p class="card-merit">${c.operating_status.startsWith('Closure')?esc(c.operating_status):merit==='Available'?'Merit scholarships':merit==='Not offered (general merit)'?'No general merit awards':'Merit status unverified'}</p>
         <div class="card-bottom">${c.cds.source_url||c.cds.sat.source_url||c.resources['CDS index']?cdsLink(c).replace('Common Data Set ↗','CDS ↗'):'<span class="muted">Pending</span>'}</div>${saveButton(c)}</article>`;
     }).join('')+'</div>';
   }
@@ -230,7 +230,7 @@ function render(){
   $('range').textContent=matches.length?`${(page-1)*25+1}–${Math.min(page*25,matches.length)} of ${matches.length} colleges`:'';
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
-function reset(){personal.reset();$('subject-search').value='';$('subject-search').oninput?.();for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
+function reset(){personal.reset();$('subject-search').value='';$('subject-search').oninput?.();for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('complete').checked=false;$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
 function track(rank,remove){
  const c=colleges.find(c=>c.rank===rank);
  if(remove){
@@ -347,7 +347,14 @@ document.addEventListener('click',event=>{
   if(save)track(Number(save.dataset.save),save.hasAttribute('data-remove'));
   if(event.target.closest('[data-empty-reset]')){reset();if(view()==='shortlist'&&!saved.size)location.hash='colleges';}
 });
-for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor','review','cds-only'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
+for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor','review','cds-only','complete'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
+$('shortcut').textContent=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘ K':'Ctrl K';
+document.addEventListener('keydown',event=>{
+ if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'&&!$('college-dialog').open){
+  event.preventDefault();
+  $('search').focus();$('search').select();
+ }
+});
 const controls=document.querySelectorAll('.toolbar [aria-controls]');
 for(const button of controls)button.onclick=()=>{
   const opening=button.getAttribute('aria-expanded')==='false';
@@ -389,7 +396,13 @@ async function load(){
     $('major').value=selected;
     $('subject-count').textContent=term?(available.length?available.length+' matching subjects. Choose a major below.':'No indexed subject matches. Try a shorter search.'):'';
   };
-  $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;$('coverage-note').textContent=`${data.metadata.cds_research.aid_figures_count} dated international aid averages, ${data.metadata.cds_research.gpa_figures_count} GPA averages and ${data.metadata.cds_research.sat_figures_count} SAT records transcribed so far.`;$('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();restoreCollege();}
+  $('city-coverage').textContent=`${colleges.filter(c=>c.location?.city).length} of 200 locations verified`;restoreFilters();persistSaved();$('research-checked').textContent=data.metadata.checked_date;$('research-checked').dateTime=data.metadata.checked_date;const rows=colleges.map(evidence);
+  $('coverage-note').textContent=rows.filter(row=>row.every(m=>m.known)).length+' colleges have all three figures. Years vary.';
+  $('metric-coverage').innerHTML=rows[0].map((metric,i)=>{
+    const n=rows.filter(row=>row[i].known).length;
+    return '<label>'+metric.label+'<progress max="'+rows.length+'" value="'+n+'"></progress><span>'+n+' / '+rows.length+'</span></label>';
+  }).join('');
+  $('review-count').textContent=colleges.filter(c=>c.verification_status.startsWith('Review')).length;render();restoreCollege();}
   catch {$('results').innerHTML='<div class="empty" role="alert"><h3>The directory could not load.</h3><p>Check your connection and try again.</p><button id="retry" type="button">Retry loading</button></div>';$('results').setAttribute('aria-busy','false');$('retry').addEventListener('click',()=>{$('results').setAttribute('aria-busy','true');load();});}
 }
 restoreFilters();
