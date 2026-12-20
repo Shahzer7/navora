@@ -228,7 +228,7 @@ function render(){
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   let result='';
-  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Use Track beside a college to plan deadlines and keep notes on this device.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button></div>`;
+  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Use Track beside a college to plan deadlines and keep notes.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button></div>`;
   else if(current==='shortlist') {
     const completed=matches.filter(c=>['Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined'].includes(applications[c.id]?.stage)).length;
     const now=new Date();
@@ -270,6 +270,7 @@ function refreshTracker(){
  if(button)button.outerHTML=saveButton(colleges.find(c=>c.rank===Number(button.dataset.save)));
 }
 function switchTracker(user,service){
+ clearTimeout(notesTimer);
  session?.stop();
  comparing.clear();
  moveGuest.hidden=true;
@@ -301,6 +302,7 @@ function switchTracker(user,service){
     area.value=active.value;
     area.focus({preventScroll:true});
     area.setSelectionRange(active.selectionStart,active.selectionEnd);
+    area.dispatchEvent(new Event('input',{bubbles:true}));
    }
   }
  },()=>{
@@ -378,6 +380,16 @@ async function track(rank,remove){
  if(!plan){notice('Tracked. Reset filters to see this application.');return;}
  plan.focus({preventScroll:true});plan.scrollIntoView({block:'center'});
 }
+let notesTimer;
+document.addEventListener('input',event=>{
+ const area=event.target;
+ if(!session||area.dataset.track!=='notes')return;
+ clearTimeout(notesTimer);
+ const current=session;
+ notesTimer=setTimeout(()=>{
+  if(current===session&&area.isConnected)area.dispatchEvent(new Event('change',{bubbles:true}));
+ },500);
+});
 document.addEventListener('change',event=>{
  const compareId=event.target.dataset.compare;
  if(compareId){
@@ -386,6 +398,10 @@ document.addEventListener('change',event=>{
  }
  const target=event.target.closest('[data-track]');if(!target)return;
  const c=colleges.find(c=>c.id===target.dataset.id);if(!c||!saved.has(c.rank))return;
+ if(target.dataset.track==='notes'){
+  clearTimeout(notesTimer);
+  if(applications[c.id]?.notes===target.value)return;
+ }
  const fieldValue=target.dataset.track==='tasks'?[...target.closest('fieldset').querySelectorAll(':checked')].map(input=>input.value):target.value;
  const value={...(applications[c.id]||{}),[target.dataset.track]:fieldValue};
  applications[c.id]=cleanApplications({[c.id]:value},new Set([c.id]))[c.id];
