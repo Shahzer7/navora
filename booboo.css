@@ -1,0 +1,32 @@
+#ask-booboo,#booboo button{cursor:pointer;font:600 15px 'Navora Text',sans-serif;border:none;min-height:44px;color:var(--berry);background:transparent}
+#ask-booboo:not([hidden]){display:flex;position:fixed;z-index:12;right:clamp(14px,3vw,42px);bottom:calc(16px + env(safe-area-inset-bottom));align-items:center;gap:8px;background:#61224fee;color:white;border:1px solid #ffffff80;border-radius:40px;padding:8px 18px 8px 10px;box-shadow:0 6px 22px #40133332;backdrop-filter:blur(16px)}
+#ask-booboo:hover{background:var(--berry)}
+#booboo{position:fixed;inset:auto 24px 24px auto;margin:0;width:min(425px,96vw);height:min(660px,92dvh);max-height:100dvh;padding:0;border:1px solid white;border-radius:26px;background:#fffafcf7;color:var(--ink);box-shadow:0 18px 85px #36113938;overflow:hidden;text-align:left;font:16px/1.5 'Navora Text',sans-serif}
+#booboo[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#booboo::backdrop{background:#29163940}
+#booboo header,#booboo form>div{display:flex;align-items:center;gap:10px}
+#booboo header{padding:10px 16px;background:linear-gradient(125deg,#e8d6ff,#fce1ee)}
+#booboo h2{margin:0 auto 0 0;font:30px 'Navora Tulip',Georgia,serif}
+#booboo #booboo-close{font-size:26px;width:44px}
+#booboo section{overflow:auto;overscroll-behavior:contain;padding:18px;overflow-wrap:anywhere}
+#booboo p{font:inherit;margin:0 0 12px;white-space:pre-wrap;color:inherit}
+#booboo-starters button{display:block;border:1px solid #decbe4;border-radius:16px;padding:8px 14px;margin-bottom:7px;text-align:left}
+#booboo-starters button:hover{background:#f2e6fd}
+#booboo .question{background:#eee2ff;border-radius:17px 17px 3px 17px;width:fit-content;margin:18px 0 16px auto;max-width:92%;padding:9px 14px}
+#booboo a{color:var(--berry);display:inline-block;margin:4px 12px 0 0;font-size:14px;text-decoration:underline}
+#booboo form{padding:10px 16px max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+#booboo form>div{border:1px solid #cdb8d9;border-radius:18px;background:white;padding:6px}
+#booboo textarea{min-width:0;flex:1;font:inherit;border:none;padding:5px;background:white;color:inherit;resize:none}
+#booboo button[type=submit]{border-radius:50%;width:44px;background:var(--berry);color:white;font-size:24px}
+#booboo small,#booboo-coach{font-size:13px;color:var(--muted)}
+#booboo-coach:not([hidden]){display:block;padding:4px 0 9px}
+#booboo input{width:auto;min-height:0;accent-color:var(--berry)}
+@media(max-width:560px){
+ #booboo{inset:auto 0 0;width:100%;max-width:100vw;height:95dvh;border-radius:22px 22px 0 0}
+ #ask-booboo:not([hidden]){font-size:14px;bottom:calc(10px + env(safe-area-inset-bottom));padding:5px 12px 5px 6px}
+ body{padding-bottom:68px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #booboo[open]{animation:booboo-in .22s ease-out}
+ @keyframes booboo-in{from{opacity:0;transform:translateY(14px)}}
+}

@@ -240,28 +240,30 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await student.evaluate(()=>localStorage.getItem('navora-shortlist')),'[]');
   await student.evaluate(()=>Object.defineProperty(window,'LanguageModel',{configurable:true,value:{
    availability:async()=>'available',
-   create:async()=>({prompt:async question=>{window.coachPrompt=question;return 'Test coaching reply'},destroy(){window.destroyed=true}})
+   create:async()=>({async *promptStreaming(question){window.coachPrompt=question;yield 'Test coaching';await new Promise(done=>window.finishReply=done);yield ' reply'},destroy(){window.destroyed=true}})
   }}));
-  await student.click('#ask-buubuu');
+  await student.click('#ask-booboo');
   await student.getByText(/Hi Alex!.*Biology/).waitFor();
-  await student.click('#buubuu-starters button:first-child');
-  await student.locator('#buubuu-log').getByText(/Submitted/).waitFor();
-  assert.ok(!(await student.innerText('#buubuu-log')).includes('Account only'));
-  await student.fill('#buubuu textarea','Pomona deadlines');
-  await student.press('#buubuu textarea','Enter');
-  await student.locator('#buubuu-log').getByText(/Pomona College/).waitFor();
-  assert.ok(await student.locator('#buubuu').evaluate(el=>el.scrollWidth<=el.clientWidth));
-  await student.check('#buubuu-coach input');
-  await student.fill('#buubuu textarea','Brainstorm essay ideas');
-  await student.press('#buubuu textarea','Enter');
+  await student.click('#booboo-starters button:first-child');
+  await student.locator('#booboo-log').getByText(/Submitted/).waitFor();
+  assert.ok(!(await student.innerText('#booboo-log')).includes('Account only'));
+  await student.fill('#booboo textarea','Pomona deadlines');
+  await student.press('#booboo textarea','Enter');
+  await student.locator('#booboo-log').getByText(/Pomona College/).waitFor();
+  assert.ok(await student.locator('#booboo').evaluate(el=>el.scrollWidth<=el.clientWidth));
+  await student.check('#booboo-coach input');
+  await student.fill('#booboo textarea','Brainstorm essay ideas');
+  await student.press('#booboo textarea','Enter');
+  await student.getByText(/Test coaching/).waitFor();
+  await student.evaluate(()=>window.finishReply());
   await student.getByText(/Test coaching reply/).waitFor();
   const promptText=await student.evaluate(()=>window.coachPrompt);
   assert.match(promptText,/Biology/);
   assert.doesNotMatch(promptText,/Account only|Alex|example.org/);
-  await student.click('#buubuu-close');
+  await student.click('#booboo-close');
   await student.click('#account-launch');
   await student.click('#logout');
-  assert.equal(await student.innerText('#buubuu-log'),'');
+  assert.equal(await student.innerText('#booboo-log'),'');
   assert.ok(await student.evaluate(()=>window.destroyed));
   assert.equal(await student.locator('.tracker-card').count(),0);
   await student.click('#google-login');

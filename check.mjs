@@ -257,7 +257,7 @@ if(process.env.GITHUB_ACTIONS==='true' && process.env.GITHUB_REPOSITORY?.toLower
  assert.equal(hits.length,0,'Possible credential or personal email in tracked files');
 }
 
-const {answer}=await import(new URL(directory+'buubuu.mjs',import.meta.url));
+const {answer}=await import(new URL(directory+'booboo.mjs',import.meta.url));
 const chatContext={colleges,ready:true,profile:{sat:1440},saved:new Set([2]),applications:{[colleges[1].id]:{notes:'DO NOT INCLUDE',due:'2027-01-04'}}};
 for(const c of colleges){
  const result=answer(c.college+' deadlines',chatContext,{});
@@ -272,7 +272,7 @@ assert.match(taskResult,/2027-01-04/);
 assert.doesNotMatch(taskResult,/DO NOT INCLUDE/);
 assert.match(answer('Find colleges for my major',{...chatContext,major:'Biology'},{} )[0].text,/Biology/);
 assert.match(answer('Find colleges for CS',chatContext,{} )[0].text,/Computer Science/);
-console.log('Passed Buubuu college lookup, follow-ups, matching and tracker privacy.');
+console.log('Passed Booboo college lookup, follow-ups, matching and tracker privacy.');
 const scoreMemory={};
 answer('I have a 1450 SAT and GPA of 3.8',chatContext,scoreMemory);
 assert.match(answer('Find colleges for Biology',chatContext,scoreMemory)[0].text,/SAT 1450, GPA 3.8/);

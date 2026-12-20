@@ -15,10 +15,12 @@
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=live2">
-  <script type="module" src="app.mjs?v=buubuu1"></script>
+  <script type="module" src="app.mjs?v=booboo1"></script>
 <link rel="stylesheet" href="logos-0.css?v=explore1"><link rel="stylesheet" href="account.css?v=sync1">
 
-<link rel="stylesheet" href="buubuu.css?v=1">
+<link rel="modulepreload" href="booboo-chat.mjs?v=1">
+<link rel="modulepreload" href="booboo.mjs?v=1">
+<link rel="stylesheet" href="booboo.css?v=1">
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -127,24 +129,24 @@ Two columns</button>
   <dialog id="college-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span id="dialog-rank"></span><button id="close-dialog" type="button" aria-label="Close college details">Close</button></div><div id="college-content"></div></dialog>
   <p id="storage-notice" class="storage-notice" role="status" hidden></p>
   <noscript><p class="no-script">This directory uses JavaScript for filters. <a href="directory.html">Read all 200 colleges, deadlines and funding details</a> to read the underlying information.</p></noscript>
-  <button id="ask-buubuu" type="button" aria-haspopup="dialog" aria-controls="buubuu" hidden>
+  <button id="ask-booboo" type="button" aria-haspopup="dialog" aria-controls="booboo" hidden>
     <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
       <path fill="#fac7e7" d="M7 17Q5 0 15 9L18 13Q28 -4 29 16Z"/>
       <path fill="#fff6fb" d="M3 21C3 5 33 5 33 21Q33 33 18 32T3 21"/>
       <g stroke="#532450" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M12 19v2m12-2v2m-8 3q2 3 4 0"/></g>
       <path d="M6 24h3m18 0h3" stroke="#ea91bf" stroke-width="2.6" stroke-linecap="round"/>
-    </svg>Ask Buubuu
+    </svg>Ask Booboo
   </button>
-  <dialog id="buubuu" aria-labelledby="buubuu-title">
-    <header><h2 id="buubuu-title">Buubuu</h2><button type="button" id="buubuu-clear">Clear chat</button><button type="button" aria-label="Close Buubuu" id="buubuu-close">×</button></header>
+  <dialog id="booboo" aria-labelledby="booboo-title">
+    <header><h2 id="booboo-title">Booboo</h2><button type="button" id="booboo-clear">Clear chat</button><button type="button" aria-label="Close Booboo" id="booboo-close">×</button></header>
     <section>
-      <p id="buubuu-greeting"></p>
-      <div id="buubuu-starters"><button>What should I do next?</button><button>Find colleges for my major</button><button>Pomona scholarships</button><button>Help with my essay</button></div>
-      <div id="buubuu-log" role="log" aria-label="Application chat"></div>
+      <p id="booboo-greeting"></p>
+      <div id="booboo-starters"><button>What should I do next?</button><button>Find colleges for my major</button><button>Pomona scholarships</button><button>Help with my essay</button></div>
+      <div id="booboo-log" role="log" aria-label="Application chat"></div>
     </section>
-    <form id="buubuu-form">
-      <label id="buubuu-coach" hidden><input type="checkbox"> Use on-device AI for writing and planning</label>
-      <div><textarea required maxlength="1200" rows="2" aria-label="Ask Buubuu a question" placeholder="Ask about a college or your next step…"></textarea>
+    <form id="booboo-form">
+      <label id="booboo-coach" hidden><input type="checkbox"> Use on-device AI for writing and planning</label>
+      <div><textarea required maxlength="1200" rows="2" aria-label="Ask Booboo a question" placeholder="Ask about a college or your next step…"></textarea>
       <button type="submit" aria-label="Send question">↑</button></div>
       <small>Chat stays in this tab. Check dates with each college.</small>
     </form>

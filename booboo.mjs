@@ -24,9 +24,14 @@ function classify(q){
  return training.map(([key,set])=>[key,[...set].reduce((n,w)=>n+(tokens.has(w)?weight(w):0),0)])
   .filter(([,n])=>n>0).sort((a,b)=>b[1]-a[1]).map(([key])=>key);
 }
+const namesByCollege=new WeakMap();
 function mentioned(q,colleges){
  const matches=colleges.flatMap(c=>{
-  const full=normalize(c.college),short=full.replace(/ (college|university)( |$).*/, '');
+  if(!namesByCollege.has(c)){
+   const full=normalize(c.college);
+   namesByCollege.set(c,{full,short:full.replace(/ (college|university)( |$).*/, '')});
+  }
+  const {full,short}=namesByCollege.get(c);
   if(includes(q,full))return [{c,key:full}];
   if(['hope','centre','central','washington','georgetown','cornell','union','colorado','illinois','connecticut','austin','trinity','new','holy cross','westminster','concordia','franklin','lane'].includes(short))return [];
   return short.length>=4&&includes(q,short)&&!includes(q,short+' university')?[{c,key:short}]:[];
@@ -65,10 +70,10 @@ function facts(c,topic,ctx){
  }),c.cycle_evidence,'Confirm dates for your entry year before applying.'].join('\n'),c.deadline_source);
  }
 }
-const subjects=[...new Set(Object.values(programs).flatMap(p=>p.majors))].sort((a,b)=>b.length-a.length);
+const subjects=[...new Set(Object.values(programs).flatMap(p=>p.majors))].sort((a,b)=>b.length-a.length).map(name=>({name,key:normalize(name)}));
 export function answer(question,ctx,memory){
  const q=normalize(question),names=mentioned(q,ctx.colleges),topics=classify(q);
- const subject=includes(q,'cs')?'Computer Science':subjects.find(m=>m.length>=4&&includes(q,normalize(m)));
+ const subject=includes(q,'cs')?'Computer Science':subjects.find(m=>m.name.length>=4&&includes(q,m.key))?.name;
  if(subject)memory.major=subject;
  const major=memory.major||ctx.major;
  // Only remember explicit, labelled scores in this chat.
