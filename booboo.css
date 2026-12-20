@@ -6,19 +6,19 @@
 #booboo::backdrop{background:#29163940}
 #booboo header,#booboo form>div{display:flex;align-items:center;gap:10px}
 #booboo header{padding:10px 16px;background:linear-gradient(125deg,#e8d6ff,#fce1ee)}
-#booboo h2{margin:0 auto 0 0;font:30px 'Navora Tulip',Georgia,serif}
+#booboo h2{margin:0 auto 0 0;font:24px 'Navora Tulip',Georgia,serif}
 #booboo #booboo-close{font-size:26px;width:44px}
-#booboo section{overflow:auto;overscroll-behavior:contain;padding:18px;overflow-wrap:anywhere}
+#booboo section{font-size:12px;line-height:1.6;overflow:auto;overscroll-behavior:contain;padding:18px;overflow-wrap:anywhere}
 #booboo p{font:inherit;margin:0 0 12px;white-space:pre-wrap;color:inherit}
-#booboo-starters button{display:block;border:1px solid #decbe4;border-radius:16px;padding:8px 14px;margin-bottom:7px;text-align:left}
-#booboo-starters button:hover{background:#f2e6fd}
+#booboo #booboo-starters button{font-size:12px;display:block;border:1px solid #decbe4;border-radius:16px;padding:8px 14px;margin-bottom:7px;text-align:left}
+#booboo #booboo-starters button:hover{background:#f2e6fd}
 #booboo .question{background:#eee2ff;border-radius:17px 17px 3px 17px;width:fit-content;margin:18px 0 16px auto;max-width:92%;padding:9px 14px}
-#booboo a{color:var(--berry);display:inline-block;margin:4px 12px 0 0;font-size:14px;text-decoration:underline}
+#booboo a{color:var(--berry);display:inline-block;margin:4px 12px 0 0;font-size:12px;text-decoration:underline}
 #booboo form{padding:10px 16px max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 #booboo form>div{border:1px solid #cdb8d9;border-radius:18px;background:white;padding:6px}
 #booboo textarea{min-width:0;flex:1;font:inherit;border:none;padding:5px;background:white;color:inherit;resize:none}
 #booboo button[type=submit]{border-radius:50%;width:44px;background:var(--berry);color:white;font-size:24px}
-#booboo small,#booboo-coach{font-size:13px;color:var(--muted)}
+#booboo small,#booboo-coach{font-size:12px;color:var(--muted)}
 #booboo-coach:not([hidden]){display:block;padding:4px 0 9px}
 #booboo input{width:auto;min-height:0;accent-color:var(--berry)}
 @media(max-width:560px){

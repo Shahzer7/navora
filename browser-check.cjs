@@ -251,6 +251,9 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await student.press('#booboo textarea','Enter');
   await student.locator('#booboo-log').getByText(/Pomona College/).waitFor();
   assert.ok(await student.locator('#booboo').evaluate(el=>el.scrollWidth<=el.clientWidth));
+  for(const selector of ['#booboo-log .question','#booboo-log p:not(.question)','#booboo-log a']){
+   assert.equal(await student.locator(selector).first().evaluate(el=>getComputedStyle(el).fontSize),'12px');
+  }
   await student.check('#booboo-coach input');
   await student.fill('#booboo textarea','Brainstorm essay ideas');
   await student.press('#booboo textarea','Enter');
