@@ -9,6 +9,28 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
  try{
   for(let i=0;i<50;i++){try{await fetch('http://127.0.0.1:8765');break;}catch{await new Promise(r=>setTimeout(r,100));}}
   browser=await chromium.launch();
+  // Temporary visual audit of the public Pages deployment, using fresh contexts.
+  for(const width of [1366,390]){
+   const live=await browser.newPage({viewport:{width,height:850},isMobile:width<600,hasTouch:width<600,deviceScaleFactor:width<600?1:0.68,reducedMotion:'reduce'});
+   await live.goto('https://shahzer7.github.io/navora/?audit='+Date.now(),{waitUntil:'networkidle'});
+   await live.waitForSelector('.college-card');
+   await live.evaluate(()=>document.fonts.ready);
+   async function capture(label){
+    const shot=await live.screenshot({type:'jpeg',quality:65,animations:'disabled'});
+    console.log('VIEW'+width+label+' '+shot.toString('base64'));
+   }
+   await capture('home');
+   await live.locator('[data-college="2"]').click();
+   await capture('profile');
+   await live.keyboard.press('Escape');
+   for(const id of ['funding','data','deadlines','shortlist']){
+    await live.locator('nav a[href="#'+id+'"]').click();
+    await live.waitForSelector('nav a[href="#'+id+'"][aria-current]');
+    console.log('WIDTH',width,id,await live.evaluate(()=>document.documentElement.scrollWidth));
+    if(id==='funding'||id==='data')await capture(id);
+   }
+   await live.close();
+  }
   const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage(),errors=[];
   page.on('pageerror',error=>errors.push(error.message));
   await page.goto('http://127.0.0.1:8765');await page.waitForSelector('.college-card');
