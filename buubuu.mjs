@@ -69,11 +69,30 @@ const subjects=[...new Set(Object.values(programs).flatMap(p=>p.majors))].sort((
 export function answer(question,ctx,memory){
  const q=normalize(question),names=mentioned(q,ctx.colleges),topics=classify(q);
  const subject=includes(q,'cs')?'Computer Science':subjects.find(m=>m.length>=4&&includes(q,normalize(m)));
- const major=subject||ctx.major;
+ if(subject)memory.major=subject;
+ const major=memory.major||ctx.major;
+ // Only remember explicit, labelled scores in this chat.
+ memory.scores??={};
+ for(const [key,label,min,max] of [['sat','sat',400,1600],['gpa','gpa',0,4],['ielts','ielts',0,9],['det','det|duolingo',10,160]]){
+  const number='([0-9]+(?:[.][0-9]+)?)';
+  const pattern=new RegExp('\\b(?:'+label+')\\s*(?:score )?(?:of|is a|is|:|=|was)?\\s*'+number+'\\b|\\b'+number+'\\s+(?:'+label+')\\b','i');
+  const found=pattern.exec(question);
+  if(!found)continue;
+  const value=Number(found[1]||found[2]);
+  if(value>=min&&value<=max)memory.scores[key]=value;
+ }
+ ctx={...ctx,profile:{...ctx.profile,...memory.scores}};
+ const scoreLine=Object.entries(memory.scores).map(([k,v])=>k.toUpperCase()+' '+v).join(', ');
+ const merit=includes(q,'merit');
+ const funding=topics.includes('aid')&&!merit;
  const suggestions=subject||/\b(recommend|suggest|find|best|fit|match|options|colleges|schools|universities|my major|college recommendations)\b/.test(q);
  const detail=topics.filter(k=>!['match','plan'].includes(k));
  if(/\b(visa|sevis|immigration|i 20)\b/.test(q))return [card('For visa or I-20 questions, contact the college’s international student office and check the official student visa instructions.','https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html')];
- if(!names.length&&/\b(how do i apply|where do i start|how to apply|start applying)\b/.test(q))return [card('Pick an entry term and a subject. Track three colleges, compare their aid policies, then choose a round for each one. Request transcripts and references early. Check the separate application and aid deadlines before you submit.','https://www.commonapp.org/apply/first-year-students')];
+ if(!names.length&&/\b(what is|meaning|explain|difference|what does|should i apply)\b/.test(q)&&/\b(ed|ed1|ed2|ea|ea1|ea2|early action|early decision|rd)\b/.test(q)){
+  return [card('Early Decision (ED I or II) is a binding commitment. ED II is the later round. Early Action (EA) usually lets you compare offers, though some colleges restrict other early applications. Regular Decision (RD) follows the standard timeline. If comparing aid packages matters to you, review the ED agreement before committing.','https://bigfuture.collegeboard.org/plan-for-college/apply-to-college/early-decision-and-early-action-calendar-faq')];
+ }
+ if(!names.length&&/\b(i am from|im from|international applicant|international student)\b/.test(q)&&!detail.length&&!suggestions)return [card('Which subject and entry year are you considering? I can help you compare international funding, English test waivers and document requirements. Try “Find colleges for Biology” or “Amherst IELTS”.')];
+ if(!names.length&&/\b(common app|commonapp|how do i apply|where do i start|how to apply|start applying)\b/.test(q))return [card('Pick an entry term and a subject. Track three colleges, compare their aid policies, then choose a round for each one. Request transcripts and references early. Check the separate application and aid deadlines before you submit.','https://www.commonapp.org/apply/first-year-students')];
  if(names.length)memory.ids=names.map(c=>c.id);
  if(!names.length&&topics.includes('plan')){
   memory.ids=[];
@@ -92,12 +111,12 @@ export function answer(question,ctx,memory){
   const ranked=pool.map(c=>{
    const rows=comparisons(c,ctx.profile);
    return {c,rows,score:rows.reduce((s,r)=>s+(r.meets===true?1:r.meets===false?-1:0),0)};
-  }).filter(({c})=>!topics.includes('aid')||c.international_merit_status==='Available').sort((a,b)=>b.score-a.score).slice(0,3);
+  }).filter(({c})=>merit?c.international_merit_status==='Available':!funding||c.cds.average_institutional_aid_usd>0).sort((a,b)=>b.score-a.score).slice(0,3);
   memory.ids=ranked.map(r=>r.c.id);
   if(!ranked.length)return [card('I couldn’t verify a match. Try the full subject name from the major finder or broaden your filters.')];
-  return [card('Starting points'+(major?' for '+major:'')+(topics.includes('aid')?' with listed merit awards':'')+'. Ordered by matching indicators, then directory rank. These are not admission predictions.'),...ranked.map(({c,rows})=>card([c.college,...rows.map(r=>r.label+' — '+(r.value||'Unverified')),c.international_funding].join('\n'),programs[c.id]?.source,c.international_aid_source,...rows.map(r=>r.url)))];
+  return [card('Starting points'+(major?' for '+major:'')+(merit?' with listed merit awards':funding?' with reported international aid':'')+'. '+(scoreLine?'Using '+scoreLine+'. ':'')+'Ordered by matching indicators, then directory rank. These are not admission predictions.'),...ranked.map(({c,rows})=>card([c.college,...rows.map(r=>r.label+' — '+(r.value||'Unverified')),c.international_funding].join('\n'),programs[c.id]?.source,c.international_aid_source,...rows.map(r=>r.url)))];
  }
- if(!names.length&&/\b(at|about|from) [a-z]+/.test(q)&&!/(about|for) (its|their|the|my|me|international|financial|scholarships|aid|ed|ea|rd|ielts|sat|english|deadlines|essays|duolingo|toefl|documents|gpa)\b/.test(q)){
+ if(!names.length&&/\b(at|about) [a-z]+/.test(q)&&!/(about|for) (its|their|the|my|me|international|financial|scholarships|aid|ed|ea|rd|ielts|sat|english|deadlines|essays|duolingo|toefl|documents|gpa)\b/.test(q)){
   return [card('I couldn’t identify that college. Please use its full name from the Navora directory.')];
  }
  const prior=ctx.colleges.filter(c=>memory.ids?.includes(c.id));
@@ -108,6 +127,7 @@ export function answer(question,ctx,memory){
   memory.topic=keys[0];
   return targets.slice(0,3).flatMap(c=>[card(c.college+' · '+c.target_entry_term,c.deadline_source),...keys.map(k=>facts(c,k,{...ctx,major}))]);
  }
+ if(scoreLine&&/\b(sat|gpa|ielts|det|duolingo)\b/.test(q))return [card('For this chat I’ll use '+scoreLine+'. Which major or college would you like to explore?')];
  if(guides[detail[0]]){memory.topic=detail[0];return [card(guides[detail[0]])]}
  return [];
 }

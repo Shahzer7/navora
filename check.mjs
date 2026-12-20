@@ -273,3 +273,8 @@ assert.doesNotMatch(taskResult,/DO NOT INCLUDE/);
 assert.match(answer('Find colleges for my major',{...chatContext,major:'Biology'},{} )[0].text,/Biology/);
 assert.match(answer('Find colleges for CS',chatContext,{} )[0].text,/Computer Science/);
 console.log('Passed Buubuu college lookup, follow-ups, matching and tracker privacy.');
+const scoreMemory={};
+answer('I have a 1450 SAT and GPA of 3.8',chatContext,scoreMemory);
+assert.match(answer('Find colleges for Biology',chatContext,scoreMemory)[0].text,/SAT 1450, GPA 3.8/);
+assert.match(answer('Find colleges with financial aid',chatContext,{})[0].text,/reported international aid/);
+assert.match(answer('What is ED2?',chatContext,{})[0].text,/binding/);

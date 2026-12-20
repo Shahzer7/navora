@@ -66,7 +66,7 @@ form.onsubmit=async e=>{
   const cards=answer(q,ctx,memory);
   for(const c of cards)bubble(c.text,false,c.urls);
   const creative=/\b(brainstorm|feedback|review|ideas|draft|improve|plan my|help with my essay)\b/i.test(q);
-  if(coach.checked&&(!cards.length||creative))await advice(q,ctx,version);
+  if(coach.checked&&(!cards.length||creative)&&!/\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q))await advice(q,{...ctx,major:memory.major||ctx.major},version);
   else if(!cards.length)bubble('Could you name a college and the detail you need? Try “Bowdoin application documents” or “Find colleges for Biology”.');
  }catch{bubble('I couldn’t check that information. Please try the directory or the college’s admissions page.')}
  finally{
