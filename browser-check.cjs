@@ -188,7 +188,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    await page.locator('#filter-toggle').click();
    await page.locator('[data-college="2"]').click();
    await page.waitForSelector('dialog[open]');
-   assert.ok(await page.locator('dialog').evaluate(d=>d.scrollWidth<=d.clientWidth+1),'Mobile profile overflow');
+   assert.ok(await page.locator('#college-dialog').evaluate(d=>d.scrollWidth<=d.clientWidth+1),'Mobile profile overflow');
    await page.keyboard.press('Escape');
    await page.goto('http://127.0.0.1:8765/colleges/pomona-college/');
    assert.match(await page.locator('h1').innerText(),/Pomona College/);
@@ -202,6 +202,41 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.reload();await page.waitForSelector('.college-card');assert.equal(await page.locator('#round').inputValue(),'ed_ii');
   await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.intro-main h1').evaluate(e=>getComputedStyle(e).animationName),'none');
   assert.deepEqual(errors,[]);
+  // Isolate profile UI tests from production credentials and student records.
+  const student=await browser.newPage({viewport:{width:320,height:800}});
+  await student.route('**/firebase-config.mjs*',route=>route.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
+  await student.route('**/firebase-account.mjs*',route=>route.fulfill({contentType:'text/javascript',body:`
+    export function connect(){
+      let notify,record;
+      return {
+        observe(fn){notify=fn;fn(null)},
+        login(){return notify({uid:'test',displayName:'Alex',email:'alex@example.org'})},
+        async read(){return record},
+        async save(user,data){record=data},
+        logout(){return notify(null)},
+        remove(){record=null;return notify(null)}
+      }
+    }
+  `}));
+  await student.goto('http://127.0.0.1:8765/');
+  await student.click('#account-launch');
+  await student.click('#google-login');
+  await student.waitForSelector('#student-profile');
+  assert.equal(await student.inputValue('#student-profile [name=name]'),'Alex');
+  assert.ok(await student.evaluate(()=>document.documentElement.scrollWidth<=innerWidth && document.querySelector('#account').scrollWidth<=document.querySelector('#account').clientWidth));
+  await student.fill('#student-profile [name=major]','Biology');
+  await student.click('#student-profile [type=submit]');
+  await student.getByText('Profile saved.').waitFor();
+  await student.click('#logout');
+  await student.click('#google-login');
+  assert.equal(await student.inputValue('#student-profile [name=major]'),'Biology');
+  await student.fill('#student-profile [name=name]','Alexandra');
+  await student.click('#student-profile [type=submit]');
+  await student.getByText('Profile saved.').waitFor();
+  student.once('dialog',prompt=>prompt.accept());
+  await student.click('#delete-account');
+  await student.waitForSelector('#google-login');
+  await student.close();
   console.log('Passed browser checks: cards, city/round filters, CDS links, modal, tracker persistence, no downloads, mobile bounds, glass and reduced motion.');
  }finally{await browser?.close();server.kill();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

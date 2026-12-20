@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  match /navoraProfiles/{uid} {
+   function owner() {
+    return request.auth != null && request.auth.uid == uid
+      && request.auth.token.email_verified == true
+      && request.auth.token.firebase.sign_in_provider == 'google.com';
+   }
+   function valid(p) {
+    return p.keys().hasOnly(['name','country','major','year'])
+      && p.name is string && p.name.size() > 0 && p.name.size() <= 60
+      && p.country is string && p.country.size() <= 80
+      && p.major is string && p.major.size() <= 100
+      && p.year is string && (p.year == '' || p.year.matches('20[0-9]{2}'));
+   }
+   allow get, delete: if owner();
+   allow create, update: if owner() && valid(request.resource.data);
+  }
+ }
+}
