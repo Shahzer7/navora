@@ -10,7 +10,7 @@ const shortDate=value=>['Not listed','Not verified'].includes(value)?'Check':val
 const compactDate=value=>value.length>19 && value!=='Not verified'?'See details':shortDate(value);
 const roundOff=`<span class="round-off" role="img" aria-label="Round not offered" title="Round not offered"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="#eee6fa" d="M4 7Q4 5 6 5H18Q20 5 20 7V18Q20 20 18 20H6Q4 20 4 18Z"/><path d="M8 3V7M16 3V7M4 10H20M9 15H15"/></svg></span>`;
 const dateCell=value=>value==='—'?roundOff:esc(shortDate(value));
-const roundKey=`<p class="round-key">${roundOff} Round not offered · Check = unverified · RD = regular or other route</p>`;
+const roundKey=`<p class="round-key">${roundOff} Round not offered · “Check” means unverified · RD includes other regular routes</p>`;
 const motifs = {
  colleges:'M2 9 12 3l10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M3 21h18',
  deadlines:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM8 3v4m8-4v4M3 10h18m-12 5 2 2 4-4',
@@ -197,17 +197,29 @@ function render(){
   $('finder-count').textContent=extraCount?' ('+extraCount+')':'';
   $('profile-state').textContent=active?' •':'';
   $('coverage').textContent=[
-    major ? major+' · '+colleges.filter(c=>programs[c.id]?.majors.includes(major)).length+' indexed before other filters. Overall college order.' : 'Selected programs at '+Object.values(programs).filter(p=>p.majors.length).length+' colleges · Hampshire closure noted.',
-    'Partial lists. A missing match may still offer your major. Check the program link for your entry year.',
+    major ? major+' · '+colleges.filter(c=>programs[c.id]?.majors.includes(major)).length+' colleges before other filters.' : 'Programs indexed at '+Object.values(programs).filter(p=>p.majors.length).length+' colleges.',
+    'Some catalogs are incomplete. Check the college website if a major is missing.',
     aidFloor ? 'Historical averages for aided nonresident undergraduates. Missing averages excluded. Individual awards vary.' : '',
     region ? 'Only confirmed state matches appear.' : ''
   ].join(' ');
   page=Math.min(page,pages);
   const shown=matches.slice((page-1)*25,page*25);
   shown.forEach(loadMarks);activeFilters();
-  const headings={colleges:['Niche 2027 ranking',matches.length+(matches.length===1?' college':' colleges'),''],deadlines:['Fall 2027','Application deadlines',''],funding:['International applicants','Scholarships & financial aid',''],data:['Common Data Set','International aid & SAT','SAT covers enrolled test submitters of all nationalities. Aid averages cover nonresident recipients across class years.'],shortlist:['Tracker','My applications','Saved in this browser only. No reminders or portal sync.']};
+  const titles={
+    colleges:'Liberal arts <em>colleges</em>',
+    deadlines:'Application <em>deadlines</em>',
+    funding:'International <em>funding</em>',
+    data:'SAT scores <em>&amp; aid</em>',
+    shortlist:'My <em>applications</em>'
+  };
+  if($('page-title').dataset.view!==current){
+    $('page-title').innerHTML=titles[current];
+    $('page-title').dataset.view=current;
+  }
   $('spread').hidden=current!=='colleges'||matches.length<2;
-  $('view-kicker').textContent=headings[current][0];$('directory-title').textContent=headings[current][1];$('view-description').textContent=headings[current][2];
+  $('view-kicker').textContent=current==='colleges'&&!$('order').value?'Niche 2027 ranking':'';
+  $('directory-title').textContent=matches.length+(current==='shortlist'?' tracked':matches.length===1?' college':' colleges');
+  $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?'Saved in this browser only.':'';
   const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
   $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
   $('saved-count').textContent=saved.size;

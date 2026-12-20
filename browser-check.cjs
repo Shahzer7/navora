@@ -110,6 +110,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.locator('[data-save="1"]').click();
   await page.waitForSelector('.tracker-card');
   assert.equal(new URL(page.url()).hash,'#shortlist');
+  assert.equal(await page.innerText('#page-title'),'My applications');
   await page.locator('[data-track="round"]').selectOption('regular_or_other');
   await page.locator('[data-track="stage"]').selectOption('Submitted');
   await page.locator('[data-track="due"]').fill('2027-01-01');
