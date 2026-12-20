@@ -1,20 +1,36 @@
 @font-face{font-family:Navora;src:url(navora-body.ttf);font-display:swap}
 *{box-sizing:border-box}
-body{margin:auto;max-width:860px;padding:0 5vw 40px;color:#352543;background:#fffafc;font:16px/1.6 Navora,system-ui,sans-serif;overflow-wrap:anywhere}
+body{margin:auto;max-width:970px;padding:0 min(5vw,60px) 40px;color:#352543;background:#fffafc;font:16px/1.6 Navora,system-ui,sans-serif;overflow-wrap:anywhere}
 nav,footer,.sources{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 nav{justify-content:space-between;padding:22px 0;border-bottom:1px solid #eadff3}
 nav a:first-child{display:flex;align-items:center;gap:10px}
 nav a:last-child{background:#922060;color:white;border-radius:10px;padding:10px 16px;text-decoration:none}
 a{color:#871a59;text-underline-offset:3px}
 h1,h2,h3{font-family:'Navora Tulip',Georgia,serif;font-weight:400;line-height:1.15}
-h1{font-size:clamp(31px,5vw,49px);margin:28px 0 14px}
+h1{font-size:clamp(31px,5vw,52px);margin:36px 0 12px;letter-spacing:-.035em}
+h1>span:first-child{display:block;font:500 13px/1.5 Navora,system-ui;color:#82567d;margin-bottom:8px}
+h1>span:first-child:before{content:"List position "}
+.status{margin:0 0 28px}
+p{max-width:68ch}
 h2,h3{font-size:26px;border-top:1px solid #e6dcee;padding-top:24px;margin:32px 0 10px}
 .campus-mark{vertical-align:middle;display:inline-block;width:1.35em;height:1.35em;background:center/contain no-repeat;margin-right:10px}
 .status,footer,.sources{font-size:14px;color:#654e74}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:2px;background:#f2e9ff;border-radius:14px;padding:10px}
 dl div{padding:6px}
 dt{font-size:13px;color:#654e74}
-dd{margin:3px 0;font-weight:600}
+dd{margin:3px 0;font-weight:600;font-variant-numeric:tabular-nums}
 summary{cursor:pointer;color:#821952;min-height:44px}
 footer{border-top:1px solid #eadff3;padding-top:16px;margin-top:40px}
 :focus-visible{outline:3px solid #a21d68;outline-offset:4px}
+
+@media(max-width:700px){
+ nav{gap:6px;font-size:13px;padding:14px 0}
+ nav a:first-child{gap:4px}
+ nav a:last-child{padding:12px 9px}
+ dl{display:block;padding:4px 14px}
+ dl div{display:grid;grid-template-columns:1fr 1.3fr;align-items:baseline;gap:10px;padding:8px 0}
+ dl div+div{border-top:1px solid #dfd1e9}
+ dd{text-align:right;font-size:15px}
+ .sources{gap:12px 18px}
+ .sources a{display:inline-flex;align-items:center;min-height:36px}
+}

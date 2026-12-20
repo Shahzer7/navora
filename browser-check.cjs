@@ -19,6 +19,14 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.evaluate(()=>document.fonts.ready);
   assert.ok(await page.evaluate(()=>[...document.fonts].some(f=>f.family.includes('Navora Tulip')&&f.style==='normal'&&f.status==='loaded')));
   assert.equal(await pomona.locator('xpath=ancestor::article').locator('.card-dates .round-off').count(),2);
+  await page.click('#spread');
+  assert.equal(await page.getAttribute('#spread','aria-pressed'),'true');
+  const [first,second]=await page.locator('.college-card').evaluateAll(cards=>cards.slice(0,2).map(el=>el.getBoundingClientRect().top));
+  assert.equal(first,second);
+  assert.ok(await page.locator('.card-dates dt').first().isVisible());
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  await page.click('#spread');
+  assert.ok(await page.locator('.column-head').isVisible());
   const checkedMarks=new Set();
   const markOffset=button=>{
     const name=button.getBoundingClientRect();
@@ -145,6 +153,8 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Tracker overflow at ${width}`);
    await page.goto('http://127.0.0.1:8765/#colleges');await page.waitForSelector('.college-card');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Directory overflow at ${width}`);
+   assert.ok(await page.locator('#spread').isHidden());
+   assert.ok(await page.locator('.card-dates dt').first().isVisible());
    await page.locator('#filter-toggle').click();
    assert.ok(await page.locator('#round').isVisible());
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Expanded filters overflow');
