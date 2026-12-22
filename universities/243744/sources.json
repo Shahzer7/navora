@@ -1,0 +1,25 @@
+{
+  "id": "243744",
+  "name": "Stanford University",
+  "state": "CA",
+  "application": "REA 11/1/2026 · RD / rolling 01/05/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.stanford.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?243744"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=38"
+    ]
+  ]
+}
