@@ -1,0 +1,25 @@
+{
+  "id": "152080",
+  "name": "University of Notre Dame",
+  "state": "IN",
+  "application": "REA 11/1/2026 · RD / rolling 01/04/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.nd.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?152080"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=48"
+    ]
+  ]
+}
