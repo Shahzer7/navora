@@ -1,3 +1,5 @@
+import {policies} from './university-policies.mjs';
+const extra=u=>policies[u.UNITID]||{};
 const fields='01 Agriculture|03 Natural resources|04 Architecture|05 Area and gender studies|09 Communication|10 Communications technology|11 Computer science and information|12 Culinary and personal services|13 Education|14 Engineering|15 Engineering technologies|16 Languages|19 Family sciences|22 Legal studies|23 English|24 Liberal studies|25 Library science|26 Biology|27 Mathematics|29 Military technology|30 Interdisciplinary studies|31 Recreation and fitness|38 Philosophy and religion|39 Theology|40 Physical sciences|41 Science technologies|42 Psychology|43 Security and justice|44 Public services|45 Social sciences|46 Construction|47 Repair|48 Production|49 Transportation|50 Arts|51 Health|52 Business|54 History'.split('|');
 const rounds=['ED I','ED II','EA I','EA II','REA','RD / rolling'];
 const $=id=>document.getElementById(id);
@@ -6,14 +8,14 @@ const money=v=>v==='NA'?'Unreported':'$'+Number(v).toLocaleString('en-US');
 const sat=(u,k)=>[25,50,75].map(i=>u['SAT'+k+i]==='NA'?'—':u['SAT'+k+i]).join(' / ');
 const site=u=>'https://'+u.INSTURL.replace(/^https?:\/\//,'');
 const grid=u=>'https://content.commonapp.org/Files/ReqGrid.pdf#page='+u.page;
-const marks=new Set('100751 102049 104179 107044 110097 110404 110662 110680 110714 121150 123961 127060 130794 130943 131159 131496 132842 132903 134097 134130 137351 139959 140447 143358 145725 145813 147767 152080 154235 155399 163268 166513 166683 168421 168740 169716 170976 171128 179159 179867 182670 184782 186131 186584 188429 190415 191241 195003 195809 196097 196413 197708 199139 201645 204024 206622 207500 207971 208822 209542 209551 211440 217484 218663 219709 228778 229115 231624 232423 233921 240444 243744'.split(' '));
+const marks=new Set('100751 100858 102049 104179 106397 107044 110097 110404 110583 110644 110662 110680 110705 110714 117946 120883 121150 122409 122931 123961 126614 126775 127060 129020 129242 130253 130794 130943 131159 131496 131520 132842 132903 134097 134130 135726 136172 137351 139658 139755 139959 140447 143358 145637 145725 145813 146719 147767 151351 152080 152600 153269 153603 153658 154235 155317 155399 156286 157085 160755 163268 163286 164988 166027 166513 166683 167358 167783 167899 168148 168421 168740 169716 170976 171128 173160 174914 178396 179159 179867 181002 181464 182670 183044 184782 186131 186584 186867 186876 188429 190415 191241 194824 195003 195030 195809 196097 196413 197708 198419 199139 201645 201885 202480 204024 206622 207500 207971 208822 209542 209551 209612 210739 211440 212106 214777 215293 216366 216764 217156 217484 218663 219709 219976 221759 223232 227757 227863 228723 228778 228787 228875 229115 230038 231174 231624 232423 233921 234076 236595 240444 243744 243780'.split(' '));
 const mit=u=>u.UNITID==='166683';
 const uc=u=>u.INSTNM.startsWith('University of California-');
-const dates=u=>mit(u)?['','','Nov 1','','','Jan 4']:uc(u)?['','','','','','Nov 30, 2026']:u.grid;
-const english=u=>mit(u)?'Strongly recommended for some non-native speakers. Minimum / recommended scores: TOEFL 5 / 5.5 (before Jan 21, 2026: 90 / 100), IELTS 7 / 7.5, Duolingo 120 / 125.':
- uc(u)?'UC baseline for applicants with non-English schooling and under three years of English instruction. TOEFL 4.5 (previous scale 80), IELTS 6.5 or Duolingo 115. Other routes exist. Check campus expectations.':'';
-const policy=u=>mit(u)?[['MIT dates','https://mitadmissions.org/apply/firstyear/deadlines-requirements/'],['MIT tests','https://mitadmissions.org/apply/firstyear/tests-scores/'],['MIT funding','https://sfs.mit.edu/undergraduate-students/types-of-aid/mit-scholarship/'],['MIT statistics','https://mitadmissions.org/apply/process/stats/']]:
- uc(u)?[['UC dates','https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html'],['UC English','https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/english-language-proficiency.html']]:[];
+const dates=u=>extra(u).dates|| (mit(u)?['','','Nov 1','','','Jan 4']:uc(u)?['','','','','','Nov 30, 2026']:u.grid);
+const english=u=>extra(u).english|| (mit(u)?'Strongly recommended for some non-native speakers. Minimum / recommended scores: TOEFL 5 / 5.5 (before Jan 21, 2026: 90 / 100), IELTS 7 / 7.5, Duolingo 120 / 125.':
+ uc(u)?'UC baseline for applicants with non-English schooling and under three years of English instruction. TOEFL 4.5 (previous scale 80), IELTS 6.5 or Duolingo 115. Other routes exist. Check campus expectations.':'');
+const policy=u=>extra(u).sources|| (mit(u)?[['MIT dates','https://mitadmissions.org/apply/firstyear/deadlines-requirements/'],['MIT tests','https://mitadmissions.org/apply/firstyear/tests-scores/'],['MIT funding','https://sfs.mit.edu/undergraduate-students/types-of-aid/mit-scholarship/'],['MIT statistics','https://mitadmissions.org/apply/process/stats/']]:
+ uc(u)?[['UC dates','https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html'],['UC English','https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/english-language-proficiency.html']]:[]);
 const deadlines=u=>rounds.flatMap((r,i)=>dates(u)?.[i]?[(uc(u)?'UC filing deadline':r)+' '+dates(u)[i]]:[]).join(' · ')||'Confirm dates with admissions';
 const degrees=u=>fields.filter(f=>u.fields.includes(f.slice(0,2))).map(f=>f.slice(3)).join(', ');
 let list,loading;
@@ -43,13 +45,13 @@ export async function universityReply(q,memory){
  const u=matches[0]||(!/college|university/.test(text)&&/^(and |what about |how about |its |their |when |sat|deadline|fees|tuition|aid)/.test(text)&&data.find(x=>x.UNITID===memory.university));
  if(!u){delete memory.university;return}
  memory.university=u.UNITID;
- const info=/english|ielts|toefl|duolingo/.test(text)&&english(u)?english(u):
- /international.*(accept|admi)/.test(text)?mit(u)?'Class of 2030 • 122 of 6,469 international applicants admitted (1.89%).':'International admission rate unverified.':
+ const info=/funding|scholar|financial aid/.test(text)&&extra(u).funding?[extra(u).funding,extra(u).aid].filter(Boolean).join(' '):/english|ielts|toefl|duolingo/.test(text)&&english(u)?english(u):
+ /international.*(accept|admi)/.test(text)?mit(u)?'Class of 2030 • 122 of 6,469 international applicants admitted (1.89%).':extra(u).rate||'International admission rate unverified.':
  /funding|scholar|financial aid/.test(text)&&mit(u)?'MIT Scholarship is based on financial need. I haven’t confirmed a CDS international average.':
  /scholar|funding|financial aid|\baid\b|ielts|toefl|visa|duolingo|gpa|essay prompt/.test(text)?'I haven’t verified that policy. Check with international admissions before you apply.':
  /sat|scores/.test(text)?'SAT 25th / median / 75th\nReading and writing '+sat(u,'VR')+'\nMath '+sat(u,'MT')+'\nThese are overall figures across citizenships.':
  /tuition|cost|fee/.test(text)?'Published out-of-state tuition and fees • '+money(u.TUITIONFEE_OUT)+(u.grid?'\nInternational application fee • '+u.grid[6]:'')+'\nCheck housing, insurance and aid separately.':
- /major|degree/.test(text)?'Recent degree fields include '+degrees(u)+'. Check the catalog for exact majors.':deadlines(u);
+ /major|degree/.test(text)?'Recent degree fields include '+degrees(u)+'. Check the catalog for exact majors.':[deadlines(u),extra(u).note].filter(Boolean).join(' ');
  return {text:u.INSTNM+'\n'+info,urls:[site(u),...policy(u).map(pair=>pair[1]),...u.grid?[grid(u)]:[]]};
 }
 function draw(){
@@ -82,6 +84,7 @@ function draw(){
   }
   add('h3','First-year application');
   add('p',deadlines(u));
+  if(extra(u).note)add('p',extra(u).note);
   if(uc(u))add('p','Fall 2027 filing opens October 1, 2026. Check for campus extensions.');
   if(mit(u))add('p','Regular Action uses MIT’s own calendar. Confirm the cycle before applying.');
   if(u.grid){
@@ -89,18 +92,18 @@ function draw(){
    add('p',['International application fee '+fee,essay&&'Personal essay',teachers&&teachers+' teacher evaluation(s)',mid&&'Midyear report',counselor&&'Counselor recommendation'].filter(Boolean).join(' · '));
   }
   add('h3','Admissions');
-  add('p',mit(u)?'International · 1.89% (122 of 6,469 applicants, Class of 2030)':'International admission rate · Unverified');
+  add('p',mit(u)?'International · 1.89% (122 of 6,469 applicants, Class of 2030)':'International admission rate · '+(extra(u).rate||'Unverified'));
   add('p','Overall admission rate '+pct(u.ADM_RATE)+' · Out-of-state tuition and fees '+money(u.TUITIONFEE_OUT));
   add('p','SAT percentiles (25 / 50 / 75) across citizenships\nReading and writing   '+sat(u,'VR')+'\nMath   '+sat(u,'MT'));
   add('h3','International funding');
-  add('p',mit(u)?'MIT Scholarship is need-based. Aid deadlines • EA Nov 30, Regular Action Feb 15.':'International scholarship eligibility unverified.');
-  add('p','Average aid · CDS H6 pending verification');
+  add('p',mit(u)?'MIT Scholarship is need-based. Aid deadlines • EA Nov 30, Regular Action Feb 15.':extra(u).funding||'International scholarship eligibility unverified.');
+  add('p',extra(u).aid||'Average aid · CDS H6 pending verification');
   add('h3','English proficiency');
   add('p',english(u)||'Test scores and waiver rules unverified.');
   add('h3','Academics');
   add('p','Degree fields reported • '+degrees(u));
   add('h3','Official sources');
-  for(const [label,url] of [...policy(u),['University ↗',site(u)],['Scorecard ↗','https://collegescorecard.ed.gov/school/?'+u.UNITID],['Common App ↗',u.grid&&grid(u)]]){
+  for(const [label,url] of [...policy(u),['Full profile','universities/'+u.UNITID+'/'],['University ↗',site(u)],['Scorecard ↗','https://collegescorecard.ed.gov/school/?'+u.UNITID],['Common App ↗',u.grid&&grid(u)]]){
    if(url){const a=add('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
   }
   return row;
@@ -119,8 +122,12 @@ async function route(){
   }
   draw()}catch{$('uni-count').textContent='Couldn’t load universities. Reload to retry.'}
 }
+export {marks,deadlines,english,policy,site,grid,degrees,extra,sat,money,pct};
+if(typeof document!=='undefined'){
 for(const id of ['uni-search','uni-round','uni-sort','uni-type','uni-limit','uni-state','uni-cap','uni-field'])$(id).oninput=()=>{if(list)draw()};
 window.addEventListener('hashchange',route);
 route();
 
 $('uni-reset').onclick=()=>{for(const e of document.querySelectorAll('.uni-tools select'))e.selectedIndex=0;$('uni-search').value='';if(list)draw()};
+
+}

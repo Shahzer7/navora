@@ -317,3 +317,18 @@ for(const [index,u] of universities.entries()){
  }
 }
 console.log('Passed 200 university records and 177 Common App grid checks.');
+
+const {readFileSync:readUniversityFile}=await import('node:fs');
+for(const u of universities){
+ const getFile=path=>readUniversityFile(new URL(directory+'universities/'+path,import.meta.url),'utf8');
+ const record=JSON.parse(getFile(u.UNITID+'/sources.json'));
+ assert.equal(record.id,u.UNITID);
+ assert.equal(record.name,u.INSTNM);
+ assert.equal(record.state,u.STABBR);
+ assert.ok(getFile(u.STABBR+'/index.html').includes('../'+u.UNITID+'/'));
+ const page=getFile(u.UNITID+'/index.html');
+ assert.ok(page.includes(record.application));
+ for(const [,url] of record.sources)assert.equal(new URL(url).protocol,'https:');
+ assert.ok(record.timing||!record.application.startsWith('Confirm'));
+}
+console.log('Passed 200 university profiles, source records and state links.');

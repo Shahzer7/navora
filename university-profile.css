@@ -1,0 +1,9 @@
+@font-face{font-family:Navora;src:url(navora-body.ttf)}
+@font-face{font-family:Tulip;src:url(navora-editorial.ttf)}
+body{margin:0;color:#302442;background:linear-gradient(#efe6ff,#fffafc 320px);min-height:100vh;font:16px/1.6 Navora,sans-serif}
+main{max-width:740px;margin:auto;padding:36px 6vw 80px;overflow-wrap:anywhere}
+header,article{margin-top:28px;padding:24px;background:#ffffffc9;border-radius:22px;border:1px solid #ebdeef}
+h1,h2{font:clamp(28px,5vw,42px)/1.12 Tulip,Georgia,serif}
+h2{font-size:25px;margin:32px 0 12px;border-top:1px solid #eadfed;padding-top:20px}
+p{margin:6px 0}
+a{color:#922059;text-underline-offset:4px}
