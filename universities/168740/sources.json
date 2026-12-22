@@ -2,12 +2,13 @@
   "id": "168740",
   "name": "Andrews University",
   "state": "MI",
+  "mascot": null,
   "application": "RD / rolling Rolling",
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
