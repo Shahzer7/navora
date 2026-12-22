@@ -2,10 +2,11 @@
   "id": "168148",
   "name": "Tufts University",
   "state": "MA",
+  "mascot": "Jumbo the Elephant",
   "application": "ED I 11/02/2026 · ED II 1/4/2027 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Declare your intent to apply for aid on the admission application.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?168148"
+    ],
+    [
+      "Funding",
+      "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/"
+    ],
+    [
+      "Mascot",
+      "https://admissions.tufts.edu/discover-tufts/tufts-traditions/"
     ],
     [
       "Common App",
