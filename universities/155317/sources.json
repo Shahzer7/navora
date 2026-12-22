@@ -1,0 +1,25 @@
+{
+  "id": "155317",
+  "name": "University of Kansas",
+  "state": "KS",
+  "application": "RD / rolling Rolling",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://ku.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?155317"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=46"
+    ]
+  ]
+}
