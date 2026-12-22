@@ -2,10 +2,11 @@
   "id": "147767",
   "name": "Northwestern University",
   "state": "IL",
+  "mascot": "Willie the Wildcat",
   "application": "ED I 11/01/2026 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "International admissions are need-aware. Request financial aid with your application.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?147767"
+    ],
+    [
+      "Funding",
+      "https://admissions.northwestern.edu/apply/identities/international.html"
+    ],
+    [
+      "Mascot",
+      "https://www.northwestern.edu/procurement/source-purchase/compliance/trademark-licensing/northwestern_03-02-26_.pdf#page=5"
     ],
     [
       "Common App",
