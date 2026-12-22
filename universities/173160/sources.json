@@ -1,0 +1,25 @@
+{
+  "id": "173160",
+  "name": "Bethel University",
+  "state": "MN",
+  "application": "RD / rolling 07/28/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.bethel.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?173160"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=4"
+    ]
+  ]
+}
