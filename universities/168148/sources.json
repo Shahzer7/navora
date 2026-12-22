@@ -1,0 +1,25 @@
+{
+  "id": "168148",
+  "name": "Tufts University",
+  "state": "MA",
+  "application": "ED I 11/02/2026 · ED II 1/4/2027 · RD / rolling 01/04/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.tufts.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?168148"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=43"
+    ]
+  ]
+}
