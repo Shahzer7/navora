@@ -1,0 +1,25 @@
+{
+  "id": "231624",
+  "name": "William & Mary",
+  "state": "VA",
+  "application": "ED I 11/1/2026 · ED II 1/5/2027 · RD / rolling 01/05/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.wm.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?231624"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=55"
+    ]
+  ]
+}
