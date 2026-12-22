@@ -2,10 +2,11 @@
   "id": "217156",
   "name": "Brown University",
   "state": "RI",
+  "mascot": "Bruno the Bear",
   "application": "ED I 11/01/2026 · RD / rolling 01/05/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Apply for aid when applying for admission. Brown meets demonstrated need for admitted aid applicants.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?217156"
+    ],
+    [
+      "Funding",
+      "https://admission.brown.edu/international/financial-aid"
+    ],
+    [
+      "Mascot",
+      "https://admission.brown.edu/explore/brown-admission-numbers"
     ],
     [
       "Common App",
