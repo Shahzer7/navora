@@ -1,3 +1,4 @@
+import {profileHTML} from './profile-html.mjs';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 const directory=existsSync(new URL('./dist/index.html',import.meta.url))?'./dist/':'./';
@@ -29,9 +30,7 @@ await writeFile(new URL(directory+'navora-200-research.csv',import.meta.url),[co
 const styles=(await Promise.all(['marks.css','marks2.css'].map(name=>readFile(new URL(directory+name,import.meta.url),'utf8')))).join('\n').split('\n');
 for(let start=0;start<colleges.length;start+=25){
  const rules=colleges.slice(start,start+25).map(c=>{
-  const rule=styles.find(line=>line.startsWith('.campus-mark.'+c.id+'{background-image:'));
-  if(!rule)throw Error('Missing logo '+c.id);
-  return rule;
+  return `.campus-mark.${c.id}{background-image:url("marks/${c.id}.webp")}`;
  });
  if(!start)rules.unshift(styles[0]);
  await writeFile(new URL(directory+'logos-'+(start/25)+'.css',import.meta.url),rules.join('\n')+'\n');
@@ -46,5 +45,5 @@ for(const c of colleges){
  const article=renderArticle(c).replace('<h2>','<h1>').replace('</h2>','</h1>').replace('<dl>','<h2>Fall 2027 applications</h2><p>Confirm dates against the entry year on the admissions page.</p><dl>').replace('</article>',`<h2>Indexed programs</h2><p>${majors||esc(p.note||'Check the current college catalog.')}</p><p>Program coverage is partial. Verify availability for your entry year.</p></article>`);
  const page=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(c.college)} · Navora</title><meta name="description" content="${esc(c.college)} application deadlines, international aid, English requirements and programs."><link rel="stylesheet" href="../../tulip.css"><link rel="stylesheet" href="../../logos-${Math.floor((c.rank-1)/25)}.css"><link rel="stylesheet" href="../../college.css"></head>
 <body><nav><a href="../../"><img src="../../navora-tulip-3d.png" alt="" width="38" height="38">Explore Navora</a><a href="../../?college=${c.id}">Plan my application</a></nav><main>${article}</main><footer>Developed by Hasan Nawaz Shahzer · Designed by Jannatul Ferdous Rawha</footer></body></html>`;
- await writeFile(new URL('index.html',dir),page);
+ await writeFile(new URL('index.html',dir),profileHTML(page,'colleges/'+c.id,c.college));
 }

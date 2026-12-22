@@ -58,7 +58,7 @@ function loadMarks(c){
  const batch=Math.floor((c.rank-1)/25);
  if(loadedMarks.has(batch))return;
  const link=document.createElement('link');
- link.rel='stylesheet';link.href='logos-'+batch+'.css?v=explore1';
+ link.rel='stylesheet';link.href='logos-'+batch+'.css?v=clear2';
  link.onerror=()=>loadedMarks.delete(batch);
  document.head.append(link);loadedMarks.add(batch);
 }
@@ -592,7 +592,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=7');
+  const {openChat}=await import('./booboo-chat.mjs?v=8');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

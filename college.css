@@ -34,3 +34,7 @@ footer{border-top:1px solid #eadff3;padding-top:16px;margin-top:40px}
  .sources{gap:12px 18px}
  .sources a{display:inline-flex;align-items:center;min-height:36px}
 }
+
+.section-links{display:flex;flex-wrap:wrap;gap:6px 10px;margin:14px 0;font:14px/1.6 system-ui,sans-serif}
+.section-links a{color:#842454;text-decoration:underline;text-underline-offset:3px}
+h2[id]{scroll-margin-top:90px}

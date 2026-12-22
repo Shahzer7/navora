@@ -222,7 +222,7 @@ for(let i=0;i<8;i++){
  const shard=await readFile(new URL(directory+'logos-'+i+'.css',import.meta.url),'utf8');
  assert.ok(shard.length<300000);
  for(const c of colleges.slice(i*25,i*25+25)){
-  assert.ok(shard.includes('.campus-mark.'+c.id+'{background-image:url(data:image/png;base64,'));
+  assert.ok(shard.includes('.campus-mark.'+c.id+'{background-image:url("marks/'+c.id+'.webp")'));
   assert.equal(evidence(c).length,3);
  }
 }
@@ -332,3 +332,24 @@ for(const u of universities){
  assert.ok(record.timing||!record.application.startsWith('Confirm'));
 }
 console.log('Passed 200 university profiles, source records and state links.');
+
+const universityModule=await import(new URL(directory+'universities.mjs',import.meta.url));
+const originalFetch=globalThis.fetch;
+try{
+ globalThis.fetch=async()=>({json:async()=>universities});
+ const thread={};
+ const ask=async q=>(await universityModule.universityReply(q,thread))?.text||'';
+ assert.match(await ask('Cornell University international acceptance rate'),/664 of 18,566/);
+ assert.match(await ask('How much aid on average?'),/88,263/);
+ assert.match(await ask('What about its mascot?'),/Touchdown/);
+ assert.match(await ask('Dartmouth College financial aid'),/87,562/);
+ assert.match(await ask('What about its international acceptance rate?'),/unverified/);
+ assert.match(await ask('Yale University mascot'),/Handsome Dan/);
+ assert.match(await ask('MIT English tests'),/TOEFL/);
+}finally{globalThis.fetch=originalFetch}
+for(const u of universities){
+ const id=u.UNITID;
+ if(universityModule.marks.has(id))assert.ok(readUniversityFile(new URL(directory+'marks/'+id+'.webp',import.meta.url)).length);
+}
+for(const c of colleges)assert.ok(readUniversityFile(new URL(directory+'marks/'+c.id+'.webp',import.meta.url)).length);
+console.log('Passed Booboo follow-ups, unknown data handling and campus icon checks.');

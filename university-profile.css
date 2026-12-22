@@ -7,3 +7,7 @@ h1,h2{font:clamp(28px,5vw,42px)/1.12 Tulip,Georgia,serif}
 h2{font-size:25px;margin:32px 0 12px;border-top:1px solid #eadfed;padding-top:20px}
 p{margin:6px 0}
 a{color:#922059;text-underline-offset:4px}
+
+.section-links{display:flex;flex-wrap:wrap;gap:6px 10px;margin:14px 0;font:14px/1.6 system-ui,sans-serif}
+.section-links a{color:#842454;text-decoration:underline;text-underline-offset:3px}
+h2[id]{scroll-margin-top:90px}

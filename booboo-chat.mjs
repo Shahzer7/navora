@@ -1,7 +1,7 @@
-import {answer} from './booboo.mjs?v=4';
+import {answer} from './booboo.mjs?v=5';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-import {universityReply} from './universities.mjs?v=3';
+import {universityReply} from './universities.mjs?v=4';
 const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading;
 function prepare(){
@@ -144,19 +144,22 @@ form.onsubmit=async e=>{
    return;
   }
   memory.review=false;
-  const uni=await universityReply(q,memory).catch(()=>null);
+  const uni=/^(hi|hello|hey|thanks|what should i do next\??)$/i.test(q)?null:await universityReply(q,memory).catch(()=>null);
   if(version!==generation)return;
   if(uni){memory.ids=[];bubble(uni.text,false,uni.urls);mine.scrollIntoView({block:'start'});return}
   const cards=answer(q,ctx,memory);
 
-  const creative=/\b(brainstorm|feedback|review|ideas|draft|improve|plan my|help with my essay)\b/i.test(q);
+  const creative=/\b(brainstorm|feedback|review|ideas|draft|improve|overwhelmed|stuck|nervous|plan my|help with my essay)\b/i.test(q);
   const writing=creative&&!cards.some(c=>c.urls.length);
   const useCoach=(!cards.length||writing)&&await available()&&! /\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q);
   if(version!==generation)return;
   if(!useCoach)for(const c of cards)bubble(c.text,false,c.urls);
   mine.scrollIntoView({block:'start'});
   if(useCoach)await advice(q,{...ctx,major:memory.major||ctx.major},version);
-  else if(!cards.length)bubble('Which college are you thinking of? You can ask me something like “Does Bowdoin require IELTS?”');
+  else if(!cards.length){
+   const first=ctx.ready&&ctx.colleges.find(c=>ctx.saved.has(c.rank));
+   bubble(first?'Want to start with '+first.college+'? We can check the deadline, work through documents or look at funding.':'What’s the sticking point right now? We can narrow your list, work on an essay or check a deadline together.');
+  }
  }catch{bubble('I couldn’t check that information. Please try the directory or the college’s admissions page.')}
  finally{
   if(version===generation){

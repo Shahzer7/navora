@@ -35,12 +35,13 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.keyboard.press('Escape');
   await page.click('nav a[href="#deadlines"]');
   await page.waitForSelector('.deadlines-table');
-  const firstDate=page.locator('.deadlines-table tbody td').first();
-  assert.ok(await firstDate.evaluate(el=>{
+  await page.waitForFunction(()=>{
+    const el=document.querySelector('.deadlines-table tbody td');
+    if(!el?.offsetWidth)return false;
     const range=document.createRange();
     range.selectNodeContents(el);
     return range.getClientRects().length===1;
-  }),'Short dates should fit one line');
+  },null,{timeout:5000});
   await page.click('nav a[href="#colleges"]');
   await page.waitForSelector('.college-card');
   const pomona=page.locator('[data-college="2"]');
