@@ -1108,5 +1108,23 @@ export const policies={
     ],
     "english": "TOEFL 4.5 (legacy 80), IELTS Academic 6.5 or DET 120. Scores must be under two years old. Alternate qualifications and schooling routes exist.",
     "funding": "Limited international tuition grants serve currently enrolled students. First-year students are ineligible for these grants. Confirm other scholarship eligibility with the campus."
+  },
+  "191241": {
+    "sources": [
+      [
+        "English proficiency",
+        "https://www.fordham.edu/undergraduate-admission/apply/what-were-looking-for/testing-policy/"
+      ],
+      [
+        "English waivers",
+        "https://www.fordham.edu/undergraduate-admission/international-students/international-faqs/"
+      ],
+      [
+        "International funding",
+        "https://www.fordham.edu/undergraduate-admission/international-students/"
+      ]
+    ],
+    "english": "TOEFL iBT 4.5 (legacy 90), IELTS 7, DET 125 or PTE 65. Non-native speakers with fewer than four years of recent English-medium study must test. Others request a waiver in the applicant portal.",
+    "funding": "International admission is need-aware. Need-based aid applicants submit the CSS Profile and must demonstrate at least $50,000 annual family contribution. Applicants not requesting need-based aid can compete for partial merit awards up to $25,000."
   }
 };
