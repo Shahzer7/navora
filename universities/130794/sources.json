@@ -2,6 +2,7 @@
   "id": "130794",
   "name": "Yale University",
   "state": "CT",
+  "mascot": "Handsome Dan",
   "application": "REA 11/1/2026 · RD / rolling 1/2/2027",
   "timing": null,
   "internationalAdmission": null,
@@ -20,6 +21,10 @@
     [
       "International requirements",
       "https://admissions.yale.edu/international"
+    ],
+    [
+      "Mascot",
+      "https://www.yale.edu/life-yale"
     ],
     [
       "Common App",
