@@ -1,0 +1,25 @@
+{
+  "id": "207971",
+  "name": "University of Tulsa",
+  "state": "OK",
+  "application": "RD / rolling Rolling",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://utulsa.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?207971"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=43"
+    ]
+  ]
+}
