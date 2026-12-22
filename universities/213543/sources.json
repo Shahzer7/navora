@@ -5,10 +5,10 @@
   "mascot": null,
   "application": "ED I 11/1/2026 · ED II 1/1/2027 · RD / rolling 01/01/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
+  "internationalAdmission": "Fall 2025 · 4.21% (176 of 4,182, international address at application)",
+  "funding": "International aid is limited. Merit consideration is automatic, with awards ranging from $5,000 to full tuition.",
   "averageAid": null,
-  "english": null,
+  "english": "TOEFL and IELTS are preferred. If unavailable, Lehigh considers the TOEFL iBT Home Edition and Duolingo.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?213543"
+    ],
+    [
+      "CDS C1",
+      "https://data.lehigh.edu/sites/data.lehigh.edu/files/1302026-CDS-2025-2026-FINAL.pdf#page=8"
+    ],
+    [
+      "International funding",
+      "https://www2.lehigh.edu/admissions/international-students"
     ],
     [
       "Common App",

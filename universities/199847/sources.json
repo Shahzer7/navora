@@ -2,11 +2,11 @@
   "id": "199847",
   "name": "Wake Forest University",
   "state": "NC",
-  "mascot": null,
+  "mascot": "Demon Deacon",
   "application": "ED I 11/15/2026 · ED II 1/1/2027 · EA I 11/15/2026 · RD / rolling 01/01/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "International applicants can compete for merit awards. Prepare documentation of your financial support.",
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?199847"
+    ],
+    [
+      "Mascot",
+      "https://traditions.campuslife.wfu.edu/mascot/"
+    ],
+    [
+      "International funding",
+      "https://admissions.wfu.edu/become-a-deacon/international/"
     ],
     [
       "Common App",

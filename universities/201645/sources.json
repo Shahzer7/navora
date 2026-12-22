@@ -2,13 +2,13 @@
   "id": "201645",
   "name": "Case Western Reserve University",
   "state": "OH",
-  "mascot": null,
+  "mascot": "Spartie",
   "application": "ED I 11/01/2026 · ED II 1/15/2027 · EA I 11/1/2026 · RD / rolling 01/15/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": null,
+  "internationalAdmission": "Fall 2025 · 21.24% (2,360 of 11,112, international address at application)",
+  "funding": "First-year applicants receive automatic merit consideration. Additional awards require separate applications.",
+  "averageAid": "2025–2026 CDS H6 · $43,200 average institutional aid across 275 aided nonresident undergraduates.",
+  "english": "TOEFL iBT 4.5 (legacy 90), IELTS 7, Duolingo 115 or PTE Academic 61.",
   "sources": [
     [
       "University",
@@ -17,6 +17,26 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?201645"
+    ],
+    [
+      "CDS C1",
+      "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf#page=8"
+    ],
+    [
+      "CDS H6",
+      "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf#page=25"
+    ],
+    [
+      "International funding",
+      "https://case.edu/admission/cost-and-aid/scholarships"
+    ],
+    [
+      "Mascot",
+      "https://case.edu/news/celebrating-spartie-look-back-our-mascots-history-ahead-his-birthday-celebration-weekend"
+    ],
+    [
+      "English proficiency",
+      "https://case.edu/admission/apply/international-applicants"
     ],
     [
       "Common App",

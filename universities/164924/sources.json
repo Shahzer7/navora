@@ -8,7 +8,7 @@
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Recommended minimums • TOEFL 5 (legacy 100), IELTS 7.5 or DET 130.",
   "sources": [
     [
       "University",
@@ -17,6 +17,10 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?164924"
+    ],
+    [
+      "English proficiency",
+      "https://www.bc.edu/bc-web/admission/apply/international.html"
     ],
     [
       "Common App",

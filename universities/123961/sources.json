@@ -2,13 +2,13 @@
   "id": "123961",
   "name": "University of Southern California",
   "state": "CA",
-  "mascot": null,
+  "mascot": "Traveler",
   "application": "ED I 11/1/2026 · EA I 11/1/2026 · RD / rolling 01/10/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": null,
+  "internationalAdmission": "Fall 2025 · 13.69% (2,275 of 16,615, international address at application)",
+  "funding": "Apply by the scholarship deadline for USC merit consideration. These awards are independent of financial need.",
+  "averageAid": "2025–2026 CDS H6 · $27,577 average institutional aid across 931 aided nonresident undergraduates.",
+  "english": "Recommended TOEFL 5 with 4 per section (legacy 100 with 20 per section) or IELTS 7. If approved exams are inaccessible, DET 130 is an alternative. DET-only admits must take USC’s International Student Exam.",
   "sources": [
     [
       "University",
@@ -17,6 +17,22 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?123961"
+    ],
+    [
+      "CDS C1",
+      "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf#page=9"
+    ],
+    [
+      "CDS H6",
+      "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf#page=27"
+    ],
+    [
+      "Mascot",
+      "https://admission.usc.edu/prospective-students/live-learn-belong/find-your-people/"
+    ],
+    [
+      "International funding",
+      "https://admission.usc.edu/prospective-students/how-to-apply/international-students/"
     ],
     [
       "Common App",

@@ -2,12 +2,12 @@
   "id": "212054",
   "name": "Drexel University",
   "state": "PA",
-  "mascot": null,
+  "mascot": "Mario the Magnificent",
   "application": "ED I 11/15/2026 · EA I 11/15/2026 · RD / rolling 01/15/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
+  "internationalAdmission": "Fall 2025 · 57.43% (5,084 of 8,852, international address at application)",
+  "funding": "Automatic merit consideration. Submit the CSS Profile by the applicable deadline for need-based aid.",
+  "averageAid": "2025–2026 CDS H6 · $32,937 average institutional aid across 1,038 aided nonresident undergraduates.",
   "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
@@ -17,6 +17,22 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?212054"
+    ],
+    [
+      "CDS C1",
+      "https://drexel.edu/institutionalresearch/~/media/Drexel/Provost-Group/InstitutionalResearch/Documents/Factbook/CDS_2025-2026.pdf#page=10"
+    ],
+    [
+      "CDS H6",
+      "https://drexel.edu/institutionalresearch/~/media/Drexel/Provost-Group/InstitutionalResearch/Documents/Factbook/CDS_2025-2026.pdf#page=31"
+    ],
+    [
+      "International funding",
+      "https://drexel.edu/admissions/apply/undergrad-instructions/international-instructions/faq"
+    ],
+    [
+      "Mascot",
+      "https://drexel.edu/moment/activities"
     ],
     [
       "Common App",

@@ -2,13 +2,13 @@
   "id": "139658",
   "name": "Emory University",
   "state": "GA",
-  "mascot": null,
+  "mascot": "Dooley (unofficial)",
   "application": "ED I 11/01/2026 · ED II 1/1/2027 · RD / rolling 01/01/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": null,
+  "internationalAdmission": "Fall 2025 · 6.26% (576 of 9,207, international address at application)",
+  "funding": "International students may compete for merit awards through Emory University Scholar Programs. Need-based aid is limited.",
+  "averageAid": "2025–2026 CDS H6 · $62,950 average institutional aid across 101 aided nonresident undergraduates.",
+  "english": "English testing options include TOEFL, IELTS and Duolingo. An interview does not replace testing.",
   "sources": [
     [
       "University",
@@ -17,6 +17,26 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?139658"
+    ],
+    [
+      "CDS C1",
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf#page=8"
+    ],
+    [
+      "CDS H6",
+      "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf#page=27"
+    ],
+    [
+      "Mascot",
+      "https://news.emory.edu/stories/2018/04/dooleys-week-celebrates-emory-campus-spirit"
+    ],
+    [
+      "International funding",
+      "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+    ],
+    [
+      "English proficiency",
+      "https://apply.emory.edu/apply/international"
     ],
     [
       "Common App",

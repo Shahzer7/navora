@@ -8,7 +8,7 @@
   "internationalAdmission": null,
   "funding": "Selected international aid recipients receive institutional grants covering demonstrated need.",
   "averageAid": null,
-  "english": null,
+  "english": "Two years of full-time English-language study before applying can satisfy the requirement. Test minimums include TOEFL 5 (legacy 100), IELTS Academic 7 or DET 130.",
   "sources": [
     [
       "University",
@@ -21,6 +21,10 @@
     [
       "Funding",
       "https://financialaid.rice.edu/apply-aid/international-students"
+    ],
+    [
+      "English proficiency",
+      "https://admission.rice.edu/apply/first-year-international-applicants"
     ],
     [
       "Common App",

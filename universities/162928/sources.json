@@ -2,11 +2,11 @@
   "id": "162928",
   "name": "Johns Hopkins University",
   "state": "MD",
-  "mascot": null,
+  "mascot": "Jay the Blue Jay",
   "application": "ED I 11/01/2026 · ED II 1/2/2027 · RD / rolling 01/02/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Request financial aid as a first-year applicant. If no scholarship is offered for the first year, later scholarship support is unavailable.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?162928"
+    ],
+    [
+      "Mascot",
+      "https://brand.jhu.edu/visual-identity/university-marks/"
+    ],
+    [
+      "International funding",
+      "https://apply.jhu.edu/tuition-aid/common-financial-aid-questions/"
     ],
     [
       "Common App",

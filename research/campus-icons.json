@@ -12,8 +12,8 @@
     "width": 160
   },
   "104179": {
-    "source": "https://www.arizona.edu/favicon.ico",
-    "width": 48
+    "source": "https://admissions.arizona.edu/apple-touch-icon.png",
+    "width": 160
   },
   "106397": {
     "source": "https://www.uark.edu/_resources/includes-22/assets/icons/apple-touch-icon-120x120.png",
@@ -30,6 +30,10 @@
   "110404": {
     "source": "https://www.caltech.edu/static/core/img/apple-touch-icon.png?v=7.17.5",
     "width": 160
+  },
+  "110565": {
+    "source": "https://www.fullerton.edu/web/core/images/v5/favicon-32.png",
+    "width": 32
   },
   "110583": {
     "source": "https://www.csulb.edu/themes/custom/csulb/favicon.ico",
@@ -100,8 +104,8 @@
     "width": 16
   },
   "127060": {
-    "source": "https://www.du.edu/favicon.ico",
-    "width": 48
+    "source": "https://www.du.edu/apple-touch-icon.png",
+    "width": 160
   },
   "129020": {
     "source": "https://uconn.edu/wp-content/uploads/sites/23/2019/09/cropped-uconn-white-favicon-180x180.jpg",
@@ -116,8 +120,8 @@
     "width": 160
   },
   "130794": {
-    "source": "https://www.yale.edu/sites/all/themes/yale_blue/images/favicons/apple-touch-icon-114x114.png",
-    "width": 114
+    "source": "https://admissions.yale.edu/sites/default/files/styles/favicon_180x180/public/favicons/Babs-WebIcon_transparent.png?itok=UzDOUEXB",
+    "width": 160
   },
   "130943": {
     "source": "https://www.udel.edu/content/dam/udelImages/digital-brand-assets/favicons/apple-touch-icon.png",
@@ -148,16 +152,16 @@
     "width": 152
   },
   "133951": {
-    "source": "https://fiu.edu/_assets/images/favicon.ico",
-    "width": 16
+    "source": "https://digicdn.fiu.edu/core/_assets/favicon/apple-touch-icon.png",
+    "width": 160
   },
   "134097": {
     "source": "https://www.fsu.edu/favicon.ico",
     "width": 48
   },
   "134130": {
-    "source": "https://www.ufl.edu/favicon.ico",
-    "width": 64
+    "source": "https://admissions.ufl.edu/apple-touch-icon.png",
+    "width": 160
   },
   "135726": {
     "source": "https://www.miami.edu/_assets/images/um-icon.ico",
@@ -180,8 +184,8 @@
     "width": 48
   },
   "139959": {
-    "source": "https://www.uga.edu/favicon.ico",
-    "width": 48
+    "source": "https://admissions.uga.edu/wp-content/uploads/2024/07/favicon-r.webp",
+    "width": 82
   },
   "140447": {
     "source": "https://www.mercer.edu/apple-touch-icon.png",
@@ -260,8 +264,12 @@
     "width": 16
   },
   "160755": {
-    "source": "https://tulane.edu/sites/default/files/favicon.ico",
-    "width": 48
+    "source": "https://admission.tulane.edu/themes/custom/tulane_tailwindcss/favicon.ico",
+    "width": 160
+  },
+  "162928": {
+    "source": "https://apply.jhu.edu/wp-content/uploads/2022/11/cropped-cropped-favicon-194x194-1-192x192.png",
+    "width": 160
   },
   "163268": {
     "source": "https://umbc.edu/wp-content/themes/umbc-theme-2.0/images/apple-touch-icon.png",
@@ -272,8 +280,8 @@
     "width": 160
   },
   "164988": {
-    "source": "https://www.bu.edu/home/img/apple-touch-icon-precomposed.png",
-    "width": 57
+    "source": "https://www.bu.edu/apple-touch-icon.png",
+    "width": 160
   },
   "166027": {
     "source": "https://www.harvard.edu/wp-content/uploads/2020/10/cropped-logo-branding-compressed.png?w=180",
@@ -319,6 +327,10 @@
     "source": "https://umich.edu/favicon.ico",
     "width": 32
   },
+  "171100": {
+    "source": "https://admissions.msu.edu/apple-icon.png?apple-icon.268_3mccw0r2t.png",
+    "width": 160
+  },
   "171128": {
     "source": "https://www.mtu.edu/apple-touch-icon-180.png",
     "width": 160
@@ -340,8 +352,8 @@
     "width": 16
   },
   "178396": {
-    "source": "https://missouri.edu/themes/contrib/miz_d8_theme_base/images/favicons/favicon.ico",
-    "width": 32
+    "source": "https://admissions.missouri.edu/wp-content/themes/miz-hybrid-base/assets/images/favicons/apple-touch-icon.png",
+    "width": 152
   },
   "179159": {
     "source": "https://www.slu.edu/ico/apple-touch-icon.png",
@@ -432,16 +444,16 @@
     "width": 160
   },
   "196079": {
-    "source": "https://binghamton.edu/favicon.ico",
-    "width": 16
+    "source": "https://www.binghamton.edu/apple-touch-icon.png",
+    "width": 152
   },
   "196097": {
     "source": "https://www.stonybrook.edu/commcms/_resources/favicon/apple-touch-icon.png",
     "width": 144
   },
   "196103": {
-    "source": "https://www.esf.edu/favicon.ico",
-    "width": 16
+    "source": "https://www.esf.edu/apple-touch-icon.png",
+    "width": 144
   },
   "196413": {
     "source": "https://assets.cdn.syr.edu/common/imgs/apple-touch-icon.png",
@@ -457,6 +469,10 @@
   },
   "199139": {
     "source": "https://www.charlotte.edu/wp-content/uploads/2024/12/cropped-All-in-C-1-180x180.png",
+    "width": 160
+  },
+  "199193": {
+    "source": "https://cdn.ncsu.edu/brand-assets/favicons/apple-touch-icon.png",
     "width": 160
   },
   "199218": {
@@ -480,32 +496,32 @@
     "width": 160
   },
   "204796": {
-    "source": "https://osu.edu/favicon.ico",
-    "width": 16
+    "source": "https://www.osu.edu/apple-touch-icon.png",
+    "width": 160
   },
   "206622": {
     "source": "https://webcdn.xavier.edu/images/favicons/apple-touch-icon.png",
     "width": 160
   },
   "207500": {
-    "source": "https://www.ou.edu/favicon.ico",
-    "width": 48
+    "source": "https://www.ou.edu/apple-touch-icon.png",
+    "width": 160
   },
   "207971": {
-    "source": "https://utulsa.edu/favicon.ico",
-    "width": 80
+    "source": "https://www.utulsa.edu/favicon.ico",
+    "width": 160
   },
   "208822": {
     "source": "https://www.georgefox.edu/apple-touch-icon.png",
     "width": 160
   },
   "209542": {
-    "source": "https://oregonstate.edu/themes/custom/madrone_homepage/favicon.ico",
-    "width": 96
+    "source": "https://www.oregonstate.edu/apple-touch-icon.png",
+    "width": 160
   },
   "209551": {
-    "source": "https://www.uoregon.edu/favicon.ico",
-    "width": 48
+    "source": "https://www.uoregon.edu/apple-touch-icon.png",
+    "width": 160
   },
   "209612": {
     "source": "https://www.pacificu.edu/sites/default/files/favicon.png",
@@ -520,8 +536,8 @@
     "width": 48
   },
   "212054": {
-    "source": "https://drexel.edu/~/media/Drexel/Project/Standard/FavIcon.ico",
-    "width": 16
+    "source": "https://admissions.drexel.edu/favicon.ico",
+    "width": 64
   },
   "212106": {
     "source": "https://templates.duq.edu/_resources/assets/favicons/apple-touch-icon.png",
@@ -536,8 +552,8 @@
     "width": 160
   },
   "215293": {
-    "source": "https://www.pitt.edu/themes/custom/pitt_25_edu/favicon.ico",
-    "width": 48
+    "source": "https://admissions.pitt.edu/wp-content/uploads/2026/08/cropped-favicon-512x512-1-192x192.png",
+    "width": 160
   },
   "216366": {
     "source": "https://www.jefferson.edu/etc.clientlibs/academic/clientlibs/core-resources/resources/apple-touch-icon-180x180.png",
@@ -560,8 +576,8 @@
     "width": 16
   },
   "218663": {
-    "source": "https://www.sc.edu/favicon.ico",
-    "width": 48
+    "source": "https://www.sc.edu/apple-touch-icon.png",
+    "width": 160
   },
   "219709": {
     "source": "https://www.belmont.edu/_assets/favicon/apple-touch-icon.png",
@@ -629,11 +645,11 @@
   },
   "232423": {
     "source": "https://www.jmu.edu/favicon.ico",
-    "width": 80
+    "width": 96
   },
   "233921": {
-    "source": "https://www.vt.edu/favicon.ico",
-    "width": 48
+    "source": "https://admissions.vt.edu/apple-touch-icon.png",
+    "width": 160
   },
   "234076": {
     "source": "https://www.virginia.edu/assets/images/favicon.ico",
@@ -644,16 +660,16 @@
     "width": 160
   },
   "236948": {
-    "source": "https://washington.edu/favicon.ico",
-    "width": 16
+    "source": "https://www.washington.edu/apple-touch-icon.png",
+    "width": 57
   },
   "239105": {
     "source": "https://marquette.edu/favicon.ico",
     "width": 16
   },
   "240444": {
-    "source": "https://www.wisc.edu/favicon.ico",
-    "width": 32
+    "source": "https://admissions.wisc.edu/wp-content/themes/uw-theme-gutenberg/assets/images/apple-touch-icon.png",
+    "width": 160
   },
   "243744": {
     "source": "https://www.stanford.edu/favicon.ico",
@@ -662,6 +678,10 @@
   "243780": {
     "source": "https://www.purdue.edu/home/wp-content/mu-plugins/boilerup-wp/favicon/apple-icon-120x120.png",
     "width": 120
+  },
+  "445188": {
+    "source": "https://www.ucmerced.edu/themes/custom/ucm_base/favicon.ico",
+    "width": 48
   },
   "agnes-scott-college": {
     "source": "https://www.agnesscott.edu/favicon.ico",

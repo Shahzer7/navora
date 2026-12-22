@@ -2,13 +2,13 @@
   "id": "223232",
   "name": "Baylor University",
   "state": "TX",
-  "mascot": null,
+  "mascot": "Baylor Bear",
   "application": "ED I 11/01/2026 · EA I 11/1/2026 · RD / rolling 02/01/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": null,
+  "internationalAdmission": "Fall 2025 · 49.59% (1,762 of 3,553, international address at application)",
+  "funding": "Admitted international first-year students receive automatic merit consideration.",
+  "averageAid": "2025–2026 CDS H6 · $36,455 average institutional aid across 340 aided nonresident undergraduates.",
+  "english": "TOEFL iBT 4 (legacy 80), IELTS 6.5, DET 110 or PTE 60. Lower scores may receive individual review.",
   "sources": [
     [
       "University",
@@ -17,6 +17,26 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?223232"
+    ],
+    [
+      "CDS C1",
+      "https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf#page=10"
+    ],
+    [
+      "CDS H6",
+      "https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf#page=32"
+    ],
+    [
+      "International funding",
+      "https://admissions.web.baylor.edu/admission/international/financial-assistance-international-students"
+    ],
+    [
+      "Mascot",
+      "https://magazine.web.baylor.edu/news/story/2024/icons-and-traditions"
+    ],
+    [
+      "English proficiency",
+      "https://admissions.web.baylor.edu/admission/international/application-process-international-students"
     ],
     [
       "Common App",

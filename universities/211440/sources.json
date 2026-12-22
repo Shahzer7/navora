@@ -2,13 +2,13 @@
   "id": "211440",
   "name": "Carnegie Mellon University",
   "state": "PA",
-  "mascot": null,
+  "mascot": "Scotty the Scottish Terrier",
   "application": "ED I 11/02/2026 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Carnegie Mellon does not offer financial aid to international students.",
   "averageAid": null,
-  "english": null,
+  "english": "Minimums include TOEFL iBT 5 (legacy 102), IELTS Academic 7.5, Duolingo 135 or Cambridge 191. Check individual section guidance.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?211440"
+    ],
+    [
+      "Mascot",
+      "https://www.cmu.edu/admission/campus-experience/traditions"
+    ],
+    [
+      "International funding",
+      "https://www.cmu.edu/admission/admission/international-applicants"
     ],
     [
       "Common App",

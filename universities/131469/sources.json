@@ -2,13 +2,13 @@
   "id": "131469",
   "name": "George Washington University",
   "state": "DC",
-  "mascot": null,
+  "mascot": "George",
   "application": "ED I 11/1/2026 · ED II 1/5/2027 · RD / rolling 01/05/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
+  "internationalAdmission": "Fall 2025 · 36.28% (1,380 of 3,804, international address at application)",
+  "funding": "Automatic merit consideration is available. International applicants are ineligible for need-based assistance.",
+  "averageAid": "2025–2026 CDS H6 · $39,344 average institutional aid across 157 aided nonresident undergraduates.",
+  "english": "First-year English for Academic Purposes coursework may be waived with TOEFL 5 (legacy 100), IELTS 7.5 or DET 130. These are coursework waiver scores. Confirm admission requirements separately.",
   "sources": [
     [
       "University",
@@ -17,6 +17,26 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?131469"
+    ],
+    [
+      "CDS C1",
+      "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf#page=14"
+    ],
+    [
+      "CDS H6",
+      "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf#page=35"
+    ],
+    [
+      "International funding",
+      "https://undergraduate.admissions.gwu.edu/apply/international-applicants?utm_s%250D%250Aource=gwtodayemail"
+    ],
+    [
+      "Mascot",
+      "https://moniker.gwu.edu/faq"
+    ],
+    [
+      "English proficiency",
+      "https://undergraduate.admissions.gwu.edu/apply/international-applicants"
     ],
     [
       "Common App",

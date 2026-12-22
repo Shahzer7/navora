@@ -2,13 +2,13 @@
   "id": "195030",
   "name": "University of Rochester",
   "state": "NY",
-  "mascot": null,
+  "mascot": "Rocky the Yellowjacket",
   "application": "ED I 11/01/2026 · ED II 1/5/2027 · RD / rolling 01/05/2027",
   "timing": null,
-  "internationalAdmission": null,
+  "internationalAdmission": "Fall 2025 · 18.17% (1,453 of 7,998, international address at application)",
   "funding": null,
-  "averageAid": null,
-  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
+  "averageAid": "2025–2026 CDS H6 · $40,057 average institutional aid across 510 aided nonresident undergraduates.",
+  "english": "Rochester accepts TOEFL, IELTS and Duolingo. Scores from multiple exam types may be submitted.",
   "sources": [
     [
       "University",
@@ -17,6 +17,22 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?195030"
+    ],
+    [
+      "CDS C1",
+      "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf#page=6"
+    ],
+    [
+      "CDS H6",
+      "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf#page=21"
+    ],
+    [
+      "Mascot",
+      "https://www.rochester.edu/about/symbols.html"
+    ],
+    [
+      "English proficiency",
+      "https://admissions.rochester.edu/applying/international-students/"
     ],
     [
       "Common App",

@@ -6,9 +6,9 @@
   "application": "ED I 11/02/2026 · ED II 1/5/2027 · RD / rolling 01/05/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "International first-year applicants can compete for merit scholarships based on academic achievement.",
   "averageAid": null,
-  "english": null,
+  "english": "IELTS 7 meets the English requirement. Competitive results include TOEFL 5 (legacy 90–100 with 20 per section) or DET 125–135.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?164988"
+    ],
+    [
+      "International funding",
+      "https://www.bu.edu/finaid/undergraduate-students/international/"
+    ],
+    [
+      "English proficiency",
+      "https://www.bu.edu/admissions/apply/international/"
     ],
     [
       "Common App",

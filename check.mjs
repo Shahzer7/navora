@@ -353,3 +353,18 @@ for(const u of universities){
 }
 for(const c of colleges)assert.ok(readUniversityFile(new URL(directory+'marks/'+c.id+'.webp',import.meta.url)).length);
 console.log('Passed Booboo follow-ups, unknown data handling and campus icon checks.');
+
+for(const u of universities){
+ const evidence=JSON.parse(readUniversityFile(new URL(directory+'universities/'+u.UNITID+'/sources.json',import.meta.url)));
+ if(evidence.averageAid){
+  assert.ok(evidence.sources.some(([label])=>label==='CDS H6'),u.INSTNM);
+  assert.match(evidence.averageAid,/\d{4}–\d{4} CDS H6/);
+ }
+ const counts=evidence.internationalAdmission?.match(/([\d.]+)% \(([\d,]+) of ([\d,]+)/);
+ if(counts){
+  const [,reported,n,d]=counts;
+  assert.equal((100*Number(n.replaceAll(',',''))/Number(d.replaceAll(',',''))).toFixed(2),reported,u.INSTNM);
+  assert.ok(evidence.sources.some(([label])=>label==='CDS C1'),u.INSTNM);
+ }
+}
+console.log('Passed international admission arithmetic and CDS source checks.');

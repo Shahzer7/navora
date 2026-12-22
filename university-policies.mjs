@@ -298,10 +298,15 @@ export const policies={
       [
         "Mascot",
         "https://www.fuqua.duke.edu/documents/duke-university-logo-sheet.pdf#page=1"
+      ],
+      [
+        "English proficiency",
+        "https://admissions.duke.edu/first-year-applicants/"
       ]
     ],
     "funding": "Request aid when applying as a first-year student. International students admitted without requesting aid cannot apply later.",
-    "mascot": "Blue Devil"
+    "mascot": "Blue Devil",
+    "english": "Testing is recommended for applicable students. Expected scores include TOEFL 5 (legacy 100), IELTS 7 or DET 130."
   },
   "147767": {
     "sources": [
@@ -326,10 +331,15 @@ export const policies={
       [
         "Mascot",
         "https://admission.brown.edu/explore/brown-admission-numbers"
+      ],
+      [
+        "English proficiency",
+        "https://admission.brown.edu/international/english-proficiency"
       ]
     ],
     "funding": "Apply for aid when applying for admission. Brown meets demonstrated need for admitted aid applicants.",
-    "mascot": "Bruno the Bear"
+    "mascot": "Bruno the Bear",
+    "english": "Testing is strongly recommended where applicable. Typical minimums • TOEFL 5.5 (legacy 105), IELTS 8 or DET 130."
   },
   "182670": {
     "sources": [
@@ -351,9 +361,14 @@ export const policies={
       [
         "Funding",
         "https://financialaid.rice.edu/apply-aid/international-students"
+      ],
+      [
+        "English proficiency",
+        "https://admission.rice.edu/apply/first-year-international-applicants"
       ]
     ],
-    "funding": "Selected international aid recipients receive institutional grants covering demonstrated need."
+    "funding": "Selected international aid recipients receive institutional grants covering demonstrated need.",
+    "english": "Two years of full-time English-language study before applying can satisfy the requirement. Test minimums include TOEFL 5 (legacy 100), IELTS Academic 7 or DET 130."
   },
   "190415": {
     "sources": [
@@ -372,12 +387,17 @@ export const policies={
       [
         "CDS C1",
         "https://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf#page=14"
+      ],
+      [
+        "English proficiency",
+        "https://admissions.cornell.edu/resources/submit-english-language-proficiency"
       ]
     ],
     "funding": "Aid for eligible international undergraduates can combine grants with other funding to meet assessed need.",
     "mascot": "Touchdown the Bear",
     "aid": "2025–2026 CDS H6 · $88,263 average institutional aid across 318 aided nonresident undergraduates.",
-    "rate": "Fall 2025 · 3.58% (664 of 18,566, international address at application)"
+    "rate": "Fall 2025 · 3.58% (664 of 18,566, international address at application)",
+    "english": "Competitive scores • IELTS Academic 7.5 or DET 130. TOEFL minimum 5 (legacy 100), recommended 5.5 on the new scale."
   },
   "215062": {
     "sources": [
@@ -417,10 +437,20 @@ export const policies={
       [
         "Mascot",
         "https://admissions.tufts.edu/discover-tufts/tufts-traditions/"
+      ],
+      [
+        "CDS C1",
+        "https://provost.tufts.edu/institutionalresearch/wp-content/uploads/sites/5/CDS_2024-2025-1.pdf#page=9"
+      ],
+      [
+        "CDS H6",
+        "https://provost.tufts.edu/institutionalresearch/wp-content/uploads/sites/5/CDS_2024-2025-1.pdf#page=26"
       ]
     ],
     "funding": "Declare your intent to apply for aid on the admission application.",
-    "mascot": "Jumbo the Elephant"
+    "mascot": "Jumbo the Elephant",
+    "rate": "Fall 2024 · 6.26% (584 of 9,336, international address at application)",
+    "aid": "2024–2025 CDS H6 · $80,079 average institutional aid across 231 aided nonresident undergraduates."
   },
   "221999": {
     "sources": [
@@ -478,12 +508,38 @@ export const policies={
     "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
   },
   "216597": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "Mascot",
+        "https://www.villanova.edu/university/comm-marketing/guidelines/brand-platform/editorial-style-guidelines.html"
+      ],
+      [
+        "International funding",
+        "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html"
+      ],
+      [
+        "English proficiency",
+        "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html"
+      ]
+    ],
+    "english": "Villanova lists TOEFL iBT, IELTS and Duolingo. Confirm score requirements and exemptions before testing.",
+    "mascot": "Will D. Cat",
+    "funding": "International applicants may be considered for merit scholarships through Undergraduate Admission."
   },
   "199847": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "Mascot",
+        "https://traditions.campuslife.wfu.edu/mascot/"
+      ],
+      [
+        "International funding",
+        "https://admissions.wfu.edu/become-a-deacon/international/"
+      ]
+    ],
+    "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
+    "mascot": "Demon Deacon",
+    "funding": "International applicants can compete for merit awards. Prepare documentation of your financial support."
   },
   "240444": {
     "sources": [],
@@ -494,8 +550,19 @@ export const policies={
     "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
   },
   "139959": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "CDS C1",
+        "https://oir.uga.edu/wp-content/uploads/UGA_CDS_2024-2025.pdf#page=14"
+      ],
+      [
+        "Mascot",
+        "https://brand.uga.edu/writing-style/styleguide/hairy_dawg/"
+      ]
+    ],
+    "english": "Common App lists these options for international applicants whose primary language is not English • IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
+    "rate": "Fall 2024 · 20.90% (268 of 1,282, international address at application)",
+    "mascot": "Hairy Dawg (costumed mascot)"
   },
   "231624": {
     "sources": [],
@@ -530,12 +597,57 @@ export const policies={
     "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
   },
   "195030": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "CDS C1",
+        "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf#page=6"
+      ],
+      [
+        "CDS H6",
+        "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf#page=21"
+      ],
+      [
+        "Mascot",
+        "https://www.rochester.edu/about/symbols.html"
+      ],
+      [
+        "English proficiency",
+        "https://admissions.rochester.edu/applying/international-students/"
+      ]
+    ],
+    "english": "Rochester accepts TOEFL, IELTS and Duolingo. Scores from multiple exam types may be submitted.",
+    "rate": "Fall 2025 · 18.17% (1,453 of 7,998, international address at application)",
+    "aid": "2025–2026 CDS H6 · $40,057 average institutional aid across 510 aided nonresident undergraduates.",
+    "mascot": "Rocky the Yellowjacket"
   },
   "131469": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "CDS C1",
+        "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf#page=14"
+      ],
+      [
+        "CDS H6",
+        "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf#page=35"
+      ],
+      [
+        "International funding",
+        "https://undergraduate.admissions.gwu.edu/apply/international-applicants?utm_s%250D%250Aource=gwtodayemail"
+      ],
+      [
+        "Mascot",
+        "https://moniker.gwu.edu/faq"
+      ],
+      [
+        "English proficiency",
+        "https://undergraduate.admissions.gwu.edu/apply/international-applicants"
+      ]
+    ],
+    "english": "First-year English for Academic Purposes coursework may be waived with TOEFL 5 (legacy 100), IELTS 7.5 or DET 130. These are coursework waiver scores. Confirm admission requirements separately.",
+    "rate": "Fall 2025 · 36.28% (1,380 of 3,804, international address at application)",
+    "aid": "2025–2026 CDS H6 · $39,344 average institutional aid across 157 aided nonresident undergraduates.",
+    "funding": "Automatic merit consideration is available. International applicants are ineligible for need-based assistance.",
+    "mascot": "George"
   },
   "100858": {
     "sources": [],
@@ -558,8 +670,29 @@ export const policies={
     "english": "Common App lists these options for international applicants whose primary language is not English • IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
   },
   "212054": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "CDS C1",
+        "https://drexel.edu/institutionalresearch/~/media/Drexel/Provost-Group/InstitutionalResearch/Documents/Factbook/CDS_2025-2026.pdf#page=10"
+      ],
+      [
+        "CDS H6",
+        "https://drexel.edu/institutionalresearch/~/media/Drexel/Provost-Group/InstitutionalResearch/Documents/Factbook/CDS_2025-2026.pdf#page=31"
+      ],
+      [
+        "International funding",
+        "https://drexel.edu/admissions/apply/undergrad-instructions/international-instructions/faq"
+      ],
+      [
+        "Mascot",
+        "https://drexel.edu/moment/activities"
+      ]
+    ],
+    "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
+    "rate": "Fall 2025 · 57.43% (5,084 of 8,852, international address at application)",
+    "aid": "2025–2026 CDS H6 · $32,937 average institutional aid across 1,038 aided nonresident undergraduates.",
+    "funding": "Automatic merit consideration. Submit the CSS Profile by the applicable deadline for need-based aid.",
+    "mascot": "Mario the Magnificent"
   },
   "133951": {
     "sources": [],
@@ -664,5 +797,280 @@ export const policies={
   "193654": {
     "sources": [],
     "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions."
+  },
+  "139658": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf#page=8"
+      ],
+      [
+        "CDS H6",
+        "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf#page=27"
+      ],
+      [
+        "Mascot",
+        "https://news.emory.edu/stories/2018/04/dooleys-week-celebrates-emory-campus-spirit"
+      ],
+      [
+        "International funding",
+        "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+      ],
+      [
+        "English proficiency",
+        "https://apply.emory.edu/apply/international"
+      ]
+    ],
+    "rate": "Fall 2025 · 6.26% (576 of 9,207, international address at application)",
+    "aid": "2025–2026 CDS H6 · $62,950 average institutional aid across 101 aided nonresident undergraduates.",
+    "mascot": "Dooley (unofficial)",
+    "funding": "International students may compete for merit awards through Emory University Scholar Programs. Need-based aid is limited.",
+    "english": "English testing options include TOEFL, IELTS and Duolingo. An interview does not replace testing."
+  },
+  "123961": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf#page=9"
+      ],
+      [
+        "CDS H6",
+        "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf#page=27"
+      ],
+      [
+        "Mascot",
+        "https://admission.usc.edu/prospective-students/live-learn-belong/find-your-people/"
+      ],
+      [
+        "International funding",
+        "https://admission.usc.edu/prospective-students/how-to-apply/international-students/"
+      ]
+    ],
+    "rate": "Fall 2025 · 13.69% (2,275 of 16,615, international address at application)",
+    "aid": "2025–2026 CDS H6 · $27,577 average institutional aid across 931 aided nonresident undergraduates.",
+    "mascot": "Traveler",
+    "funding": "Apply by the scholarship deadline for USC merit consideration. These awards are independent of financial need.",
+    "english": "Recommended TOEFL 5 with 4 per section (legacy 100 with 20 per section) or IELTS 7. If approved exams are inaccessible, DET 130 is an alternative. DET-only admits must take USC’s International Student Exam."
+  },
+  "179867": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://washu.edu/app/uploads/2025/06/2024-2025-WashU-CDS.pdf#page=7"
+      ],
+      [
+        "CDS H6",
+        "https://washu.edu/app/uploads/2025/06/2024-2025-WashU-CDS.pdf#page=28"
+      ],
+      [
+        "Mascot",
+        "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
+      ],
+      [
+        "International funding",
+        "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
+      ],
+      [
+        "English proficiency",
+        "https://admissions.washu.edu/how-to-apply/english-testing-requirements/"
+      ]
+    ],
+    "rate": "Fall 2024 · 6.80% (501 of 7,369, international address at application)",
+    "aid": "2024–2025 CDS H6 · $68,438 average institutional aid across 33 aided nonresident undergraduates.",
+    "mascot": "Forest the Bear",
+    "funding": "Indicate your intent to request need-based aid on your application. Check your WashU Pathway for forms.",
+    "english": "Competitive scores • TOEFL 5 (legacy 100), IELTS Academic 7 or Duolingo 130. Review the exemption criteria before requesting a waiver."
+  },
+  "167358": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://uds.northeastern.edu/wp-content/uploads/2026/03/CDS-2024-25.pdf#page=7"
+      ],
+      [
+        "CDS H6",
+        "https://uds.northeastern.edu/wp-content/uploads/2026/03/CDS-2024-25.pdf#page=21"
+      ],
+      [
+        "Mascot",
+        "https://international.northeastern.edu/ogs/wp-content/uploads/sites/2/2024/09/OGS-Pre-Arrival-Handbook.pdf#page=4"
+      ],
+      [
+        "International funding",
+        "https://studentfinance.northeastern.edu/applying-for-aid/international-students/"
+      ]
+    ],
+    "rate": "Fall 2024 · 3.81% (671 of 17,616, international address at application)",
+    "aid": "2024–2025 CDS H6 · $24,539 average institutional aid across 368 aided nonresident undergraduates.",
+    "mascot": "Paws the Husky",
+    "funding": "International students can compete for merit scholarships. University need-based aid is unavailable."
+  },
+  "168421": {
+    "sources": [
+      [
+        "CDS H6",
+        "https://www.wpi.edu/sites/default/files/2024-03/WPI_CDS_2023-2024_3-28-24.pdf#page=27"
+      ],
+      [
+        "Mascot",
+        "https://www.wpi.edu/student-experience/community/traditions"
+      ],
+      [
+        "International funding",
+        "https://www.wpi.edu/admissions/tuition-aid/applying-for-aid/international-students"
+      ],
+      [
+        "English proficiency",
+        "https://www.wpi.edu/admissions/undergraduate/apply/international-students"
+      ]
+    ],
+    "aid": "2023–2024 CDS H6 · $22,876 average institutional aid across 339 aided nonresident undergraduates.",
+    "mascot": "Gompei the Goat",
+    "funding": "Competitive academic merit awards are available. Check the separate IB diploma scholarship criteria.",
+    "english": "Recommended • TOEFL 4.5 (legacy 90 with 20 per section), IELTS 7 with no band below 6.5, or DET 125."
+  },
+  "211440": {
+    "sources": [
+      [
+        "Mascot",
+        "https://www.cmu.edu/admission/campus-experience/traditions"
+      ],
+      [
+        "International funding",
+        "https://www.cmu.edu/admission/admission/international-applicants"
+      ]
+    ],
+    "mascot": "Scotty the Scottish Terrier",
+    "funding": "Carnegie Mellon does not offer financial aid to international students.",
+    "english": "Minimums include TOEFL iBT 5 (legacy 102), IELTS Academic 7.5, Duolingo 135 or Cambridge 191. Check individual section guidance."
+  },
+  "162928": {
+    "sources": [
+      [
+        "Mascot",
+        "https://brand.jhu.edu/visual-identity/university-marks/"
+      ],
+      [
+        "International funding",
+        "https://apply.jhu.edu/tuition-aid/common-financial-aid-questions/"
+      ]
+    ],
+    "mascot": "Jay the Blue Jay",
+    "funding": "Request financial aid as a first-year applicant. If no scholarship is offered for the first year, later scholarship support is unavailable."
+  },
+  "164988": {
+    "sources": [
+      [
+        "International funding",
+        "https://www.bu.edu/finaid/undergraduate-students/international/"
+      ],
+      [
+        "English proficiency",
+        "https://www.bu.edu/admissions/apply/international/"
+      ]
+    ],
+    "funding": "International first-year applicants can compete for merit scholarships based on academic achievement.",
+    "english": "IELTS 7 meets the English requirement. Competitive results include TOEFL 5 (legacy 90–100 with 20 per section) or DET 125–135."
+  },
+  "164924": {
+    "sources": [
+      [
+        "English proficiency",
+        "https://www.bc.edu/bc-web/admission/apply/international.html"
+      ]
+    ],
+    "english": "Recommended minimums • TOEFL 5 (legacy 100), IELTS 7.5 or DET 130."
+  },
+  "213543": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://data.lehigh.edu/sites/data.lehigh.edu/files/1302026-CDS-2025-2026-FINAL.pdf#page=8"
+      ],
+      [
+        "International funding",
+        "https://www2.lehigh.edu/admissions/international-students"
+      ]
+    ],
+    "rate": "Fall 2025 · 4.21% (176 of 4,182, international address at application)",
+    "funding": "International aid is limited. Merit consideration is automatic, with awards ranging from $5,000 to full tuition.",
+    "english": "TOEFL and IELTS are preferred. If unavailable, Lehigh considers the TOEFL iBT Home Edition and Duolingo."
+  },
+  "131159": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://www.american.edu/provost/oira/upload/cds-pdf-2025-2026_pdf_american-university_web_final_04-23-26.pdf#page=12"
+      ],
+      [
+        "International funding",
+        "https://american.edu/student-affairs/isss/scholarships-for-international-students.cfm"
+      ],
+      [
+        "Mascot",
+        "https://www.american.edu/magazine/article/fowl-play-american-university-eagles.cfm"
+      ]
+    ],
+    "rate": "Fall 2025 · 50.50% (655 of 1,297, international address at application)",
+    "funding": "First-year applicants receive automatic consideration for eligible merit awards.",
+    "mascot": "Clawed"
+  },
+  "201645": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf#page=8"
+      ],
+      [
+        "CDS H6",
+        "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf#page=25"
+      ],
+      [
+        "International funding",
+        "https://case.edu/admission/cost-and-aid/scholarships"
+      ],
+      [
+        "Mascot",
+        "https://case.edu/news/celebrating-spartie-look-back-our-mascots-history-ahead-his-birthday-celebration-weekend"
+      ],
+      [
+        "English proficiency",
+        "https://case.edu/admission/apply/international-applicants"
+      ]
+    ],
+    "rate": "Fall 2025 · 21.24% (2,360 of 11,112, international address at application)",
+    "aid": "2025–2026 CDS H6 · $43,200 average institutional aid across 275 aided nonresident undergraduates.",
+    "funding": "First-year applicants receive automatic merit consideration. Additional awards require separate applications.",
+    "mascot": "Spartie",
+    "english": "TOEFL iBT 4.5 (legacy 90), IELTS 7, Duolingo 115 or PTE Academic 61."
+  },
+  "223232": {
+    "sources": [
+      [
+        "CDS C1",
+        "https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf#page=10"
+      ],
+      [
+        "CDS H6",
+        "https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf#page=32"
+      ],
+      [
+        "International funding",
+        "https://admissions.web.baylor.edu/admission/international/financial-assistance-international-students"
+      ],
+      [
+        "Mascot",
+        "https://magazine.web.baylor.edu/news/story/2024/icons-and-traditions"
+      ],
+      [
+        "English proficiency",
+        "https://admissions.web.baylor.edu/admission/international/application-process-international-students"
+      ]
+    ],
+    "rate": "Fall 2025 · 49.59% (1,762 of 3,553, international address at application)",
+    "aid": "2025–2026 CDS H6 · $36,455 average institutional aid across 340 aided nonresident undergraduates.",
+    "funding": "Admitted international first-year students receive automatic merit consideration.",
+    "mascot": "Baylor Bear",
+    "english": "TOEFL iBT 4 (legacy 80), IELTS 6.5, DET 110 or PTE 60. Lower scores may receive individual review."
   }
 };

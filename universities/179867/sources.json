@@ -2,13 +2,13 @@
   "id": "179867",
   "name": "Washington University in St Louis",
   "state": "MO",
-  "mascot": null,
+  "mascot": "Forest the Bear",
   "application": "ED I 11/02/2026 · ED II 1/4/2027 · EA I 11/2/2026 · RD / rolling 01/04/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": null,
+  "internationalAdmission": "Fall 2024 · 6.80% (501 of 7,369, international address at application)",
+  "funding": "Indicate your intent to request need-based aid on your application. Check your WashU Pathway for forms.",
+  "averageAid": "2024–2025 CDS H6 · $68,438 average institutional aid across 33 aided nonresident undergraduates.",
+  "english": "Competitive scores • TOEFL 5 (legacy 100), IELTS Academic 7 or Duolingo 130. Review the exemption criteria before requesting a waiver.",
   "sources": [
     [
       "University",
@@ -17,6 +17,26 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?179867"
+    ],
+    [
+      "CDS C1",
+      "https://washu.edu/app/uploads/2025/06/2024-2025-WashU-CDS.pdf#page=7"
+    ],
+    [
+      "CDS H6",
+      "https://washu.edu/app/uploads/2025/06/2024-2025-WashU-CDS.pdf#page=28"
+    ],
+    [
+      "Mascot",
+      "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
+    ],
+    [
+      "International funding",
+      "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
+    ],
+    [
+      "English proficiency",
+      "https://admissions.washu.edu/how-to-apply/english-testing-requirements/"
     ],
     [
       "Common App",

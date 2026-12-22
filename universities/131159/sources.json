@@ -2,11 +2,11 @@
   "id": "131159",
   "name": "American University",
   "state": "DC",
-  "mascot": null,
+  "mascot": "Clawed",
   "application": "ED I 11/01/2026 · ED II 1/15/2027 · EA I 11/1/2026 · RD / rolling 01/15/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
+  "internationalAdmission": "Fall 2025 · 50.50% (655 of 1,297, international address at application)",
+  "funding": "First-year applicants receive automatic consideration for eligible merit awards.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -17,6 +17,18 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?131159"
+    ],
+    [
+      "CDS C1",
+      "https://www.american.edu/provost/oira/upload/cds-pdf-2025-2026_pdf_american-university_web_final_04-23-26.pdf#page=12"
+    ],
+    [
+      "International funding",
+      "https://american.edu/student-affairs/isss/scholarships-for-international-students.cfm"
+    ],
+    [
+      "Mascot",
+      "https://www.american.edu/magazine/article/fowl-play-american-university-eagles.cfm"
     ],
     [
       "Common App",

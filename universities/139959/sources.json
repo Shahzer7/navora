@@ -2,10 +2,10 @@
   "id": "139959",
   "name": "University of Georgia",
   "state": "GA",
-  "mascot": null,
+  "mascot": "Hairy Dawg (costumed mascot)",
   "application": "EA I 10/15/2026 · RD / rolling 01/01/2027",
   "timing": null,
-  "internationalAdmission": null,
+  "internationalAdmission": "Fall 2024 · 20.90% (268 of 1,282, international address at application)",
   "funding": null,
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?139959"
+    ],
+    [
+      "CDS C1",
+      "https://oir.uga.edu/wp-content/uploads/UGA_CDS_2024-2025.pdf#page=14"
+    ],
+    [
+      "Mascot",
+      "https://brand.uga.edu/writing-style/styleguide/hairy_dawg/"
     ],
     [
       "Common App",

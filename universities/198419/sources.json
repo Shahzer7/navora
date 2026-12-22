@@ -8,7 +8,7 @@
   "internationalAdmission": null,
   "funding": "Request aid when applying as a first-year student. International students admitted without requesting aid cannot apply later.",
   "averageAid": null,
-  "english": null,
+  "english": "Testing is recommended for applicable students. Expected scores include TOEFL 5 (legacy 100), IELTS 7 or DET 130.",
   "sources": [
     [
       "University",
@@ -25,6 +25,10 @@
     [
       "Mascot",
       "https://www.fuqua.duke.edu/documents/duke-university-logo-sheet.pdf#page=1"
+    ],
+    [
+      "English proficiency",
+      "https://admissions.duke.edu/first-year-applicants/"
     ],
     [
       "Common App",

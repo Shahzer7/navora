@@ -2,13 +2,13 @@
   "id": "216597",
   "name": "Villanova University",
   "state": "PA",
-  "mascot": null,
+  "mascot": "Will D. Cat",
   "application": "ED I 11/01/2026 · ED II 1/15/2027 · EA I 11/1/2026 · RD / rolling 01/15/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "International applicants may be considered for merit scholarships through Undergraduate Admission.",
   "averageAid": null,
-  "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
+  "english": "Villanova lists TOEFL iBT, IELTS and Duolingo. Confirm score requirements and exemptions before testing.",
   "sources": [
     [
       "University",
@@ -17,6 +17,18 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?216597"
+    ],
+    [
+      "Mascot",
+      "https://www.villanova.edu/university/comm-marketing/guidelines/brand-platform/editorial-style-guidelines.html"
+    ],
+    [
+      "International funding",
+      "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html"
+    ],
+    [
+      "English proficiency",
+      "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html"
     ],
     [
       "Common App",
