@@ -1,0 +1,25 @@
+{
+  "id": "140447",
+  "name": "Mercer University",
+  "state": "GA",
+  "application": "EA I 11/1/2026 · EA II 12/1/2026 · RD / rolling 02/01/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.mercer.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?140447"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=24"
+    ]
+  ]
+}
