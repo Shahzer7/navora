@@ -14,6 +14,8 @@ for p in fitz.open(sys.argv[2]):
   if name and cell(75,110) in ('Coed','Women','Men'):
    rows.setdefault(norm(name),[]).append((name,p.number+1,[cell(x-14,x+14) for x in (126,155,184,213,242,271,336,410,650,705,733)]))
 alias=dict(zip('Columbia University in|Michigan-Ann|Maryland-College|Tulane|Virginia Polytechnic|Pittsburgh-Pittsburgh|Pennsylvania State|Texas A&M University-College|Rutgers University-New|Miami University-Oxford|Missouri-Columbia|University at Buffalo'.split('|'),'Columbia University|University of Michigan|University of Maryland|Tulane University|Virginia Tech|University of Pittsburgh|Penn State|Texas A&M University|Rutgers University|Miami University (Ohio)|University of Missouri|SUNY University at Buffalo'.split('|')))
+campuses=dict(zip('173160 151351 209612 228246 154235 195809 196079 196097 228778 228787 174914 227863'.split(),
+ 'betheluniversitymn versitybloomingtonflags pacificuniversityoregon outhernmethodistunivers stambroseuniversity stjohnsuniversityny unybinghamtonuniversi unystonybrookuniversi euniversityoftexasataus euniversityoftexasatda niversityofstthomasmn ersityofstthomashou'.split()))
 out=[]
 for r in a:
  n=r['INSTNM']
@@ -24,7 +26,8 @@ for r in a:
  if n=='Loyola Marymount University':k='oyolamarymountuniversit'
  rec={f:r[f] for f in 'UNITID INSTNM CITY STABBR INSTURL CONTROL C150_4 ADM_RATE UGDS TUITIONFEE_OUT SATVR25 SATVR50 SATVR75 SATMT25 SATMT50 SATMT75'.split()}
  rec['fields']=[i[4:] for i in r if i.startswith('PCIP') and r[i]!='NA' and float(r[i])>0]
- if len(rows.get(k,[]))==1 and n!='University of St Thomas':
+ k=campuses.get(r['UNITID'],k)
+ if len(rows.get(k,[]))==1:
   name,page,vals=rows[k][0]
   rec.update(member=name,page=page,grid=vals)
  out.append(rec)

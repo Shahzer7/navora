@@ -301,7 +301,7 @@ const universities=JSON.parse((await import('node:fs')).readFileSync(new URL(dir
 assert.equal(new Set(universities.map(u=>u.UNITID)).size,200);
 assert.equal(universities.length,200);
 const linked=universities.filter(u=>u.grid);
-assert.equal(linked.length,165);
+assert.equal(linked.length,177);
 assert.equal(new Set(linked.map(u=>u.member)).size,linked.length);
 for(const [index,u] of universities.entries()){
  assert.ok(+u.ADM_RATE>=0&&+u.ADM_RATE<=1);
@@ -316,4 +316,4 @@ for(const [index,u] of universities.entries()){
   for(const date of u.grid.slice(0,6))assert.match(date,/^(?:Rolling|\d{1,2}\/\d{1,2}\/202[67])?$/);
  }
 }
-console.log('Passed 200 university records and 165 Common App grid checks.');
+console.log('Passed 200 university records and 177 Common App grid checks.');

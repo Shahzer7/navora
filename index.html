@@ -15,13 +15,13 @@
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=live2">
-  <script type="module" src="app.mjs?v=booboo5"></script>
+  <script type="module" src="app.mjs?v=booboo6"></script>
 <link rel="stylesheet" href="logos-0.css?v=explore1"><link rel="stylesheet" href="account.css?v=sync1">
 
-<link rel="modulepreload" href="booboo-chat.mjs?v=5">
+<link rel="modulepreload" href="booboo-chat.mjs?v=6">
 <link rel="modulepreload" href="booboo.mjs?v=5">
-<link rel="stylesheet" href="booboo.css?v=5">
-<script type="module" src="universities.mjs?v=1"></script>
+<link rel="stylesheet" href="booboo.css?v=6">
+<script type="module" src="universities.mjs?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -41,15 +41,21 @@
     </div>
     <section id="uni" hidden>
       <h1>US <em>universities</em></h1>
-      <details><summary>How we chose the 200</summary>
+      <details><summary>Navora rank · Six-year graduation rate · College Scorecard</summary>
        <p>Ordered by six-year graduation rate for first-time, full-time students, with alphabetical ties. Includes public and nonprofit doctoral institutions in the states and DC with reported admission and completion rates. This is Navora’s own ordering.</p>
        <p><a href="https://collegescorecard.ed.gov/data/">College Scorecard</a> · November 2026 release. Reporting years vary. Degree fields reflect past awards. Tuition excludes living costs.</p>
-       <p><a href="https://content.commonapp.org/Files/ReqGrid.pdf">Common App</a> · December 4, 2026. First-year dates (month/day/year), fees and selected requirements matched for 165 schools. Confirm program exceptions. Funding, tracker and SAT &amp; aid tabs currently cover liberal arts colleges.</p>
+       <p><a href="https://content.commonapp.org/Files/ReqGrid.pdf">Common App</a> · December 4, 2026. First-year dates (month/day/year), fees and selected requirements matched for 177 schools. Confirm program exceptions. Funding, tracker and SAT &amp; aid tabs currently cover liberal arts colleges.</p>
       </details>
       <div class="uni-tools">
        <input type="search" id="uni-search" aria-label="Search universities" placeholder="University, city, state or field">
        <select id="uni-round" aria-label="University round"><option value="">All rounds</option><option value="0">ED I</option><option value="1">ED II</option><option value="2">EA I</option><option value="3">EA II</option><option value="4">REA</option><option value="5">RD / rolling</option></select>
        <select id="uni-sort" aria-label="Sort universities"><option value="">Graduation rate</option><option value="price">Lowest tuition</option></select>
+       <select id="uni-state" aria-label="State"><option value="">All states</option></select>
+       <select id="uni-field" aria-label="Degree field"><option value="">All fields</option></select>
+       <select id="uni-type" aria-label="Institution type"><option value="">Public &amp; private</option><option value="1">Public</option><option value="2">Private</option></select>
+       <select id="uni-limit" aria-label="Navora rank"><option value="200">Top 200</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="100">Top 100</option></select>
+       <select id="uni-cap" aria-label="Out-of-state tuition and fees"><option value="">Any tuition</option><option value="25000">Up to $25,000</option><option value="40000">Up to $40,000</option><option value="60000">Up to $60,000</option></select>
+       <button id="uni-reset">Reset filters</button>
       </div>
       <p id="uni-count" role="status">Loading universities…</p>
       <div id="uni-list"></div>
