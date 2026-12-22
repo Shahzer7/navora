@@ -1,0 +1,25 @@
+{
+  "id": "193900",
+  "name": "New York University",
+  "state": "NY",
+  "application": "ED I 11/01/2026 · ED II 1/1/2027 · RD / rolling 01/05/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.nyu.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?193900"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=28"
+    ]
+  ]
+}
