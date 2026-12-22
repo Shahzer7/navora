@@ -1126,6 +1126,10 @@ export const policies={
       [
         "Mascot",
         "https://www.fordham.edu/about/fordham-facts/"
+      ],
+      [
+        "CDS index • 2025–26 available on request",
+        "https://www.fordham.edu/about/leadership-and-administration/administrative-offices/office-of-the-provost/provost-office-units/institutional-research-and-assessment/consumer-information/common-data-set/"
       ]
     ],
     "english": "TOEFL iBT 4.5 (legacy 90), IELTS 7, DET 125 or PTE 65. Non-native speakers with fewer than four years of recent English-medium study must test. Others request a waiver in the applicant portal.",
@@ -1137,9 +1141,19 @@ export const policies={
       [
         "Mascot",
         "https://www.syracuse.edu/about/facts-figures/"
+      ],
+      [
+        "English proficiency",
+        "https://www.syracuse.edu/admissions-aid/apply/international/undergraduate/requirements/"
+      ],
+      [
+        "International funding",
+        "https://www.syracuse.edu/admissions-aid/cost-of-attendance/international-costs/"
       ]
     ],
-    "mascot": "Otto the Orange"
+    "mascot": "Otto the Orange",
+    "english": "Preferred scores vary by school. Most schools list TOEFL 4.5 (legacy 85), IELTS 6.5 or DET 125. Management and Architecture list TOEFL 5 (legacy 90), IELTS 7 or DET 125. Newhouse lists TOEFL 5 (legacy 102), IELTS 7 or DET 130. Confirm waiver eligibility and send official results.",
+    "funding": "International undergraduates may receive merit scholarships based on academic achievement. Admissions selects recipients and notifies them with the admission decision."
   },
   "215293": {
     "sources": [

@@ -6,9 +6,9 @@
   "application": "ED I 11/01/2026 · ED II 1/5/2027 · EA I 11/1/2026 · RD / rolling 01/05/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "International undergraduates may receive merit scholarships based on academic achievement. Admissions selects recipients and notifies them with the admission decision.",
   "averageAid": null,
-  "english": null,
+  "english": "Preferred scores vary by school. Most schools list TOEFL 4.5 (legacy 85), IELTS 6.5 or DET 125. Management and Architecture list TOEFL 5 (legacy 90), IELTS 7 or DET 125. Newhouse lists TOEFL 5 (legacy 102), IELTS 7 or DET 130. Confirm waiver eligibility and send official results.",
   "sources": [
     [
       "University",
@@ -21,6 +21,14 @@
     [
       "Mascot",
       "https://www.syracuse.edu/about/facts-figures/"
+    ],
+    [
+      "English proficiency",
+      "https://www.syracuse.edu/admissions-aid/apply/international/undergraduate/requirements/"
+    ],
+    [
+      "International funding",
+      "https://www.syracuse.edu/admissions-aid/cost-of-attendance/international-costs/"
     ],
     [
       "Common App",
