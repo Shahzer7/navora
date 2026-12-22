@@ -1,0 +1,25 @@
+{
+  "id": "152600",
+  "name": "Valparaiso University",
+  "state": "IN",
+  "application": "RD / rolling Rolling",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.valpo.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?152600"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=51"
+    ]
+  ]
+}
