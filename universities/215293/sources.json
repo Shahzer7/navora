@@ -1,0 +1,25 @@
+{
+  "id": "215293",
+  "name": "University of Pittsburgh-Pittsburgh Campus",
+  "state": "PA",
+  "application": "RD / rolling Rolling",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.pitt.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?215293"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=49"
+    ]
+  ]
+}
