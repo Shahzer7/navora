@@ -1122,9 +1122,32 @@ export const policies={
       [
         "International funding",
         "https://www.fordham.edu/undergraduate-admission/international-students/"
+      ],
+      [
+        "Mascot",
+        "https://www.fordham.edu/about/fordham-facts/"
       ]
     ],
     "english": "TOEFL iBT 4.5 (legacy 90), IELTS 7, DET 125 or PTE 65. Non-native speakers with fewer than four years of recent English-medium study must test. Others request a waiver in the applicant portal.",
-    "funding": "International admission is need-aware. Need-based aid applicants submit the CSS Profile and must demonstrate at least $50,000 annual family contribution. Applicants not requesting need-based aid can compete for partial merit awards up to $25,000."
+    "funding": "International admission is need-aware. Need-based aid applicants submit the CSS Profile and must demonstrate at least $50,000 annual family contribution. Applicants not requesting need-based aid can compete for partial merit awards up to $25,000.",
+    "mascot": "The Ram"
+  },
+  "196413": {
+    "sources": [
+      [
+        "Mascot",
+        "https://www.syracuse.edu/about/facts-figures/"
+      ]
+    ],
+    "mascot": "Otto the Orange"
+  },
+  "215293": {
+    "sources": [
+      [
+        "Mascot",
+        "https://www.payroll.pitt.edu/people/roc-panther-ms"
+      ]
+    ],
+    "mascot": "Roc the Panther"
   }
 };

@@ -2,7 +2,7 @@
   "id": "215293",
   "name": "University of Pittsburgh-Pittsburgh Campus",
   "state": "PA",
-  "mascot": null,
+  "mascot": "Roc the Panther",
   "application": "RD / rolling Rolling",
   "timing": null,
   "internationalAdmission": null,
@@ -17,6 +17,10 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?215293"
+    ],
+    [
+      "Mascot",
+      "https://www.payroll.pitt.edu/people/roc-panther-ms"
     ],
     [
       "Common App",

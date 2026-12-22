@@ -2,7 +2,7 @@
   "id": "191241",
   "name": "Fordham University",
   "state": "NY",
-  "mascot": null,
+  "mascot": "The Ram",
   "application": "ED I 11/08/2026 · ED II 1/3/2027 · EA I 11/8/2026 · RD / rolling 01/03/2027",
   "timing": null,
   "internationalAdmission": null,
@@ -29,6 +29,10 @@
     [
       "International funding",
       "https://www.fordham.edu/undergraduate-admission/international-students/"
+    ],
+    [
+      "Mascot",
+      "https://www.fordham.edu/about/fordham-facts/"
     ],
     [
       "Common App",
