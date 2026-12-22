@@ -2,12 +2,13 @@
   "id": "215062",
   "name": "University of Pennsylvania",
   "state": "PA",
+  "mascot": "The Quaker",
   "application": "ED I 11/01/2026 · RD / rolling 01/05/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Aid is based on financial need. Penn does not award academic or athletic merit scholarships.",
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?215062"
+    ],
+    [
+      "Funding",
+      "https://ask.admissions.upenn.edu/support/solutions/articles/157000361053-am-i-eligible-for-a-full-scholarship-as-an-international-student-"
+    ],
+    [
+      "Mascot",
+      "https://www.nettercenter.upenn.edu/sites/default/files/JUST%20RELEASED%20FLYER%20%282019%29.pdf#page=1"
     ],
     [
       "Common App",
