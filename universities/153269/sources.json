@@ -1,0 +1,25 @@
+{
+  "id": "153269",
+  "name": "Drake University",
+  "state": "IA",
+  "application": "RD / rolling Rolling",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.drake.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?153269"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=11"
+    ]
+  ]
+}
