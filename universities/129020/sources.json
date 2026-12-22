@@ -6,9 +6,9 @@
   "application": "ED I 11/01/2026 · RD / rolling 01/15/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "First-year applicants receive automatic consideration for most merit awards. Selected scholarships require supplemental applications and have additional eligibility conditions.",
   "averageAid": null,
-  "english": null,
+  "english": "TOEFL iBT 4.5 (legacy 79), IELTS 6.5, DET 110, PTE 60 or LanguageCert Academic 70. Review the listed waiver categories.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?129020"
+    ],
+    [
+      "English proficiency",
+      "https://admissions.uconn.edu/apply/international/first-year/"
+    ],
+    [
+      "International funding",
+      "https://admissions.uconn.edu/cost-aid/scholarship/"
     ],
     [
       "Common App",

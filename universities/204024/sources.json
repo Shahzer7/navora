@@ -6,9 +6,9 @@
   "application": "ED I 11/01/2026 · EA I 11/1/2026 · EA II 12/1/2026 · RD / rolling 02/01/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "New international first-year degree-seeking students with a US-equivalent GPA of 2.50 or higher receive automatic International Merit Scholarship consideration. Some awards require separate applications.",
   "averageAid": null,
-  "english": null,
+  "english": "Oxford direct entry minimums • TOEFL iBT 4 (legacy 80), IELTS 6.5, DET 110 or PTE 53. Additional testing alternatives and schooling exemptions are available.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?204024"
+    ],
+    [
+      "English proficiency",
+      "https://miamioh.edu/admission-aid/apply/international-students/english-proficiency.html"
+    ],
+    [
+      "International funding",
+      "https://miamioh.edu/onestop/financial-aid/funding-opportunities/scholarships/international-scholarships.html"
     ],
     [
       "Common App",

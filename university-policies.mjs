@@ -1163,5 +1163,33 @@ export const policies={
       ]
     ],
     "mascot": "Roc the Panther"
+  },
+  "204024": {
+    "sources": [
+      [
+        "English proficiency",
+        "https://miamioh.edu/admission-aid/apply/international-students/english-proficiency.html"
+      ],
+      [
+        "International funding",
+        "https://miamioh.edu/onestop/financial-aid/funding-opportunities/scholarships/international-scholarships.html"
+      ]
+    ],
+    "english": "Oxford direct entry minimums • TOEFL iBT 4 (legacy 80), IELTS 6.5, DET 110 or PTE 53. Additional testing alternatives and schooling exemptions are available.",
+    "funding": "New international first-year degree-seeking students with a US-equivalent GPA of 2.50 or higher receive automatic International Merit Scholarship consideration. Some awards require separate applications."
+  },
+  "129020": {
+    "sources": [
+      [
+        "English proficiency",
+        "https://admissions.uconn.edu/apply/international/first-year/"
+      ],
+      [
+        "International funding",
+        "https://admissions.uconn.edu/cost-aid/scholarship/"
+      ]
+    ],
+    "english": "TOEFL iBT 4.5 (legacy 79), IELTS 6.5, DET 110, PTE 60 or LanguageCert Academic 70. Review the listed waiver categories.",
+    "funding": "First-year applicants receive automatic consideration for most merit awards. Selected scholarships require supplemental applications and have additional eligibility conditions."
   }
 };
