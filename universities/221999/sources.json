@@ -2,10 +2,11 @@
   "id": "221999",
   "name": "Vanderbilt University",
   "state": "TN",
+  "mascot": "Mr. C",
   "application": "ED I 11/01/2026 · ED II 1/1/2027 · RD / rolling 01/01/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "A limited number of entering international students receive renewable need-based awards.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?221999"
+    ],
+    [
+      "Funding",
+      "https://www.vanderbilt.edu/financialaid/undergraduate/international/"
+    ],
+    [
+      "Mascot",
+      "https://news.vanderbilt.edu/2026/05/18/the-evolution-of-mr-c/"
     ],
     [
       "Common App",
