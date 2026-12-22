@@ -2,12 +2,13 @@
   "id": "193654",
   "name": "The New School",
   "state": "NY",
+  "mascot": null,
   "application": "ED I 11/01/2026 · EA I 11/1/2026 · RD / rolling 01/15/2027",
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
