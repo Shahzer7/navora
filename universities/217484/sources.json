@@ -1,0 +1,25 @@
+{
+  "id": "217484",
+  "name": "University of Rhode Island",
+  "state": "RI",
+  "application": "ED I 11/01/2026 · EA I 12/1/2026 · RD / rolling 02/01/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://web.uri.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?217484"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=49"
+    ]
+  ]
+}
