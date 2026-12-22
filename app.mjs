@@ -515,7 +515,7 @@ $('shortcut').textContent=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘ K':'Ct
 document.addEventListener('keydown',event=>{
  if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'&&!$('college-dialog').open){
   event.preventDefault();
-  $('search').focus();$('search').select();
+  const field=$(location.hash==='#universities'?'uni-search':'search');field.focus();field.select();
  }
 });
 $('spread').onclick=event=>{
@@ -592,7 +592,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=4');
+  const {openChat}=await import('./booboo-chat.mjs?v=5');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

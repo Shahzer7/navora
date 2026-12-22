@@ -15,6 +15,16 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('.college-card').count(),25);
   assert.equal(await page.locator('[download]').count(),0);
   assert.deepEqual(await page.locator('.college-card').first().locator('dt').allTextContents(),['ED I','ED II','EA I','EA II','RD']);
+  await page.click('#school-types a[href="#universities"]');
+  await page.waitForSelector('#uni-list summary');
+  assert.equal(await page.locator('#uni-list summary').count(),200);
+  await page.fill('#uni-search','Princeton');
+  await page.click('#uni-list summary');
+  assert.match(await page.innerText('#uni-list'),/REA 11\/1\/2026/);
+  await page.setViewportSize({width:320,height:844});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.setViewportSize({width:1440,height:1000});
+  await page.click('#school-types a[href="#colleges"]');
   await page.click('nav a[href="#shortlist"]');
   await page.waitForSelector('.empty-tracker');
   assert.ok(await page.locator('#order').isHidden());
@@ -254,7 +264,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   for(const selector of ['#booboo-log .question','#booboo-log p:not(.question)','#booboo-log a']){
    assert.equal(await student.locator(selector).first().evaluate(el=>getComputedStyle(el).fontSize),'12px');
   }
-  await student.check('#booboo-coach input');
+  assert.equal(await student.locator('#booboo-coach,#booboo-clear').count(),0);
   await student.fill('#booboo textarea','can u help to review my essay');
   await student.press('#booboo textarea','Enter');
   await student.getByText(/Paste your draft here/).waitFor();
@@ -268,6 +278,12 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   const promptText=await student.evaluate(()=>window.coachPrompt);
   assert.match(promptText,/Biology/);
   assert.doesNotMatch(promptText,/Account only|Alex|example.org/);
+  await student.click('#booboo-history');
+  await student.click('#booboo-threads button');
+  assert.equal(await student.innerText('#booboo-log'),'');
+  await student.click('#booboo-history');
+  await student.locator('#booboo-threads button').last().click();
+  assert.match(await student.innerText('#booboo-log'),/Test coaching reply/);
   await student.click('#booboo-close');
   await student.click('#account-launch');
   await student.click('#logout');

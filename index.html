@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare 200 US liberal arts colleges, application deadlines and international student funding. Find official sources and build your college shortlist.">
+  <meta name="description" content="Compare 200 US universities and 200 liberal arts colleges, application deadlines and international student funding. Find official sources and build your college shortlist.">
   <meta name="theme-color" content="#DAC2FF">
   <link rel="canonical" href="https://shahzer7.github.io/navora/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Navora | Liberal arts colleges, deadlines and funding">
-  <meta property="og:description" content="Compare 200 US liberal arts colleges, application deadlines and international funding with official sources.">
+  <meta property="og:description" content="Compare 200 US universities and 200 liberal arts colleges, application deadlines and international funding with official sources.">
   <meta property="og:url" content="https://shahzer7.github.io/navora/">
   <title>Navora | Colleges, deadlines & international funding</title>
   <link rel="icon" type="image/png" href="navora-favicon.png?v=20261213-6">
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=live2">
-  <script type="module" src="app.mjs?v=booboo4"></script>
+  <script type="module" src="app.mjs?v=booboo5"></script>
 <link rel="stylesheet" href="logos-0.css?v=explore1"><link rel="stylesheet" href="account.css?v=sync1">
 
-<link rel="modulepreload" href="booboo-chat.mjs?v=4">
-<link rel="modulepreload" href="booboo.mjs?v=4">
-<link rel="stylesheet" href="booboo.css?v=4">
+<link rel="modulepreload" href="booboo-chat.mjs?v=5">
+<link rel="modulepreload" href="booboo.mjs?v=5">
+<link rel="stylesheet" href="booboo.css?v=5">
+<script type="module" src="universities.mjs?v=1"></script>
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -35,6 +36,25 @@
     <button id="account-launch" type="button" hidden>Sign in</button>
   </header>
   <main>
+    <div id="school-types" role="group" aria-label="Directory">
+      <a href="#colleges">Liberal arts colleges</a><a href="#universities">Universities</a>
+    </div>
+    <section id="uni" hidden>
+      <h1>US <em>universities</em></h1>
+      <details><summary>How we chose the 200</summary>
+       <p>Ordered by six-year graduation rate for first-time, full-time students, with alphabetical ties. Includes public and nonprofit doctoral institutions in the states and DC with reported admission and completion rates. This is Navora’s own ordering.</p>
+       <p><a href="https://collegescorecard.ed.gov/data/">College Scorecard</a> · November 2026 release. Reporting years vary. Degree fields reflect past awards. Tuition excludes living costs.</p>
+       <p><a href="https://content.commonapp.org/Files/ReqGrid.pdf">Common App</a> · December 4, 2026. First-year dates (month/day/year), fees and selected requirements matched for 165 schools. Confirm program exceptions. Funding, tracker and SAT &amp; aid tabs currently cover liberal arts colleges.</p>
+      </details>
+      <div class="uni-tools">
+       <input type="search" id="uni-search" aria-label="Search universities" placeholder="University, city, state or field">
+       <select id="uni-round" aria-label="University round"><option value="">All rounds</option><option value="0">ED I</option><option value="1">ED II</option><option value="2">EA I</option><option value="3">EA II</option><option value="4">REA</option><option value="5">RD / rolling</option></select>
+       <select id="uni-sort" aria-label="Sort universities"><option value="">Graduation rate</option><option value="price">Lowest tuition</option></select>
+      </div>
+      <p id="uni-count" role="status">Loading universities…</p>
+      <div id="uni-list"></div>
+    </section>
+
     <section class="introduction" aria-labelledby="page-title">
       <div class="intro-main">
         <p class="edition">United States <span aria-hidden="true">·</span> Fall 2027</p>
@@ -133,14 +153,13 @@ Two columns</button>
     <img class="boo-cat" src="booboo-cat.svg?v=2" width="34" height="34" alt="">Ask Booboo
   </button>
   <dialog id="booboo" aria-labelledby="booboo-title">
-    <header><img class="boo-cat" src="booboo-cat.svg?v=2" width="34" height="34" alt=""><h2 id="booboo-title">Booboo</h2><button type="button" id="booboo-clear">Clear chat</button><button type="button" aria-label="Close Booboo" id="booboo-close">×</button></header>
+    <header><img class="boo-cat" src="booboo-cat.svg?v=2" width="34" height="34" alt=""><h2 id="booboo-title">Booboo</h2><button type="button" id="booboo-history" aria-expanded="false">History</button><button type="button" aria-label="Close Booboo" id="booboo-close">×</button></header>
     <section>
-      <p id="booboo-greeting"></p>
+      <div id="booboo-threads" hidden></div><p id="booboo-greeting"></p>
       <div id="booboo-starters"><button>What should I do next?</button><button>Find colleges for my major</button><button>Pomona scholarships</button><button>Help with my essay</button></div>
       <div id="booboo-log" role="log" aria-label="Application chat"></div>
     </section>
     <form id="booboo-form">
-      <label id="booboo-coach" hidden><input type="checkbox"> Use on-device AI for writing and planning</label>
       <div><textarea required maxlength="8000" rows="2" aria-label="Ask Booboo a question" placeholder="Ask about a college or your next step…"></textarea>
       <button type="submit" aria-label="Send question">↑</button></div>
       <small>Chat stays in this tab. Check dates with each college.</small>

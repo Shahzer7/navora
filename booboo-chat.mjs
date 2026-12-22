@@ -1,7 +1,8 @@
 import {answer} from './booboo.mjs?v=4';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-const coach=$('coach').querySelector('input'),send=form.querySelector('button');
+import {universityReply} from './universities.mjs?v=1';
+const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading;
 function prepare(){
  if(!loading){
@@ -14,7 +15,37 @@ function prepare(){
  }
  return loading;
 }
-coach.onchange=()=>{if(coach.checked)prepare()};
+async function available(){
+ try{return await globalThis.LanguageModel?.availability()==='available'}catch{return false}
+}
+const threads=[],panel=$('threads');
+function toggleHistory(open){
+ panel.hidden=!open;
+ $('history').setAttribute('aria-expanded',String(open));
+ if(open)panel.parentElement.scrollTop=0;
+}
+function switchThread(index){
+ const chosen=index<0?null:threads.splice(index,1)[0];
+ if(log.children.length)threads.unshift({messages:[...log.children],memory,draft:input.value});
+ threads.length=Math.min(threads.length,20);
+ reset();welcome();
+ if(chosen){
+  memory=chosen.memory;
+  input.value=chosen.draft;
+  log.append(...chosen.messages);
+  $('starters').hidden=true;
+ }
+ toggleHistory(false);panel.replaceChildren();input.focus();
+}
+$('history').onclick=()=>{
+ panel.replaceChildren();
+ const labels=['+ New chat',...threads.map(t=>t.messages[0].textContent.slice(0,75))];
+ labels.forEach((title,i)=>{
+  const b=document.createElement('button');
+  b.textContent=title;b.onclick=()=>switchThread(i-1);panel.append(b);
+ });
+ toggleHistory(panel.hidden);
+};
 function welcome(){
  const {name,major,year,saved,ready}=context();
  $('greeting').textContent=(name?'Hi '+name+'! ':'Hi! ')+
@@ -24,12 +55,12 @@ function welcome(){
 function reset(){
  generation++;
  model?.destroy();model=null;loading=null;
- memory={};log.replaceChildren();form.reset();send.disabled=false;
+ memory={};log.replaceChildren();form.reset();$('history').disabled=false;send.disabled=false;
  $('starters').hidden=false;
  $('greeting').textContent='';
 }
-document.addEventListener('navora-identity',()=>{reset();dialog.close()});
-$('clear').onclick=()=>{reset();welcome();input.focus()};
+document.addEventListener('navora-identity',()=>{threads.length=0;panel.replaceChildren();toggleHistory(false);reset();dialog.close()});
+
 $('close').onclick=()=>dialog.close();
 $('starters').onclick=e=>{
  if(e.target.matches('button')){input.value=e.target.textContent;form.requestSubmit()}
@@ -62,7 +93,8 @@ async function advice(q,ctx,version){
   pending.scrollIntoView({block:'nearest'});
   const instance=await prepare();
   if(version!==generation)return;
-  const prompt=[ctx.major&&'Intended major: '+ctx.major,ctx.year&&'Entry year: '+ctx.year,q].filter(Boolean).join('\n');
+  const previous=[...log.querySelectorAll('.question')].slice(-3,-1).map(p=>p.textContent.slice(0,350)).join(' / ');
+  const prompt=[previous&&'Previous student questions for context: '+previous,ctx.major&&'Intended major: '+ctx.major,ctx.year&&'Entry year: '+ctx.year,q].filter(Boolean).join('\n');
   const stream=instance.promptStreaming?instance.promptStreaming(prompt):[await instance.prompt(prompt)];
   let reply='';
   for await(const chunk of stream){
@@ -78,7 +110,7 @@ async function advice(q,ctx,version){
  }catch{
   if(version!==generation)return;
   pending.textContent='On-device AI is unavailable. Try asking for a college deadline, scholarship or essay prompt.';
-  coach.checked=false;model?.destroy();model=null;loading=null;
+  model?.destroy();model=null;loading=null;
  }
 }
 form.onsubmit=async e=>{
@@ -86,32 +118,41 @@ form.onsubmit=async e=>{
  const q=input.value.trim();
  if(!q||send.disabled)return;
  const version=generation;
- send.disabled=true;input.value='';$('starters').hidden=true;
+ toggleHistory(false);$('history').disabled=true;send.disabled=true;input.value='';$('starters').hidden=true;
  const mine=bubble(q,true);
  try{
   const ctx=context();
   const request=/\b(review|check|critique|feedback|edit|read|proofread)\b/i.test(q)&&/\b(essay|draft|personal statement|supplement)\b/i.test(q);
   const long=q.split(/\s+/).length>=20;
   if(request&&!long&&!q.includes('\n')){
-   if(!coach.checked){
-    bubble($('coach').hidden?'Essay review needs on-device AI. This browser doesn’t have it available.':'Turn on the writing option below, then paste your draft here.');
-   }else bubble('Paste your draft here. If you have the prompt, include it too. I’ll point out what stands out and where you could be more specific.');
+   bubble('Paste your draft here, even if it’s rough. Include the prompt if you have it. I’ll start with one detail worth keeping and one place to revise.');
    memory.review=true;
    mine.scrollIntoView({block:'start'});
    return;
   }
   if((request||memory.review)&&(long||q.includes('\n'))){
-   if(!coach.checked){bubble('Turn on the writing option before sending your draft.');return}
+   if(!await available()){
+    if(version!==generation)return;
+    const sentences=q.split(/(?<=[.!?])\s+/);
+    const longest=sentences.reduce((a,b)=>a.length>b.length?a:b);
+    bubble('I can only check structure in this browser. I counted about '+q.split(/\s+/).length+' words. '+(longest.split(/\s+/).length>28?'Try reading this long sentence aloud and splitting it at the shift in thought.':'Read your closing line alongside your opening. Can you see what changed?')+'\n\n“'+(longest.split(/\s+/).length>28?longest:sentences.at(-1)).slice(0,240)+'”');
+    return;
+   }
+   if(version!==generation)return;
    memory.review=false;
    await advice('Review this draft. Quote one specific detail that works and suggest one concrete revision. Keep the writer’s voice.\n'+q,ctx,version);
    return;
   }
   memory.review=false;
+  const uni=await universityReply(q,memory).catch(()=>null);
+  if(version!==generation)return;
+  if(uni){memory.ids=[];bubble(uni.text,false,uni.urls);mine.scrollIntoView({block:'start'});return}
   const cards=answer(q,ctx,memory);
 
   const creative=/\b(brainstorm|feedback|review|ideas|draft|improve|plan my|help with my essay)\b/i.test(q);
   const writing=creative&&!cards.some(c=>c.urls.length);
-  const useCoach=coach.checked&&(!cards.length||writing)&&! /\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q);
+  const useCoach=(!cards.length||writing)&&await available()&&! /\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q);
+  if(version!==generation)return;
   if(!useCoach)for(const c of cards)bubble(c.text,false,c.urls);
   mine.scrollIntoView({block:'start'});
   if(useCoach)await advice(q,{...ctx,major:memory.major||ctx.major},version);
@@ -119,14 +160,10 @@ form.onsubmit=async e=>{
  }catch{bubble('I couldn’t check that information. Please try the directory or the college’s admissions page.')}
  finally{
   if(version===generation){
-   send.disabled=false;if(dialog.open)input.focus({preventScroll:true});
+   $('history').disabled=false;send.disabled=false;if(dialog.open)input.focus({preventScroll:true});
   }
  }
 };
 export function openChat(getContext){
  context=getContext;welcome();dialog.showModal();input.focus();
- if(globalThis.LanguageModel?.availability)LanguageModel.availability().then(state=>{
-  $('coach').hidden=!['available','downloadable'].includes(state);
-  $('coach').lastChild.textContent=state==='downloadable'?' Allow a large AI model download for writing help':' Use on-device AI for writing and planning';
- }).catch(()=>{});
 }

@@ -296,3 +296,24 @@ for(const [question,keys] of [['best college for EA',['ea_i','ea_ii']],['best co
   assert.ok(choice.urls.includes(c.deadline_source));
  }
 }
+
+const universities=JSON.parse((await import('node:fs')).readFileSync(new URL(directory+'universities.json',import.meta.url)));
+assert.equal(new Set(universities.map(u=>u.UNITID)).size,200);
+assert.equal(universities.length,200);
+const linked=universities.filter(u=>u.grid);
+assert.equal(linked.length,165);
+assert.equal(new Set(linked.map(u=>u.member)).size,linked.length);
+for(const [index,u] of universities.entries()){
+ assert.ok(+u.ADM_RATE>=0&&+u.ADM_RATE<=1);
+ assert.ok(+u.C150_4>=0&&+u.C150_4<=1);
+ if(index)assert.ok(+universities[index-1].C150_4>=+u.C150_4);
+ for(const k of ['SATMT','SATVR']){
+  const scores=[25,50,75].map(n=>u[k+n]).filter(v=>v!=='NA').map(Number);
+  assert.ok(scores.every((v,i)=>v>=200&&v<=800&&(!i||v>=scores[i-1])));
+ }
+ if(u.grid){
+  assert.equal(u.grid.length,11);
+  for(const date of u.grid.slice(0,6))assert.match(date,/^(?:Rolling|\d{1,2}\/\d{1,2}\/202[67])?$/);
+ }
+}
+console.log('Passed 200 university records and 165 Common App grid checks.');
