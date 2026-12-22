@@ -1,0 +1,25 @@
+{
+  "id": "227863",
+  "name": "University of St Thomas",
+  "state": "TX",
+  "application": "RD / rolling 06/29/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.stthom.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?227863"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=50"
+    ]
+  ]
+}
