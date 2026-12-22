@@ -1,0 +1,25 @@
+{
+  "id": "221971",
+  "name": "Union University",
+  "state": "TN",
+  "application": "RD / rolling Rolling",
+  "timing": "Confirm international document cutoffs.",
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": "TOEFL 80 (legacy scale), IELTS 6.5 or DET 105. Check current scale equivalents.",
+  "sources": [
+    [
+      "University",
+      "https://www.uu.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?221971"
+    ],
+    [
+      "Application calendar",
+      "https://www.uu.edu/admissions/undergraduate/international/"
+    ]
+  ]
+}
