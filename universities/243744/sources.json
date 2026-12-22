@@ -2,10 +2,11 @@
   "id": "243744",
   "name": "Stanford University",
   "state": "CA",
+  "mascot": "Stanford Tree (unofficial band mascot)",
   "application": "REA 11/1/2026 · RD / rolling 01/05/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Request aid during admission. Stanford meets assessed need for admitted aid applicants.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?243744"
+    ],
+    [
+      "Funding",
+      "https://admission.stanford.edu/apply//international/"
+    ],
+    [
+      "Mascot",
+      "https://lsjumb.stanford.edu/be-tree.html"
     ],
     [
       "Common App",
