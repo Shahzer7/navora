@@ -1,0 +1,25 @@
+{
+  "id": "190415",
+  "name": "Cornell University",
+  "state": "NY",
+  "application": "ED I 11/01/2026 · RD / rolling 01/02/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.cornell.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?190415"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=10"
+    ]
+  ]
+}
