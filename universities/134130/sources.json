@@ -1,0 +1,25 @@
+{
+  "id": "134130",
+  "name": "University of Florida",
+  "state": "FL",
+  "application": "ED I 10/15/2026 · EA I 11/1/2026 · RD / rolling 01/15/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.ufl.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?134130"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=45"
+    ]
+  ]
+}
