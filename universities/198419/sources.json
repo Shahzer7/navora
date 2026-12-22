@@ -2,10 +2,11 @@
   "id": "198419",
   "name": "Duke University",
   "state": "NC",
+  "mascot": "Blue Devil",
   "application": "ED I 11/02/2026 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Request aid when applying as a first-year student. International students admitted without requesting aid cannot apply later.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?198419"
+    ],
+    [
+      "Funding",
+      "https://admissions.duke.edu/apply/"
+    ],
+    [
+      "Mascot",
+      "https://www.fuqua.duke.edu/documents/duke-university-logo-sheet.pdf#page=1"
     ],
     [
       "Common App",
