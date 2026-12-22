@@ -2,12 +2,13 @@
   "id": "206622",
   "name": "Xavier University",
   "state": "OH",
+  "mascot": null,
   "application": "EA I 11/1/2026 · RD / rolling 2/1/2027",
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
