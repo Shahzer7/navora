@@ -1,0 +1,25 @@
+{
+  "id": "195003",
+  "name": "Rochester Institute of Technology",
+  "state": "NY",
+  "application": "ED I 11/01/2026 · ED II 1/1/2027 · EA I 11/1/2026 · RD / rolling 01/15/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.rit.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?195003"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=33"
+    ]
+  ]
+}
