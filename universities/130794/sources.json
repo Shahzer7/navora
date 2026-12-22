@@ -1,0 +1,29 @@
+{
+  "id": "130794",
+  "name": "Yale University",
+  "state": "CT",
+  "application": "REA 11/1/2026 · RD / rolling 1/2/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": "International students may apply for need-based aid.",
+  "averageAid": null,
+  "english": "Non-native speakers with fewer than two years of English-medium secondary education need English proficiency testing.",
+  "sources": [
+    [
+      "University",
+      "https://www.yale.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?130794"
+    ],
+    [
+      "International requirements",
+      "https://admissions.yale.edu/international"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=56"
+    ]
+  ]
+}
