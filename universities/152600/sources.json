@@ -2,12 +2,13 @@
   "id": "152600",
   "name": "Valparaiso University",
   "state": "IN",
+  "mascot": null,
   "application": "RD / rolling Rolling",
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
