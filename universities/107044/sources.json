@@ -1,0 +1,25 @@
+{
+  "id": "107044",
+  "name": "Harding University",
+  "state": "AR",
+  "application": "RD / rolling Jun 1",
+  "timing": "Fall documents due July 1.",
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": "TOEFL iBT 70 (legacy scale), IELTS 6.0, PTE 54 or DET 110. Check language exemptions.",
+  "sources": [
+    [
+      "University",
+      "https://www.harding.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?107044"
+    ],
+    [
+      "Application calendar",
+      "https://www.harding.edu/admissions/international/"
+    ]
+  ]
+}
