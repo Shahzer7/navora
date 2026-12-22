@@ -2,12 +2,13 @@
   "id": "231624",
   "name": "William & Mary",
   "state": "VA",
+  "mascot": null,
   "application": "ED I 11/1/2026 · ED II 1/5/2027 · RD / rolling 01/05/2027",
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
