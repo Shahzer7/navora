@@ -6,9 +6,9 @@
   "application": "EA I 11/1/2026 · RD / rolling Rolling",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Limited international tuition grants serve currently enrolled students. First-year students are ineligible for these grants. Confirm other scholarship eligibility with the campus.",
   "averageAid": null,
-  "english": null,
+  "english": "TOEFL 4.5 (legacy 80), IELTS Academic 6.5 or DET 120. Scores must be under two years old. Alternate qualifications and schooling routes exist.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?214777"
+    ],
+    [
+      "English proficiency",
+      "https://www.psu.edu/resources/international-students/admission-requirements?RELOADSERVER=false"
+    ],
+    [
+      "International funding",
+      "https://global.psu.edu/page/tuition-grant-information"
     ],
     [
       "Common App",

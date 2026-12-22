@@ -1,7 +1,7 @@
 import {answer} from './booboo.mjs?v=5';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-import {universityReply} from './universities.mjs?v=5';
+import {universityReply} from './universities.mjs?v=6';
 const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading;
 function prepare(){

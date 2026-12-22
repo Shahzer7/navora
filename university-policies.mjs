@@ -224,10 +224,18 @@ export const policies={
       "",
       "",
       "",
-      ""
+      "Nov 30, 2026"
     ],
-    "note": "Fall priority filing ends November 30. Final international cutoff unverified.",
+    "note": "Fall 2027 first-year filing window • October 1–November 30, 2026. Confirm program-specific requirements.",
     "sources": [
+      [
+        "Application calendar",
+        "https://admissions.fullerton.edu/deadlines/"
+      ],
+      [
+        "Application calendar",
+        "https://admissions.fullerton.edu/prospective-students/first-year.html"
+      ],
       [
         "Application calendar",
         "https://admissions.fullerton.edu/deadlines/"
@@ -1072,5 +1080,33 @@ export const policies={
     "funding": "Admitted international first-year students receive automatic merit consideration.",
     "mascot": "Baylor Bear",
     "english": "TOEFL iBT 4 (legacy 80), IELTS 6.5, DET 110 or PTE 60. Lower scores may receive individual review."
+  },
+  "186380": {
+    "sources": [
+      [
+        "English proficiency",
+        "https://www.admissions.rutgers.edu/apply/international-applicants"
+      ],
+      [
+        "International funding",
+        "https://admissions.rutgers.edu/new-brunswick-scholarships"
+      ]
+    ],
+    "english": "New Brunswick • TOEFL 4.5 (legacy 79), IELTS 6.5 or DET 115. Pharmacy and Nursing require higher TOEFL and DET scores. English-medium schooling waivers are considered individually.",
+    "funding": "Automatic international scholarship consideration. Awards range from $5,000 to $16,000 annually for four years, with a 3.25 GPA renewal condition. Mason Gross uses a separate talent process."
+  },
+  "214777": {
+    "sources": [
+      [
+        "English proficiency",
+        "https://www.psu.edu/resources/international-students/admission-requirements?RELOADSERVER=false"
+      ],
+      [
+        "International funding",
+        "https://global.psu.edu/page/tuition-grant-information"
+      ]
+    ],
+    "english": "TOEFL 4.5 (legacy 80), IELTS Academic 6.5 or DET 120. Scores must be under two years old. Alternate qualifications and schooling routes exist.",
+    "funding": "Limited international tuition grants serve currently enrolled students. First-year students are ineligible for these grants. Confirm other scholarship eligibility with the campus."
   }
 };

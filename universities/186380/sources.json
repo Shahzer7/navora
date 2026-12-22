@@ -6,9 +6,9 @@
   "application": "EA I 11/1/2026 · RD / rolling 12/01/2026",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Automatic international scholarship consideration. Awards range from $5,000 to $16,000 annually for four years, with a 3.25 GPA renewal condition. Mason Gross uses a separate talent process.",
   "averageAid": null,
-  "english": null,
+  "english": "New Brunswick • TOEFL 4.5 (legacy 79), IELTS 6.5 or DET 115. Pharmacy and Nursing require higher TOEFL and DET scores. English-medium schooling waivers are considered individually.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?186380"
+    ],
+    [
+      "English proficiency",
+      "https://www.admissions.rutgers.edu/apply/international-applicants"
+    ],
+    [
+      "International funding",
+      "https://admissions.rutgers.edu/new-brunswick-scholarships"
     ],
     [
       "Common App",
