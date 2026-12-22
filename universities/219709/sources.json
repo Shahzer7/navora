@@ -1,0 +1,25 @@
+{
+  "id": "219709",
+  "name": "Belmont University",
+  "state": "TN",
+  "application": "EA I 11/1/2026 · EA II 12/1/2026 · RD / rolling 03/01/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.belmont.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?219709"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=4"
+    ]
+  ]
+}
