@@ -2,11 +2,12 @@
   "id": "190415",
   "name": "Cornell University",
   "state": "NY",
+  "mascot": "Touchdown the Bear",
   "application": "ED I 11/01/2026 · RD / rolling 01/02/2027",
   "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
+  "internationalAdmission": "Fall 2025 · 3.58% (664 of 18,566, international address at application)",
+  "funding": "Aid for eligible international undergraduates can combine grants with other funding to meet assessed need.",
+  "averageAid": "2025–2026 CDS H6 · $88,263 average institutional aid across 318 aided nonresident undergraduates.",
   "english": null,
   "sources": [
     [
@@ -16,6 +17,22 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?190415"
+    ],
+    [
+      "Funding",
+      "https://www.finaid.cornell.edu/first-year-and-transfer-students-international"
+    ],
+    [
+      "Mascot",
+      "https://exhibits-prod.library.cornell.edu/AnimalLegends/feature/the-cornell-bears"
+    ],
+    [
+      "CDS H6",
+      "https://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf#page=35"
+    ],
+    [
+      "CDS C1",
+      "https://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf#page=14"
     ],
     [
       "Common App",
