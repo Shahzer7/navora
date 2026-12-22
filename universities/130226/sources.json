@@ -1,0 +1,25 @@
+{
+  "id": "130226",
+  "name": "Quinnipiac University",
+  "state": "CT",
+  "application": "ED I 11/01/2026 · ED II 1/15/2027 · EA I 11/15/2026 · RD / rolling 02/01/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.qu.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?130226"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=32"
+    ]
+  ]
+}
