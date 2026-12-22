@@ -2,10 +2,11 @@
   "id": "227757",
   "name": "Rice University",
   "state": "TX",
+  "mascot": null,
   "application": "ED I 11/01/2026 · ED II 1/4/2027 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Selected international aid recipients receive institutional grants covering demonstrated need.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,10 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?227757"
+    ],
+    [
+      "Funding",
+      "https://financialaid.rice.edu/apply-aid/international-students"
     ],
     [
       "Common App",
