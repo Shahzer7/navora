@@ -2,10 +2,11 @@
   "id": "152080",
   "name": "University of Notre Dame",
   "state": "IN",
+  "mascot": "Leprechaun",
   "application": "REA 11/1/2026 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Submit the CSS Profile for need-based aid consideration.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?152080"
+    ],
+    [
+      "Funding",
+      "https://financialaid.nd.edu/apply-or-renew/international-students/"
+    ],
+    [
+      "Mascot",
+      "https://news.nd.edu/news/fight-for-life-program-pairs-pediatric-cancer-patients-with-notre-dame-athletics-teams/"
     ],
     [
       "Common App",
