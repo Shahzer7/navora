@@ -1,0 +1,25 @@
+{
+  "id": "228723",
+  "name": "Texas A&M University-College Station",
+  "state": "TX",
+  "application": "RD / rolling 12/01/2026",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.tamu.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?228723"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=40"
+    ]
+  ]
+}
