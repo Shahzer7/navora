@@ -2,10 +2,11 @@
   "id": "144050",
   "name": "University of Chicago",
   "state": "IL",
+  "mascot": "Phoenix",
   "application": "ED I 11/02/2026 · ED II 1/4/2027 · EA I 11/2/2026 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Request need-based aid during admission so eligibility can be assessed.",
   "averageAid": null,
   "english": null,
   "sources": [
@@ -16,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?144050"
+    ],
+    [
+      "Funding",
+      "https://financialaid.uchicago.edu/undergraduate/the-application-process/international/"
+    ],
+    [
+      "Mascot",
+      "https://athletics.uchicago.edu/sports/2023/6/12/about-overview.aspx"
     ],
     [
       "Common App",
