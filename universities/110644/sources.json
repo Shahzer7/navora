@@ -1,0 +1,29 @@
+{
+  "id": "110644",
+  "name": "University of California-Davis",
+  "state": "CA",
+  "application": "UC filing deadline Nov 30, 2026",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": "UC baseline for applicants with non-English schooling and under three years of English instruction. TOEFL 4.5 (previous scale 80), IELTS 6.5 or Duolingo 115. Other routes exist. Check campus expectations.",
+  "sources": [
+    [
+      "University",
+      "https://ucdavis.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?110644"
+    ],
+    [
+      "UC dates",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ],
+    [
+      "UC English",
+      "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/english-language-proficiency.html"
+    ]
+  ]
+}
