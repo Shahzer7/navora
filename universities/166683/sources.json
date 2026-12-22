@@ -2,6 +2,7 @@
   "id": "166683",
   "name": "Massachusetts Institute of Technology",
   "state": "MA",
+  "mascot": "Tim the Beaver",
   "application": "EA I Nov 1 · RD / rolling Jan 4",
   "timing": null,
   "internationalAdmission": "Class of 2030 • 122 of 6,469 (1.89%)",
@@ -16,6 +17,10 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?166683"
+    ],
+    [
+      "Mascot",
+      "https://brand.mit.edu/index.php/logos-marks/tim-beaver"
     ],
     [
       "MIT dates",
