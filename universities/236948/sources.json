@@ -1,0 +1,25 @@
+{
+  "id": "236948",
+  "name": "University of Washington-Seattle Campus",
+  "state": "WA",
+  "application": "RD / rolling 12/01/2026",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.washington.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?236948"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=50"
+    ]
+  ]
+}
