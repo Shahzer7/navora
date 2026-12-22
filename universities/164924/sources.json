@@ -1,0 +1,25 @@
+{
+  "id": "164924",
+  "name": "Boston College",
+  "state": "MA",
+  "application": "ED I 11/01/2026 · ED II 1/4/2027 · RD / rolling 01/04/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.bc.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?164924"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=5"
+    ]
+  ]
+}
