@@ -2,12 +2,13 @@
   "id": "130253",
   "name": "Sacred Heart University",
   "state": "CT",
+  "mascot": null,
   "application": "ED I 11/15/2026 · ED II 1/15/2027 · EA I 12/1/2026 · EA II 2/1/2027 · RD / rolling 07/26/2027",
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL, PTE Academic. Confirm minimum scores and waivers with admissions.",
   "sources": [
     [
       "University",
