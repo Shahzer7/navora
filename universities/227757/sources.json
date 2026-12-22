@@ -1,0 +1,25 @@
+{
+  "id": "227757",
+  "name": "Rice University",
+  "state": "TX",
+  "application": "ED I 11/01/2026 · ED II 1/4/2027 · RD / rolling 01/04/2027",
+  "timing": null,
+  "internationalAdmission": null,
+  "funding": null,
+  "averageAid": null,
+  "english": null,
+  "sources": [
+    [
+      "University",
+      "https://www.rice.edu/"
+    ],
+    [
+      "College Scorecard",
+      "https://collegescorecard.ed.gov/school/?227757"
+    ],
+    [
+      "Common App",
+      "https://content.commonapp.org/Files/ReqGrid.pdf#page=33"
+    ]
+  ]
+}
