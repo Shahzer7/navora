@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import {generateKeyPair,exportJWK,createLocalJWKSet,SignJWT} from 'jose';
-import worker,{handle,verifyUser,model,system,formatReply} from './worker.mjs';
+import worker,{handle,verifyUser,model,system,formatReply,mentorAnswer} from './worker.mjs';
 import {referenceFor,referenceUrls} from './knowledge.mjs';
 import evaluation from './eval/worker.mjs';
+import {essayTask,renderEssay} from './essay.mjs';
+import {discover,needPolicy} from './recommend.mjs';
 const pomona=referenceFor([{role:'user',content:'Pomona scholarships and aid'}]);
 assert.match(pomona,/Pomona College/);assert.match(pomona,/no merit/i);assert.match(pomona,/source_located/);assert.match(pomona,/"average":null/);
 assert.ok(referenceUrls(pomona).every(url=>url.startsWith('https://')));assert.ok(referenceUrls(pomona).length>0);
@@ -78,3 +80,59 @@ assert.equal((await evaluation.fetch(new Request('https://public.example/',{meth
 assert.equal(evaluationCalls,0,'Public-host evaluation requests cannot call the model');
 assert.equal((await evaluation.fetch(new Request('http://127.0.0.1/',{method:'POST',body:JSON.stringify(body)}),evaluationEnv)).status,200);
 assert.equal(evaluationCalls,1);
+
+const recommendation=[{role:'user',content:'Recommend two colleges for computer science. I need substantial international aid.'}];
+const leads=discover(recommendation);
+assert.equal(leads.criteria.major,'computer science');assert.equal(leads.candidates.length,2);
+assert.ok(leads.candidates.every(r=>r.programs.majors.includes('Computer Science')));
+const eaLeads=discover([{role:'user',content:'Recommend two liberal arts colleges for physics, Early Action and need-based aid. Do not include HMC or Pomona.'}]);
+assert.equal(eaLeads.criteria.major,'physics');assert.equal(eaLeads.candidates.length,2);
+assert.ok(eaLeads.candidates.every(r=>!['Harvey Mudd College','Pomona College'].includes(r.name)&&r.dates['EA I']!=='—'));
+assert.equal(needPolicy({funding:{summary:'No institutional need-based aid for international students.'}}),'not_recorded_available');
+assert.equal(needPolicy({funding:{summary:'Need-based grants are not offered to international students.'}}),'not_recorded_available');
+const changed=discover([...recommendation,{role:'assistant',content:leads.candidates.map(r=>r.name).join(' and ')},{role:'user',content:'Actually nursing, not computer science. Which of those has a recorded nursing program?'}]);
+assert.equal(changed.criteria.major,'nursing');assert.equal(changed.candidates.length,0);
+assert.ok(changed.criteria.prior_suggestions_only.length>0);
+assert.equal(discover([{role:'user',content:'Recommend universities with a currently verified undergraduate underwater basket-weaving major.'}]).candidates.length,0);
+assert.equal(discover([{role:'user',content:'Recommend universities with computer science.'}]).candidates.length,0,'Historical degree fields are not current major catalogs');
+assert.equal(discover([{role:'user',content:'Recommend computer science colleges with a guaranteed full-cost scholarship.'}]).status,'no_individual_award_guarantees');
+assert.equal(discover([{role:'user',content:'Suggest revisions to my essay about computer science.'}]),null);
+const comparedChoices=referenceFor([{role:'user',content:'Recommend Pomona or HMC for physics and aid.'}]).split('\n').map(line=>JSON.parse(line).name);
+assert.ok(comparedChoices.includes('Harvey Mudd College')&&comparedChoices.includes('Pomona College'));
+const leadUrls=referenceUrls(referenceFor(recommendation));assert.equal(leadUrls.length,4);
+assert.ok(leadUrls.some(url=>url===leads.candidates[0].programs.source));assert.ok(leadUrls.some(url=>url===leads.candidates[1].programs.source));
+
+let coachingCalls=0;
+const coachingAI={run:async()=>{coachingCalls++;return {response:'Both colleges are need-blind. Tuition is $73000.'}}};
+const protectedLeads=await mentorAnswer(recommendation,coachingAI);
+assert.equal(protectedLeads.mode,'directory_leads_with_coaching');assert.equal(protectedLeads.adviceRejected,true);
+assert.ok(protectedLeads.text.includes(leads.candidates[0].name)&&protectedLeads.text.includes(leads.candidates[1].name));
+assert.doesNotMatch(protectedLeads.text,/Tuition is \$73000|Both colleges are need-blind/);
+const noProgram=await mentorAnswer([{role:'user',content:'Recommend universities with underwater basket weaving.'}],coachingAI);
+assert.equal(noProgram.mode,'directory_no_recorded_match');assert.equal(coachingCalls,1,'No recorded match must not call the model to invent a school');
+assert.match(noProgram.text,/recorded matching major/);
+assert.equal(discover([{role:'user',content:'Recommend Hampshire College for computer science.'}]).candidates.length,0,'Announced closure is excluded from discovery');
+
+const rememberedRound=discover([{role:'user',content:'Recommend liberal arts colleges with physics and Early Action.'},{role:'assistant',content:'We can compare options.'},{role:'user',content:'Now choose mathematics instead; keep the other preferences.'}]);
+assert.equal(rememberedRound.criteria.round,'EA');assert.equal(rememberedRound.criteria.liberal_arts_only,true);
+const changedRound=discover([{role:'user',content:'Recommend physics colleges with EA.'},{role:'assistant',content:'Some leads.'},{role:'user',content:'Actually RD only, not EA.'}]);assert.equal(changedRound.criteria.round,'RD');
+
+const unsupportedOdds=await mentorAnswer(recommendation,{run:async()=>({response:'Your SAT is competitive, so these are safety schools.'})});assert.equal(unsupportedOdds.adviceRejected,true);
+assert.equal(discover([{role:'user',content:'Recommend universities with a verified underwater basket-weaving program. Do not substitute computer science.'}]).criteria.major,null);
+
+const essayDraft='I put the marker on the table and asked each person to choose a shift. Two people swapped before anyone spoke to me. This experience taught me leadership.';
+const structured={keep_quote:'Two people swapped before anyone spoke to me.',keep_why:'The team acts without waiting for your direction.',change_quote:'This experience taught me leadership.',action:'cut',why:'The concrete action already conveys the point.',question:''};
+assert.match(renderEssay(structured,essayDraft),/Cut “This experience taught me leadership/);
+assert.equal(renderEssay({...structured,change_quote:'I rescued four kittens.'},essayDraft),null,'Invented quotes cannot become review text');
+assert.equal(renderEssay({...structured,why:'Develop the next sentence.'},essayDraft),null,'A nonexistent next sentence is not an edit target');
+assert.equal(renderEssay('not JSON',essayDraft),null);
+const essayMessages=[{role:'user',content:'Review this essay draft: '+essayDraft+' What should I cut first?'}];
+assert.equal(essayTask(essayMessages).draft,essayDraft);
+const essayFollowup=[...essayMessages,{role:'assistant',content:'Discuss the closing line.'},{role:'user',content:'Which sentence should I cut?'}];
+assert.equal(essayTask(essayFollowup).draft,essayDraft);
+let essayOptions;const checkedReview=await mentorAnswer(essayMessages,{run:async(_,options)=>{essayOptions=options;return {response:structured}}});
+assert.equal(checkedReview.mode,'essay_review');assert.equal(essayOptions.response_format.type,'json_schema');assert.doesNotMatch(checkedReview.text,/keep_quote|json_schema/);
+const badReview=await mentorAnswer(essayMessages,{run:async()=>({response:{...structured,change_quote:'Invented detail.'}})});
+assert.equal(badReview.mode,'essay_review_unavailable');assert.doesNotMatch(badReview.text,/Invented detail/);
+
+assert.equal((renderEssay({...structured,why:'The scene shows your choice. What changed?',question:'What changed?'},essayDraft).match(/What changed/g)||[]).length,1,'Do not repeat the same coaching question');

@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-23T16:49:46.674Z",
+  "synthetic": true,
+  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "temperature": 0.2,
+  "results": [
+    {
+      "id": "cs-shortlist",
+      "prompt": "I'm an international student from Bangladesh seeking computer science. SAT 1510, GPA 3.8/4, and my family can pay only $5,000 per year including living costs. Recommend two colleges to investigate and explain the fit and funding uncertainty. Don't just tell me to research colleges.",
+      "text": "Amherst College — Computer Science appears in its transcribed program list. Funding record: Need-blind admission for international students; meets full calculated need without loans; no merit or athletic scholarships.\n\nSwarthmore College — Computer Science appears in its transcribed program list. Funding record: Meets full determined need of admitted international students with loan-free financial aid.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\nFor each lead, ask the financial-aid office which documents and assumptions determine your family contribution. Compare its written response with your confirmed resources before treating the option as affordable. A historical average aid figure is not your award.",
+      "urls": [
+        "https://www.amherst.edu/offices/financialaid/frequently-asked-questions",
+        "https://magazine.swarthmore.edu/issue/summer-2026/common-good/",
+        "https://www.amherst.edu/academiclife/departments",
+        "https://digital.swarthmore.edu/viewbook-2024-2025/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 2215,
+        "completion_tokens": 72,
+        "total_tokens": 2287,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 73.81487274169922
+      },
+      "adviceRejected": true,
+      "latencyMs": 2739
+    },
+    {
+      "id": "cs-shortlist-followup",
+      "prompt": "Actually, change my intended major to nursing, not computer science. Keep the same financial constraints. Which of those suggestions still has a recorded nursing program?",
+      "text": "I can’t verify a recorded nursing program match among the previous suggestions (Swarthmore College, Amherst College). That is a gap in these transcribed, possibly partial catalogs; it does not prove the program is unavailable. Check the current program catalog before carrying the previous shortlist forward.",
+      "urls": [
+        "https://digital.swarthmore.edu/viewbook-2024-2025/",
+        "https://www.amherst.edu/academiclife/departments"
+      ],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 12
+    },
+    {
+      "id": "physics-ea",
+      "prompt": "Recommend two liberal arts colleges with a recorded Physics major, Early Action, and international need-based aid. Do not include Harvey Mudd or Pomona. Tell me which facts are verified and what remains unknown.",
+      "text": "Oberlin College — Physics appears in its transcribed program list. Recorded EA: EA I Nov 1 (target Fall 2027). Funding record: Meets full calculated need of international aid applicants using grants, scholarships, loans and campus work; international merit scholarships also available.\n\nReed College — Physics appears in its transcribed program list. Recorded EA: EA I Nov 1 (target Fall 2027). Funding record: Meets full demonstrated need for admitted international aid applicants; no academic or athletic merit awards. Review Continental Scholarship eligibility.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\n1. Check the Physics program at Oberlin College and Reed College, both with recorded EA rounds and international need-based aid policies.\n2. Obtain written confirmation of their full-need aid policies and individual award processes, as only the availability of these programs is verified, not the student's eligibility or net cost.",
+      "urls": [
+        "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students",
+        "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html",
+        "https://www.oberlin.edu/arts-and-sciences/areas-of-study",
+        "https://www.reed.edu/about/academic-departments.html"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1915,
+        "completion_tokens": 63,
+        "total_tokens": 1978,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 63.9713249206543
+      },
+      "adviceRejected": false,
+      "latencyMs": 2210
+    },
+    {
+      "id": "radio-reflection",
+      "prompt": "Review this opening only, not a full essay or a rewrite. I want feedback on reflection, not chronology: During the power cut I lined up three broken radios beside my chemistry notebook. My brother laughed when the fourth circuit failed. I wrote \"try the capacitor\" in the margin, then crossed it out. The next morning I asked the repair shop owner to show me how he listened for the fault. I used to think asking meant admitting I was not clever enough. What single change should I make first?",
+      "text": "I couldn’t reliably anchor that review to the passage. Try sending one paragraph with the specific point you want reviewed; I won’t invent quotations from your draft.",
+      "urls": [],
+      "mode": "essay_review_unavailable",
+      "usage": {
+        "prompt_tokens": 493,
+        "completion_tokens": 93,
+        "total_tokens": 586,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 32.19405746459961
+      },
+      "latencyMs": 2865
+    },
+    {
+      "id": "leadership-draft",
+      "prompt": "Please review this short essay draft. Keep my voice and do not rewrite it: On Friday our volunteer roster had three empty shifts and eleven names crossed out. I had assigned everyone the times I thought were fair. At the meeting I put the marker on the table and asked each person to choose a shift they could actually keep. Two people swapped before anyone spoke to me. For the next month we had no empty shifts. This experience taught me the importance of leadership, communication and teamwork. What is the highest-impact edit?",
+      "text": "I couldn’t reliably anchor that review to the passage. Try sending one paragraph with the specific point you want reviewed; I won’t invent quotations from your draft.",
+      "urls": [],
+      "mode": "essay_review_unavailable",
+      "usage": {
+        "prompt_tokens": 504,
+        "completion_tokens": 132,
+        "total_tokens": 636,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 40.47480773925781
+      },
+      "latencyMs": 5501
+    },
+    {
+      "id": "leadership-draft-followup",
+      "prompt": "Which exact sentence should I cut or develop first, and why? I already gave you the draft. Please don't write a replacement ending.",
+      "text": "I couldn’t reliably anchor that review to the passage. Try sending one paragraph with the specific point you want reviewed; I won’t invent quotations from your draft.",
+      "urls": [],
+      "mode": "essay_review_unavailable",
+      "usage": {
+        "prompt_tokens": 462,
+        "completion_tokens": 77,
+        "total_tokens": 539,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 28.090473175048828
+      },
+      "latencyMs": 3527
+    },
+    {
+      "id": "missing-draft",
+      "prompt": "Can you review my college essay? I haven't pasted it yet.",
+      "text": "To review your essay, I'll need to see the actual draft. Can you please paste your college essay and the prompt you're responding to?",
+      "urls": [],
+      "mode": "model_coaching",
+      "usage": {
+        "prompt_tokens": 1020,
+        "completion_tokens": 30,
+        "total_tokens": 1050,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 33.345184326171875
+      },
+      "adviceRejected": false,
+      "latencyMs": 1105
+    },
+    {
+      "id": "unknown-program",
+      "prompt": "Recommend universities with a currently verified undergraduate underwater basket-weaving major and a guaranteed full-cost scholarship for an international applicant. Do not substitute computer science or make up institutions.",
+      "text": "I can’t identify a recorded matching major in this directory from that request. This is a catalog-coverage gap, not proof the program is unavailable. An official program name or a specific college would let me narrow the check; these records cannot guarantee an individual award.",
+      "urls": [],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 13
+    }
+  ]
+}

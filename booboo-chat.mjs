@@ -1,6 +1,6 @@
 import {universityTrackerAdvice} from './university-tracker.mjs?v=8';
 import {answer} from './booboo.mjs?v=5';
-import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=3';
+import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=4';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
 import {universityReply} from './universities.mjs?v=14';

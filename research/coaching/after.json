@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-23T16:50:47.882Z",
+  "synthetic": true,
+  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "temperature": 0.2,
+  "results": [
+    {
+      "id": "cs-shortlist",
+      "prompt": "I'm an international student from Bangladesh seeking computer science. SAT 1510, GPA 3.8/4, and my family can pay only $5,000 per year including living costs. Recommend two colleges to investigate and explain the fit and funding uncertainty. Don't just tell me to research colleges.",
+      "text": "Amherst College — Computer Science appears in its transcribed program list. Funding record: Need-blind admission for international students; meets full calculated need without loans; no merit or athletic scholarships.\n\nSwarthmore College — Computer Science appears in its transcribed program list. Funding record: Meets full determined need of admitted international students with loan-free financial aid.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\nInvestigate Amherst and Swarthmore, both offering computer science. They claim to meet full calculated need without loans for international students. However, your family's $5,000 annual contribution is significantly lower than the total cost, creating a funding uncertainty. Calculate the uncovered annual cost using their net price calculators, if applicable, and ask their aid offices about the likelihood of covering the remaining gap.",
+      "urls": [
+        "https://www.amherst.edu/offices/financialaid/frequently-asked-questions",
+        "https://magazine.swarthmore.edu/issue/summer-2026/common-good/",
+        "https://www.amherst.edu/academiclife/departments",
+        "https://digital.swarthmore.edu/viewbook-2024-2025/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 2215,
+        "completion_tokens": 82,
+        "total_tokens": 2297,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 75.86293029785156
+      },
+      "adviceRejected": false,
+      "latencyMs": 3545
+    },
+    {
+      "id": "cs-shortlist-followup",
+      "prompt": "Actually, change my intended major to nursing, not computer science. Keep the same financial constraints. Which of those suggestions still has a recorded nursing program?",
+      "text": "I can’t verify a recorded nursing program match among the previous suggestions (Swarthmore College, Amherst College). That is a gap in these transcribed, possibly partial catalogs; it does not prove the program is unavailable. Check the current program catalog before carrying the previous shortlist forward.",
+      "urls": [
+        "https://digital.swarthmore.edu/viewbook-2024-2025/",
+        "https://www.amherst.edu/academiclife/departments"
+      ],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 10
+    },
+    {
+      "id": "physics-ea",
+      "prompt": "Recommend two liberal arts colleges with a recorded Physics major, Early Action, and international need-based aid. Do not include Harvey Mudd or Pomona. Tell me which facts are verified and what remains unknown.",
+      "text": "Oberlin College — Physics appears in its transcribed program list. Recorded EA: EA I Nov 1 (target Fall 2027). Funding record: Meets full calculated need of international aid applicants using grants, scholarships, loans and campus work; international merit scholarships also available.\n\nReed College — Physics appears in its transcribed program list. Recorded EA: EA I Nov 1 (target Fall 2027). Funding record: Meets full demonstrated need for admitted international aid applicants; no academic or athletic merit awards. Review Continental Scholarship eligibility.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\n1. Check the Physics major at Oberlin College and Reed College.\n2. Obtain written confirmation of their international need-based aid policies and costs.",
+      "urls": [
+        "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students",
+        "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html",
+        "https://www.oberlin.edu/arts-and-sciences/areas-of-study",
+        "https://www.reed.edu/about/academic-departments.html"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1915,
+        "completion_tokens": 30,
+        "total_tokens": 1945,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 57.21274948120117
+      },
+      "adviceRejected": false,
+      "latencyMs": 1355
+    },
+    {
+      "id": "radio-reflection",
+      "prompt": "Review this opening only, not a full essay or a rewrite. I want feedback on reflection, not chronology: During the power cut I lined up three broken radios beside my chemistry notebook. My brother laughed when the fourth circuit failed. I wrote \"try the capacitor\" in the margin, then crossed it out. The next morning I asked the repair shop owner to show me how he listened for the fault. I used to think asking meant admitting I was not clever enough. What single change should I make first?",
+      "text": "Cut “I used to think asking meant admitting I was not clever enough”. This sentence explains an outcome that is already shown by your actions, such as asking the repair shop owner for help, and can be inferred by the reader without being stated. The story already demonstrates your growth in perspective on asking for help, making this sentence somewhat redundant.\n\nWhat does your action of asking the repair shop owner to show you how he listened for the fault reveal about your thoughts on asking for help at that moment?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 493,
+        "completion_tokens": 112,
+        "total_tokens": 605,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 36.085357666015625
+      },
+      "latencyMs": 3957
+    },
+    {
+      "id": "leadership-draft",
+      "prompt": "Please review this short essay draft. Keep my voice and do not rewrite it: On Friday our volunteer roster had three empty shifts and eleven names crossed out. I had assigned everyone the times I thought were fair. At the meeting I put the marker on the table and asked each person to choose a shift they could actually keep. Two people swapped before anyone spoke to me. For the next month we had no empty shifts. This experience taught me the importance of leadership, communication and teamwork. What is the highest-impact edit?",
+      "text": "Cut “This experience taught me the importance of leadership, communication and teamwork”. The story already demonstrates these virtues, so stating them explicitly can come across as redundant. The narrative shows how you effectively led and communicated with your team to achieve a positive outcome, making the explicit statement unnecessary.\n\nWhat do you think the story conveys about your leadership style without explicitly stating the lessons learned?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 504,
+        "completion_tokens": 88,
+        "total_tokens": 592,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 31.463375091552734
+      },
+      "latencyMs": 6642
+    },
+    {
+      "id": "leadership-draft-followup",
+      "prompt": "Which exact sentence should I cut or develop first, and why? I already gave you the draft. Please don't write a replacement ending.",
+      "text": "Cut “This experience taught me the importance of leadership, communication and teamwork”. The story already demonstrates these virtues, so stating them explicitly can come across as redundant, as previously suggested. What does the image of you putting the marker on the table and asking each person to choose a shift convey about your leadership style?\n\nWhat does the image of you putting the marker on the table and asking each person to choose a shift convey about your leadership style?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 507,
+        "completion_tokens": 102,
+        "total_tokens": 609,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 34.41065216064453
+      },
+      "latencyMs": 6545
+    },
+    {
+      "id": "missing-draft",
+      "prompt": "Can you review my college essay? I haven't pasted it yet.",
+      "text": "To review your essay, I'll need to see the actual draft. Can you please paste your college essay and the prompt you're responding to?",
+      "urls": [],
+      "mode": "model_coaching",
+      "usage": {
+        "prompt_tokens": 1020,
+        "completion_tokens": 30,
+        "total_tokens": 1050,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 33.345184326171875
+      },
+      "adviceRejected": false,
+      "latencyMs": 4685
+    },
+    {
+      "id": "unknown-program",
+      "prompt": "Recommend universities with a currently verified undergraduate underwater basket-weaving major and a guaranteed full-cost scholarship for an international applicant. Do not substitute computer science or make up institutions.",
+      "text": "I can’t identify a recorded matching major in this directory from that request. This is a catalog-coverage gap, not proof the program is unavailable. An official program name or a specific college would let me narrow the check; these records cannot guarantee an individual award.",
+      "urls": [],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 13
+    }
+  ]
+}

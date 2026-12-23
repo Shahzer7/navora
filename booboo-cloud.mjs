@@ -17,5 +17,5 @@ export async function cloudReply(messages,signal){
  }
  const result=await response.json();
  if(typeof result.text!=='string'||!result.text.trim()||result.text.length>6000)throw Error('No reply arrived. Try again or use the directory.');
- return {text:result.text,urls:Array.isArray(result.urls)?result.urls.filter(url=>typeof url==='string'&&url.startsWith('https://')).slice(0,3):[]};
+ return {text:result.text,urls:Array.isArray(result.urls)?result.urls.filter(url=>typeof url==='string'&&url.startsWith('https://')).slice(0,4):[]};
 }

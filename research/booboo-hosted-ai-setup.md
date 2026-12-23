@@ -42,3 +42,7 @@ The [rate-limit binding](https://developers.cloudflare.com/workers/runtime-apis/
 - `npx wrangler deploy --dry-run --outdir dist` inside `cloudflare/`: bundle/configuration check, without inference or deployment.
 
 Report live authentication, model quality and realistic capacity separately. The AI cannot browse or verify current institutional policies. It can use up to two matching records from the generated public directory reference index and display recorded source links. Unknown values and old-cycle caveats remain unknown or historical; official college sources remain authoritative. See `booboo-mentor-ui-audit.md`.
+
+## Coaching retrieval and essay rendering
+
+Unnamed recommendations search exact transcribed majors and recorded first-year rounds/funding policies. School facts render directly, with up to four source links for two leads. Missing catalogs remain explicit gaps. Essays use internal JSON Mode with exact-quote validation; JSON is never displayed. One model call maximum, no automatic retry. See [evaluation and limitations](coaching/README.md).

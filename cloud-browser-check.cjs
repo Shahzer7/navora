@@ -23,7 +23,7 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
    payload=r.request().postDataJSON();
    assert.doesNotMatch(JSON.stringify(payload),/private@example|Private name|test-only-id-token/);if(!shared)assert.doesNotMatch(JSON.stringify(payload),/Physics|2027/);
    if(hold)await new Promise(resolve=>finish=resolve);
-   await r.fulfill({status,contentType:'application/json',body:JSON.stringify(status===200?{text:'Keep the radio detail. <script>window.unsafe=true</script>',urls:['https://www.pomona.edu/admissions/paths-apply','javascript:alert(1)']}:{error:'Internal secret must never appear'})}).catch(()=>{});
+   await r.fulfill({status,contentType:'application/json',body:JSON.stringify(status===200?{text:'Keep the radio detail. <script>window.unsafe=true</script>',urls:['https://www.pomona.edu/admissions/paths-apply','https://www.hmc.edu/admission/apply/','https://www.amherst.edu/academiclife/departments','https://www.swarthmore.edu/academics','javascript:alert(1)']}:{error:'Internal secret must never appear'})}).catch(()=>{});
   });
   await page.goto('http://127.0.0.1:8768/');await page.locator('.college-card').first().waitFor();
   await page.click('#ask-booboo');await page.locator('#booboo[open]').waitFor();
@@ -38,7 +38,7 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
   await page.click('#ask-booboo');await ask('I repaired a radio. How should I start?');
   await page.getByText(/Keep the radio detail/).waitFor();assert.equal(calls,1);assert.equal(payload.consent,true);
   assert.equal(await page.evaluate(()=>window.unsafe),undefined,'Model text cannot execute markup');
-  assert.equal(await page.getAttribute('#booboo-log a','href'),'https://www.pomona.edu/admissions/paths-apply');
+  assert.equal(await page.getAttribute('#booboo-log a >> nth=0','href'),'https://www.pomona.edu/admissions/paths-apply');assert.equal(await page.locator('#booboo-log a').count(),4,'Both schools can show funding and program sources');
   await ask('What about the ending?');await page.waitForFunction(()=>!document.querySelector('#booboo-form button[type=submit]').disabled);
   assert.equal(payload.messages.length,3);assert.match(payload.messages[0].content,/repaired a radio/);assert.equal(payload.messages[1].role,'assistant');assert.doesNotMatch(payload.messages[1].content,/Admissions · pomona.edu/,'Source labels are not adviser conversation text');
   const beforeSharing=calls;await page.click('#booboo-preferences');
