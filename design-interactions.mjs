@@ -3,8 +3,10 @@ const toggle=document.querySelector('#navigation-toggle');
 const nav=document.querySelector('#main-navigation');
 const mobile=matchMedia('(max-width: 720px)');
 function setMenu(open){
+ const returnFocus=mobile.matches&&!open&&nav.contains(document.activeElement);
  toggle.setAttribute('aria-expanded',String(open));
  nav.hidden=mobile.matches&&!open;
+ if(returnFocus)toggle.focus();
 }
 function adapt(){toggle.hidden=!mobile.matches;setMenu(false)}
 toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));

@@ -6,3 +6,9 @@
 *.pem
 *-firebase-adminsdk-*.json
 .DS_Store
+# Private tool consent, caches and diagnostics are machine-local.
+.impeccable/config.local.json
+.impeccable/*cache*
+.impeccable/*.log
+.impeccable/look/
+.impeccable/screenshots/

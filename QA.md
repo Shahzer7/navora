@@ -32,3 +32,9 @@ December 15 browser pass: review filter returns 35; Colgate dialog shows separat
 Export publication check: GitHub CI caught CSV line-ending normalization between text upload and generation. Standardized generated CSV to LF so the committed and regenerated files match on macOS and Linux. Data/code assertions had passed; generated-file consistency is rechecked after this fix.
 
 December 16 focused directory and planner: native checks pass for 200 records, sourced city filtering, closed-college round exclusion, bounded tracker restoration, invalid dates, notification/application separation, and removal of download controls in both HTML views. JS syntax checks pass. Local Chromium launch is blocked by this environment; the source-checks workflow now includes an isolated Chromium job with persistence, mobile, glass and reduced-motion checks. See IMPROVEMENTS.md for implementation scope and remaining research gaps.
+# Impeccable setup and responsive follow-up
+
+Installed the free Impeccable project skill with its upstream license, portable Codex hook manifest and shared detector configuration. Machine-local consent and cache files are ignored by Git. `impeccable doctor --json` reports no findings. Codex may require a settings reload and approval through `/hooks` before automatic hooks run; manual detection remains available through `.agents/skills/impeccable/scripts/impeccable detect`.
+
+Consolidated DESIGN.md into current color, typography and component rules; historical directions are preserved in `.impeccable/design-full.md`. Enlarged college-title touch targets to 44px and restored visible focus to Menu when a focused mobile navigation item is hidden. Four-width directory/profile/account/chat checks passed at 320, 390, 768 and 1440px. The advanced university filters also fit at 200% zoom. Directory regression and companion/form checks passed; AI network calls in these regression tests are mocked. No paid service or model setting changed.
+
