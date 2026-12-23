@@ -241,6 +241,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.deepEqual(errors,[]);
   // Isolate profile UI tests from production credentials and student records.
   const student=await browser.newPage({viewport:{width:320,height:800}});
+  await student.route('**/booboo-cloud-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:"export const endpoint='';"}));
   await student.route('**/firebase-config.mjs*',route=>route.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
   await student.route('**/firebase-account.mjs*',route=>route.fulfill({contentType:'text/javascript',body:`
     export function connect(){

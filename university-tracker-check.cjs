@@ -9,6 +9,7 @@ const server=spawn('python3',['-m','http.server','8766','--bind','127.0.0.1','--
   for(let i=0;i<50;i++){try{await fetch('http://127.0.0.1:8766');break}catch{await new Promise(r=>setTimeout(r,100))}}
   browser=await chromium.launch();
   const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];
+  await page.route('**/booboo-cloud-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:"export const endpoint='';"}));
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/firebase-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
   await page.route('**/firebase-account.mjs*',r=>r.fulfill({contentType:'text/javascript',body:`

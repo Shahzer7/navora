@@ -615,7 +615,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=19');
+  const {openChat}=await import('./booboo-chat.mjs?v=20');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

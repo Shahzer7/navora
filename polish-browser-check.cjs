@@ -3,6 +3,7 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
 (async()=>{let browser;try{
  for(let i=0;i<50;i++){try{await fetch('http://127.0.0.1:8767');break}catch{await new Promise(r=>setTimeout(r,100))}}
  browser=await chromium.launch();const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];
+ await page.route('**/booboo-cloud-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:"export const endpoint='';"}));
  page.on('pageerror',e=>errors.push(e.message));
  await page.route('**/firebase-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
  await page.route('**/firebase-account.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export function connect(){return {observe(fn){fn(null)}}}'}));
@@ -17,8 +18,16 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
  await page.emulateMedia({reducedMotion:'no-preference'});
  const motion=await page.locator('#booboo-pet').evaluate(el=>el.getAnimations({subtree:true}).map(a=>a.animationName));
  assert.ok(motion.includes('cat-breathe')&&motion.includes('cat-tail'),'Body and tail use separate motion');
+ assert.ok(motion.includes('cat-peek'),'The sleepy cat occasionally opens its eyes');
+ await page.locator('#booboo-pet').hover();
+ await page.waitForFunction(()=>getComputedStyle(document.getElementById('booboo-pet'),'::before').opacity==='1');
+ assert.equal(await page.locator('#booboo-pet').evaluate(el=>getComputedStyle(el,'::before').opacity),'1','Hover wakes the cat');
+ assert.equal(await page.locator('#booboo-pet').evaluate(el=>getComputedStyle(el,'::before').animationName),'none');
  await page.locator('#ask-booboo').hover();
  assert.ok(await page.locator('#booboo-pet').evaluate(el=>el.getAnimations({subtree:true}).every(a=>a.playState==='paused')),'Hover pauses both layers');
+ await page.dispatchEvent('#booboo-pet','pointerdown');
+ assert.ok(await page.locator('#booboo-pet').evaluate(el=>el.classList.contains('cat-awake')),'Touch feedback wakes the cat');
+ await page.waitForFunction(()=>!document.getElementById('booboo-pet').classList.contains('cat-awake'));
  await page.mouse.move(388,842);
  for(const [width,height]of [[320,760],[390,844],[844,390],[768,1024],[1024,768],[1440,900]]){
   await page.setViewportSize({width,height});
@@ -47,6 +56,8 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
  assert.equal(await page.getAttribute('[aria-controls=profile-panel]','aria-expanded'),'false');assert.match(await page.innerText('#match-count'),/meet all benchmarks/);
  await page.click('#account-launch');assert.ok(await page.locator('#google-login img').evaluate(img=>img.complete&&img.naturalWidth>0));assert.equal(await page.locator('#booboo-pet').isVisible(),false);
  await page.click('#account-close');await page.click('#booboo-pet');await page.locator('#booboo[open]').waitFor();
+ assert.ok(await page.locator('#booboo .boo-cat').evaluate(img=>img.complete&&img.naturalWidth===256));
+ assert.equal(await page.locator('#booboo header').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(233, 221, 250)');
  await page.evaluate(()=>{window.preparingSeen=false;new MutationObserver(()=>{const pending=document.querySelector('.reply-pending');if(pending){window.preparingSeen=true;window.pendingAnimation=getComputedStyle(pending).animationName}}).observe(document.querySelector('#booboo-log'),{childList:true,subtree:true})});
  await page.fill('#booboo textarea','Short response');await page.press('#booboo textarea','Enter');await page.getByText('Short answer.',{exact:true}).waitFor();assert.equal(await page.evaluate(()=>window.preparingSeen),false,'Short replies remain immediate');
  await page.fill('#booboo textarea','Long response');await page.press('#booboo textarea','Enter');await page.locator('#booboo-log p').filter({hasText:'Detailed application planning.'}).waitFor();assert.ok(await page.evaluate(()=>window.preparingSeen));assert.equal(await page.evaluate(()=>window.pendingAnimation),'none','No shimmer for reduced motion');

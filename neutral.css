@@ -58,7 +58,7 @@ main .introduction .edition,.college-grid .college-location,.college-grid .card-
 .uni-extra select{margin:0;font:inherit;font-size:14px;min-width:0;min-height:44px;padding:10px 28px 10px 12px}
 #uni-reset{grid-column:1/-1;justify-self:end;border:0;min-height:44px;padding:8px;background:none}
 #booboo{background:#fff;border-color:var(--line);border-radius:16px;box-shadow:0 16px 60px #222b3624}
-#booboo header{background:#f1f2f4;border-bottom:1px solid var(--line)}
+#booboo header{background:#e9ddfa;border-bottom:1px solid #dac8f1}
 #booboo .question{background:#eef0f4;border-radius:12px 12px 3px 12px}
 #booboo #booboo-starters button{border-color:var(--line);border-radius:8px;color:var(--text)}
 #booboo #booboo-starters button:hover{background:var(--surface)}
@@ -146,6 +146,11 @@ footer p,.developer-credit{color:var(--muted);line-height:1.7}
 #booboo-pet{position:absolute;left:0;top:0;z-index:1;width:96px;height:64px;overflow:hidden;padding:0;border:0;background:none;cursor:pointer;transform-origin:center bottom}
 #booboo-pet img{display:block;width:96px;height:64px;object-fit:contain;pointer-events:none;transform-origin:50% 95%}
 #booboo-pet[hidden]{display:none}
+#booboo-pet::before{content:'';position:absolute;inset:0;z-index:2;background:url('booboo-eyes.svg') center/contain no-repeat;opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){#booboo-pet::before{animation:cat-peek 23s linear infinite;transition:opacity .25s}@keyframes cat-peek{0%,73%,76%,79%,83%,100%{opacity:0}74%,75%,80%,82%{opacity:1}}}
+@media(hover:hover){#booboo-pet:hover::before{animation:none;opacity:1}}
+.cat-perch #ask-booboo:focus-visible #booboo-pet::before{animation:none;opacity:1}
+#booboo-pet.cat-awake::before{animation:none;opacity:1}
 #cat-toggle{position:absolute;left:108px;top:10px;z-index:2;width:56px;min-height:44px;padding:4px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:11px 'Navora Text',sans-serif}
 #cat-toggle:hover{background:var(--accent-sky);filter:none}
 body:has(dialog[open]) :is(#booboo-pet,#cat-toggle){visibility:hidden}

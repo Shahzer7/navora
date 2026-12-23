@@ -6,7 +6,7 @@ The owner selected **Workers Free + Workers AI**, keeping Firebase Authenticatio
 
 Cloudflare OAuth is connected using account/user read and Workers Scripts/AI write permissions, without billing permissions. Credentials use the OS keychain, outside GitHub. The owner confirmed the Workers plan says **Free**; the limited OAuth authorization cannot independently read the subscription endpoint. `default_usage_model: standard` does not prove a paid or free plan.
 
-The Worker is deployed, its `ENABLED` switch is on, and its public endpoint is configured in `booboo-cloud-config.mjs`. Pages activation requires the current source commit to deploy. No model API key is used. Real Cloudflare model calls and deployed rejection paths were checked; a successful real Google-account chat remains a separate manual acceptance check. See `booboo-cloudflare-validation.md`. Set `ENABLED` false and redeploy to disable cloud replies.
+The Worker is deployed, its `ENABLED` switch is on, and its public endpoint is configured in `booboo-cloud-config.mjs`. Pages and the Worker are active. No model API key is used. Real Google-authenticated browser chat, model calls and deployed rejection paths have been checked. See `booboo-cloudflare-validation.md`. Set `ENABLED` false and redeploy to disable cloud replies.
 
 From `cloudflare/`:
 
@@ -28,7 +28,7 @@ The server uses `jose` to verify Firebase ID tokens against Google's public JWKS
 
 CORS restricts the browser origin but is not authentication. Firebase token verification is independently required. No App Check claim is made. Input bytes, message lengths, role ordering and output size are bounded. Client-supplied system roles are rejected; prompting does not guarantee immunity to model errors or prompt injection.
 
-Cloud AI requires explicit consent in each chat session. The client sends up to seven recent turns, bounded to 12,000 characters. It does not append profile fields, saved application notes or documents. Anything typed into the conversation can be shared when opted in. The Firebase ID token authenticates the Worker and is not included in the model prompt. Requests omit cookies/referrers and are not cached. Replies render as text, not HTML. Identity changes clear chat/consent and cancel pending output.
+Sending a signed-in chat message requests AI processing; there is no separate cloud toggle. The composer retains a compact AI label and Privacy link, and the privacy page explains the provider and data flow. The client sends up to seven recent turns, bounded to 12,000 characters. It does not append profile fields, saved application notes or documents. Anything sent in the conversation can be processed by the AI service. The Firebase ID token authenticates the Worker and is not included in the model prompt. Requests omit cookies/referrers and are not cached. Replies render as text, not HTML. Identity changes clear chat and cancel pending output.
 
 Worker logging is disabled. Cloudflare still processes requests under its [privacy policy](https://www.cloudflare.com/privacypolicy/) and [AI data usage practices](https://developers.cloudflare.com/workers-ai/platform/data-usage/).
 
@@ -37,7 +37,7 @@ The [rate-limit binding](https://developers.cloudflare.com/workers/runtime-apis/
 ## Checks
 
 - `npm test --prefix cloudflare`: real JWT verification using disposable test keys; invalid claims, origin/auth rejection, bounded input, consent, throttling and provider failure. Inference is mocked.
-- `node cloud-browser-check.cjs`: mocked provider, opt-in, sign-in, payload isolation, contextual turns, safe text, quota errors, desktop/mobile layout and cancellation.
+- `node cloud-browser-check.cjs`: mocked provider, automatic signed-in chat, payload isolation, contextual turns, safe text, quota errors, desktop/mobile layout and cancellation.
 - Existing `node check.mjs`, `node browser-check.cjs`, `node university-tracker-check.cjs`, `node polish-browser-check.cjs`: directory, tracker, account and presentation regressions.
 - `npx wrangler deploy --dry-run --outdir dist` inside `cloudflare/`: bundle/configuration check, without inference or deployment.
 

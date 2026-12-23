@@ -21,7 +21,11 @@
 #booboo small,#booboo-coach{font-size:12px;color:var(--muted)}
 #booboo-coach:not([hidden]){display:block;padding:4px 0 9px}
 #booboo input{width:auto;min-height:0;accent-color:var(--berry)}
-#booboo-cloud-label:not([hidden]){display:block;font-size:12px;margin:8px 0;line-height:1.5}
+#booboo header{background:#e9ddfa}
+#booboo #booboo-history{background:#dfcef5;border-radius:10px;padding-inline:10px;font-size:12px}
+#booboo-threads{background:#f0e8fa;border-radius:12px;padding:8px;margin-bottom:12px}
+#booboo #booboo-privacy a{color:inherit;margin:0;font-size:inherit}
+.boo-cat{border-radius:8px;object-fit:contain}
 @media(max-width:560px){
  #booboo{inset:auto 0 0;width:100%;max-width:100vw;height:95dvh;border-radius:22px 22px 0 0}
  #ask-booboo:not([hidden]){font-size:14px;bottom:calc(10px + env(safe-area-inset-bottom));padding:5px 12px 5px 6px}

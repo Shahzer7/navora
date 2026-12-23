@@ -1,17 +1,11 @@
 import {universityTrackerAdvice} from './university-tracker.mjs?v=6';
 import {answer} from './booboo.mjs?v=5';
-import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=1';
+import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=2';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
 import {universityReply} from './universities.mjs?v=12';
 const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading,cloudRequest;
-const cloud=$('cloud');
-$('cloud-label').hidden=!cloudEnabled;
-cloud.onchange=()=>{
- if(!cloud.checked)cloudRequest?.abort();
- $('privacy').textContent=cloud.checked?'Recent chat is sent to Cloudflare. AI can be wrong; check official sources.':'Chat stays in this tab. Check dates with each college.';
-};
 function prepare(){
  if(!loading){
   const version=generation;
@@ -56,13 +50,13 @@ $('history').onclick=()=>{
 };
 function welcome(){
  const {name,major,year,saved,ready}=context();
- $('greeting').textContent=(name?'Hi '+name+'! ':'Hi! ')+
-  (major?'What’s on your mind about applying for '+major+(year?' in '+year:'')+'?':
-   ready&&saved.size?'Want to go through your shortlist together?':'What part of your application are you working on?');
+ $('greeting').textContent=(name?'Hi '+name.trim().split(/\s+/)[0]+'! ':'Hi! ')+
+  (major?'Working on '+major+(year?' for '+year:'')+'?':
+   ready&&saved.size?'Let’s look at your shortlist.':'What’s on your mind?');
 }
 function reset(){
  generation++;
- cloudRequest?.abort();cloud.checked=false;cloud.onchange();
+ cloudRequest?.abort();
  model?.destroy();model=null;loading=null;
  memory={};log.replaceChildren();form.reset();$('history').disabled=false;send.disabled=false;
  $('starters').hidden=false;
@@ -140,7 +134,7 @@ form.onsubmit=async e=>{
  const mine=bubble(q,true);
  try{
   const ctx=context();
-  if(cloudEnabled&&cloud.checked){
+  if(cloudEnabled){
    const pending=preparing(),controller=new AbortController();cloudRequest=controller;
    const timeout=setTimeout(()=>controller.abort(),40000);
    try{
@@ -153,7 +147,7 @@ form.onsubmit=async e=>{
     const text=await cloudReply(messages,controller.signal);
     if(version===generation)pending.textContent=text;
    }catch(error){
-    if(version===generation)pending.textContent=controller.signal.aborted?'Cloud reply stopped. Send your message again when you’re ready.':error.message;
+    if(version===generation)pending.textContent=controller.signal.aborted?'Reply stopped. Send your message again when you’re ready.':error.message;
    }finally{
     clearTimeout(timeout);pending.classList.remove('reply-pending');pending.removeAttribute('role');
     if(cloudRequest===controller)cloudRequest=null;
