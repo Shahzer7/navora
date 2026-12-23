@@ -1,6 +1,6 @@
 /* Navora: calm editorial typography, accessible controls and purposeful motion. */
 :root{--ink:#252d39;--muted:#626b78;--line:#dce1e8;--berry:#615187;--radius-control:10px}
-body{background:#fafbf c;background:#fafbfc;color:var(--ink)}
+body{background:#fafbfc;color:var(--ink)}
 .masthead{border-color:#e3e6ed;box-shadow:0 3px 18px #25354c06;background:#ffffffed}
 .masthead nav a,.masthead nav button{font-weight:500}
 #school-types{display:flex;gap:6px;width:fit-content;max-width:100%;padding:5px;background:#edf0f5;border:1px solid #e0e4ec;border-radius:14px}
