@@ -304,6 +304,8 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.doesNotMatch(await student.innerText('#booboo-log'),/review_focus|Absolutely!|On-device AI ·|\*\*|Pick a moment when/);
   const promptText=await student.evaluate(()=>window.coachPrompt);
   assert.match(promptText,/Biology/);
+  assert.match(promptText,/Student: /,'Writing coach receives prior student turns');
+  assert.match(promptText,/Booboo: /,'Writing coach receives prior assistant turns');
   assert.doesNotMatch(promptText,/Account only|Alex|example.org/);
   await student.click('#booboo-history');
   await student.click('#booboo-threads button');
