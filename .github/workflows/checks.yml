@@ -18,7 +18,11 @@ jobs:
       - run: node --check app.mjs
       - run: node check.mjs
       - name: Check Cloudflare AI authentication and request limits (no live inference)
-        run: npm ci --prefix cloudflare --ignore-scripts --no-audit --no-fund && npm test --prefix cloudflare
+        run: |
+          node cloudflare/build-knowledge.mjs
+          git diff --exit-code -- cloudflare/knowledge.json
+          npm ci --prefix cloudflare --ignore-scripts --no-audit --no-fund
+          npm test --prefix cloudflare
       - run: node build-directory.mjs
       - run: node build-universities.mjs
       - run: git diff --exit-code -- directory.html navora-200-research.csv colleges/ universities/

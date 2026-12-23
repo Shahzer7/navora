@@ -41,4 +41,4 @@ The [rate-limit binding](https://developers.cloudflare.com/workers/runtime-apis/
 - Existing `node check.mjs`, `node browser-check.cjs`, `node university-tracker-check.cjs`, `node polish-browser-check.cjs`: directory, tracker, account and presentation regressions.
 - `npx wrangler deploy --dry-run --outdir dist` inside `cloudflare/`: bundle/configuration check, without inference or deployment.
 
-Report live authentication, model quality and realistic capacity separately. The AI cannot browse or verify current institutional policies. Official college sources remain authoritative.
+Report live authentication, model quality and realistic capacity separately. The AI cannot browse or verify current institutional policies. It can use up to two matching records from the generated public directory reference index and display recorded source links. Unknown values and old-cycle caveats remain unknown or historical; official college sources remain authoritative. See `booboo-mentor-ui-audit.md`.

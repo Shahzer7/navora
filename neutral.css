@@ -62,8 +62,6 @@ main .introduction .edition,.college-grid .college-location,.college-grid .card-
 #booboo .question{background:#eef0f4;border-radius:12px 12px 3px 12px}
 #booboo #booboo-starters button{border-color:var(--line);border-radius:8px;color:var(--text)}
 #booboo #booboo-starters button:hover{background:var(--surface)}
-#ask-booboo:not([hidden]){background:#29313bf2;border-color:#ffffff88;box-shadow:0 4px 14px #222b3620}
-#ask-booboo:hover{background:#3b4657}
 #account{background:white;border-color:var(--line);box-shadow:0 16px 60px #222b3624}
 #account .account-note,#account #account-status{color:var(--muted)}
 #college-dialog{background:var(--ivory);border-color:var(--line)}
@@ -92,7 +90,6 @@ input::placeholder,textarea::placeholder{color:var(--muted)}
 .uni-tools .uni-advanced{border:0}
 #uni .uni-advanced summary{padding-right:120px}
 .uni-secondary #uni-reset{position:absolute;right:0;top:0;margin:0}
-@media(max-width:540px){#ask-booboo:not([hidden]){font-size:0;width:48px;height:48px;padding:6px;justify-content:center;gap:0;right:16px}#ask-booboo .boo-cat{width:34px;height:34px}}
 /* Keep the next action in reach on small screens and long profiles. */
 #apply-filters{display:none}
 #college-dialog .dialog-top{position:sticky;top:0;z-index:5;min-height:54px;background:#f0f1f2;border-color:var(--line);color:var(--muted)}
@@ -141,7 +138,7 @@ input::placeholder,textarea::placeholder{color:var(--muted)}
 footer{border-color:var(--line);padding-bottom:85px}
 footer .footer-name{font-style:normal;color:var(--ink)}
 footer p,.developer-credit{color:var(--muted);line-height:1.7}
-.brand-home{position:relative;padding-top:66px;width:max-content;max-width:100%}
+.brand-home{position:relative;padding-top:66px;width:max-content;max-width:100%;align-self:flex-start;justify-self:start}
 .cat-perch{position:absolute;left:30px;top:0;width:164px;height:64px}
 #booboo-pet{position:absolute;left:0;top:0;z-index:1;width:96px;height:64px;overflow:hidden;padding:0;border:0;background:none;cursor:pointer;transform-origin:center bottom}
 #booboo-pet img{display:block;width:96px;height:64px;object-fit:contain;pointer-events:none;transform-origin:50% 95%}
@@ -149,7 +146,7 @@ footer p,.developer-credit{color:var(--muted);line-height:1.7}
 #booboo-pet::before{content:'';position:absolute;inset:0;z-index:2;background:url('booboo-eyes.svg') center/contain no-repeat;opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:no-preference){#booboo-pet::before{animation:cat-peek 23s linear infinite;transition:opacity .25s}@keyframes cat-peek{0%,73%,76%,79%,83%,100%{opacity:0}74%,75%,80%,82%{opacity:1}}}
 @media(hover:hover){#booboo-pet:hover::before{animation:none;opacity:1}}
-.cat-perch #ask-booboo:focus-visible #booboo-pet::before{animation:none;opacity:1}
+.cat-perch #perch-booboo:focus-visible #booboo-pet::before{animation:none;opacity:1}
 #booboo-pet.cat-awake::before{animation:none;opacity:1}
 #cat-toggle{position:absolute;left:108px;top:10px;z-index:2;width:56px;min-height:44px;padding:4px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:11px 'Navora Text',sans-serif}
 #cat-toggle:hover{background:var(--accent-sky);filter:none}
@@ -166,12 +163,26 @@ body:has(dialog[open]) :is(#booboo-pet,#cat-toggle){visibility:hidden}
 .masthead{align-items:flex-end}
 #account-launch{align-self:end}
 /* The chat control shares the reserved perch; nothing floats over page content. */
-.cat-perch #ask-booboo{position:absolute;inset:0 auto auto 0;width:104px;height:64px;min-height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--text);font-size:0;box-shadow:none;filter:none;backdrop-filter:none}
-.cat-perch #ask-booboo:has(#booboo-pet[hidden]){font-size:12px}
-.cat-perch #ask-booboo[hidden]{display:none}
-.cat-perch #ask-booboo:hover{background:var(--accent-sky);filter:none}
-.cat-perch #ask-booboo:is(:hover,:focus-visible) #booboo-pet,.cat-perch #ask-booboo:is(:hover,:focus-visible) #booboo-pet img,.cat-perch #ask-booboo:is(:hover,:focus-visible) #booboo-pet::after{animation-play-state:paused}
+.cat-perch #perch-booboo{position:absolute;inset:0 auto auto 0;width:104px;height:64px;min-height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--text);font-size:0;box-shadow:none;filter:none;backdrop-filter:none}
+.cat-perch #perch-booboo:has(#booboo-pet[hidden]){font-size:12px}
+.cat-perch #perch-booboo[hidden]{display:none}
+.cat-perch #perch-booboo:hover{background:var(--accent-sky);filter:none}
+.cat-perch #perch-booboo:is(:hover,:focus-visible) #booboo-pet,.cat-perch #perch-booboo:is(:hover,:focus-visible) #booboo-pet img,.cat-perch #perch-booboo:is(:hover,:focus-visible) #booboo-pet::after{animation-play-state:paused}
 body:has(.masthead){padding-bottom:0}
 footer{padding-bottom:32px}
+.booboo-dock{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:12}
+.booboo-dock #ask-booboo{position:static;display:block;width:56px;height:56px;padding:0;border:1px solid #cab4e4;border-radius:18px;background:#dfcef5;box-shadow:0 5px 20px #40314c26;overflow:hidden;cursor:pointer}
+.booboo-dock #ask-booboo[hidden]{display:none}
+.booboo-dock #ask-booboo img{display:block;width:100%;height:100%;object-fit:contain}
+body:has(dialog[open]) .booboo-dock{visibility:hidden;pointer-events:none}
+body:has(.booboo-dock){padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+#booboo-nudge{position:absolute;right:0;bottom:70px;width:206px;padding:6px;display:flex;border:1px solid #ddd0eb;border-radius:16px;background:#faf7ff;box-shadow:0 5px 24px #40314c18}
+#booboo-nudge[hidden]{display:none}
+#booboo-nudge button{border:0;background:none;cursor:pointer;color:var(--ink);font:inherit}
+#booboo-nudge-open{flex:1;min-width:0;padding:10px;text-align:left}
+#booboo-nudge span{display:block;font-size:11px;color:var(--muted)}
+#booboo-nudge strong{display:block;font-size:14px;font-weight:600;margin-top:3px}
+#booboo-nudge-dismiss{width:44px;min-height:44px;align-self:flex-start;font-size:22px!important}
+@media(prefers-reduced-motion:no-preference){#booboo-nudge:not([hidden]){animation:nudge-in .28s ease-out}@keyframes nudge-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
 
 @media(max-width:720px){#profile-panel:not([hidden]) #my-profile button[type=submit]{display:none}#my-profile button[type=reset]{grid-column:1/-1}}

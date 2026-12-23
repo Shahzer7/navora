@@ -1,0 +1,22 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {existsSync} from 'node:fs';
+const root=new URL(existsSync(new URL('../colleges.json',import.meta.url))?'../':'../dist/',import.meta.url);
+const {policies}=await import(new URL('university-policies.mjs',root));
+const lac=JSON.parse(await readFile(new URL('colleges.json',root),'utf8'));
+const universities=JSON.parse(await readFile(new URL('universities.json',root),'utf8'));
+const records=lac.colleges.map(c=>({
+ name:c.college,type:'liberal arts college',cycle:c.target_entry_term,checked:c.checked_date,
+ verification:c.verification_status,cycle_evidence:c.cycle_evidence,notes:c.notes,
+ dates:{'ED I':c.ed_i,'ED II':c.ed_ii,'EA I':c.ea_i,'EA II':c.ea_ii,RD:c.regular_or_other,source:c.deadline_source},
+ funding:{summary:c.international_funding,source:c.international_aid_source},
+ aid:{status:c.cds.status,average:c.cds.average_institutional_aid_usd,year:c.cds.aid_year,source:c.cds.source_url,note:c.cds.note},
+ english:c.english,documents:c.documents
+}));
+for(const u of universities){
+ const p=policies[u.UNITID]||{};
+ records.push({name:u.INSTNM,type:'university',verification:'Published directory transcription; confirm current policy with official sources.',
+  notes:p.note,dates:{rounds:['ED I','ED II','EA I','EA II','REA','RD / rolling'],values:p.dates||u.grid?.slice(0,6),source:p.sources?.find(([label])=>/application|calendar|deadline/i.test(label))?.[1]||(u.page?'https://content.commonapp.org/Files/ReqGrid.pdf#page='+u.page:undefined)},
+  funding:{summary:p.funding},aid:{summary:p.aid},english:p.english,sources:p.sources||[],website:'https://'+u.INSTURL.replace(/^https?:\/\//,'')});
+}
+await writeFile(new URL('./knowledge.json',import.meta.url),JSON.stringify(records)+'\n');
+console.log('Built counselor reference index: '+records.length+' institutions. Existing caveats retained.');

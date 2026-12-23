@@ -1,6 +1,15 @@
 import assert from 'node:assert/strict';
 import {generateKeyPair,exportJWK,createLocalJWKSet,SignJWT} from 'jose';
 import worker,{handle,verifyUser,model} from './worker.mjs';
+import {referenceFor,referenceUrls} from './knowledge.mjs';
+const pomona=referenceFor([{role:'user',content:'Pomona scholarships and aid'}]);
+assert.match(pomona,/Pomona College/);assert.match(pomona,/no merit/i);assert.match(pomona,/source_located/);assert.match(pomona,/"average":null/);
+assert.ok(referenceUrls(pomona).every(url=>url.startsWith('https://')));assert.ok(referenceUrls(pomona).length>0);
+assert.match(referenceFor([{role:'user',content:'MIT application deadlines'}]),/Massachusetts Institute of Technology/);
+assert.doesNotMatch(referenceFor([{role:'user',content:'MIT application deadlines'}]),/undefined|Mascot/);
+assert.match(referenceFor([{role:'user',content:'Pomona scholarships'},{role:'assistant',content:'Some text'},{role:'user',content:'And their English requirements?'}]),/"english"/);
+assert.equal(referenceFor([{role:'user',content:'Help me plan my essay'}]),'');
+assert.equal(referenceFor([{role:'user',content:'Can you suggest colleges in Pennsylvania?'}]),'','A state name alone must not select the University of Pennsylvania');
 
 const origin='https://shahzer7.github.io';
 const {publicKey,privateKey}=await generateKeyPair('RS256');

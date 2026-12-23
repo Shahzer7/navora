@@ -1,6 +1,6 @@
 import {universityTrackerAdvice} from './university-tracker.mjs?v=6';
 import {answer} from './booboo.mjs?v=5';
-import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=2';
+import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=3';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
 import {universityReply} from './universities.mjs?v=12';
@@ -76,11 +76,17 @@ function bubble(text,question=false,urls=[]){
  const p=document.createElement('p');
  p.textContent=text;
  if(question)p.className='question';
+ appendSources(p,urls);
+ log.append(p);
+ return p;
+}
+function appendSources(p,urls){
  if(urls.length)p.append(document.createElement('br'));
  for(const url of urls){
   const a=document.createElement('a');
   try{
    const link=new URL(url),path=link.pathname;
+   if(link.protocol!=='https:')continue;
    const label=/common.data.set|cds/i.test(path)?'Common Data Set':/scholarship|financial.aid|afford/i.test(path)?'Funding':/english|language/i.test(path)?'English policy':/international/i.test(path)?'International applicants':/admission|apply/i.test(path)?'Admissions':link.hostname.replace(/^www\./,'');
    a.textContent=label+' ↗';
    a.title=link.hostname;
@@ -88,8 +94,6 @@ function bubble(text,question=false,urls=[]){
   a.href=url;a.target='_blank';a.rel='noopener noreferrer';
   p.append(a);
  }
- log.append(p);
- return p;
 }
 function preparing(){const p=bubble('Preparing a reply…');p.className='reply-pending';p.setAttribute('role','status');return p}
 async function pauseForReply(text,version){
@@ -144,8 +148,8 @@ form.onsubmit=async e=>{
     const turns=[];for(const m of history){const last=turns.at(-1);if(last?.role===m.role)last.content=(last.content+'\n'+m.content).slice(-8000);else turns.push({...m})}
     let messages=turns.slice(-7);while(messages[0]?.role!=='user')messages.shift();
     while(messages.length>1&&messages.reduce((sum,m)=>sum+m.content.length,0)>12000)messages.splice(0,2);
-    const text=await cloudReply(messages,controller.signal);
-    if(version===generation)pending.textContent=text;
+    const {text,urls}=await cloudReply(messages,controller.signal);
+    if(version===generation){pending.textContent=text;appendSources(pending,urls)}
    }catch(error){
     if(version===generation)pending.textContent=controller.signal.aborted?'Reply stopped. Send your message again when you’re ready.':error.message;
    }finally{

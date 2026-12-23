@@ -222,7 +222,7 @@ function render(){
   $('spread').hidden=current!=='colleges'||matches.length<2;
   $('view-kicker').textContent=current==='colleges'&&!$('order').value?'Niche 2027 ranking':'';
   $('directory-title').textContent=matches.length+(current==='shortlist'?(matches.length===1?' liberal arts college':' liberal arts colleges'):matches.length===1?' college':' colleges');
-  $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?(session?'Private to your account.':ready?'Guest plans are saved in this browser only.':'Connecting…'):'';
+  $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?(session?'Private to your account.':ready?'Guest plans stay in this browser.':'Connecting…'):'';
   const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
   $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
   $('apply-filters').dataset.count=matches.length;resultsAction();
@@ -609,13 +609,14 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 
 document.querySelectorAll('.path-card').forEach(link=>link.addEventListener('click',()=>requestAnimationFrame(()=>$('directory').scrollIntoView({block:'start'}))));
 
-$('budget-form').addEventListener('submit',event=>{event.preventDefault();try{const cost=Number($('annual-cost').value),family=Number($('family-budget').value),other=Number($('other-funding').value);const gap=fundingGap(cost,family,other);$('budget-result').textContent=`Annual funding still needed: ${usd(gap)}. This is an arithmetic budget gap, not an expected scholarship or admission prediction.`;}catch{$('budget-result').textContent='Enter a positive annual cost and nonnegative funding amounts.';}});
+$('budget-form').addEventListener('submit',event=>{event.preventDefault();try{const cost=Number($('annual-cost').value),family=Number($('family-budget').value),other=Number($('other-funding').value);const gap=fundingGap(cost,family,other);$('budget-result').textContent=`Annual gap: ${usd(gap)}. This is not an aid offer.`;}catch{$('budget-result').textContent='Enter a positive annual cost and nonnegative funding amounts.';}});
 
 const ask=$('ask-booboo');
 ask.hidden=false;
-ask.onclick=async()=>{
+$('perch-booboo').hidden=false;
+const openBooboo=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=20');
+  const {openChat}=await import('./booboo-chat.mjs?v=21');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';
@@ -623,5 +624,7 @@ ask.onclick=async()=>{
   });
  }catch{notice('Booboo could not load. Check your connection and try again.')}
 };
+
+for(const id of ['ask-booboo','perch-booboo','booboo-nudge-open'])$(id).onclick=openBooboo;
 
 document.addEventListener('navora-university-tracker',()=>{$('saved-count').textContent=(saved.size+universityTrackedCount())||'';});
