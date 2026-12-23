@@ -23,6 +23,8 @@ jobs:
           git diff --exit-code -- cloudflare/knowledge.json
           npm ci --prefix cloudflare --ignore-scripts --no-audit --no-fund
           npm test --prefix cloudflare
+      - name: Check 1,000 local virtual sessions and mocked chat admission gate
+        run: node capacity-check.mjs
       - run: node build-directory.mjs
       - run: node build-universities.mjs
       - run: git diff --exit-code -- directory.html navora-200-research.csv colleges/ universities/

@@ -1,0 +1,187 @@
+{
+  "environment": "Headless Chrome on macOS; fresh contexts; CPU 4x slowdown, 150ms latency, 200000 bytes/s download; reduced motion. Firebase mocked off; no profile reads/writes or inference.",
+  "localFixture": "Python http.server, no response compression; decoded bytes do not equal production transfer bytes. Three runs per viewport.",
+  "before": [
+    {
+      "width": 375,
+      "run": 0,
+      "directoryReadyMs": 12564,
+      "searchWallMs": 43,
+      "lcp": 12320,
+      "cls": 0.12813579197530864,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 375,
+      "run": 1,
+      "directoryReadyMs": 12538,
+      "searchWallMs": 44,
+      "lcp": 12312,
+      "cls": 0.12813579197530864,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 375,
+      "run": 2,
+      "directoryReadyMs": 12557,
+      "searchWallMs": 47,
+      "lcp": 12320,
+      "cls": 0.12813579197530864,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 1280,
+      "run": 0,
+      "directoryReadyMs": 12555,
+      "searchWallMs": 43,
+      "lcp": 2472,
+      "cls": 0.24589265746010672,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 1280,
+      "run": 1,
+      "directoryReadyMs": 12552,
+      "searchWallMs": 42,
+      "lcp": 2480,
+      "cls": 0.24589265746010672,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 1280,
+      "run": 2,
+      "directoryReadyMs": 12548,
+      "searchWallMs": 40,
+      "lcp": 2472,
+      "cls": 0.24589265746010672,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    }
+  ],
+  "after": [
+    {
+      "width": 375,
+      "run": 0,
+      "directoryReadyMs": 12547,
+      "searchWallMs": 44,
+      "lcp": 12304,
+      "cls": 0.0003580141975308642,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2426525
+    },
+    {
+      "width": 375,
+      "run": 1,
+      "directoryReadyMs": 12544,
+      "searchWallMs": 54,
+      "lcp": 12320,
+      "cls": 0.0003580141975308642,
+      "longTasks": 1,
+      "resources": 54,
+      "decodedBytes": 2426525
+    },
+    {
+      "width": 375,
+      "run": 2,
+      "directoryReadyMs": 12527,
+      "searchWallMs": 41,
+      "lcp": 12304,
+      "cls": 0.0003580141975308642,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2426525
+    },
+    {
+      "width": 1280,
+      "run": 0,
+      "directoryReadyMs": 12591,
+      "searchWallMs": 44,
+      "lcp": 12300,
+      "cls": 0.0031428717719184027,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2426525
+    },
+    {
+      "width": 1280,
+      "run": 1,
+      "directoryReadyMs": 12553,
+      "searchWallMs": 49,
+      "lcp": 12320,
+      "cls": 0.0031428717719184027,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2426527
+    },
+    {
+      "width": 1280,
+      "run": 2,
+      "directoryReadyMs": 12541,
+      "searchWallMs": 41,
+      "lcp": 12304,
+      "cls": 0.0031428717719184027,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2426527
+    }
+  ],
+  "productionBaseline": [
+    {
+      "width": 375,
+      "run": 0,
+      "directoryReadyMs": 6260,
+      "searchWallMs": 49,
+      "lcp": 3516,
+      "cls": 0.12813579197530864,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 375,
+      "run": 1,
+      "directoryReadyMs": 5508,
+      "searchWallMs": 45,
+      "lcp": 2860,
+      "cls": 0.12813579197530864,
+      "longTasks": 1,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 1280,
+      "run": 0,
+      "directoryReadyMs": 5427,
+      "searchWallMs": 44,
+      "lcp": 1652,
+      "cls": 0.2459017650498284,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    },
+    {
+      "width": 1280,
+      "run": 1,
+      "directoryReadyMs": 5416,
+      "searchWallMs": 46,
+      "lcp": 1636,
+      "cls": 0.2459017650498284,
+      "longTasks": 0,
+      "resources": 54,
+      "decodedBytes": 2428883
+    }
+  ],
+  "limits": "Small lab samples, not field INP or production concurrency; LCP candidate changes when the funding form is kept below the loading directory, so LCP must not be interpreted as an equivalent-content speed comparison."
+}

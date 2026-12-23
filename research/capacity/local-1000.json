@@ -1,0 +1,38 @@
+{
+  "test": "local-only-capacity",
+  "node": "v26.15.1",
+  "date": "2026-12-23T13:04:38.260Z",
+  "http": {
+    "virtualUsers": 1000,
+    "rounds": 2,
+    "pathsPerRound": 19,
+    "requests": 38000,
+    "peakInFlightClientRequests": 1000,
+    "statuses": {
+      "200": 38000
+    },
+    "durationMs": 2177,
+    "requestsPerSecond": 17457,
+    "gzipMiB": 569.37,
+    "requestP50Ms": 2,
+    "requestP95Ms": 6,
+    "requestP99Ms": 1074,
+    "sessionP95Ms": 2151
+  },
+  "worker": {
+    "requests": 1000,
+    "statuses": {
+      "200": 20,
+      "429": 980
+    },
+    "inferenceCalls": 20,
+    "durationMs": 25,
+    "bindings": "mocked; single-location 20-request gate"
+  },
+  "limits": [
+    "In-memory local HTTP fixture, gzip prepared before timing; not the GitHub Pages CDN.",
+    "HTTP virtual users do not execute JavaScript. Browser interaction is checked separately.",
+    "No production load, authentication traffic, Firestore operations or live inference. No paid services.",
+    "A 1,000-user production guarantee cannot be inferred. 1,000 concurrent AI requests are deliberately not supported."
+  ]
+}

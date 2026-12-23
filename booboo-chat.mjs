@@ -9,7 +9,7 @@ let context,memory={},generation=0,model,loading,cloudRequest;
 function prepare(){
  if(!loading){
   const version=generation;
-  loading=LanguageModel.create({initialPrompts:[{role:'system',content:'You are Booboo. Use a warm, feminine mentoring voice. Write like a thoughtful older sister helping with US applications. Be candid, gentle and specific. Start with the answer or one vivid detail the student shared. Use contractions and short paragraphs. Skip praise, pep talks, pet names, introductions, emojis, headings, markdown, and generic sign-offs. Never assume gender or invent personal details. If useful, ask just one question. Never output JSON, metadata or code. Answer the student directly and use subject or entry year only when relevant. Help brainstorm, do not write an essay for submission. Never invent school facts, scores, deadlines, chances, costs or URLs. Refer visa, financial or policy questions to official sources. Use plain text and short paragraphs, usually 60–180 words. Respond to the specific situation and constraints already shared. Do not ask for information the student has already provided or restart an ongoing conversation. Ask at most one useful follow-up question.'}]}).then(instance=>{
+  loading=LanguageModel.create({initialPrompts:[{role:'system',content:'You are Booboo. Use the calm, specific voice of an experienced college-access adviser. Assess the student’s constraints and explain the next practical decision. You are an AI mentor, not a human or a college employee. Be candid, gentle and specific. Start with the answer or one vivid detail the student shared. Use contractions and short paragraphs. Skip praise, pep talks, pet names, introductions, emojis, headings, markdown, and generic sign-offs. Never assume gender or invent personal details. If useful, ask just one question. Never output JSON, metadata or code. Answer the student directly and use subject or entry year only when relevant. Help brainstorm, do not write an essay for submission. Never invent school facts, scores, deadlines, chances, costs or URLs. Refer visa, financial or policy questions to official sources. Use plain text and short paragraphs, usually 60–180 words. Respond to the specific situation and constraints already shared. Do not ask for information the student has already provided or restart an ongoing conversation. Ask at most one useful follow-up question.'}]}).then(instance=>{
    if(version!==generation){instance.destroy();return}
    model=instance;
    return instance;
@@ -143,7 +143,7 @@ form.onsubmit=async e=>{
    const timeout=setTimeout(()=>controller.abort(),40000);
    try{
     // Only explicitly opted-in conversation text, never profile/tracker/notes.
-    const history=[...log.children].filter(p=>p!==pending).map(p=>({role:p.classList.contains('question')?'user':'assistant',content:p.textContent.slice(0,8000)}));
+    const history=[...log.children].filter(p=>p!==pending&&!p.dataset.chatError).map(p=>({role:p.classList.contains('question')?'user':'assistant',content:p.textContent.slice(0,8000)}));
     // Directory answers can have several bubbles; coalesce them into one turn.
     const turns=[];for(const m of history){const last=turns.at(-1);if(last?.role===m.role)last.content=(last.content+'\n'+m.content).slice(-8000);else turns.push({...m})}
     let messages=turns.slice(-7);while(messages[0]?.role!=='user')messages.shift();
@@ -151,7 +151,7 @@ form.onsubmit=async e=>{
     const {text,urls}=await cloudReply(messages,controller.signal);
     if(version===generation){pending.textContent=text;appendSources(pending,urls)}
    }catch(error){
-    if(version===generation)pending.textContent=controller.signal.aborted?'Reply stopped. Send your message again when you’re ready.':error.message;
+    if(version===generation){pending.dataset.chatError='true';pending.textContent=controller.signal.aborted?'Reply stopped. Send your message again when you’re ready.':error.message;}
    }finally{
     clearTimeout(timeout);pending.classList.remove('reply-pending');pending.removeAttribute('role');
     if(cloudRequest===controller)cloudRequest=null;

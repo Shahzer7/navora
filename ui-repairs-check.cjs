@@ -33,5 +33,11 @@ const server=spawn('python3',['-m','http.server','8770','--bind','127.0.0.1','--
  const loaded=await page.locator('#uni-list').evaluate(async el=>{const images=[...el.querySelectorAll('summary b img')];images.forEach(img=>img.loading='eager');return Promise.all(images.map(img=>img.decode().then(()=>img.naturalWidth>0,()=>false)))});
  assert.ok(loaded.every(Boolean),'All 200 university logos decode successfully');
  assert.equal(await page.locator('link[href^="logos-"]').count(),0,'LAC logos no longer depend on delayed CSS batches');
+ const loading=await browser.newPage({viewport:{width:1280,height:900},reducedMotion:'reduce'});let release,seen;const requested=new Promise(resolve=>seen=resolve);
+ await loading.route('**/firebase-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export const firebaseConfig=null;'}));
+ await loading.route('**/colleges.json*',async r=>{await new Promise(resolve=>{release=resolve;seen()});await r.continue()});
+ await loading.goto('http://127.0.0.1:8770/');await requested;await loading.evaluate(()=>document.fonts.ready);
+ assert.ok(await loading.locator('#budget').evaluate(el=>el.getBoundingClientRect().top>=innerHeight),'Loading reserves directory space instead of flashing the funding form');
+ release();await loading.locator('.college-card').first().waitFor();await loading.close();
  assert.deepEqual(errors,[]);console.log('Passed Funding gap stability, transparent calculator, mentor navigation, mobile bounds and all 200 university logo loads.');
 }finally{await browser?.close();server.kill()}})().catch(e=>{console.error(e);process.exitCode=1});

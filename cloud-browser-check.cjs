@@ -44,6 +44,7 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
   status=429;await ask('One more question');await page.getByText(/Booboo is busy/).waitFor();
   assert.doesNotMatch(await page.innerText('#booboo-log'),/Internal secret/);
   status=503;await ask('Can you help now?');await page.getByText(/free daily allowance is used up/).waitFor();
+  assert.doesNotMatch(JSON.stringify(payload.messages),/Booboo is busy|Sign in with Google to chat|free daily allowance is used up/,'Service errors must not become the adviser’s conversation context');
   assert.ok(await page.locator('#booboo').evaluate(e=>e.scrollWidth<=e.clientWidth));
   await page.setViewportSize({width:1440,height:900});assert.ok(await page.locator('#booboo').evaluate(e=>e.scrollWidth<=e.clientWidth));
   status=200;hold=true;await ask('A pending question');await page.waitForFunction(()=>!!document.querySelector('.reply-pending'));

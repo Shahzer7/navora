@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {generateKeyPair,exportJWK,createLocalJWKSet,SignJWT} from 'jose';
-import worker,{handle,verifyUser,model} from './worker.mjs';
+import worker,{handle,verifyUser,model,system} from './worker.mjs';
 import {referenceFor,referenceUrls} from './knowledge.mjs';
 const pomona=referenceFor([{role:'user',content:'Pomona scholarships and aid'}]);
 assert.match(pomona,/Pomona College/);assert.match(pomona,/no merit/i);assert.match(pomona,/source_located/);assert.match(pomona,/"average":null/);
@@ -11,6 +11,9 @@ assert.match(referenceFor([{role:'user',content:'Pomona scholarships'},{role:'as
 assert.equal(referenceFor([{role:'user',content:'Help me plan my essay'}]),'');
 assert.equal(referenceFor([{role:'user',content:'Can you suggest colleges in Pennsylvania?'}]),'','A state name alone must not select the University of Pennsylvania');
 
+assert.match(system,/experienced undergraduate admissions manager/);
+assert.match(system,/Never claim to be human/);
+assert.match(system,/submission, financial-aid and decision-release dates/);
 const origin='https://shahzer7.github.io';
 const {publicKey,privateKey}=await generateKeyPair('RS256');
 const keySet=createLocalJWKSet({keys:[{...await exportJWK(publicKey),kid:'test',alg:'RS256'}]});
