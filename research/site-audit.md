@@ -36,3 +36,11 @@ Verification passed the main browser suite, all 400 profile checks, funding safe
 - The prior 1,000-session local test does not establish production Firebase or GitHub Pages capacity.
 
 The visual follow-up also fixed CSS overriding the hidden Show more button and off-screen liberal arts guide sections reserving blank space in university mode.
+
+## University tracker integration
+
+University plans now appear in the Tracker alongside liberal arts plans. They reuse the existing owner-only Firestore applications collection with university-prefixed IDs; no database permissions changed. Guest university plans use separate browser storage and require an explicit move into an account. Existing account records are preserved during migration.
+
+The university browser suite checks guest persistence, coexistence with college plans, account switching, retry after failed writes/removals, notes remaining private from Booboo responses, and layouts at 320, 390 and 1440 pixels. Firestore emulator checks now also exercise university IDs with owner, other-account, unverified and anonymous clients. UI tests use disposable mocked accounts, not production student records.
+
+Booboo can summarize tracked university progress, unchecked tasks and personal dates. Private application notes are excluded. Tracker questions take precedence over a previously discussed university. This is directory-based planning; it does not turn the browser assistant into a hosted frontier model. REA and special rounds currently use the other-round/notes workflow. The browser form warns before leaving with unsaved university notes or failed/pending cloud writes.

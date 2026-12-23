@@ -1,7 +1,8 @@
+import {universityTrackerAdvice} from './university-tracker.mjs?v=1';
 import {answer} from './booboo.mjs?v=5';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-import {universityReply} from './universities.mjs?v=8';
+import {universityReply} from './universities.mjs?v=9';
 const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading;
 function prepare(){
@@ -144,10 +145,12 @@ form.onsubmit=async e=>{
    return;
   }
   memory.review=false;
-  const uni=/^(hi|hello|hey|thanks|what should i do next\??)$/i.test(q)?null:await universityReply(q,memory).catch(()=>null);
+  const universityPlans=universityTrackerAdvice(q);
+  const uni=universityPlans.length||/^(hi|hello|hey|thanks|what should i do next\??)$/i.test(q)?null:await universityReply(q,memory).catch(()=>null);
   if(version!==generation)return;
   if(uni){memory.ids=[];bubble(uni.text,false,uni.urls);mine.scrollIntoView({block:'start'});return}
-  const cards=answer(q,ctx,memory);
+  const collegeCards=answer(q,ctx,memory);
+  const cards=[...(universityPlans.length&&ctx.ready&&!ctx.saved.size?collegeCards.filter(c=>!c.text.startsWith('Choose Track on a college first')):collegeCards),...universityPlans];
 
   const creative=/\b(brainstorm|feedback|review|ideas|draft|improve|overwhelmed|stuck|nervous|plan my|help with my essay)\b/i.test(q);
   const writing=creative&&!cards.some(c=>c.urls.length);

@@ -229,13 +229,13 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await student.route('**/firebase-config.mjs*',route=>route.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
   await student.route('**/firebase-account.mjs*',route=>route.fulfill({contentType:'text/javascript',body:`
     export function connect(){
-      let notify,record,receive;const plans={};
+      let notify,record;const receives=new Set(),plans={};
       return {
         observe(fn){notify=fn;fn(null)},
-        watch(user,callback){receive=callback;receive(plans,false);return ()=>{receive=null}},
-        async add(user,id,plan){if(plans[id])return false;plans[id]=plan;receive(plans,false);return true},
-        async edit(user,id,patch){Object.assign(plans[id],patch);receive(plans,false)},
-        async drop(user,id){delete plans[id];receive(plans,false)},
+        watch(user,callback){receives.add(callback);callback(plans,false);return ()=>receives.delete(callback)},
+        async add(user,id,plan){if(plans[id])return false;plans[id]=plan;receives.forEach(fn=>fn(plans,false));return true},
+        async edit(user,id,patch){Object.assign(plans[id],patch);receives.forEach(fn=>fn(plans,false))},
+        async drop(user,id){delete plans[id];receives.forEach(fn=>fn(plans,false))},
         login(){return notify({uid:'test',displayName:'Alex',email:'alex@example.org'})},
         async read(){return record},
         async save(user,data){record=data},

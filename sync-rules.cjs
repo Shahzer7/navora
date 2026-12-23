@@ -33,6 +33,18 @@ const assert=require('node:assert/strict');
   assert.equal((await getDoc(ref(first))).data().stage,'Submitted');
   await deleteDoc(ref(first));
   assert.equal((await getDocs(collection(second,path))).size,0);
-  console.log('Passed: two clients, owner updates, list isolation, invalid records and deletion.');
+  const university=db=>doc(db,path,'university-186131');
+  await assertSucceeds(setDoc(university(first),plan));
+  assert.deepEqual((await getDoc(university(second))).data(),plan);
+  for(const other of [account('b'),account('a',false),env.unauthenticatedContext().firestore()]){
+   await assertFails(getDoc(university(other)));
+   await assertFails(setDoc(university(other),plan));
+   await assertFails(updateDoc(university(other),{notes:'changed'}));
+   await assertFails(deleteDoc(university(other)));
+  }
+  await assertSucceeds(updateDoc(university(second),{notes:'University account note'}));
+  assert.equal((await getDoc(university(first))).data().notes,'University account note');
+  await assertSucceeds(deleteDoc(university(first)));
+  console.log('Passed: college and university plans, two clients, owner updates, list isolation, invalid records and deletion.');
  }finally{await env.cleanup()}
 })().catch(e=>{console.error(e);process.exitCode=1});

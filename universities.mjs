@@ -1,4 +1,4 @@
-import {policies} from './university-policies.mjs?v=7';
+import {policies} from './university-policies.mjs?v=8';
 const extra=u=>policies[u.UNITID]||{};
 const fields='01 Agriculture|03 Natural resources|04 Architecture|05 Area and gender studies|09 Communication|10 Communications technology|11 Computer science and information|12 Culinary and personal services|13 Education|14 Engineering|15 Engineering technologies|16 Languages|19 Family sciences|22 Legal studies|23 English|24 Liberal studies|25 Library science|26 Biology|27 Mathematics|29 Military technology|30 Interdisciplinary studies|31 Recreation and fitness|38 Philosophy and religion|39 Theology|40 Physical sciences|41 Science technologies|42 Psychology|43 Security and justice|44 Public services|45 Social sciences|46 Construction|47 Repair|48 Production|49 Transportation|50 Arts|51 Health|52 Business|54 History'.split('|');
 const aliases={'Massachusetts Institute of Technology':'mit','University of California-Los Angeles':'ucla','University of California-Berkeley':'uc berkeley','New York University':'nyu','California Institute of Technology':'caltech','Columbia University in the City of New York':'columbia','University of Pennsylvania':'upenn'};
@@ -33,13 +33,13 @@ function shareFilters(){
  history.replaceState(null,'',url);
 }
 
-async function load(){
+export async function loadUniversities(){
  if(!loading)loading=fetch('universities.json?v=2').then(r=>{if(!r.ok)throw Error('University directory unavailable');return r.json()}).catch(e=>{loading=null;throw e});
  list=await loading;
  return list;
 }
 export async function universityReply(q,memory){
- const data=await load(), text=q.toLowerCase().trim();
+ const data=await loadUniversities(), text=q.toLowerCase().trim();
  const query=text.replace(/[^a-z0-9]+/g,' ').trim();
 
  const matches=data.filter(u=>{
@@ -107,6 +107,9 @@ function draw(){
   const title=add('strong',u.INSTNM,head);
   add('small',u.CITY+', '+u.STABBR+' · '+(u.CONTROL==='1'?'Public':'Private'),title);
   add('span',round?rounds[round]+' '+dates(u)[round]:pct(u.C150_4)+' graduated',head);
+  const tracking=add('button','Track university');
+  tracking.type='button';tracking.dataset.university=u.UNITID;
+  tracking.onclick=()=>document.dispatchEvent(new CustomEvent('navora-track-university',{detail:u.UNITID}));
   head.onclick=()=>{
    head.onclick=null;
    if(extra(u).mascot)add('p','Mascot · '+extra(u).mascot);
@@ -150,7 +153,7 @@ async function route(){
  $('uni').hidden=!active;
  for(const a of $('school-types').children)a.setAttribute('aria-pressed',String((a.hash==='#universities')===active));
  if(!active)return;
- try{await load();
+ try{await loadUniversities();
  $('uni-retry').hidden=true;
   if($('uni-state').length===1){
    for(const state of [...new Set(list.map(u=>u.STABBR))].sort())$('uni-state').add(new Option(state,state));

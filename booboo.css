@@ -91,3 +91,30 @@
 @media(max-width:620px){#uni .uni-calendar{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;padding:12px}#uni .uni-calendar dd{font-size:12px}.uni-tools select{min-height:44px}.uni-tools button{min-height:44px}}
 @media(prefers-reduced-motion:no-preference){#uni-list details[open]{animation:booboo-in .18s ease-out}}
 #uni-more[hidden],#uni-retry[hidden],.uni-mode #budget,.uni-mode #about{display:none!important}
+#university-tracker{margin:24px 0 50px}
+#university-tracker>h2{font:32px 'Navora Tulip',Georgia,serif}
+#university-tracker .tracker-card{margin:16px 0;border:1px solid #dfcce8;border-radius:20px;padding:22px;background:#fffcff}
+#university-tracker h3{font:24px 'Navora Tulip',Georgia,serif;margin:0 0 14px}
+#university-tracker button{min-height:44px;border:1px solid #d5bcdf;border-radius:20px;padding:8px 18px;color:var(--berry);background:#fff6ff;cursor:pointer}
+#university-tracker textarea{display:block;width:100%;min-height:90px;border:1px solid #d5bcdf;border-radius:12px;padding:12px;background:white;color:var(--ink);font:inherit}
+#university-tracker .picker label{display:flex;align-items:center;gap:8px;min-height:40px}
+#university-tracker .picker input{width:auto}
+.has-university-plans main.empty-tracker #results>.empty{display:none}
+#uni-list>details>button{min-height:40px;padding:8px 16px;border:1px solid #d5bcdf;border-radius:20px;background:#fff6ff;color:var(--berry);margin:8px 0;cursor:pointer}
+#university-tracker[hidden]{display:none!important}
+
+.has-university-plans main.empty-tracker #directory{display:none}
+#university-tracker .tracker-head{display:flex;align-items:center;gap:14px}
+#university-tracker .tracker-head h3{flex:1;margin:0;min-width:120px}
+#university-tracker .tracker-head img{flex:none;object-fit:contain;border-radius:10px;background:white;padding:4px}
+#university-tracker fieldset{border:1px solid #e6d8ed;border-radius:12px;padding:10px 14px;margin:18px 0}
+#university-tracker legend{padding:0 6px;font-size:13px;color:var(--berry)}
+#university-tracker details{padding:14px 0;border-bottom:1px solid #ecdfef}
+#university-tracker article>a{display:inline-block;margin-top:18px;min-height:44px;padding:10px 0}
+#university-tracker button:disabled{opacity:.55;cursor:wait}
+@media(max-width:720px){#university-tracker .tracker-card{padding:18px 16px}#university-tracker textarea{font-size:16px}#university-tracker .tracker-head h3{font-size:22px}}
+
+.tracker-mode #school-types{display:none}
+#university-tracker>h2{font-size:26px}
+
+#university-tracker .tracker-card{animation:none}

@@ -1,4 +1,5 @@
-import {observeAccount} from './account.mjs?v=sync1';
+import {universityTrackedCount} from './university-tracker.mjs?v=1';
+import {observeAccount} from './account.mjs?v=sync2';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
 import {applicationTasks,evidence,englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=atelier1';
@@ -220,11 +221,11 @@ function render(){
   document.querySelector('main').classList.toggle('empty-tracker',current==='shortlist'&&!saved.size);
   $('spread').hidden=current!=='colleges'||matches.length<2;
   $('view-kicker').textContent=current==='colleges'&&!$('order').value?'Niche 2027 ranking':'';
-  $('directory-title').textContent=matches.length+(current==='shortlist'?' tracked':matches.length===1?' college':' colleges');
+  $('directory-title').textContent=matches.length+(current==='shortlist'?(matches.length===1?' liberal arts college':' liberal arts colleges'):matches.length===1?' college':' colleges');
   $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?(session?'Private to your account.':ready?'Guest plans are saved in this browser only.':'Connecting…'):'';
   const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
   $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
-  $('saved-count').textContent=saved.size||'';
+  $('saved-count').textContent=(saved.size+universityTrackedCount())||'';
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   let result='';
@@ -253,6 +254,7 @@ function render(){
     result=roundKey+`<div class="table-scroll" tabindex="0"><table class="deadlines-table"><thead><tr><th>College</th>${rounds.map(([,label])=>`<th>${label}</th>`).join('')}<th>${key==='regular_or_other'?'RD':applicationRounds[key]} result</th><th>Sources</th><th>Plan</th></tr></thead><tbody>${shown.map(c=>`<tr><th scope="row"><div class="college-name">${titleCell(c)}</div></th>${rounds.map(([k,label])=>`<td data-label="${label}">${dateCell(c[k])}</td>`).join('')}<td data-label="${applicationRounds[key]} result">${c[key]==='—'?roundOff:esc(decision(c,key))}</td><td data-label="Sources">${cdsLink(c).replace('Common Data Set ↗','CDS ↗')}</td><td class="save-cell">${saveButton(c)}</td></tr>`).join('')}</tbody></table></div>`;
   }
   $('results').innerHTML=result;$('results').setAttribute('aria-busy','false');
+  document.dispatchEvent(new Event('navora-render'));
   $('pagination').hidden=!matches.length;$('previous').disabled=page===1;$('next').disabled=page===pages;
   $('range').textContent=matches.length?`${(page-1)*25+1}–${Math.min(page*25,matches.length)} of ${matches.length} colleges`:'';
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
@@ -592,7 +594,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=12');
+  const {openChat}=await import('./booboo-chat.mjs?v=13');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';
@@ -600,3 +602,5 @@ ask.onclick=async()=>{
   });
  }catch{notice('Booboo could not load. Check your connection and try again.')}
 };
+
+document.addEventListener('navora-university-tracker',()=>{$('saved-count').textContent=(saved.size+universityTrackedCount())||'';});

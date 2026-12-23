@@ -2,10 +2,12 @@ import {firebaseConfig} from './firebase-config.mjs?v=2';
 const byId=id=>document.getElementById(id);
 const launch=byId('account-launch'), dialog=byId('account'), form=byId('student-profile');
 const message=byId('account-status'), google=byId('google-login'), logout=byId('logout');
-let service,user,observer;
+let service,user;
+const observers=new Set();
 export function observeAccount(callback){
- observer=callback;
+ observers.add(callback);
  if(user!==undefined)callback(user,service);
+ return ()=>observers.delete(callback);
 }
 
 function busy(value){
@@ -16,7 +18,7 @@ function failure(error){
  message.textContent=cancelled?'Sign-in canceled.':error.code==='auth/popup-blocked'?'Allow pop-ups for Navora and try again.':'Unable to complete this request. Check your connection and try again.';
 }
 async function loadProfile(next){
- if(user!==next)observer?.(next,service);
+ if(user!==next)for(const callback of observers)callback(next,service);
  user=next;
  form.reset();
  form.hidden=true;
