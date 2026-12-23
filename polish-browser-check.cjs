@@ -15,11 +15,20 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
  await page.reload();await page.locator('.college-card').first().waitFor();assert.equal(await page.locator('#booboo-pet').isVisible(),false);
  await page.getByRole('button',{name:'Show cat',exact:true}).click();assert.ok(await page.locator('#booboo-pet').isVisible());
  await page.emulateMedia({reducedMotion:'no-preference'});
- for(const width of [320,1440]){
-  await page.setViewportSize({width,height:900});
-  await page.locator('#booboo-pet').evaluate(async el=>{const animation=el.getAnimations()[0];animation.pause();animation.currentTime=14000;await new Promise(requestAnimationFrame)});
-  assert.ok(await page.locator('#booboo-pet').evaluate(el=>{const r=el.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight}),'Cat remains in viewport');
+ for(const [width,height]of [[320,760],[390,844],[844,390],[768,1024],[1024,768],[1440,900]]){
+  await page.setViewportSize({width,height});
+  for(const time of [0,4000,8000,12000,16000,24000,32000]){
+   const collision=await page.locator('#booboo-pet').evaluate(async(el,time)=>{
+    const animation=el.getAnimations()[0];animation.pause();animation.currentTime=time;await new Promise(requestAnimationFrame);
+    const r=el.getBoundingClientRect(),perch=el.parentElement.getBoundingClientRect();
+    const overlaps=other=>{const b=other.getBoundingClientRect();return Math.min(r.right,b.right)>Math.max(r.left,b.left)&&Math.min(r.bottom,b.bottom)>Math.max(r.top,b.top)};
+    return {outside:r.left<perch.left||r.right>perch.right||r.top<perch.top||r.bottom>perch.bottom||r.left<0||r.right>innerWidth||r.top<0||r.bottom>innerHeight,covered:[...document.querySelectorAll('.wordmark,#cat-toggle,.masthead nav a,#account-launch,main')].filter(overlaps).map(x=>x.id||x.className||x.tagName)};
+   },time);
+   assert.deepEqual(collision,{outside:false,covered:[]},'Perched cat clears content at '+width+'px / '+time+'ms');
+  }
  }
+ await page.locator('.college-card').last().scrollIntoViewIfNeeded();
+ assert.ok(await page.locator('#booboo-pet').evaluate(el=>el.getBoundingClientRect().bottom<0),'The cat scrolls away with the header instead of covering reading content');
  await page.emulateMedia({reducedMotion:'reduce'});await page.setViewportSize({width:390,height:844});
  await page.evaluate(()=>location.hash='shortlist');await page.getByText('No tracked applications yet',{exact:true}).waitFor();
  assert.equal(await page.locator('#university-tracker').isVisible(),false,'No duplicate empty tracker');
@@ -38,5 +47,5 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
  await page.evaluate(()=>{const observer=new MutationObserver(()=>{if(document.querySelector('.reply-pending')){observer.disconnect();document.dispatchEvent(new Event('navora-identity'))}});observer.observe(document.querySelector('#booboo-log'),{childList:true})});
  await page.fill('#booboo textarea','Long response');await page.press('#booboo textarea','Enter');await page.waitForTimeout(400);
  assert.equal(await page.innerText('#booboo-log'),'','Cancelled responses do not reappear after an identity reset');
- assert.deepEqual(errors,[]);console.log('Passed polished UI: cat preference/motion/bounds, single tracker empty state, profile validation/application, Google logo, short/long reply presentation and cancellation.');
+ assert.deepEqual(errors,[]);console.log('Passed polished UI: sleeping cat preference/motion/non-overlap, single tracker empty state, profile validation/application, Google logo, short/long reply presentation and cancellation.');
 }finally{await browser?.close();server.kill()}})().catch(e=>{console.error(e);process.exitCode=1});

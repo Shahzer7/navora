@@ -141,16 +141,29 @@ input::placeholder,textarea::placeholder{color:var(--muted)}
 footer{border-color:var(--line);padding-bottom:85px}
 footer .footer-name{font-style:normal;color:var(--ink)}
 footer p,.developer-credit{color:var(--muted);line-height:1.7}
-#booboo-pet{position:fixed;bottom:46px;left:20px;z-index:11;width:76px;height:76px;padding:0;border:0;background:none;filter:drop-shadow(0 3px 3px #29313b18);cursor:pointer;transform-origin:center bottom}
-#booboo-pet img{display:block;pointer-events:none}
+.brand-home{position:relative;padding-top:54px;width:max-content;max-width:100%}
+.cat-perch{position:absolute;left:45px;top:0;width:150px;height:52px}
+#booboo-pet{position:absolute;left:0;top:0;z-index:1;width:80px;height:52px;padding:0;border:0;background:none;cursor:pointer;transform-origin:center bottom}
+#booboo-pet img{display:block;width:80px;height:52px;object-fit:contain;pointer-events:none;transform-origin:50% 95%}
 #booboo-pet[hidden]{display:none}
-#cat-toggle{position:fixed;left:16px;bottom:max(10px,env(safe-area-inset-bottom));z-index:12;min-height:36px;padding:6px 12px;border:1px solid #d4dce6;border-radius:18px;background:#fffffff2;backdrop-filter:blur(10px);color:var(--muted);font:12px 'Navora Text',sans-serif}
+#cat-toggle{position:absolute;left:94px;top:4px;z-index:2;width:56px;min-height:44px;padding:4px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:11px 'Navora Text',sans-serif}
+#cat-toggle:hover{background:var(--accent-sky);filter:none}
 body:has(dialog[open]) :is(#booboo-pet,#cat-toggle){visibility:hidden}
-@media(max-width:720px){.filters .personal form{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.personal label:has([name=need]),.personal .strict,.personal .fit-note,.fit-explanation{grid-column:1/-1}.personal form>label:not(.strict){font-size:13px}.empty-universities{margin:8px 0 0 8px}footer .developer-credit{display:block;margin-top:10px}#booboo-pet{width:64px;height:64px}#booboo-pet img{width:64px;height:64px}}
-@media(prefers-reduced-motion:no-preference){#booboo .reply-pending{animation:reply-shimmer 1.4s linear infinite}#booboo-pet{animation:cat-stroll 32s ease-in-out infinite}#booboo-pet:is(:hover,:focus-visible){animation-play-state:paused}.filters>[id]:not([hidden]){animation:unfold .2s ease-out}.toolbar button,.save-button,#account-launch{transition:background-color .18s,box-shadow .18s}.toolbar button:hover,#account-launch:hover{box-shadow:0 3px 10px #53708c14}@keyframes reply-shimmer{to{background-position:-200% 0}}@keyframes cat-stroll{0%,8%,100%{transform:translate(0,0) scaleX(1)}38%,45%{transform:translate(calc(100vw - 190px),-24px) scaleX(1)}48%,52%{transform:translate(calc(100vw - 190px),-24px) scaleX(-1)}88%,94%{transform:translate(0,0) scaleX(-1)}}}
+@media(max-width:720px){.filters .personal form{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.personal label:has([name=need]),.personal .strict,.personal .fit-note,.fit-explanation{grid-column:1/-1}.personal form>label:not(.strict){font-size:13px}.empty-universities{margin:8px 0 0 8px}footer .developer-credit{display:block;margin-top:10px}#booboo-pet{width:72px;height:48px}#booboo-pet img{width:72px;height:48px}}
+@media(prefers-reduced-motion:no-preference){#booboo .reply-pending{animation:reply-shimmer 1.4s linear infinite}#booboo-pet{animation:cat-stroll 16s cubic-bezier(.45,0,.55,1) infinite alternate}#booboo-pet img{animation:cat-breathe 5s ease-in-out infinite}#booboo-pet:is(:hover,:focus-visible){animation-play-state:paused}.filters>[id]:not([hidden]){animation:unfold .2s ease-out}.toolbar button,.save-button,#account-launch{transition:background-color .18s,box-shadow .18s}.toolbar button:hover,#account-launch:hover{box-shadow:0 3px 10px #53708c14}@keyframes reply-shimmer{to{background-position:-200% 0}}@keyframes cat-stroll{from{transform:translateX(0)}to{transform:translateX(8px)}}@keyframes cat-breathe{50%{transform:scaleY(1.018)}}}
+
 #account #google-login[hidden]{display:none}
-#booboo-pet{bottom:70px}
-#booboo-pet:hover{filter:drop-shadow(0 4px 5px #29313b25)}
+#booboo-pet:is(:hover,:focus-visible) img{animation-play-state:paused}
 .personal .fit-explanation summary{color:var(--berry)}
 @media(max-width:540px){.masthead nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}.masthead nav a{flex-direction:column;justify-content:center;gap:4px;min-height:56px;font-size:clamp(10px,2.8vw,12px);padding:6px 2px}.masthead nav .motif{display:inline-block;width:17px;height:17px}.masthead nav a[href='#shortlist']{display:grid;grid-template-columns:auto auto;grid-template-rows:18px auto;gap:2px;justify-content:center}.masthead nav a[href='#shortlist'] .motif{grid-column:1/-1;justify-self:center}.masthead nav #saved-count{position:static;grid-column:2;grid-row:2;min-width:15px;line-height:16px;font-size:9px}.masthead nav a::after{left:7px;right:7px}}
 #cat-toggle[hidden]{display:none}
+.masthead{align-items:flex-end}
+#account-launch{align-self:end}
+/* The chat control shares the reserved perch; nothing floats over page content. */
+.cat-perch #ask-booboo{position:absolute;inset:0 auto auto 0;width:92px;height:52px;min-height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--text);font-size:0;box-shadow:none;filter:none;backdrop-filter:none}
+.cat-perch #ask-booboo:has(#booboo-pet[hidden]){font-size:12px}
+.cat-perch #ask-booboo[hidden]{display:none}
+.cat-perch #ask-booboo:hover{background:var(--accent-sky);filter:none}
+.cat-perch #ask-booboo:is(:hover,:focus-visible) #booboo-pet,.cat-perch #ask-booboo:is(:hover,:focus-visible) #booboo-pet img{animation-play-state:paused}
+body:has(.masthead){padding-bottom:0}
+footer{padding-bottom:32px}

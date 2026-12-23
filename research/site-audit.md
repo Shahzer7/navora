@@ -70,3 +70,11 @@ Restrained lavender and sky-blue accents now appear in filter surfaces and navig
 Local answers of at least 650 characters show a 280ms preparation indicator; shorter answers remain immediate. Actual model generation has a preparation state until streaming begins. Both respect reduced motion, and identity changes cancel pending presentation without restoring old messages. This is a presentation change, not a change to the model's knowledge or reasoning capabilities.
 
 A dedicated browser suite verifies companion preference persistence, viewport bounds, reduced motion, Google logo loading, profile validation/application, the single empty tracker state, long/short reply presentation, and cancellation. Existing account isolation and tracker suites remain in CI.
+
+## Sleeping cat perched above the brand
+
+Replaced the free-roaming presentation with a generated 3D sleeping-cat illustration based on the supplied tuxedo-cat references. The optimized transparent WebP is 22 KiB at 512px wide; a separate small face crop serves chat avatars. The production assets live in the repository, without external image requests or a 3D rendering library.
+
+The cat now has a reserved 150×52px perch above the top-left wordmark. It drifts only 8px with alternating eased travel and a small breathing motion; there are no flips or path jumps. The chat control shares the same reserved area, so it no longer floats over directory content. Hiding the illustration leaves an Ask Booboo button. The preference, hover/focus pause, modal hiding and reduced-motion support remain. Old bottom spacing was removed and long search placeholders shortened.
+
+The companion suite samples seven positions in the animation at 320, 390, 768, 844, 1024 and 1440px widths, including landscape. It checks viewport/perch bounds and non-overlap with the logo, hide control, sign-in, navigation and main content. It also verifies that the cat scrolls out of view with the header instead of following reading content.
