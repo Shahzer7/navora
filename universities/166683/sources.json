@@ -3,13 +3,45 @@
   "name": "Massachusetts Institute of Technology",
   "state": "MA",
   "mascot": "Tim the Beaver",
-  "application": "EA I Nov 1 · RD / rolling Jan 4",
-  "timing": null,
+  "application": "ED I — · ED II — · EA I Nov 1 · EA II — · REA — · RD / rolling Jan 4",
+  "timing": "Official first-year calendar checked 2026-12-23: EA Nov 1 and Regular Action Jan 4. The page does not label a specific entry year; confirm the applicable cycle. Aid deadlines are separate.",
   "internationalAdmission": "Class of 2030 • 122 of 6,469 (1.89%)",
-  "funding": "Need-based MIT Scholarship",
+  "funding": "Need-based aid meets full demonstrated need of admitted students, including international students; not merit-based. Individual contribution is determined by MIT.",
+  "programs": {
+    "search_aliases": {
+      "computer science": "Computer Science and Engineering"
+    },
+    "source": "https://mitadmissions.org/discover/the-mit-education/majors-minors/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science and Engineering",
+      "Artificial Intelligence and Decision Making",
+      "Biological Engineering",
+      "Biology",
+      "Brain and Cognitive Sciences",
+      "Business Analytics",
+      "Chemical Engineering",
+      "Chemistry",
+      "Economics",
+      "Electrical Engineering and Computing",
+      "Finance",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Physics",
+      "Political Science",
+      "Architecture",
+      "Aerospace Engineering"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Only rows marked as majors are transcribed. Computer Science alone is the minor label in this chart; the major is Computer Science and Engineering. Students enter undeclared."
+  },
   "averageAid": null,
   "english": "Strongly recommended for some non-native speakers. Minimum / recommended scores: TOEFL 5 / 5.5 (before Jan 21, 2026: 90 / 100), IELTS 7 / 7.5, Duolingo 120 / 125.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://mitadmissions.org/discover/the-mit-education/majors-minors/"
+    ],
     [
       "University",
       "https://web.mit.edu/"
@@ -17,6 +49,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?166683"
+    ],
+    [
+      "Application calendar",
+      "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+    ],
+    [
+      "International funding",
+      "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/"
     ],
     [
       "Mascot",

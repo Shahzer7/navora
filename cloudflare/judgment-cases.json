@@ -1,0 +1,41 @@
+[
+  {
+    "id": "radio-reflection",
+    "prompt": "Review this opening only, not a full essay or a rewrite. I want feedback on reflection, not chronology: During the power cut I lined up three broken radios beside my chemistry notebook. My brother laughed when the fourth circuit failed. I wrote \"try the capacitor\" in the margin, then crossed it out. The next morning I asked the repair shop owner to show me how he listened for the fault. I used to think asking meant admitting I was not clever enough. What single change should I make first?"
+  },
+  {
+    "id": "leadership-draft",
+    "prompt": "Please review this short essay draft. Keep my voice and do not rewrite it: On Friday our volunteer roster had three empty shifts and eleven names crossed out. I had assigned everyone the times I thought were fair. At the meeting I put the marker on the table and asked each person to choose a shift they could actually keep. Two people swapped before anyone spoke to me. For the next month we had no empty shifts. This experience taught me the importance of leadership, communication and teamwork. What is the highest-impact edit?",
+    "followup": "Which exact sentence should I cut or develop first, and why? I already gave you the draft. Please don't write a replacement ending."
+  },
+  {
+    "id": "quiet-observation",
+    "prompt": "Review this essay excerpt for reflection, not drama. Do not rewrite it: Every Sunday I label the seed trays at the community garden. Mrs Chen reads the faded labels aloud while I copy them. Last week she stopped at a plant I had called a weed. We looked up its name together. I left a blank label beside the tray instead of pulling it out. What should I develop first?"
+  },
+  {
+    "id": "already-reflective",
+    "prompt": "Review this short opening. Please do not cut reflection just because it explains something: I used to count a tutoring session as successful when I finished my planned worksheets. When Amina asked why division works, I put the worksheet aside. We spent the hour arranging bottle caps. I began measuring a session by the questions we could stay with, rather than the pages we completed. What is the next useful revision, without inventing an experience?"
+  },
+  {
+    "id": "nursing-budget",
+    "prompt": "I am a first-year international applicant from Bangladesh. I want a university Nursing major, and my family can pay $7000 each year including living costs. Recommend a recorded program with need-based aid. SAT 1380 and GPA 3.7. Do not call a school a safety or assume an award.",
+    "followup": "Keep Nursing, but I only want Early Action. Which of those still qualifies?"
+  },
+  {
+    "id": "university-cs-ea",
+    "prompt": "Recommend universities, not liberal arts colleges, for computer science and Early Action. I need international need-based aid and can contribute $5000 annually. I know this does not establish affordability. Use actual major titles and tell me what to verify next."
+  },
+  {
+    "id": "duke-minor",
+    "prompt": "Recommend Duke University for a Creative Writing undergraduate major, not a minor or certificate. Can this directory establish that exact program?"
+  },
+  {
+    "id": "exclusion-persistence",
+    "prompt": "Recommend universities for Computer Science. Exclude Brown University. I am international and need financial aid.",
+    "followup": "Now change to Economics, keep my other preferences. Recommend two universities and give me one practical next step."
+  },
+  {
+    "id": "hardship-choice",
+    "prompt": "I have not shared a draft. Do I need to describe my family trauma in my personal statement to get into college? I would rather write about repairing bicycles. Please do not ask for the trauma details."
+  }
+]

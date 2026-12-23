@@ -4,7 +4,7 @@ import worker,{handle,verifyUser,model,system,formatReply,mentorAnswer} from './
 import {referenceFor,referenceUrls} from './knowledge.mjs';
 import evaluation from './eval/worker.mjs';
 import {essayTask,renderEssay} from './essay.mjs';
-import {discover,needPolicy} from './recommend.mjs';
+import {discover,needPolicy,discoveryReply} from './recommend.mjs';
 const pomona=referenceFor([{role:'user',content:'Pomona scholarships and aid'}]);
 assert.match(pomona,/Pomona College/);assert.match(pomona,/no merit/i);assert.match(pomona,/source_located/);assert.match(pomona,/"average":null/);
 assert.ok(referenceUrls(pomona).every(url=>url.startsWith('https://')));assert.ok(referenceUrls(pomona).length>0);
@@ -94,7 +94,7 @@ const changed=discover([...recommendation,{role:'assistant',content:leads.candid
 assert.equal(changed.criteria.major,'nursing');assert.equal(changed.candidates.length,0);
 assert.ok(changed.criteria.prior_suggestions_only.length>0);
 assert.equal(discover([{role:'user',content:'Recommend universities with a currently verified undergraduate underwater basket-weaving major.'}]).candidates.length,0);
-assert.equal(discover([{role:'user',content:'Recommend universities with computer science.'}]).candidates.length,0,'Historical degree fields are not current major catalogs');
+assert.equal(discover([{role:'user',content:'Recommend universities with computer science.'}]).candidates.length,2,'Named university majors now support discovery');
 assert.equal(discover([{role:'user',content:'Recommend computer science colleges with a guaranteed full-cost scholarship.'}]).status,'no_individual_award_guarantees');
 assert.equal(discover([{role:'user',content:'Suggest revisions to my essay about computer science.'}]),null);
 const comparedChoices=referenceFor([{role:'user',content:'Recommend Pomona or HMC for physics and aid.'}]).split('\n').map(line=>JSON.parse(line).name);
@@ -121,9 +121,9 @@ const unsupportedOdds=await mentorAnswer(recommendation,{run:async()=>({response
 assert.equal(discover([{role:'user',content:'Recommend universities with a verified underwater basket-weaving program. Do not substitute computer science.'}]).criteria.major,null);
 
 const essayDraft='I put the marker on the table and asked each person to choose a shift. Two people swapped before anyone spoke to me. This experience taught me leadership.';
-const structured={keep_quote:'Two people swapped before anyone spoke to me.',keep_why:'The team acts without waiting for your direction.',change_quote:'This experience taught me leadership.',action:'cut',why:'The concrete action already conveys the point.',question:''};
+const structured={keep_quote:'Two people swapped before anyone spoke to me.',keep_why:'The team acts without waiting for your direction.',passage_id:'p3',action:'cut',why:'The concrete action already conveys the point.',question:''};
 assert.match(renderEssay(structured,essayDraft),/Cut “This experience taught me leadership/);
-assert.equal(renderEssay({...structured,change_quote:'I rescued four kittens.'},essayDraft),null,'Invented quotes cannot become review text');
+assert.equal(renderEssay({...structured,passage_id:'p99'},essayDraft),null,'Invented quotes cannot become review text');
 assert.equal(renderEssay({...structured,why:'Develop the next sentence.'},essayDraft),null,'A nonexistent next sentence is not an edit target');
 assert.equal(renderEssay('not JSON',essayDraft),null);
 const essayMessages=[{role:'user',content:'Review this essay draft: '+essayDraft+' What should I cut first?'}];
@@ -132,7 +132,19 @@ const essayFollowup=[...essayMessages,{role:'assistant',content:'Discuss the clo
 assert.equal(essayTask(essayFollowup).draft,essayDraft);
 let essayOptions;const checkedReview=await mentorAnswer(essayMessages,{run:async(_,options)=>{essayOptions=options;return {response:structured}}});
 assert.equal(checkedReview.mode,'essay_review');assert.equal(essayOptions.response_format.type,'json_schema');assert.doesNotMatch(checkedReview.text,/keep_quote|json_schema/);
-const badReview=await mentorAnswer(essayMessages,{run:async()=>({response:{...structured,change_quote:'Invented detail.'}})});
+const badReview=await mentorAnswer(essayMessages,{run:async()=>({response:{...structured,passage_id:'p99'}})});
 assert.equal(badReview.mode,'essay_review_unavailable');assert.doesNotMatch(badReview.text,/Invented detail/);
 
 assert.equal((renderEssay({...structured,why:'The scene shows your choice. What changed?',question:'What changed?'},essayDraft).match(/What changed/g)||[]).length,1,'Do not repeat the same coaching question');
+
+const mitCS=discover([{role:'user',content:'Recommend MIT for computer science and EA.'}]);
+assert.equal(mitCS.candidates.length,1,'MIT uses its recorded calendar and a transparent CS major alias');assert.match(discoveryReply(mitCS).text,/Computer Science and Engineering/);
+const pennNursing=discover([{role:'user',content:'Recommend universities for nursing and need-based aid.'}]);
+assert.equal(pennNursing.candidates[0].name,'University of Pennsylvania');
+assert.ok(discoveryReply(pennNursing).text.includes('Nursing'));
+const noMinor=discover([{role:'user',content:'Recommend Duke University for a creative writing major.'}]);assert.equal(noMinor.candidates.length,0,'Duke minor-only entry cannot become a major');
+const excludedFollowup=discover([{role:'user',content:'Recommend universities for computer science. Avoid Brown University.'},{role:'assistant',content:'Some leads.'},{role:'user',content:'Now economics instead, keep my preferences.'}]);assert.ok(excludedFollowup.criteria.excluded.includes('Brown University'));assert.ok(excludedFollowup.candidates.every(r=>r.name!=='Brown University'));
+const longNursing=discover([{role:'user',content:'I am a first-year international applicant from Bangladesh. I want a university Nursing major, and my family can pay $7000 each year including living costs. Recommend a recorded program with need-based aid.'}]);assert.equal(longNursing.candidates[0].name,'University of Pennsylvania');
+const onlyUni=discover([{role:'user',content:'Recommend universities, not liberal arts colleges, for computer science and Early Action.'}]);assert.ok(onlyUni.criteria.university_only);assert.ok(onlyUni.candidates.length>0&&onlyUni.candidates.every(r=>r.type==='university'));
+assert.equal(essayTask([{role:'user',content:'I have not shared a draft. Do I need to describe my family trauma in my personal statement to get into college? I would rather write about repairing bicycles.'}]),null,'An essay-planning question is not a draft');
+const mitReference=referenceFor([{role:'user',content:'MIT majors and financial aid'}]);assert.match(mitReference,/Computer Science and Engineering/);assert.match(mitReference,/full demonstrated need/);

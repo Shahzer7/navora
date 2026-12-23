@@ -2,6 +2,7 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 const root=new URL(existsSync(new URL('../colleges.json',import.meta.url))?'../':'../dist/',import.meta.url);
 const {programs}=await import(new URL('majors.mjs',root));
+const {universityPrograms}=await import(new URL('university-programs.mjs',root));
 const {policies}=await import(new URL('university-policies.mjs',root));
 const lac=JSON.parse(await readFile(new URL('colleges.json',root),'utf8'));
 const universities=JSON.parse(await readFile(new URL('universities.json',root),'utf8'));
@@ -16,9 +17,10 @@ const records=lac.colleges.map(c=>({
 }));
 for(const u of universities){
  const p=policies[u.UNITID]||{};
- records.push({name:u.INSTNM,type:'university',admissions_status:p.admissions_status,verification:'Published directory transcription; confirm current policy with official sources.',
-  notes:p.note,dates:{rounds:['ED I','ED II','EA I','EA II','REA','RD / rolling'],values:p.dates||u.grid?.slice(0,6),source:p.sources?.find(([label])=>/application|calendar|deadline/i.test(label))?.[1]||(u.page?'https://content.commonapp.org/Files/ReqGrid.pdf#page='+u.page:undefined)},
-  funding:{summary:p.funding},aid:{summary:p.aid},english:p.english,sources:p.sources||[],website:'https://'+u.INSTURL.replace(/^https?:\/\//,'')});
+ const rounds=['ED I','ED II','EA I','EA II','REA','RD / rolling'];
+ records.push({name:u.INSTNM,programs:universityPrograms[u.UNITID],type:'university',admissions_status:p.admissions_status,verification:'Published directory transcription; confirm current policy with official sources.',
+  notes:p.note,dates:{...Object.fromEntries(rounds.map((r,i)=>[r,(p.dates||u.grid)?.[i]])),rounds,values:p.dates||u.grid?.slice(0,6),source:p.sources?.find(([label])=>/application|calendar|deadline/i.test(label))?.[1]||(u.page?'https://content.commonapp.org/Files/ReqGrid.pdf#page='+u.page:undefined)},
+  funding:{summary:p.funding,source:p.sources?.find(([label])=>/funding|financial aid|international aid/i.test(label))?.[1]},aid:{summary:p.aid},english:p.english,sources:p.sources||[],website:'https://'+u.INSTURL.replace(/^https?:\/\//,'')});
 }
 await writeFile(new URL('./knowledge.json',import.meta.url),JSON.stringify(records)+'\n');
 console.log('Built counselor reference index: '+records.length+' institutions. Existing caveats retained.');

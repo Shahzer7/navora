@@ -508,7 +508,10 @@ export const policies={
     "mascot": "Leprechaun"
   },
   "166683": {
-    "sources": [
+    "dates": ["—", "—", "Nov 1", "—", "—", "Jan 4"],
+    "funding": "Need-based aid meets full demonstrated need of admitted students, including international students; not merit-based. Individual contribution is determined by MIT.",
+    "note": "Official first-year calendar checked 2026-12-23: EA Nov 1 and Regular Action Jan 4. The page does not label a specific entry year; confirm the applicable cycle. Aid deadlines are separate.",
+    "sources": [["Application calendar", "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"], ["International funding", "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/"],
       [
         "Mascot",
         "https://brand.mit.edu/index.php/logos-marks/tim-beaver"

@@ -1,4 +1,4 @@
-import {essayTask,essaySchema,essayInstructions,renderEssay} from './essay.mjs';
+import {essayTask,essaySchemaFor,essayInstructions,renderEssay} from './essay.mjs';
 import {createRemoteJWKSet, jwtVerify} from 'jose';
 import {discover,discoveryReply,namedRecords} from './recommend.mjs';
 import {referenceFor,referenceUrls} from './knowledge.mjs';
@@ -52,7 +52,7 @@ export async function mentorAnswer(messages,ai){
  if(search&&!search.candidates.length)return {...discoveryReply(search),mode:'directory_no_recorded_match'};
  const essay=search?null:essayTask(messages);
  if(essay){
-  const result=await ai.run(model,{messages:[{role:'system',content:essayInstructions},{role:'user',content:JSON.stringify(essay)}],response_format:{type:'json_schema',json_schema:essaySchema},max_tokens:512,temperature:0.2,stream:false});
+  const result=await ai.run(model,{messages:[{role:'system',content:essayInstructions},{role:'user',content:JSON.stringify(essay)}],response_format:{type:'json_schema',json_schema:essaySchemaFor(essay.draft)},max_tokens:512,temperature:0.2,stream:false});
   const text=renderEssay(result.response??result.choices?.[0]?.message?.content,essay.draft,essay.request);
   return {text:text||'I couldn’t reliably anchor that review to the passage. Try sending one paragraph with the specific point you want reviewed; I won’t invent quotations from your draft.',urls:[],mode:text?'essay_review':'essay_review_unavailable',usage:result.usage};
  }

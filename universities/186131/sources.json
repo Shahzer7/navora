@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": "Fall 2025 · 2.28% (241 of 10,567, international address at application)",
   "funding": "International students may apply for need-based aid.",
+  "programs": {
+    "source": "https://admission.princeton.edu/academics/degrees-departments",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Economics",
+      "English",
+      "History",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Chemistry",
+      "Neuroscience",
+      "Molecular Biology",
+      "Architecture",
+      "Anthropology",
+      "Electrical and Computer Engineering",
+      "Mechanical and Aerospace Engineering"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selections from undergraduate concentrations; apply to the university, not individual departments."
+  },
   "averageAid": "2025–2026 CDS H6 · $86,736 average institutional aid across 597 aided nonresident undergraduates.",
   "english": "Non-native speakers at non-English-medium schools must submit TOEFL, IELTS Academic, DET or PTE Academic.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admission.princeton.edu/academics/degrees-departments"
+    ],
     [
       "University",
       "https://www.princeton.edu/"

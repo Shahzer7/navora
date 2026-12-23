@@ -7,9 +7,22 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Aid is based on financial need. Penn does not award academic or athletic merit scholarships.",
+  "programs": {
+    "source": "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Nursing"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Traditional Bachelor of Science in Nursing. This selection does not cover Penn’s other schools or establish international eligibility, licensure or funding."
+  },
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/"
+    ],
     [
       "University",
       "https://www.upenn.edu/"

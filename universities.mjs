@@ -1,5 +1,7 @@
-import {policies} from './university-policies.mjs?v=9';
+import {universityPrograms} from './university-programs.mjs?v=1';
+import {policies} from './university-policies.mjs?v=10';
 const extra=u=>policies[u.UNITID]||{};
+const catalog=u=>universityPrograms[u.UNITID];
 const fields='01 Agriculture|03 Natural resources|04 Architecture|05 Area and gender studies|09 Communication|10 Communications technology|11 Computer science and information|12 Culinary and personal services|13 Education|14 Engineering|15 Engineering technologies|16 Languages|19 Family sciences|22 Legal studies|23 English|24 Liberal studies|25 Library science|26 Biology|27 Mathematics|29 Military technology|30 Interdisciplinary studies|31 Recreation and fitness|38 Philosophy and religion|39 Theology|40 Physical sciences|41 Science technologies|42 Psychology|43 Security and justice|44 Public services|45 Social sciences|46 Construction|47 Repair|48 Production|49 Transportation|50 Arts|51 Health|52 Business|54 History'.split('|');
 const aliases={'Massachusetts Institute of Technology':'mit','University of California-Los Angeles':'ucla','University of California-Berkeley':'uc berkeley','New York University':'nyu','California Institute of Technology':'caltech','Columbia University in the City of New York':'columbia','University of Pennsylvania':'upenn'};
 const searchText=value=>value.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -72,9 +74,9 @@ export async function universityReply(q,memory){
  /english|ielts|toefl|duolingo/.test(text)?'I haven’t verified the English test policy for this university. Check international admissions for scores and waivers.':
  /sat|scores/.test(text)?'SAT 25th / median / 75th\nReading and writing '+sat(u,'VR')+'\nMath '+sat(u,'MT')+'\nThese are overall figures across citizenships.':
  /tuition|cost|fee/.test(text)?'Published out-of-state tuition and fees • '+money(u.TUITIONFEE_OUT)+(u.grid?'\nInternational application fee • '+u.grid[6]:'')+'\nCheck housing, insurance and aid separately.':
- /major|degree/.test(text)?'Recent degree fields include '+degrees(u)+'. Check the catalog for exact majors.':[deadlines(u),extra(u).note].filter(Boolean).join(' ');
+ /major|degree|program/.test(text)?catalog(u)?'Recorded undergraduate majors: '+catalog(u).majors.join(', ')+'. '+catalog(u).coverage+' Checked '+catalog(u).checked+'. '+catalog(u).note:'Recent degree fields include '+degrees(u)+'. Check the catalog for exact majors.':[deadlines(u),extra(u).note].filter(Boolean).join(' ');
  const topic=/mascot/.test(text)?/mascot/i:/english|ielts|toefl|duolingo/.test(text)?/international|tests|english/i:/accept|admi/.test(text)?/C1|statistics/:/aid|cds|funding|scholar/.test(text)?/funding|H6|international/i:/calendar|dates/i;
- const urls=policy(u).filter(([label])=>topic.test(label)).map(([,url])=>url);
+ const urls=/major|degree|program/.test(text)&&catalog(u)?[catalog(u).source]:policy(u).filter(([label])=>topic.test(label)).map(([,url])=>url);
  if(u.grid&&(info.startsWith('Common App')||info.startsWith(deadlines(u))))urls.push(grid(u));
  return {text:u.INSTNM+'\n'+info,urls:[...urls,site(u)]};
 }
@@ -88,7 +90,7 @@ function draw(){
   (!$('uni-state').value||u.STABBR===$('uni-state').value)&&
   (!$('uni-field').value||u.fields.includes($('uni-field').value))&&
   (!$('uni-cap').value||+u.TUITIONFEE_OUT<=+$('uni-cap').value)&&
-  (!round||dates(u)?.[round])&&(!q||searchText([u.INSTNM,aliases[u.INSTNM]||'',u.CITY,u.STABBR,u.INSTURL,degrees(u)].join(' ')).includes(q)));
+  (!round||dates(u)?.[round])&&(!q||searchText([u.INSTNM,aliases[u.INSTNM]||'',u.CITY,u.STABBR,u.INSTURL,degrees(u),...(catalog(u)?.majors||[])].join(' ')).includes(q)));
  if($('uni-sort').value==='price')results.sort((a,b)=>(+a.TUITIONFEE_OUT||Infinity)-(+b.TUITIONFEE_OUT||Infinity));
  $('uni-count').textContent=results.length+' universities · Showing '+Math.min(results.length,visibleLimit);
  $('uni-more').hidden=results.length<=visibleLimit;
@@ -142,9 +144,10 @@ function draw(){
   add('h3','English proficiency');
   add('p',english(u)||'Test scores and waiver rules unverified.');
   add('h3','Academics');
+  if(catalog(u)){add('p','Recorded majors · '+catalog(u).majors.join(', '));add('p',catalog(u).coverage+' Checked '+catalog(u).checked+'. '+catalog(u).note)}
   add('p','Degree fields reported • '+degrees(u));
   add('h3','Official sources');
-  for(const [label,url] of [...policy(u),['Full profile','universities/'+u.UNITID+'/'],['University ↗',site(u)],['Scorecard ↗','https://collegescorecard.ed.gov/school/?'+u.UNITID],['Common App ↗',u.grid&&grid(u)]]){
+  for(const [label,url] of [...(catalog(u)?[['Undergraduate program selections',catalog(u).source]]:[]),...policy(u),['Full profile','universities/'+u.UNITID+'/'],['University ↗',site(u)],['Scorecard ↗','https://collegescorecard.ed.gov/school/?'+u.UNITID],['Common App ↗',u.grid&&grid(u)]]){
    if(url){const a=add('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
   }
   };
@@ -168,7 +171,7 @@ async function route(){
   $('uni-advanced').open=['uni-state','uni-field','uni-type','uni-cap','uni-evidence'].some(id=>$(id).value)||$('uni-limit').value!=='200';
   draw()}catch{$('uni-count').textContent='Couldn’t load universities. Try again.';$('uni-retry').hidden=false}
 }
-export {marks,deadlines,english,policy,site,grid,degrees,extra,sat,money,pct,fundingEligible};
+export {marks,deadlines,english,policy,site,grid,degrees,extra,sat,money,pct,fundingEligible,catalog};
 if(typeof document!=='undefined'){
 for(const id of filterIds)$(id).oninput=()=>{visibleLimit=25;shareFilters();if(list)draw()};
 $('uni-more').onclick=()=>{visibleLimit+=25;draw()};

@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Request aid when applying as a first-year student. International students admitted without requesting aid cannot apply later.",
+  "programs": {
+    "source": "https://admissions.duke.edu/academic-possibilities/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Economics",
+      "English",
+      "History",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Physics",
+      "Psychology",
+      "Neuroscience",
+      "Biology",
+      "Biomedical Engineering",
+      "Electrical & Computer Engineering",
+      "Environmental Engineering",
+      "Public Policy"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate degree majors in Trinity and Pratt. Minor-only and certificate-only entries excluded; school and program requirements still apply."
+  },
   "averageAid": null,
   "english": "Testing is recommended for applicable students. Expected scores include TOEFL 5 (legacy 100), IELTS 7 or DET 130.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.duke.edu/academic-possibilities/"
+    ],
     [
       "University",
       "https://www.duke.edu/"

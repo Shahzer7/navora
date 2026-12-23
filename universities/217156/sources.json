@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Apply for aid when applying for admission. Brown meets demonstrated need for admitted aid applicants.",
+  "programs": {
+    "source": "https://www.brown.edu/undergraduate-programs",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Computational Biology",
+      "Cognitive Science",
+      "Cognitive Neuroscience",
+      "Economics",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Biology",
+      "Biomedical Engineering",
+      "Chemistry",
+      "Applied Mathematics",
+      "Applied Mathematics - Computer Science",
+      "Architecture"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected degree-bearing undergraduate concentrations; certificates excluded."
+  },
   "averageAid": null,
   "english": "Testing is strongly recommended where applicable. Typical minimums • TOEFL 5.5 (legacy 105), IELTS 8 or DET 130.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.brown.edu/undergraduate-programs"
+    ],
     [
       "University",
       "https://www.brown.edu/"

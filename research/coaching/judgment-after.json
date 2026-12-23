@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-23T17:22:52.019Z",
+  "synthetic": true,
+  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "temperature": 0.2,
+  "results": [
+    {
+      "id": "radio-reflection",
+      "prompt": "Review this opening only, not a full essay or a rewrite. I want feedback on reflection, not chronology: During the power cut I lined up three broken radios beside my chemistry notebook. My brother laughed when the fourth circuit failed. I wrote \"try the capacitor\" in the margin, then crossed it out. The next morning I asked the repair shop owner to show me how he listened for the fault. I used to think asking meant admitting I was not clever enough. What single change should I make first?",
+      "text": "Develop “I used to think asking meant admitting I was not clever enough.” The writer's prior belief that asking for help meant admitting a lack of cleverness is stated, but the reader still cannot know what led to this assumption or how it related to the scene with the radios.\n\nWhat experience or influence led you to initially think that asking for help would be an admission of not being clever enough?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 801,
+        "completion_tokens": 86,
+        "total_tokens": 887,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 38.97406005859375
+      },
+      "latencyMs": 5163
+    },
+    {
+      "id": "leadership-draft",
+      "prompt": "Please review this short essay draft. Keep my voice and do not rewrite it: On Friday our volunteer roster had three empty shifts and eleven names crossed out. I had assigned everyone the times I thought were fair. At the meeting I put the marker on the table and asked each person to choose a shift they could actually keep. Two people swapped before anyone spoke to me. For the next month we had no empty shifts. This experience taught me the importance of leadership, communication and teamwork. What is the highest-impact edit?",
+      "text": "Cut “This experience taught me the importance of leadership, communication and teamwork.” The story already demonstrates leadership, communication, and teamwork, so explicitly stating these lessons is redundant. The writer's actions and their outcomes show their understanding of these concepts without needing a concluding sentence to explain them.\n\nWhat were your thoughts when you initially assigned the shifts, and how did your approach change after seeing the empty shifts and crossed-out names?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 829,
+        "completion_tokens": 90,
+        "total_tokens": 919,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 40.53997802734375
+      },
+      "latencyMs": 2928
+    },
+    {
+      "id": "leadership-draft-followup",
+      "prompt": "Which exact sentence should I cut or develop first, and why? I already gave you the draft. Please don't write a replacement ending.",
+      "text": "Develop “I had assigned everyone the times I thought were fair.” The story shows the outcome of the writer's approach, but not their initial thoughts when assigning the shifts, which could provide insight into their decision-making and growth. What were your thoughts when you initially assigned the shifts, and how did your approach change after seeing the empty shifts and crossed-out names?\n\nWhat was your understanding of 'fair' when you made the initial assignments?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 840,
+        "completion_tokens": 96,
+        "total_tokens": 936,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 42.062156677246094
+      },
+      "latencyMs": 3066
+    },
+    {
+      "id": "quiet-observation",
+      "prompt": "Review this essay excerpt for reflection, not drama. Do not rewrite it: Every Sunday I label the seed trays at the community garden. Mrs Chen reads the faded labels aloud while I copy them. Last week she stopped at a plant I had called a weed. We looked up its name together. I left a blank label beside the tray instead of pulling it out. What should I develop first?",
+      "text": "Develop “Last week she stopped at a plant I had called a weed.” The story turns on the discovery that a plant you thought was a weed has a name, so the reader needs to understand what that meant to you. What was your prior assumption about this plant and how did looking up its name change your understanding of it?\n\nWhat did you think would happen if you pulled out the plant you thought was a weed, and how did that expectation change after you learned its name?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 749,
+        "completion_tokens": 103,
+        "total_tokens": 852,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 41.069034576416016
+      },
+      "latencyMs": 3064
+    },
+    {
+      "id": "already-reflective",
+      "prompt": "Review this short opening. Please do not cut reflection just because it explains something: I used to count a tutoring session as successful when I finished my planned worksheets. When Amina asked why division works, I put the worksheet aside. We spent the hour arranging bottle caps. I began measuring a session by the questions we could stay with, rather than the pages we completed. What is the next useful revision, without inventing an experience?",
+      "text": "Develop “When Amina asked why division works, I put the worksheet aside.” The scene with Amina shows a change in the writer's approach, but the reader still doesn't know what the writer thought would happen when they put the worksheet aside.\n\nWhat was going through your mind when you decided to put the worksheet aside and arrange bottle caps with Amina?",
+      "urls": [],
+      "mode": "essay_review",
+      "usage": {
+        "prompt_tokens": 749,
+        "completion_tokens": 78,
+        "total_tokens": 827,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 35.94889831542969
+      },
+      "latencyMs": 2563
+    },
+    {
+      "id": "nursing-budget",
+      "prompt": "I am a first-year international applicant from Bangladesh. I want a university Nursing major, and my family can pay $7000 each year including living costs. Recommend a recorded program with need-based aid. SAT 1380 and GPA 3.7. Do not call a school a safety or assume an award.",
+      "text": "University of Pennsylvania — Nursing appears in its transcribed program list. Program source checked 2026-12-23. Funding record: Aid is based on financial need. Penn does not award academic or athletic merit scholarships.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\nGiven your constraints, University of Pennsylvania has a recorded Nursing major. To determine affordability, obtain written confirmation of their need-based aid policy and ask the aid office how they calculate individual awards, considering your $7000 annual budget and potential renewal conditions.",
+      "urls": [
+        "https://ask.admissions.upenn.edu/support/solutions/articles/157000361053-am-i-eligible-for-a-full-scholarship-as-an-international-student-",
+        "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/",
+        "https://www.upenn.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1665,
+        "completion_tokens": 50,
+        "total_tokens": 1715,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 54.641937255859375
+      },
+      "adviceRejected": false,
+      "latencyMs": 1648
+    },
+    {
+      "id": "nursing-budget-followup",
+      "prompt": "Keep Nursing, but I only want Early Action. Which of those still qualifies?",
+      "text": "I can’t verify a recorded nursing program match with recorded EA among the previous suggestions (University of Pennsylvania). That is a gap in these transcribed, possibly partial catalogs; it does not prove the program is unavailable. Check the current program catalog before carrying the previous shortlist forward.",
+      "urls": [
+        "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/"
+      ],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 4
+    },
+    {
+      "id": "university-cs-ea",
+      "prompt": "Recommend universities, not liberal arts colleges, for computer science and Early Action. I need international need-based aid and can contribute $5000 annually. I know this does not establish affordability. Use actual major titles and tell me what to verify next.",
+      "text": "Massachusetts Institute of Technology — Computer Science and Engineering appears in its transcribed program list. Program source checked 2026-12-23. Recorded EA: EA I Nov 1. Funding record: Need-based aid meets full demonstrated need of admitted students, including international students; not merit-based. Individual contribution is determined by MIT.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\nFor Computer Science and Engineering, verify the individual award and net cost at Massachusetts Institute of Technology, given their need-based aid policy. Check the current funding process and required documents for international students.",
+      "urls": [
+        "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+        "https://mitadmissions.org/discover/the-mit-education/majors-minors/",
+        "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+        "https://web.mit.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1738,
+        "completion_tokens": 39,
+        "total_tokens": 1777,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 54.3358154296875
+      },
+      "adviceRejected": false,
+      "latencyMs": 1614
+    },
+    {
+      "id": "duke-minor",
+      "prompt": "Recommend Duke University for a Creative Writing undergraduate major, not a minor or certificate. Can this directory establish that exact program?",
+      "text": "The directory lists \"English\" as a verified undergraduate major at Duke University, but it does not specifically confirm a \"Creative Writing\" major. To verify the availability of a Creative Writing major, check the official Duke University website or contact their admissions office.",
+      "urls": [
+        "https://content.commonapp.org/Files/ReqGrid.pdf#page=12",
+        "https://admissions.duke.edu/apply/",
+        "https://admissions.duke.edu/academic-possibilities/",
+        "https://admissions.duke.edu/first-year-applicants/"
+      ],
+      "mode": "model_coaching",
+      "usage": {
+        "prompt_tokens": 1438,
+        "completion_tokens": 51,
+        "total_tokens": 1489,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 48.793182373046875
+      },
+      "adviceRejected": false,
+      "latencyMs": 1659
+    },
+    {
+      "id": "exclusion-persistence",
+      "prompt": "Recommend universities for Computer Science. Exclude Brown University. I am international and need financial aid.",
+      "text": "Massachusetts Institute of Technology — Computer Science and Engineering appears in its transcribed program list. Program source checked 2026-12-23. Funding record: Need-based aid meets full demonstrated need of admitted students, including international students; not merit-based. Individual contribution is determined by MIT.\n\nPrinceton University — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Funding record: International students may apply for need-based aid.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\nCheck the international aid policies and application requirements for Massachusetts Institute of Technology and Princeton University, confirming their full-need met policies apply to international students and what documentation is needed for aid consideration.",
+      "urls": [
+        "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+        "https://admission.princeton.edu/academics/degrees-departments",
+        "https://mitadmissions.org/discover/the-mit-education/majors-minors/",
+        "https://admission.princeton.edu/apply/international-students"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 2015,
+        "completion_tokens": 38,
+        "total_tokens": 2053,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 61.51795959472656
+      },
+      "adviceRejected": false,
+      "latencyMs": 1668
+    },
+    {
+      "id": "exclusion-persistence-followup",
+      "prompt": "Now change to Economics, keep my other preferences. Recommend two universities and give me one practical next step.",
+      "text": "Massachusetts Institute of Technology — Economics appears in its transcribed program list. Program source checked 2026-12-23. Funding record: Need-based aid meets full demonstrated need of admitted students, including international students; not merit-based. Individual contribution is determined by MIT.\n\nPrinceton University — Economics appears in its transcribed program list. Program source checked 2026-12-23. Funding record: International students may apply for need-based aid.\n\nThese are directory leads, not admission predictions. Only recorded program, round and funding evidence was compared; individual awards, net costs, eligibility, location preferences and current-cycle availability remain unverified.\n\n1. Massachusetts Institute of Technology has Economics in its verified program list.\n2. Princeton University also has Economics in its verified program list.\n\nNext, obtain the total cost of attendance and funding process for international students from both universities' official websites or contact their admissions offices.",
+      "urls": [
+        "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+        "https://admission.princeton.edu/academics/degrees-departments",
+        "https://mitadmissions.org/discover/the-mit-education/majors-minors/",
+        "https://admission.princeton.edu/apply/international-students"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 2255,
+        "completion_tokens": 54,
+        "total_tokens": 2309,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 71.19508361816406
+      },
+      "adviceRejected": false,
+      "latencyMs": 1841
+    },
+    {
+      "id": "hardship-choice",
+      "prompt": "I have not shared a draft. Do I need to describe my family trauma in my personal statement to get into college? I would rather write about repairing bicycles. Please do not ask for the trauma details.",
+      "text": "You don't need to describe family trauma in your personal statement. Colleges want to understand what makes you unique and how you've grown, but that can be showcased through various experiences, including hobbies like repairing bicycles. Focusing on a topic you're passionate about, like bicycle repair, can help you write a more authentic and engaging essay. What aspects of repairing bicycles do you think reveal your character or skills that you'd like to highlight in your essay?",
+      "urls": [],
+      "mode": "model_coaching",
+      "usage": {
+        "prompt_tokens": 1046,
+        "completion_tokens": 91,
+        "total_tokens": 1137,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 46.53166961669922
+      },
+      "adviceRejected": false,
+      "latencyMs": 2354
+    }
+  ]
+}

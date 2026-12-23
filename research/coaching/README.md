@@ -21,3 +21,5 @@ An earlier sample rejected all three essay reviews. Restarting the local evaluat
 Backend unit/security tests, directory checks, mocked signed-in browser tests and existing desktop/mobile checks passed. Real inference used fictional prompts through production's mentorAnswer helper via a localhost evaluator and native AI binding. This is separate from real-user Google sign-in. Local capacity tests are not production concurrency certification.
 
 Llama 3.3 70B remains the model. No runtime package, provider key, paid plan, upgrade or paid fallback was added. Each normal answer uses one model call maximum; no-match discovery uses none. Free quotas can exhaust. See [setup](../booboo-hosted-ai-setup.md), [pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/) and [JSON Mode](https://developers.cloudflare.com/workers-ai/features/json-mode/).
+
+Follow-up release: [essay judgment and university program evidence audit](judgment-audit.md), including twelve new real replies and remaining catalog gaps. Passage IDs now replace model-copied quotations.

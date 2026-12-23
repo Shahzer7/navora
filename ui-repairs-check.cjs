@@ -33,6 +33,11 @@ const server=spawn('python3',['-m','http.server','8770','--bind','127.0.0.1','--
  const loaded=await page.locator('#uni-list').evaluate(async el=>{const images=[...el.querySelectorAll('summary b img')];images.forEach(img=>img.loading='eager');return Promise.all(images.map(img=>img.decode().then(()=>img.naturalWidth>0,()=>false)))});
  assert.ok(loaded.every(Boolean),'All 200 university logos decode successfully');
  assert.equal(await page.locator('link[href^="logos-"]').count(),0,'LAC logos no longer depend on delayed CSS batches');
+ await page.fill('#uni-search','Nursing');
+ const penn=page.locator('#uni-list>details').filter({hasText:'University of Pennsylvania'});await penn.locator('summary').click();
+ assert.match(await penn.innerText(),/Recorded majors · Nursing/);assert.equal(await penn.getByRole('link',{name:'Undergraduate program selections'}).getAttribute('href'),'https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/');
+ await page.goto('http://127.0.0.1:8770/universities/166683/');assert.match(await page.innerText('main'),/Computer Science and Engineering/);assert.match(await page.innerText('main'),/not a complete catalog/);
+
  const loading=await browser.newPage({viewport:{width:1280,height:900},reducedMotion:'reduce'});let release,seen;const requested=new Promise(resolve=>seen=resolve);
  await loading.route('**/firebase-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export const firebaseConfig=null;'}));
  await loading.route('**/colleges.json*',async r=>{await new Promise(resolve=>{release=resolve;seen()});await r.continue()});

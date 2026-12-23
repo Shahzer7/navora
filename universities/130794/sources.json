@@ -7,9 +7,39 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "International students may apply for need-based aid.",
+  "programs": {
+    "source": "https://admissions.yale.edu/majors",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Science and Economics",
+      "Computer Science and Mathematics",
+      "Computer Science and Psychology",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "English",
+      "History",
+      "Architecture",
+      "Biomedical Engineering",
+      "Chemical Engineering",
+      "Chemistry",
+      "Cognitive Science",
+      "Mechanical Engineering",
+      "Neuroscience",
+      "Statistics and Data Science"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected Yale College majors; students begin undeclared. Joint majors retain their official names."
+  },
   "averageAid": null,
   "english": "Non-native speakers with fewer than two years of English-medium secondary education need English proficiency testing.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.yale.edu/majors"
+    ],
     [
       "University",
       "https://www.yale.edu/"
