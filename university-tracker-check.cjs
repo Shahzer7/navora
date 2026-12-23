@@ -36,6 +36,11 @@ const server=spawn('python3',['-m','http.server','8766','--bind','127.0.0.1','--
   await page.reload();
   await notes.waitFor();assert.equal(await notes.inputValue(),'Private guest university note');
   assert.equal(await page.locator('[data-uni-track=stage]').inputValue(),'Submitted');
+  await page.evaluate(()=>location.hash='universities');await page.fill('#uni-search',name);
+  await page.locator('#uni-list details').first().locator('summary').click();
+  assert.equal(await page.locator('#uni-list [data-university="'+unit+'"]').innerText(),'View plan');
+  await page.locator('#uni-list [data-university="'+unit+'"]').click();await notes.waitFor();
+  assert.equal(await notes.inputValue(),'Private guest university note');
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.emulateMedia({reducedMotion:'reduce'});
   await page.evaluate(()=>{document.activeElement.blur();scrollTo(0,0)});

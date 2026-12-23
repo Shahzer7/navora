@@ -110,7 +110,7 @@ function draw(){
   add('small',u.CITY+', '+u.STABBR+' · '+(u.CONTROL==='1'?'Public':'Private'),title);
   add('span',round?rounds[round]+' '+dates(u)[round]:pct(u.C150_4)+' graduated',head);
   const tracking=add('button','Track university');
-  tracking.type='button';tracking.dataset.university=u.UNITID;
+  tracking.type='button';tracking.dataset.university=u.UNITID;tracking.dataset.name=u.INSTNM;tracking.setAttribute('aria-label','Track '+u.INSTNM);
   tracking.onclick=()=>document.dispatchEvent(new CustomEvent('navora-track-university',{detail:u.UNITID}));
   head.onclick=()=>{
    head.onclick=null;
@@ -148,6 +148,7 @@ function draw(){
   };
   return row;
  }));
+ document.dispatchEvent(new Event('navora-university-list'));
 }
 async function route(){
  const active=location.hash==='#universities';

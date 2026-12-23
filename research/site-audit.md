@@ -54,3 +54,9 @@ Changed the shared visual direction to warm white, charcoal and muted slate, wit
 University search now keeps search, round and sorting visible while secondary filters live in a native More filters disclosure. Active filters are counted, and URL-restored filters reopen the disclosure. Mobile layouts retain readable deadlines and accessible targets. The mobile Booboo launcher is a compact cat button with its accessible text name retained; chat text remains 12px.
 
 Visual references reviewed: [Dribbble Web UI](https://dribbble.com/tags/web-ui) and [Damir Sokolovsky’s Unslop](https://github.com/heydamir/unslop). This pass uses original CSS rather than copying a reference template. Browser verification now checks navigation/action text contrast instead of enforcing the old magenta palette.
+
+## Profile and mobile navigation follow-up
+
+The mobile filter panel now offers a result-count action that closes its controls and focuses the results heading without clearing selections. College dialogs have persistent section shortcuts that open and focus dates, funding, English, document, CDS and source sections. Neutral surfaces now also cover the dialog header, metric tiles and deadline rows. Keyboard search shortcuts leave open dialogs alone.
+
+University directory buttons now identify their institution to assistive technology and switch to View plan for tracked universities. The existing plan is opened without replacing its notes. Browser regressions exercise profile shortcuts at 320px and 390px, the mobile results action, and reopening a saved university plan.

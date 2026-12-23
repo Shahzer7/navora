@@ -216,10 +216,16 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Expanded filters overflow');
    assert.ok(contrast(await colorOf('#filter-toggle'),pageBackground)>=4.5,'Filter text contrast');
    assert.ok(await page.locator('.college-card .save-button').first().evaluate(e=>e.offsetHeight>=44));
-   await page.locator('#filter-toggle').click();
+   await page.locator('#apply-filters').click();
+   assert.equal(await page.locator('#filter-toggle').getAttribute('aria-expanded'),'false');
    await page.locator('[data-college="2"]').click();
    await page.waitForSelector('dialog[open]');
    assert.ok(await page.locator('#college-dialog').evaluate(d=>d.scrollWidth<=d.clientWidth+1),'Mobile profile overflow');
+   for(const [label,selector]of [['English','.plan-english'],['Documents','.applicant-guide>.detail-section'],['CDS','#college-content>details.detail-section'],['Sources','#college-content>details.detail-section:last-child']]){
+    await page.locator('[data-profile-jump="'+label+'"]').click();
+    assert.ok(await page.locator(selector).first().evaluate(el=>el.open),'Profile jump opens '+label);
+    assert.ok(await page.locator(selector).first().locator('summary').evaluate(el=>el===document.activeElement),'Profile jump focuses '+label);
+   }
    await page.keyboard.press('Escape');
    await page.goto('http://127.0.0.1:8765/colleges/pomona-college/');
    assert.match(await page.locator('h1').innerText(),/Pomona College/);

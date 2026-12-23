@@ -1,5 +1,5 @@
 import {observeAccount} from './account.mjs?v=sync2';
-import {loadUniversities,deadlines,english,policy,extra,marks} from './universities.mjs?v=11';
+import {loadUniversities,deadlines,english,policy,extra,marks} from './universities.mjs?v=12';
 import {applicationStages,applicationRounds,applicationTasks,cleanApplications} from './catalog.mjs?v=atelier1';
 const key='navora-university-applications',container=document.getElementById('university-tracker');
 let schools=[],ids=new Set(),guest={},plans={},current=null,ready=false,message='';
@@ -13,7 +13,15 @@ function storeGuest(){
  catch{message='Guest changes are only available for this visit.'}
 }
 function emit(){document.dispatchEvent(new Event('navora-university-tracker'))}
+function refreshButtons(){
+ for(const button of document.querySelectorAll('#uni-list [data-university]')){
+  const tracked=!!plans['university-'+button.dataset.university];
+  button.textContent=tracked?'View plan':'Track university';button.classList.toggle('tracked',tracked);
+  button.setAttribute('aria-label',(tracked?'View plan for ':'Track ')+button.dataset.name);button.disabled=!ready||!!current?.pending;
+ }
+}
 function draw(){
+ refreshButtons();
  const visible=location.hash==='#shortlist';
  container.hidden=!visible;
  document.body.classList.toggle('tracker-mode',visible);
@@ -121,6 +129,7 @@ document.addEventListener('navora-track-university',async e=>{
  location.hash='shortlist';draw();document.getElementById('plan-'+id)?.focus();
 });
 document.addEventListener('navora-render',draw);
+document.addEventListener('navora-university-list',refreshButtons);
 addEventListener('hashchange',draw);
 function unsaved(){const field=container.querySelector('[data-uni-track=notes]');return current?.pending||current?.failed||(field&&field.value!==plans[field.dataset.uniId]?.notes)}
 addEventListener('beforeunload',e=>{if(unsaved()){e.preventDefault();e.returnValue=true}});

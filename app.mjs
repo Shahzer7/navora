@@ -1,4 +1,4 @@
-import {universityTrackedCount} from './university-tracker.mjs?v=3';
+import {universityTrackedCount} from './university-tracker.mjs?v=4';
 import {observeAccount} from './account.mjs?v=sync2';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
@@ -225,6 +225,7 @@ function render(){
   $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?(session?'Private to your account.':ready?'Guest plans are saved in this browser only.':'Connecting…'):'';
   const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
   $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
+  $('apply-filters').textContent='Show '+matches.length+' '+(matches.length===1?'college':'colleges');
   $('saved-count').textContent=(saved.size+universityTrackedCount())||'';
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -453,6 +454,7 @@ function showCollege(rank,open=true){
   $('college-content').innerHTML=`<h2 id="dialog-title"><span class="campus-mark ${c.id}" aria-hidden="true"></span>${esc(c.college)}</h2>
   <p class="profile-place">${esc(locationLabel(c))}</p>${programLine(c)}
   <div class="detail-actions">${saveButton(c)}<a href="${esc(permalink.href)}" target="_blank" rel="noopener">Full profile ↗</a>${sourceLink(c.deadline_source,'Admissions ↗')}${cdsLink(c)}</div>
+  <nav class="profile-jumps" aria-label="College profile sections">${['Dates','Funding','English','Documents','CDS','Sources'].map(label=>'<button type="button" data-profile-jump="'+label+'">'+label+'</button>').join('')}</nav>
   ${facts?'<dl class="facts">'+facts+'</dl><p class="detail-caption">SAT middle 50% and GPA refer to enrolled students. Aid averages cover nonresident recipients.</p>':''}
   ${missing?'<p class="missing-data">Unverified: '+esc(missing)+'</p>':''}
   <section class="funding-focus"><h3>International funding</h3>
@@ -483,6 +485,13 @@ ${sourceLink(c.deadline_source,'Admissions requirements ↗')} ${Object.entries(
 <p>Confirm tuition, fees, housing, meals, health insurance, books and travel for your entry year. Subtract confirmed grants and available funds. Check which awards renew each year.</p>
 <p>${sourceLink(c.international_aid_source,'College funding page ↗')} · <a href="#budget" id="open-budget">Estimate my funding gap</a></p></details>
 <details class="detail-section"><summary>${icon('file')}Documents · ${c.documents.status==="partial"?"Partial checklist":c.documents.status==="verified"?"Reviewed":"Check with college"}</summary>${documentDetails(c)}</details><details><summary>${icon('visa')}Visa & I-20</summary><p>Ask the international office which financial documents it needs for your I-20 and when they’re due.</p>${c.documents.visa.map(item=>`<p>${esc(item)}</p>`).join('')}<p>${sourceLink(c.deadline_source,'Admissions ↗')}</p></details></div><details class="detail-section"><summary>${icon('data')}Common Data Set · aid & SAT</summary>${cdsDetails(c)}</details><details class="detail-section"><summary>${icon('source')}Sources & notes</summary><section class="source-note"><h3>What to confirm</h3><p>${esc(c.verification_status)}</p><p>${esc(c.notes)}</p><p class="detail-caption">${esc(c.cycle_evidence)}. Admission/funding source check: ${esc(c.checked_date)}.</p></section><h3>Go to the source</h3><div class="source-links">${sourceLink(c.location?.source_url,'Location')}${sourceLink(c.resources['CDS index'],'All CDS reports')}${sourceLink(c.deadline_source,'Admissions & deadlines')}${sourceLink(c.international_aid_source,'International funding')}${(c.additional_official_sources||[]).map((u,i)=>sourceLink(u,`Additional official source ${i+1}`)).join('')}${sourceLink(c.ranking_source,'Niche ranking')}</div></details>`;
+  const sections={'Dates':'.applicant-guide>details','Funding':'.funding-focus','English':'.plan-english','Documents':'.applicant-guide>.detail-section','CDS':'#college-content>details.detail-section','Sources':'#college-content>details.detail-section:last-child'};
+  for(const button of $('college-content').querySelectorAll('[data-profile-jump]'))button.onclick=()=>{
+   const target=$('college-content').querySelector(sections[button.dataset.profileJump]);
+   if(target.tagName==='DETAILS')target.open=true;
+   const heading=target.querySelector('summary,h3');if(heading.tagName!=='SUMMARY')heading.tabIndex=-1;heading.focus({preventScroll:true});
+   target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+  };
   $('family-cost').onsubmit=event=>{
     event.preventDefault();
     const form=event.currentTarget;
@@ -515,7 +524,7 @@ document.addEventListener('click',event=>{
 for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor','review','cds-only','complete'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=1;syncFilterUrl();render();});
 $('shortcut').textContent=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘ K':'Ctrl K';
 document.addEventListener('keydown',event=>{
- if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'&&!$('college-dialog').open){
+ if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'&&!document.querySelector('dialog[open]')){
   event.preventDefault();
   const field=$(location.hash==='#universities'?'uni-search':'search');field.focus();field.select();
  }
@@ -532,6 +541,10 @@ for(const button of controls)button.onclick=()=>{
     control.setAttribute('aria-expanded',String(expanded));
     $(control.getAttribute('aria-controls')).hidden=!expanded;
   }
+};
+$('apply-filters').onclick=()=>{
+ for(const control of controls){control.setAttribute('aria-expanded','false');$(control.getAttribute('aria-controls')).hidden=true}
+ $('directory-title').focus({preventScroll:true});$('directory-title').scrollIntoView({block:'start'});
 };
 $('reset').addEventListener('click',reset);
 $('show-review').addEventListener('click',()=>{$('review').checked=true;page=1;syncFilterUrl();render();$('directory-title').focus({preventScroll:true});});
@@ -594,7 +607,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=15');
+  const {openChat}=await import('./booboo-chat.mjs?v=16');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';
