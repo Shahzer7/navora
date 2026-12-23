@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": "Fall 2024 · 6.80% (501 of 7,369, international address at application)",
   "funding": "Indicate your intent to request need-based aid on your application. Check your WashU Pathway for forms.",
+  "programs": {
+    "source": "https://admissions.washu.edu/academics/majors-programs/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science (CSE)",
+      "Computer Engineering (CSE)",
+      "Computer Science + Economics (CSE)",
+      "Computer Science + Mathematics (CSE)",
+      "Data Science (CSE)",
+      "Mathematics",
+      "Mathematics and Computer Science",
+      "Mathematics and Economics",
+      "Mechanical Engineering",
+      "Chemistry",
+      "History"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected entries with bachelor program information; minor-only entries and specializations excluded. CSE labels are retained to identify the program route.",
+    "search_aliases": {
+      "computer science": "Computer Science (CSE)"
+    }
+  },
   "averageAid": "2024–2025 CDS H6 · $68,438 average institutional aid across 33 aided nonresident undergraduates.",
   "english": "Competitive scores • TOEFL 5 (legacy 100), IELTS Academic 7 or Duolingo 130. Review the exemption criteria before requesting a waiver.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.washu.edu/academics/majors-programs/"
+    ],
     [
       "University",
       "https://washu.edu/"

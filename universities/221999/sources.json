@@ -7,9 +7,22 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "A limited number of entering international students receive renewable need-based awards.",
+  "programs": {
+    "source": "https://admissions.vanderbilt.edu/major/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Single program explicitly marked bachelor degree on the official finder. Graduate Creative Writing and graduate Data Science are not inferred as undergraduate majors."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.vanderbilt.edu/major/"
+    ],
     [
       "University",
       "https://www.vanderbilt.edu/"

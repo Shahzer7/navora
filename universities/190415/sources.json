@@ -7,9 +7,25 @@
   "timing": null,
   "internationalAdmission": "Fall 2025 · 3.58% (664 of 18,566, international address at application)",
   "funding": "Aid for eligible international undergraduates can combine grants with other funding to meet assessed need.",
+  "programs": {
+    "source": "https://as.cornell.edu/majors-and-minors",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Information Science",
+      "Biology & Society",
+      "Comparative Literature"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected Arts & Sciences majors explicitly described on the page. Other Cornell colleges and their admission requirements are not covered."
+  },
   "averageAid": "2025–2026 CDS H6 · $88,263 average institutional aid across 318 aided nonresident undergraduates.",
   "english": "Competitive scores • IELTS Academic 7.5 or DET 130. TOEFL minimum 5 (legacy 100), recommended 5.5 on the new scale.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://as.cornell.edu/majors-and-minors"
+    ],
     [
       "University",
       "https://www.cornell.edu/"

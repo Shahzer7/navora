@@ -7,9 +7,41 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Request financial aid as a first-year applicant. If no scholarship is offered for the first year, later scholarship support is unavailable.",
+  "programs": {
+    "source": "https://apply.jhu.edu/academics/majors-minors-programs/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Applied Mathematics and Statistics",
+      "Biology",
+      "Biomedical Engineering",
+      "Biophysics",
+      "Chemical and Biomolecular Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Cognitive Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Environmental Engineering",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Neuroscience",
+      "Physics",
+      "Psychology",
+      "Public Health Studies"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected first undergraduate list entries marked Major; minors and graduate direct-matriculation routes excluded. Biomedical Engineering has separate admission considerations; this list establishes program existence only."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://apply.jhu.edu/academics/majors-minors-programs/"
+    ],
     [
       "University",
       "https://www.jhu.edu/"

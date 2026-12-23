@@ -7,9 +7,38 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://www.virginia.edu/majors-minors/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Data Science",
+      "Economics",
+      "Electrical Engineering",
+      "Engineering Science",
+      "English",
+      "Environmental Sciences",
+      "Foreign Affairs",
+      "Government",
+      "History",
+      "Human Biology",
+      "Cognitive Science",
+      "Commerce",
+      "Chemistry",
+      "Civil Engineering",
+      "Classics"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selections from official majors/minors index, excluding entries marked Minor only. School-entry requirements and later admission to some programs remain to be checked."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.virginia.edu/majors-minors/"
+    ],
     [
       "University",
       "https://www.virginia.edu/"

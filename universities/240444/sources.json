@@ -7,9 +7,39 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://guide.wisc.edu/undergraduate/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Sciences",
+      "Computer Engineering",
+      "Data Science",
+      "Economics",
+      "Biology",
+      "Chemistry",
+      "Biomedical Engineering",
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Biochemistry",
+      "Anthropology",
+      "Communication Arts",
+      "Conservation Biology",
+      "Art History",
+      "Agricultural and Applied Economics"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected BA/BS program titles in the undergraduate Guide. Certificates are excluded; college and degree-route requirements differ. Computer Sciences is the official plural title.",
+    "search_aliases": {
+      "computer science": "Computer Sciences"
+    }
+  },
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://guide.wisc.edu/undergraduate/"
+    ],
     [
       "University",
       "https://www.wisc.edu/"

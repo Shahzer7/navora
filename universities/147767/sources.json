@@ -6,10 +6,38 @@
   "application": "ED I 11/01/2026 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": "International admissions are need-aware. Request financial aid with your application.",
+  "funding": "Need-based aid is available to international undergraduates. Northwestern meets full demonstrated need of admitted first-year students for all four years. International admission is need-aware; request aid with the admission application.",
+  "programs": {
+    "source": "https://admissions.northwestern.edu/academics/majors-minors/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science (BS)",
+      "Computer Engineering",
+      "Data Science",
+      "Economics",
+      "Electrical Engineering",
+      "English: Creative Writing",
+      "Communication Studies",
+      "Anthropology",
+      "Applied Mathematics",
+      "Art History",
+      "American Studies",
+      "Earth and Planetary Sciences"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected rows explicitly labeled Major. Computer Science also has a BA-CS route; degree/school requirements differ. Minor-only and adjunct-only entries excluded.",
+    "search_aliases": {
+      "computer science": "Computer Science (BS)",
+      "creative writing": "English: Creative Writing"
+    }
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.northwestern.edu/academics/majors-minors/"
+    ],
     [
       "University",
       "https://www.northwestern.edu/"

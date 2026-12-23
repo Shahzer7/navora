@@ -7,9 +7,41 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://catalog.ufl.edu/UGRD/programs/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science | CLAS",
+      "Computer Engineering",
+      "Nursing",
+      "Biology | CLAS",
+      "Chemistry | Biochemistry",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Electrical Engineering",
+      "Biomedical Engineering",
+      "Business Administration | General Studies | BABA",
+      "Statistics"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected entries explicitly tagged major in the undergraduate catalog. Online, RN-to-BSN and degree-completion variants are not included as traditional first-year routes. Program-entry requirements are not established.",
+    "search_aliases": {
+      "computer science": "Computer Science | CLAS",
+      "biology": "Biology | CLAS",
+      "business administration": "Business Administration | General Studies | BABA"
+    }
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://catalog.ufl.edu/UGRD/programs/"
+    ],
     [
       "University",
       "https://www.ufl.edu/"

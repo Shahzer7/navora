@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://college.georgetown.edu/academics/undergraduate/majors-minors-and-certificates/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Science, Ethics, and Society",
+      "Economics",
+      "English",
+      "Government",
+      "History",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Biology",
+      "Biochemistry",
+      "Political Economy",
+      "Anthropology",
+      "Sociology"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected College of Arts & Sciences table rows marked Major with bachelor degrees. Certificate/minor-only and accelerated graduate programs excluded; not a complete university list."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://college.georgetown.edu/academics/undergraduate/majors-minors-and-certificates/"
+    ],
     [
       "University",
       "https://www.georgetown.edu/"

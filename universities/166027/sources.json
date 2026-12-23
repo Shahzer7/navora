@@ -7,9 +7,44 @@
   "timing": null,
   "internationalAdmission": "Fall 2024 · 1.94% (325 of 16,760, international address at application)",
   "funding": "International students may apply for need-based aid.",
+  "programs": {
+    "source": "https://college.harvard.edu/academics/liberal-arts-sciences/concentrations",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Economics",
+      "English",
+      "History",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Chemistry",
+      "Neuroscience",
+      "Statistics",
+      "Applied Math",
+      "Biomedical Engineering",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Sociology",
+      "Government",
+      "Linguistics",
+      "Anthropology",
+      "Astrophysics",
+      "Engineering Sciences"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected degree-bearing Harvard College concentrations; no graduate or secondary fields inferred.",
+    "search_aliases": {
+      "applied mathematics": "Applied Math"
+    }
+  },
   "averageAid": "2024–2025 CDS H6 · $81,046 average institutional aid across 741 aided nonresident undergraduates.",
   "english": "English proficiency exams are optional for first-year and transfer applicants.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://college.harvard.edu/academics/liberal-arts-sciences/concentrations"
+    ],
     [
       "University",
       "https://www.harvard.edu/"

@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://admissions.umich.edu/academics-majors/majors-degrees",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science (BS)",
+      "Computer Science (BSE)",
+      "Computer Engineering",
+      "Cognitive Science",
+      "Economics",
+      "Electrical Engineering",
+      "Engineering Physics",
+      "English",
+      "Environmental Engineering",
+      "Earth and Environmental Sciences",
+      "Ecology, Evolution, and Biodiversity"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected school-specific majors; sub-majors are not separate majors. Admission is to a school/college and programs can impose further selection. CS degree routes stay distinct.",
+    "search_aliases": {
+      "computer science": "Computer Science (BS)"
+    }
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.umich.edu/academics-majors/majors-degrees"
+    ],
     [
       "University",
       "https://umich.edu/"

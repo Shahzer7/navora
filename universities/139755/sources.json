@@ -7,9 +7,41 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://catalog.gatech.edu/programs/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Computational Media",
+      "Aerospace Engineering",
+      "Biomedical Engineering",
+      "Chemical and Biomolecular Engineering",
+      "Civil Engineering",
+      "Electrical Engineering",
+      "Environmental Engineering",
+      "Industrial Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Economics",
+      "Business Administration",
+      "Biology",
+      "Biochemistry",
+      "Neuroscience"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected program rows explicitly listing BS; minors, graduate-only programs and BS/MS options excluded as standalone majors."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://catalog.gatech.edu/programs/"
+    ],
     [
       "University",
       "https://www.gatech.edu/"

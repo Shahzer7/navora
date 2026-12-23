@@ -33,7 +33,7 @@ export function mentorRequest(messages){
 export function formatReply(raw,messages,reference=''){
  let text=raw.trim().replace(/\*\*([^*\n]+)\*\*/g,'$1').replace(/^#{1,6}[ \t]+/gm,'');
  const latest=messages.at(-1).content;
- if(earlyDecision.test(latest)&&!/\b(?:transfer|graduate)\b/i.test(latest)&&/aid|afford|budget|pay|binding|commit|attend|release/i.test(messages.map(m=>m.content).join(' '))){
+ if(earlyDecision.test(latest)&&!/\b(?:do not|don.t|not) want to (?:commit|apply).{0,12}\bed\b/i.test(latest)&&!/\b(?:transfer|graduate)\b/i.test(latest)&&/aid|afford|budget|pay|binding|commit|attend|release/i.test(messages.map(m=>m.content).join(' '))){
   const rule='If the aid offer is unaffordable, ask the college about an aid review and its documented ED release process before withdrawing or committing.';
   // A factual policy boundary, not a canned replacement for the student's full answer.
   text=text.replace(/[^.!?\n]*(?:regardless|irrespective|even if|no matter)[^.!?\n]*(?:aid|afford|cost)[^.!?\n]*[.!?]?/gi,' '+rule).trim();

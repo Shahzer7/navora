@@ -1,4 +1,4 @@
-import {universityPrograms} from './university-programs.mjs?v=1';
+import {universityPrograms} from './university-programs.mjs?v=2';
 import {policies} from './university-policies.mjs?v=10';
 const extra=u=>policies[u.UNITID]||{};
 const catalog=u=>universityPrograms[u.UNITID];
@@ -85,7 +85,7 @@ function draw(){
  $('uni-advanced-summary').textContent='More filters'+(activeFilters?' ('+activeFilters+')':'');
  const q=searchText($('uni-search').value),round=$('uni-round').value;
  const results=list.filter((u,i)=>
-  (!$('uni-evidence').value||($('uni-evidence').value==='aid'?!!extra(u).aid:$('uni-evidence').value==='english'?!!english(u)&&!english(u).startsWith('Common App'):!!extra(u).rate))&&i<+$('uni-limit').value&&
+  (!$('uni-evidence').value||($('uni-evidence').value==='programs'?!!catalog(u):$('uni-evidence').value==='aid'?!!extra(u).aid:$('uni-evidence').value==='english'?!!english(u)&&!english(u).startsWith('Common App'):!!extra(u).rate))&&i<+$('uni-limit').value&&
   (!$('uni-type').value||u.CONTROL===$('uni-type').value)&&
   (!$('uni-state').value||u.STABBR===$('uni-state').value)&&
   (!$('uni-field').value||u.fields.includes($('uni-field').value))&&

@@ -148,3 +148,27 @@ const longNursing=discover([{role:'user',content:'I am a first-year internationa
 const onlyUni=discover([{role:'user',content:'Recommend universities, not liberal arts colleges, for computer science and Early Action.'}]);assert.ok(onlyUni.criteria.university_only);assert.ok(onlyUni.candidates.length>0&&onlyUni.candidates.every(r=>r.type==='university'));
 assert.equal(essayTask([{role:'user',content:'I have not shared a draft. Do I need to describe my family trauma in my personal statement to get into college? I would rather write about repairing bicycles.'}]),null,'An essay-planning question is not a draft');
 const mitReference=referenceFor([{role:'user',content:'MIT majors and financial aid'}]);assert.match(mitReference,/Computer Science and Engineering/);assert.match(mitReference,/full demonstrated need/);
+
+const publicCalifornia=discover([{role:'user',content:'Recommend public universities in California for computer science.'}]);
+assert.deepEqual(publicCalifornia.criteria.states,['CA']);assert.equal(publicCalifornia.criteria.institution_control,'public');assert.equal(publicCalifornia.candidates.length,2);assert.ok(publicCalifornia.candidates.every(r=>r.location.state==='CA'&&r.institution_control==='public'));
+const twoStates=discover([{role:'user',content:'Recommend universities in California or Massachusetts for computer science.'}]);assert.deepEqual(twoStates.criteria.states,['CA','MA'],'Conjunction or is not the Oregon postal abbreviation');
+const changedState=discover([{role:'user',content:'Recommend public universities in California for computer science.'},{role:'assistant',content:'Some leads.'},{role:'user',content:'Now recommend economics, only in Wisconsin.'}]);assert.deepEqual(changedState.criteria.states,['WI']);assert.equal(changedState.criteria.institution_control,'public');assert.ok(changedState.candidates.every(r=>r.location.state==='WI'));
+const noLocation=discover([{role:'user',content:'Recommend universities in California for computer science.'},{role:'assistant',content:'Some leads.'},{role:'user',content:'Recommend computer science universities anywhere in the US.'}]);assert.deepEqual(noLocation.criteria.states,[]);
+const unknownChange=discover([{role:'user',content:'Recommend computer science universities.'},{role:'assistant',content:'Some leads.'},{role:'user',content:'Change my intended major to underwater basket weaving. Recommend universities.'}]);assert.equal(unknownChange.status,'major_not_identified');assert.equal(unknownChange.candidates.length,0,'An unknown replacement major cannot resurrect the old one');
+assert.equal(discover([{role:'user',content:'Recommend universities in Boston for computer science.'}]).status,'location_not_identified','Unparsed city constraints must not be silently discarded');
+assert.ok(discover([{role:'user',content:'Recommend Dartmouth College for a public policy major.'}]).candidates.length===0,'Dartmouth minor-only offering is not a major');
+assert.equal(discover([{role:'user',content:'Recommend Vanderbilt University for Creative Writing.'}]).candidates.length,0,'Graduate-only writing degree cannot become an undergraduate major');
+const noEDPreference=discover([{role:'user',content:'Recommend universities in Illinois for computer science and need-based aid. I do not want to commit to ED yet.'}]);assert.equal(noEDPreference.criteria.round,null,'Mentioning an unwanted ED commitment is not a request for ED');
+assert.equal(discover([{role:'user',content:'Recommend universities for computer science and Restrictive Early Action.'}]).criteria.round,'REA','REA is distinct from ordinary EA');
+assert.equal(discover([{role:'user',content:'Recommend universities in Illinois for Computer Science and need-based aid.'}]).criteria.explicit_choices.length,0,'Illinois is a state in this request, not Illinois College');
+assert.equal(discover([{role:'user',content:'Recommend universities in Boston for Computer Science.'}]).criteria.explicit_choices.length,0,'Boston city constraint is not Boston College');
+assert.doesNotMatch(referenceFor([{role:'user',content:'Recommend universities in Illinois for Computer Science and need-based aid.'}]),/Illinois College/);
+assert.equal(formatReply('Compare confirmed offers.',[{role:'user',content:'I need aid but I do not want to commit to ED yet.'}]),'Compare confirmed offers.');
+const catalogs=(await import('../university-programs.mjs')).universityPrograms;
+for(const catalog of Object.values(catalogs)){
+ assert.ok(/^https:\/\//.test(catalog.source));assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(catalog.checked));assert.equal(new Set(catalog.majors).size,catalog.majors.length);
+ for(const title of Object.values(catalog.search_aliases||{}))assert.ok(catalog.majors.includes(title),'Search alias must resolve to a transcribed official title');
+}
+assert.equal(discover([{role:'user',content:'Recommend Northwestern University for Creative Writing.'}]).candidates[0]?.name,'Northwestern University');
+assert.equal(discover([{role:'user',content:'Recommend private universities in Texas for Mechanical Engineering and international need-based aid.'}]).candidates[0]?.name,'Rice University');
+assert.equal(discover([{role:'user',content:'Recommend universities in Illinois for Computer Science and international need-based aid.'}]).candidates[0]?.name,'Northwestern University');

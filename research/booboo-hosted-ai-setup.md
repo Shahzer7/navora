@@ -48,3 +48,5 @@ Report live authentication, model quality and realistic capacity separately. The
 Unnamed recommendations search exact transcribed majors and recorded first-year rounds/funding policies. School facts render directly, with up to four source links for two leads. Missing catalogs remain explicit gaps. Essays use internal JSON Mode with exact-quote validation; JSON is never displayed. One model call maximum, no automatic retry. See [evaluation and limitations](coaching/README.md).
 
 Essay targets now use draft passage IDs constrained by the response schema; the server inserts the actual source quotation. Official university program selections are shared with profiles and search. See [follow-up audit](coaching/judgment-audit.md) for coverage counts and remaining limitations.
+
+State and public/private constraints now participate in discovery when explicitly parsed; city-only requests remain unsupported and are disclosed. Geographic names in location phrases no longer implicitly name colleges. See [catalog matching evaluation](coaching/catalog-audit.md) for the exact supported scope and ten real-model replies.

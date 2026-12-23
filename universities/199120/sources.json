@@ -7,9 +7,34 @@
   "timing": "Common App page 48. Confirm the campus before submitting.",
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://catalog.unc.edu/undergraduate/programs-study/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Data Science",
+      "Economics",
+      "Dramatic Art",
+      "English and Comparative Literature",
+      "Environmental Science",
+      "Environmental Studies",
+      "Clinical Laboratory Science",
+      "Communication Studies",
+      "Community and Global Public Health",
+      "Dental Hygiene",
+      "Elementary Education",
+      "Geospatial Data Science"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected entries explicitly labeled bachelor Major. Several health/professional majors require later application and are not direct first-year admission routes. Minor and professional-doctorate entries excluded."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://catalog.unc.edu/undergraduate/programs-study/"
+    ],
     [
       "University",
       "https://www.unc.edu/"

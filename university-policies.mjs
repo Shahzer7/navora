@@ -332,7 +332,8 @@ export const policies={
         "https://www.northwestern.edu/procurement/source-purchase/compliance/trademark-licensing/northwestern_03-02-26_.pdf#page=5"
       ]
     ],
-    "funding": "International admissions are need-aware. Request financial aid with your application.",
+    "funding_checked": "2026-12-23",
+    "funding": "Need-based aid is available to international undergraduates. Northwestern meets full demonstrated need of admitted first-year students for all four years. International admission is need-aware; request aid with the admission application.",
     "mascot": "Willie the Wildcat"
   },
   "217156": {
@@ -380,7 +381,8 @@ export const policies={
         "https://admission.rice.edu/apply/first-year-international-applicants"
       ]
     ],
-    "funding": "Selected international aid recipients receive institutional grants covering demonstrated need.",
+    "funding_checked": "2026-12-23",
+    "funding": "Need-based aid is offered to a limited number of international first-year applicants; selected recipients have full demonstrated need met with institutional grants. Need-aware review; international students are not eligible for the Rice Investment. Request aid on the admission application.",
     "english": "Two years of full-time English-language study before applying can satisfy the requirement. Test minimums include TOEFL 5 (legacy 100), IELTS Academic 7 or DET 130."
   },
   "190415": {

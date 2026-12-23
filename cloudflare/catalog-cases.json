@@ -1,0 +1,10 @@
+[
+ {"id":"public-california","prompt":"Recommend two public universities in California for computer science. I am an international first-year applicant with SAT 1420 and a $12000 annual family budget. Do not assume I will get a scholarship.","followup":"Now Economics instead, only in Wisconsin. Keep the public university preference and my budget."},
+ {"id":"state-and-need","prompt":"Recommend universities in Illinois for computer science with international need-based aid. I need to compare offers, so I do not want to commit to ED yet. Tell me what is actually matched and one next step."},
+ {"id":"unknown-major-change","prompt":"Recommend universities for Computer Science. Avoid Brown University.","followup":"Change my intended major to underwater basket weaving. Recommend universities without quietly using my old major."},
+ {"id":"wisconsin-title","prompt":"Recommend the University of Wisconsin-Madison for computer science. Use its actual recorded major title. I am international and need a funding plan, not an admission prediction."},
+ {"id":"dartmouth-minor","prompt":"Recommend Dartmouth College for a Public Policy undergraduate major. I need a primary major, not a minor. Can the directory verify it?"},
+ {"id":"unparsed-city","prompt":"Recommend universities in Boston for Computer Science. Only Boston, please; don't silently broaden this to all of Massachusetts."},
+ {"id":"private-texas","prompt":"Recommend private universities in Texas for Mechanical Engineering and need-based aid for international students. My family can pay $8000 a year, including living costs."},
+ {"id":"two-states","prompt":"Recommend public universities in California or Wisconsin for Computer Science. Keep my SAT 1290 separate from claims about admission odds. I haven't established my budget yet."}
+]

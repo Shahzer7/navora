@@ -7,9 +7,25 @@
   "timing": null,
   "internationalAdmission": "Fall 2025 · 13.69% (2,275 of 16,615, international address at application)",
   "funding": "Apply by the scholarship deadline for USC merit consideration. These awards are independent of financial need.",
+  "programs": {
+    "source": "https://www.cs.usc.edu/academic-programs/undergrad/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering and Computer Science",
+      "Computer Science Games",
+      "Computer Science and Business Administration"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Four explicitly listed undergraduate BS programs. The minor is excluded; the combined Business Administration program has additional school requirements. This page does not cover all USC majors."
+  },
   "averageAid": "2025–2026 CDS H6 · $27,577 average institutional aid across 931 aided nonresident undergraduates.",
   "english": "Recommended TOEFL 5 with 4 per section (legacy 100 with 20 per section) or IELTS 7. If approved exams are inaccessible, DET 130 is an alternative. DET-only admits must take USC’s International Student Exam.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.cs.usc.edu/academic-programs/undergrad/"
+    ],
     [
       "University",
       "https://www.usc.edu/"

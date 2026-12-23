@@ -7,9 +7,22 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://econ.columbia.edu/undergraduate/the-program/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Economics"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Single undergraduate department verification. This does not cover Columbia Engineering, other majors, or the School of General Studies admission route."
+  },
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • Cambridge English, Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://econ.columbia.edu/undergraduate/the-program/"
+    ],
     [
       "University",
       "https://www.columbia.edu/"

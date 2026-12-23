@@ -7,9 +7,33 @@
   "timing": null,
   "internationalAdmission": "Fall 2024 · 6.26% (584 of 9,336, international address at application)",
   "funding": "Declare your intent to apply for aid on the admission application.",
+  "programs": {
+    "source": "https://admissions.tufts.edu/discover-tufts/academics/majors-and-minors/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Data Science",
+      "Civil Engineering",
+      "Electrical Engineering",
+      "Engineering Physics",
+      "Engineering Science",
+      "Economics",
+      "English",
+      "Earth Science",
+      "Environmental Engineering",
+      "Cognitive and Brain Sciences"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected program-finder entries marked Major in Arts & Sciences or Engineering. School route matters: a major in one school can be only a minor in another. Finance is not added as a major."
+  },
   "averageAid": "2024–2025 CDS H6 · $80,079 average institutional aid across 231 aided nonresident undergraduates.",
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.tufts.edu/discover-tufts/academics/majors-and-minors/"
+    ],
     [
       "University",
       "https://www.tufts.edu/"

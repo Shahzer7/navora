@@ -7,9 +7,41 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Submit the CSS Profile for need-based aid consideration.",
+  "programs": {
+    "source": "https://admissions.nd.edu/why-notre-dame/academics-and-research/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Economics",
+      "English",
+      "History",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Neuroscience and Behavior",
+      "Aerospace Engineering",
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Computer Engineering",
+      "Electrical Engineering",
+      "Environmental Engineering",
+      "Mechanical Engineering",
+      "Accountancy",
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Strategic Management"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selections from listed undergraduate majors; supplementary-only entries excluded. College-specific requirements still apply."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.nd.edu/why-notre-dame/academics-and-research/"
+    ],
     [
       "University",
       "https://www.nd.edu/"

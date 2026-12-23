@@ -6,10 +6,39 @@
   "application": "ED I 11/01/2026 · ED II 1/4/2027 · RD / rolling 01/04/2027",
   "timing": null,
   "internationalAdmission": null,
-  "funding": "Selected international aid recipients receive institutional grants covering demonstrated need.",
+  "funding": "Need-based aid is offered to a limited number of international first-year applicants; selected recipients have full demonstrated need met with institutional grants. Need-aware review; international students are not eligible for the Rice Investment. Request aid on the admission application.",
+  "programs": {
+    "source": "https://ga.rice.edu/undergraduate-students/academic-opportunities/majors-minors-certificates/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Bioengineering",
+      "Chemical and Biomolecular Engineering",
+      "Civil and Environmental Engineering",
+      "Computational and Applied Mathematics",
+      "Electrical and Computer Engineering",
+      "Materials Science and Nanoengineering",
+      "Mechanical Engineering",
+      "Operations Research",
+      "Statistics",
+      "Economics",
+      "Psychology",
+      "Mathematics",
+      "Physics",
+      "Neuroscience",
+      "Business"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate majors from General Announcements; degree combinations and program requirements differ. Finance and management are concentrations within Business, not separate majors here."
+  },
   "averageAid": null,
   "english": "Two years of full-time English-language study before applying can satisfy the requirement. Test minimums include TOEFL 5 (legacy 100), IELTS Academic 7 or DET 130.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://ga.rice.edu/undergraduate-students/academic-opportunities/majors-minors-certificates/"
+    ],
     [
       "University",
       "https://www.rice.edu/"

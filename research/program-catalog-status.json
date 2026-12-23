@@ -1,0 +1,1808 @@
+{
+  "scope": "Named undergraduate program selections only. Verified selections do not establish a complete catalog or individual eligibility.",
+  "institutions": 200,
+  "with_selections": 29,
+  "without_selections": 171,
+  "records": [
+    {
+      "id": "186131",
+      "name": "Princeton University",
+      "status": "verified_selections",
+      "selection_count": 14,
+      "source": "https://admission.princeton.edu/academics/degrees-departments",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "166027",
+      "name": "Harvard University",
+      "status": "verified_selections",
+      "selection_count": 20,
+      "source": "https://college.harvard.edu/academics/liberal-arts-sciences/concentrations",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "215062",
+      "name": "University of Pennsylvania",
+      "status": "verified_selections",
+      "selection_count": 1,
+      "source": "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "130794",
+      "name": "Yale University",
+      "status": "verified_selections",
+      "selection_count": 18,
+      "source": "https://admissions.yale.edu/majors",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "198419",
+      "name": "Duke University",
+      "status": "verified_selections",
+      "selection_count": 14,
+      "source": "https://admissions.duke.edu/academic-possibilities/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "147767",
+      "name": "Northwestern University",
+      "status": "verified_selections",
+      "selection_count": 12,
+      "source": "https://admissions.northwestern.edu/academics/majors-minors/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "166683",
+      "name": "Massachusetts Institute of Technology",
+      "status": "verified_selections",
+      "selection_count": 17,
+      "source": "https://mitadmissions.org/discover/the-mit-education/majors-minors/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "217156",
+      "name": "Brown University",
+      "status": "verified_selections",
+      "selection_count": 14,
+      "source": "https://www.brown.edu/undergraduate-programs",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "152080",
+      "name": "University of Notre Dame",
+      "status": "verified_selections",
+      "selection_count": 20,
+      "source": "https://admissions.nd.edu/why-notre-dame/academics-and-research/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "227757",
+      "name": "Rice University",
+      "status": "verified_selections",
+      "selection_count": 17,
+      "source": "https://ga.rice.edu/undergraduate-students/academic-opportunities/majors-minors-certificates/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "182670",
+      "name": "Dartmouth College",
+      "status": "verified_selections",
+      "selection_count": 12,
+      "source": "https://admissions.dartmouth.edu/majors-minors",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "190150",
+      "name": "Columbia University in the City of New York",
+      "status": "verified_selections",
+      "selection_count": 1,
+      "source": "https://econ.columbia.edu/undergraduate/the-program/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "144050",
+      "name": "University of Chicago",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "190415",
+      "name": "Cornell University",
+      "status": "verified_selections",
+      "selection_count": 4,
+      "source": "https://as.cornell.edu/majors-and-minors",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "234076",
+      "name": "University of Virginia-Main Campus",
+      "status": "verified_selections",
+      "selection_count": 17,
+      "source": "https://www.virginia.edu/majors-minors/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "211440",
+      "name": "Carnegie Mellon University",
+      "status": "verified_selections",
+      "selection_count": 20,
+      "source": "https://coursecatalog.web.cmu.edu/degreesoffered/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "131496",
+      "name": "Georgetown University",
+      "status": "verified_selections",
+      "selection_count": 14,
+      "source": "https://college.georgetown.edu/academics/undergraduate/majors-minors-and-certificates/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "110635",
+      "name": "University of California-Berkeley",
+      "status": "verified_selections",
+      "selection_count": 1,
+      "source": "https://undergraduate.catalog.berkeley.edu/programs/A5201U",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "139755",
+      "name": "Georgia Institute of Technology-Main Campus",
+      "status": "verified_selections",
+      "selection_count": 20,
+      "source": "https://catalog.gatech.edu/programs/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "168148",
+      "name": "Tufts University",
+      "status": "verified_selections",
+      "selection_count": 12,
+      "source": "https://admissions.tufts.edu/discover-tufts/academics/majors-and-minors/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "162928",
+      "name": "Johns Hopkins University",
+      "status": "verified_selections",
+      "selection_count": 20,
+      "source": "https://apply.jhu.edu/academics/majors-minors-programs/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "170976",
+      "name": "University of Michigan-Ann Arbor",
+      "status": "verified_selections",
+      "selection_count": 11,
+      "source": "https://admissions.umich.edu/academics-majors/majors-degrees",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "110662",
+      "name": "University of California-Los Angeles",
+      "status": "verified_selections",
+      "selection_count": 15,
+      "source": "https://admission.ucla.edu/apply/majors",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "216597",
+      "name": "Villanova University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "179867",
+      "name": "Washington University in St Louis",
+      "status": "verified_selections",
+      "selection_count": 11,
+      "source": "https://admissions.washu.edu/academics/majors-programs/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "221999",
+      "name": "Vanderbilt University",
+      "status": "verified_selections",
+      "selection_count": 1,
+      "source": "https://admissions.vanderbilt.edu/major/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "134130",
+      "name": "University of Florida",
+      "status": "verified_selections",
+      "selection_count": 15,
+      "source": "https://catalog.ufl.edu/UGRD/programs/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "243744",
+      "name": "Stanford University",
+      "status": "verified_selections",
+      "selection_count": 1,
+      "source": "https://www.cs.stanford.edu/academics-overview/academics-bachelors-program",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "199120",
+      "name": "University of North Carolina at Chapel Hill",
+      "status": "verified_selections",
+      "selection_count": 13,
+      "source": "https://catalog.unc.edu/undergraduate/programs-study/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "139658",
+      "name": "Emory University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "167358",
+      "name": "Northeastern University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "199847",
+      "name": "Wake Forest University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "123961",
+      "name": "University of Southern California",
+      "status": "verified_selections",
+      "selection_count": 4,
+      "source": "https://www.cs.usc.edu/academic-programs/undergrad/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "168421",
+      "name": "Worcester Polytechnic Institute",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "164924",
+      "name": "Boston College",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110404",
+      "name": "California Institute of Technology",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "240444",
+      "name": "University of Wisconsin-Madison",
+      "status": "verified_selections",
+      "selection_count": 15,
+      "source": "https://guide.wisc.edu/undergraduate/",
+      "checked": "2026-12-23",
+      "complete_catalog": false
+    },
+    {
+      "id": "164988",
+      "name": "Boston University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "228778",
+      "name": "The University of Texas at Austin",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "139959",
+      "name": "University of Georgia",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "186867",
+      "name": "Stevens Institute of Technology",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "163286",
+      "name": "University of Maryland-College Park",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "231624",
+      "name": "William & Mary",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "193900",
+      "name": "New York University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "217882",
+      "name": "Clemson University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "201645",
+      "name": "Case Western Reserve University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "122931",
+      "name": "Santa Clara University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "160755",
+      "name": "Tulane University of Louisiana",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "197708",
+      "name": "Yeshiva University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "204796",
+      "name": "Ohio State University-Main Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110653",
+      "name": "University of California-Irvine",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "145637",
+      "name": "University of Illinois Urbana-Champaign",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110680",
+      "name": "University of California-San Diego",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "233921",
+      "name": "Virginia Polytechnic Institute and State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "134097",
+      "name": "Florida State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "215293",
+      "name": "University of Pittsburgh-Pittsburgh Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110644",
+      "name": "University of California-Davis",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "228875",
+      "name": "Texas Christian University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "235316",
+      "name": "Gonzaga University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "214777",
+      "name": "Pennsylvania State University-Main Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "129242",
+      "name": "Fairfield University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "236948",
+      "name": "University of Washington-Seattle Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "213543",
+      "name": "Lehigh University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "174066",
+      "name": "University of Minnesota-Twin Cities",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "199193",
+      "name": "North Carolina State University at Raleigh",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "228723",
+      "name": "Texas A&M University-College Station",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "243780",
+      "name": "Purdue University-Main Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "186380",
+      "name": "Rutgers University-New Brunswick",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110705",
+      "name": "University of California-Santa Barbara",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "135726",
+      "name": "University of Miami",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "129020",
+      "name": "University of Connecticut",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "195030",
+      "name": "University of Rochester",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "181002",
+      "name": "Creighton University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "111948",
+      "name": "Chapman University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "228246",
+      "name": "Southern Methodist University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "131469",
+      "name": "George Washington University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "223232",
+      "name": "Baylor University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "126775",
+      "name": "Colorado School of Mines",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "100858",
+      "name": "Auburn University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "196079",
+      "name": "Binghamton University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "198516",
+      "name": "Elon University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "204024",
+      "name": "Miami University-Oxford",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "166629",
+      "name": "University of Massachusetts-Amherst",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "231174",
+      "name": "University of Vermont",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "122436",
+      "name": "University of San Diego",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "165015",
+      "name": "Brandeis University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "191241",
+      "name": "Fordham University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "230038",
+      "name": "Brigham Young University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "196413",
+      "name": "Syracuse University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "202480",
+      "name": "University of Dayton",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "171100",
+      "name": "Michigan State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "194824",
+      "name": "Rensselaer Polytechnic Institute",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "151351",
+      "name": "Indiana University-Bloomington",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "132842",
+      "name": "Albizu University-Miami",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "232423",
+      "name": "James Madison University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "239105",
+      "name": "Marquette University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "228787",
+      "name": "The University of Texas at Dallas",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "179159",
+      "name": "Saint Louis University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "117946",
+      "name": "Loyola Marymount University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "218663",
+      "name": "University of South Carolina-Columbia",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "130226",
+      "name": "Quinnipiac University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "121150",
+      "name": "Pepperdine University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "130943",
+      "name": "University of Delaware",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "122409",
+      "name": "San Diego State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "212054",
+      "name": "Drexel University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "137351",
+      "name": "University of South Florida",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "132903",
+      "name": "University of Central Florida",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "102049",
+      "name": "Samford University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "133951",
+      "name": "Florida International University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "167783",
+      "name": "Simmons University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "196097",
+      "name": "Stony Brook University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "183044",
+      "name": "University of New Hampshire-Main Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "130253",
+      "name": "Sacred Heart University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "153603",
+      "name": "Iowa State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "178396",
+      "name": "University of Missouri-Columbia",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "165334",
+      "name": "Clark University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "212106",
+      "name": "Duquesne University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "131283",
+      "name": "The Catholic University of America",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "153658",
+      "name": "University of Iowa",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110671",
+      "name": "University of California-Riverside",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "201885",
+      "name": "University of Cincinnati-Main Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "131159",
+      "name": "American University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "221971",
+      "name": "Union University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "207500",
+      "name": "University of Oklahoma-Norman Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "221759",
+      "name": "The University of Tennessee-Knoxville",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "126614",
+      "name": "University of Colorado Boulder",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "195720",
+      "name": "St. John Fisher University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "127060",
+      "name": "University of Denver",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "169716",
+      "name": "University of Detroit Mercy",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "174914",
+      "name": "University of St Thomas",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110714",
+      "name": "University of California-Santa Cruz",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "100751",
+      "name": "The University of Alabama",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "131520",
+      "name": "Howard University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "143358",
+      "name": "Bradley University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "120883",
+      "name": "University of the Pacific",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "214069",
+      "name": "Misericordia University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "196088",
+      "name": "University at Buffalo",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "216339",
+      "name": "Temple University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "217484",
+      "name": "University of Rhode Island",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "140447",
+      "name": "Mercer University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "185828",
+      "name": "New Jersey Institute of Technology",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "146719",
+      "name": "Loyola University Chicago",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "173160",
+      "name": "Bethel University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "190044",
+      "name": "Clarkson University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "196103",
+      "name": "SUNY College of Environmental Science and Forestry",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "157085",
+      "name": "University of Kentucky",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "199218",
+      "name": "University of North Carolina Wilmington",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "155399",
+      "name": "Kansas State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "219709",
+      "name": "Belmont University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "216366",
+      "name": "Thomas Jefferson University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "168740",
+      "name": "Andrews University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "156286",
+      "name": "Bellarmine University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "206622",
+      "name": "Xavier University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "145725",
+      "name": "Illinois Institute of Technology",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "107044",
+      "name": "Harding University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "212601",
+      "name": "Gannon University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "104179",
+      "name": "University of Arizona",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "188429",
+      "name": "Adelphi University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "106397",
+      "name": "University of Arkansas",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "219976",
+      "name": "Lipscomb University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "167899",
+      "name": "Springfield College",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "209551",
+      "name": "University of Oregon",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "153269",
+      "name": "Drake University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "236595",
+      "name": "Seattle University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "209612",
+      "name": "Pacific University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "186584",
+      "name": "Seton Hall University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "195003",
+      "name": "Rochester Institute of Technology",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110583",
+      "name": "California State University-Long Beach",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "155317",
+      "name": "University of Kansas",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "176017",
+      "name": "University of Mississippi",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "171128",
+      "name": "Michigan Technological University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "229115",
+      "name": "Texas Tech University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "152099",
+      "name": "Oakland City University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "154235",
+      "name": "Saint Ambrose University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "210739",
+      "name": "DeSales University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "207388",
+      "name": "Oklahoma State University-Main Campus",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "181464",
+      "name": "University of Nebraska-Lincoln",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "184782",
+      "name": "Rowan University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "207971",
+      "name": "University of Tulsa",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "195809",
+      "name": "St. John's University-New York",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "166513",
+      "name": "University of Massachusetts-Lowell",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "176080",
+      "name": "Mississippi State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "208822",
+      "name": "George Fox University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "136172",
+      "name": "University of North Florida",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110097",
+      "name": "Biola University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "186876",
+      "name": "Stockton University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "199139",
+      "name": "University of North Carolina at Charlotte",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "159391",
+      "name": "Louisiana State University and Agricultural & Mechanical College",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "163268",
+      "name": "University of Maryland-Baltimore County",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "152600",
+      "name": "Valparaiso University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "110565",
+      "name": "California State University-Fullerton",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "216764",
+      "name": "West Chester University of Pennsylvania",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "193654",
+      "name": "The New School",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "445188",
+      "name": "University of California-Merced",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "126818",
+      "name": "Colorado State University-Fort Collins",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "209542",
+      "name": "Oregon State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "238616",
+      "name": "Concordia University-Wisconsin",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "145813",
+      "name": "Illinois State University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "175005",
+      "name": "St Catherine University",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    },
+    {
+      "id": "227863",
+      "name": "University of St Thomas",
+      "status": "not_transcribed",
+      "selection_count": 0,
+      "source": null,
+      "checked": null,
+      "complete_catalog": false
+    }
+  ]
+}

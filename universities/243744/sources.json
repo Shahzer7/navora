@@ -7,9 +7,22 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Request aid during admission. Stanford meets assessed need for admitted aid applicants.",
+  "programs": {
+    "source": "https://www.cs.stanford.edu/academics-overview/academics-bachelors-program",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Single undergraduate CS bachelor program verification. The retired Explore Majors site is not used as current program evidence. Other Stanford majors remain untranscribed."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.cs.stanford.edu/academics-overview/academics-bachelors-program"
+    ],
     [
       "University",
       "https://www.stanford.edu/"

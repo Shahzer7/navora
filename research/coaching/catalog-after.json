@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-23T18:26:43.214Z",
+  "synthetic": true,
+  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "temperature": 0.2,
+  "results": [
+    {
+      "id": "public-california",
+      "prompt": "Recommend two public universities in California for computer science. I am an international first-year applicant with SAT 1420 and a $12000 annual family budget. Do not assume I will get a scholarship.",
+      "text": "University of California-Berkeley — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Location: Berkeley, CA. Funding record: Unverified.\n\nUniversity of California-Los Angeles — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Location: Los Angeles, CA. Funding record: Unverified.\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.\n\nCheck the University of California-Berkeley and University of California-Los Angeles for their computer science programs and international aid policies. Obtain written confirmation of their funding options for international students.",
+      "urls": [
+        "https://undergraduate.catalog.berkeley.edu/programs/A5201U",
+        "https://admission.ucla.edu/apply/majors",
+        "https://www.berkeley.edu/",
+        "https://www.ucla.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1840,
+        "completion_tokens": 37,
+        "total_tokens": 1877,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 56.64630889892578
+      },
+      "adviceRejected": false,
+      "latencyMs": 2151
+    },
+    {
+      "id": "public-california-followup",
+      "prompt": "Now Economics instead, only in Wisconsin. Keep the public university preference and my budget.",
+      "text": "University of Wisconsin-Madison — Economics appears in its transcribed program list. Program source checked 2026-12-23. Location: Madison, WI. Funding record: Unverified.\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.\n\nUniversity of Wisconsin-Madison — Economics is a verified major. Location: Madison, WI. Funding record: Unverified.\n\nCheck the University of Wisconsin-Madison for its economics program and international funding options. Obtain written confirmation of their aid policies and calculate the uncovered annual cost based on your $12,000 budget.",
+      "urls": [
+        "https://guide.wisc.edu/undergraduate/",
+        "https://www.wisc.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1807,
+        "completion_tokens": 65,
+        "total_tokens": 1872,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 61.50082778930664
+      },
+      "adviceRejected": false,
+      "latencyMs": 1864
+    },
+    {
+      "id": "state-and-need",
+      "prompt": "Recommend universities in Illinois for computer science with international need-based aid. I need to compare offers, so I do not want to commit to ED yet. Tell me what is actually matched and one next step.",
+      "text": "Northwestern University — Computer Science (BS) appears in its transcribed program list. Program source checked 2026-12-23. Location: Evanston, IL. Funding record: Need-based aid is available to international undergraduates. Northwestern meets full demonstrated need of admitted first-year students for all four years. International admission is need-aware; request aid with the admission application.\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.\n\nNorthwestern University matches your criteria for computer science and international need-based aid in Illinois. \nNext, obtain the university's written confirmation of their current funding policy and application rounds to ensure it meets your needs.",
+      "urls": [
+        "https://content.commonapp.org/Files/ReqGrid.pdf#page=29",
+        "https://admissions.northwestern.edu/apply/identities/international.html",
+        "https://admissions.northwestern.edu/academics/majors-minors/",
+        "https://www.northwestern.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1921,
+        "completion_tokens": 42,
+        "total_tokens": 1963,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 59.830413818359375
+      },
+      "adviceRejected": false,
+      "latencyMs": 1836
+    },
+    {
+      "id": "unknown-major-change",
+      "prompt": "Recommend universities for Computer Science. Avoid Brown University.",
+      "text": "Carnegie Mellon University — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Location: Pittsburgh, PA. Funding record: Carnegie Mellon does not offer financial aid to international students.\n\nCornell University — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Location: Ithaca, NY. Funding record: Aid for eligible international undergraduates can combine grants with other funding to meet assessed need.\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.\n\nFor each lead, ask the financial-aid office which documents and assumptions determine your family contribution. Compare its written response with your confirmed resources before treating the option as affordable. A historical average aid figure is not your award.",
+      "urls": [
+        "https://www.cmu.edu/admission/admission/international-applicants",
+        "https://www.finaid.cornell.edu/first-year-and-transfer-students-international",
+        "https://coursecatalog.web.cmu.edu/degreesoffered/",
+        "https://as.cornell.edu/majors-and-minors"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 2031,
+        "completion_tokens": 24,
+        "total_tokens": 2055,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 59.07736587524414
+      },
+      "adviceRejected": true,
+      "latencyMs": 1223
+    },
+    {
+      "id": "unknown-major-change-followup",
+      "prompt": "Change my intended major to underwater basket weaving. Recommend universities without quietly using my old major.",
+      "text": "I can’t identify a recorded matching major in this directory from that request. This is a catalog-coverage gap, not proof the program is unavailable. An official program name or a specific college would let me narrow the check; these records cannot guarantee an individual award.",
+      "urls": [],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 15
+    },
+    {
+      "id": "wisconsin-title",
+      "prompt": "Recommend the University of Wisconsin-Madison for computer science. Use its actual recorded major title. I am international and need a funding plan, not an admission prediction.",
+      "text": "The University of Wisconsin-Madison offers a major in Computer Sciences. To create a funding plan, calculate the uncovered annual cost by subtracting any confirmed grants from the total cost. Consider the university's international aid policy and potential scholarships. Since you're an international student, factor in potential cost increases and unconfirmed expenses. Verify the university's funding options and conditions for renewal, as they may impact your long-term financial plan.",
+      "urls": [
+        "https://guide.wisc.edu/undergraduate/",
+        "https://www.wisc.edu/"
+      ],
+      "mode": "model_coaching",
+      "usage": {
+        "prompt_tokens": 1245,
+        "completion_tokens": 86,
+        "total_tokens": 1331,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 50.81450653076172
+      },
+      "adviceRejected": false,
+      "latencyMs": 3545
+    },
+    {
+      "id": "dartmouth-minor",
+      "prompt": "Recommend Dartmouth College for a Public Policy undergraduate major. I need a primary major, not a minor. Can the directory verify it?",
+      "text": "The directory does not verify Public Policy as a primary major at Dartmouth College. The verified majors include Computer Science, Economics, and others, but Public Policy is not listed. You should check the official Dartmouth College website or contact their admissions office to confirm the availability of a Public Policy major.",
+      "urls": [
+        "https://content.commonapp.org/Files/ReqGrid.pdf#page=11",
+        "https://financialaid.dartmouth.edu/apply-aid/international-students",
+        "https://admissions.dartmouth.edu/majors-minors",
+        "https://www.dartmouth.edu/oir/pdfs/cds_2025-26.pdf#page=24"
+      ],
+      "mode": "model_coaching",
+      "usage": {
+        "prompt_tokens": 1452,
+        "completion_tokens": 60,
+        "total_tokens": 1512,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 51.00977325439453
+      },
+      "adviceRejected": false,
+      "latencyMs": 1608
+    },
+    {
+      "id": "unparsed-city",
+      "prompt": "Recommend universities in Boston for Computer Science. Only Boston, please; don't silently broaden this to all of Massachusetts.",
+      "text": "I couldn’t identify a US state in that location request. State matching currently accepts a state name or uppercase postal code after “universities in” or “only in”. City, region and country constraints need a separate check; I won’t silently use the old location.",
+      "urls": [],
+      "mode": "directory_no_recorded_match",
+      "latencyMs": 14
+    },
+    {
+      "id": "private-texas",
+      "prompt": "Recommend private universities in Texas for Mechanical Engineering and need-based aid for international students. My family can pay $8000 a year, including living costs.",
+      "text": "Rice University — Mechanical Engineering appears in its transcribed program list. Program source checked 2026-12-23. Location: Houston, TX. Funding record: Need-based aid is offered to a limited number of international first-year applicants; selected recipients have full demonstrated need met with institutional grants. Need-aware review; international students are not eligible for the Rice Investment. Request aid on the admission application.\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.\n\nCheck the current funding policy and annual costs at Rice University, confirming if they offer need-based aid to international Mechanical Engineering students and if their costs fit your $8000 budget.",
+      "urls": [
+        "https://financialaid.rice.edu/apply-aid/international-students",
+        "https://ga.rice.edu/undergraduate-students/academic-opportunities/majors-minors-certificates/",
+        "https://admission.rice.edu/apply/first-year-international-applicants",
+        "https://www.rice.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1732,
+        "completion_tokens": 36,
+        "total_tokens": 1768,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 53.561397552490234
+      },
+      "adviceRejected": false,
+      "latencyMs": 1238
+    },
+    {
+      "id": "two-states",
+      "prompt": "Recommend public universities in California or Wisconsin for Computer Science. Keep my SAT 1290 separate from claims about admission odds. I haven't established my budget yet.",
+      "text": "University of California-Berkeley — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Location: Berkeley, CA. Funding record: Unverified.\n\nUniversity of California-Los Angeles — Computer Science appears in its transcribed program list. Program source checked 2026-12-23. Location: Los Angeles, CA. Funding record: Unverified.\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.\n\nCheck the Computer Science programs at University of California-Berkeley and University of California-Los Angeles, then verify their current funding policies and aid forms.",
+      "urls": [
+        "https://undergraduate.catalog.berkeley.edu/programs/A5201U",
+        "https://admission.ucla.edu/apply/majors",
+        "https://www.berkeley.edu/",
+        "https://www.ucla.edu/"
+      ],
+      "mode": "directory_leads_with_coaching",
+      "usage": {
+        "prompt_tokens": 1834,
+        "completion_tokens": 31,
+        "total_tokens": 1865,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 55.257469177246094
+      },
+      "adviceRejected": false,
+      "latencyMs": 1620
+    }
+  ]
+}

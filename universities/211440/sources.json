@@ -7,9 +7,41 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Carnegie Mellon does not offer financial aid to international students.",
+  "programs": {
+    "source": "https://coursecatalog.web.cmu.edu/degreesoffered/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Computational Biology",
+      "Human-Computer Interaction",
+      "Robotics",
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Environmental Engineering",
+      "Electrical and Computer Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Information Systems",
+      "Creative Writing",
+      "Cognitive Science",
+      "Neuroscience",
+      "Statistics and Data Science",
+      "Biological Sciences",
+      "Chemistry",
+      "Mathematical Sciences",
+      "Physics"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected primary bachelor degrees in the Pittsburgh undergraduate catalog; additional-major-only, minor, graduate and Qatar-only offerings are not treated as primary US majors."
+  },
   "averageAid": null,
   "english": "Minimums include TOEFL iBT 5 (legacy 102), IELTS Academic 7.5, Duolingo 135 or Cambridge 191. Check individual section guidance.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://coursecatalog.web.cmu.edu/degreesoffered/"
+    ],
     [
       "University",
       "https://www.cmu.edu/"
