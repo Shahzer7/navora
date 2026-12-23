@@ -261,7 +261,7 @@ function render(){
   $('page-number').textContent=`${page} / ${pages}`;$('result-status').textContent=`${matches.length} colleges found`;
 }
 function reset(){personal.reset();$('subject-search').value='';$('subject-search').oninput?.();for(const id of ['order','search','round','merit','rank','city','major','region','aidFloor'])$(id).value='';$('complete').checked=false;$('review').checked=false;$('cds-only').checked=false;page=1;syncFilterUrl();render();}
-let guest,session,ready=false;
+let guest,session,ready=false,accountInitialized=false;
 const moveGuest=$('move-guest');
 $('account').addEventListener('click',event=>{
  if(session?.pending&&event.target.matches('#logout,#delete-account')&&!confirm('Your tracker is still saving. Unsynced changes could be lost. Continue?')){
@@ -278,7 +278,9 @@ function refreshTracker(){
  if(button)button.outerHTML=saveButton(colleges.find(c=>c.rank===Number(button.dataset.save)));
 }
 function switchTracker(user,service){
- document.dispatchEvent(new Event('navora-identity'));
+ // Resolving the initial guest session is not an identity change.
+ if(accountInitialized||user)document.dispatchEvent(new Event('navora-identity'));
+ accountInitialized=true;
  clearTimeout(notesTimer);notesTimer=null;
  session?.stop();
  comparing.clear();

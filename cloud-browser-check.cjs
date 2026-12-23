@@ -12,7 +12,7 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
   await page.route('**/booboo-cloud-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:`export const endpoint=${JSON.stringify(target)}`}));
   await page.route('**/firebase-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
   await page.route('**/firebase-account.mjs*',r=>r.fulfill({contentType:'text/javascript',body:`export function connect(){let notify;return {
-   observe(fn){notify=fn;fn(null)},
+   observe(fn){notify=fn;window.finishGuestAuth=()=>fn(null)},
    login(){notify({uid:'mock-student',emailVerified:true,email:'private@example.invalid',displayName:'Private name',getIdToken:async()=>'test-only-id-token'})},
    logout(){notify(null)},async read(){return {name:'Private name',major:'Physics',year:'2027'}},
    watch(user,fn){fn({},false);return ()=>{}},async save(){}
@@ -27,6 +27,8 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
   });
   await page.goto('http://127.0.0.1:8768/');await page.locator('.college-card').first().waitFor();
   await page.click('#ask-booboo');await page.locator('#booboo[open]').waitFor();assert.ok(await page.locator('#booboo-cloud-label').isVisible());
+  await page.evaluate(()=>window.finishGuestAuth());
+  assert.ok(await page.locator('#booboo').evaluate(e=>e.open),'Resolving initial guest auth must not close the chat');
   assert.equal(await page.isChecked('#booboo-cloud'),false);
   const ask=async text=>{await page.fill('#booboo textarea',text);await page.press('#booboo textarea','Enter')};
   await page.check('#booboo-cloud');await ask('I am stuck on my essay.');
