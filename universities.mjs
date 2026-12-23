@@ -1,4 +1,4 @@
-import {universityPrograms} from './university-programs.mjs?v=2';
+import {universityPrograms} from './university-programs.mjs?v=3';
 import {policies} from './university-policies.mjs?v=10';
 const extra=u=>policies[u.UNITID]||{};
 const catalog=u=>universityPrograms[u.UNITID];

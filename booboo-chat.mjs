@@ -3,7 +3,7 @@ import {answer} from './booboo.mjs?v=5';
 import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=4';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-import {universityReply} from './universities.mjs?v=16';
+import {universityReply} from './universities.mjs?v=17';
 const send=form.querySelector('button[type=submit]');
 let context,memory={},generation=0,model,loading,cloudRequest;
 function prepare(){

@@ -213,13 +213,13 @@ export const universityPrograms = {
     "note": "Selections from listed undergraduate majors; supplementary-only entries excluded. College-specific requirements still apply."
   },
   "227757": {
-    "source": "https://ga.rice.edu/undergraduate-students/academic-opportunities/majors-minors-certificates/",
+    "source": "https://ga.rice.edu/undergraduate-students/academic-opportunities/degree-chart/",
     "checked": "2026-12-23",
     "majors": [
       "Computer Science",
       "Artificial Intelligence",
       "Bioengineering",
-      "Chemical and Biomolecular Engineering",
+      "Chemical Engineering",
       "Civil and Environmental Engineering",
       "Computational and Applied Mathematics",
       "Electrical and Computer Engineering",
@@ -235,7 +235,7 @@ export const universityPrograms = {
       "Business"
     ],
     "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
-    "note": "Selected undergraduate majors from General Announcements; degree combinations and program requirements differ. Finance and management are concentrations within Business, not separate majors here."
+    "note": "Selected undergraduate degree-chart majors; degree combinations and school requirements differ. Chemical and Biomolecular Engineering is the department name; the listed bachelor major is Chemical Engineering. Civil and Environmental Engineering is a BA major, distinct from separate BS degrees. Finance and management are Business concentrations, not separate majors here."
   },
   "182670": {
     "source": "https://admissions.dartmouth.edu/majors-minors",

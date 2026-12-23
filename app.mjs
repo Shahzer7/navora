@@ -602,7 +602,7 @@ ask.hidden=false;
 $('perch-booboo').hidden=false;
 const openBooboo=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=28');
+  const {openChat}=await import('./booboo-chat.mjs?v=29');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

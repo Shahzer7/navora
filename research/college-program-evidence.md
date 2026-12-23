@@ -13,7 +13,7 @@ Current coverage: 354 named degree-program selections across 29 of 200 universit
 | Massachusetts Institute of Technology | 17 | [Official source](https://mitadmissions.org/discover/the-mit-education/majors-minors/) | 2026-12-23 |
 | Brown University | 14 | [Official source](https://www.brown.edu/undergraduate-programs) | 2026-12-23 |
 | University of Notre Dame | 20 | [Official source](https://admissions.nd.edu/why-notre-dame/academics-and-research/) | 2026-12-23 |
-| Rice University | 17 | [Official source](https://ga.rice.edu/undergraduate-students/academic-opportunities/majors-minors-certificates/) | 2026-12-23 |
+| Rice University | 17 | [Official source](https://ga.rice.edu/undergraduate-students/academic-opportunities/degree-chart/) | 2026-12-23 |
 | Dartmouth College | 12 | [Official source](https://admissions.dartmouth.edu/majors-minors) | 2026-12-23 |
 | Columbia University in the City of New York | 1 | [Official source](https://econ.columbia.edu/undergraduate/the-program/) | 2026-12-23 |
 | Cornell University | 4 | [Official source](https://as.cornell.edu/majors-and-minors) | 2026-12-23 |
@@ -41,3 +41,5 @@ Only named undergraduate degree entries were selected. Minor-only, certificate-o
 Rice and Northwestern funding summaries were also rechecked against their linked official [Rice international aid](https://financialaid.rice.edu/apply-aid/international-students) and [Northwestern international admission](https://admissions.northwestern.edu/apply/identities/international.html) pages. Rice limits international first-year aid recipients, excludes international students from the Rice Investment, and requires requesting aid at application. Neither institution’s calculated-need policy establishes an individual contribution or award. Other funding records and deadlines were not freshly reverified by this catalog batch.
 
 Location/control matching uses existing directory location records and federal College Scorecard fields. It does not establish city-level, regional or campus-setting fit. SAT, GPA, acceptance rates and CDS H6 were not inferred from program pages.
+
+A second Rice degree-chart check corrected the overview’s department label “Chemical and Biomolecular Engineering” to the bachelor major Chemical Engineering. Civil and Environmental Engineering was confirmed as a BA major; it was not conflated with the separate BS degrees. [Chemical Engineering BA requirements](https://ga.rice.edu/programs-study/departments-programs/engineering/chemical-biomolecular-engineering/chemical-engineering-ba/) support the distinction.

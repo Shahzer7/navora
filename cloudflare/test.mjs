@@ -172,3 +172,4 @@ for(const catalog of Object.values(catalogs)){
 assert.equal(discover([{role:'user',content:'Recommend Northwestern University for Creative Writing.'}]).candidates[0]?.name,'Northwestern University');
 assert.equal(discover([{role:'user',content:'Recommend private universities in Texas for Mechanical Engineering and international need-based aid.'}]).candidates[0]?.name,'Rice University');
 assert.equal(discover([{role:'user',content:'Recommend universities in Illinois for Computer Science and international need-based aid.'}]).candidates[0]?.name,'Northwestern University');
+assert.ok(catalogs['227757'].majors.includes('Chemical Engineering'));assert.ok(!catalogs['227757'].majors.includes('Chemical and Biomolecular Engineering'),'Rice department name is not substituted for its bachelor major title');
