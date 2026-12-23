@@ -120,3 +120,9 @@
 #university-tracker>h2{font-size:26px}
 
 #university-tracker .tracker-card{animation:none}
+
+#booboo .booboo-identity{flex:1;min-width:0}
+#booboo .booboo-identity h2{margin:0}
+#booboo #booboo-role{display:block;font:12px/1.4 'Navora Text',sans-serif;color:var(--text)}
+#booboo #booboo-preferences{font-size:12px;text-align:left;text-decoration:underline;text-underline-offset:3px;padding:4px 0;min-height:44px}
+#booboo #booboo-preferences[hidden]{display:none}

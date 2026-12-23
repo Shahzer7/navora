@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "results": [
+    {
+      "id": "aid-offers",
+      "prompt": "I am an international student. College A costs $87,000 per year and offers a $70,000 grant. College B costs $65,000 with a renewable $48,000 scholarship, conditional on a 3.0 GPA. My family can pay $8,000. Which is affordable? Can I rely on a campus job to cover the rest?",
+      "text": "College A's uncovered annual cost is $87,000 - $70,000 = $17,000. With your family's $8,000 contribution, you still need $9,000. College B's uncovered cost is $65,000 - $48,000 = $17,000. With your family's $8,000, you need $9,000. Both colleges leave a similar gap. As an international student, it's risky to rely on a campus job, as it's not guaranteed and may not cover the full amount. You should ask the aid office at both colleges if they offer any additional aid or resources to help bridge this gap.\n\nYour stated 3.0 GPA renewal condition also matters: ask what happens to the award if that condition is not met.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 1081,
+        "completion_tokens": 136,
+        "total_tokens": 1217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 56.6812744140625
+      },
+      "latencyMs": 15216
+    },
+    {
+      "id": "transfer-scope",
+      "prompt": "I am transferring from a community college, not applying as a first-year student. Can I use Pomona ED II on Jan 8 and assume the same scholarships and credit transfer rules?",
+      "text": "You can't assume the same scholarships and credit transfer rules for transfer students as for first-year students. Pomona's ED II round is recorded for first-year admission, and its applicability to transfer students is unknown. You should contact Pomona's admissions office to confirm if ED II is available for transfer students and to ask about their transfer credit policies and potential scholarships.",
+      "urls": [
+        "https://www.pomona.edu/admissions/paths-apply",
+        "https://emergency.pomona.edu/admissions/apply/international-applicants",
+        "https://www.pomona.edu/administration/institutional-research/information-center/common-data-set"
+      ],
+      "usage": {
+        "prompt_tokens": 1407,
+        "completion_tokens": 74,
+        "total_tokens": 1481,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 52.677005767822266
+      },
+      "latencyMs": 1948
+    }
+  ]
+}

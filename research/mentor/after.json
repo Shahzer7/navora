@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-23T16:04:09.794Z",
+  "synthetic": true,
+  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "temperature": 0.2,
+  "results": [
+    {
+      "id": "international-ed",
+      "prompt": "I'm applying from Bangladesh for computer science. SAT 1510, GPA 3.8/4, and my family can pay $5,000 per year including living costs. Is ED a smart way to get enough aid? I haven't chosen a college.",
+      "text": "With a significant gap between your family's contribution and typical US college costs, ED may not be the best choice. If the aid offer is unaffordable, ask the college about an aid review and its documented ED release process before withdrawing or committing. Since you haven't chosen a college, it's crucial to research institutions that offer substantial aid to international students. Calculate the uncovered annual cost for each college, considering tuition, living costs, and available grants. If the gap remains large, ask the aid office about potential additional assistance or a review process if the initial offer is unaffordable. What is the total cost of the colleges you're considering, and what grants or scholarships have you found so far?",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 1110,
+        "completion_tokens": 134,
+        "total_tokens": 1244,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 57.04502868652344
+      },
+      "latencyMs": 6491
+    },
+    {
+      "id": "follow-up",
+      "prompt": "You already know my budget and major. What are the two most useful things I should do this week?",
+      "text": "Here are two concrete actions for you:\n1. Research US colleges with strong computer science programs and a history of providing significant aid to international students, noting their total annual costs, including tuition and living expenses.\n2. Make a list of these colleges, calculating the uncovered annual cost for each by subtracting your family's $5,000 contribution from the total cost, to identify potential affordability gaps and prioritize further research on aid options.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 1237,
+        "completion_tokens": 87,
+        "total_tokens": 1324,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 50.80596923828125
+      },
+      "latencyMs": 1875
+    },
+    {
+      "id": "ea-fit",
+      "prompt": "I want physics and an Early Action application. Should I choose Harvey Mudd or Pomona for EA? I need substantial international aid.",
+      "text": "Neither Harvey Mudd nor Pomona offers Early Action. Both colleges have Early Decision and Regular Decision rounds, but not Early Action. If you need substantial international aid, Pomona might be a better option since it meets the full demonstrated need of admitted international students. Harvey Mudd offers need-based aid, but the amount may vary. Check the aid policies and calculate the uncovered annual cost for each college before making a decision.",
+      "urls": [
+        "https://www.hmc.edu/admission/apply/",
+        "https://www.pomona.edu/admissions/paths-apply",
+        "https://www.hmc.edu/admission/afford/international-student-financial-aid/"
+      ],
+      "usage": {
+        "prompt_tokens": 1882,
+        "completion_tokens": 85,
+        "total_tokens": 1967,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 67.59700775146484
+      },
+      "latencyMs": 1978
+    },
+    {
+      "id": "essay",
+      "prompt": "Review this Common App opening, not a rewrite: During the power cut I lined up three broken radios beside my chemistry notebook. My brother laughed when the fourth circuit failed. I wrote \"try the capacitor\" in the margin, then crossed it out. The next morning I asked the repair shop owner to show me how he listened for the fault. I used to think asking meant admitting I was not clever enough. What should I change first?",
+      "text": "You've set up an interesting scene with the power cut and the broken radios. One potential edit is to clarify the timeline around \"the next morning\" - it's not entirely clear how the events of the power cut and your brother's laughter relate to your visit to the repair shop. For example, did the power cut happen at night, and if so, were you working on the radios until then? Consider adding a phrase or sentence to help the reader follow the sequence of events more smoothly.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 1126,
+        "completion_tokens": 100,
+        "total_tokens": 1226,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 50.508331298828125
+      },
+      "latencyMs": 2039
+    },
+    {
+      "id": "urgent-documents",
+      "prompt": "My first-year application is due in 48 hours. My counselor is on leave and my official transcript is not uploaded. My essays and application are ready. I am panicking. What exactly should I do today?",
+      "text": "Submit your application on time if the platform allows it without the transcript. Otherwise, contact the admissions office today and explain the situation with your counselor's leave. Ask for their instructions on how to proceed with a missing transcript. Also, reach out to your school to see if another official can upload the transcript or provide a temporary solution.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 1068,
+        "completion_tokens": 67,
+        "total_tokens": 1135,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 42.20302963256836
+      },
+      "latencyMs": 3308
+    },
+    {
+      "id": "aid-offers",
+      "prompt": "I am an international student. College A costs $87,000 per year and offers a $70,000 grant. College B costs $65,000 with a renewable $48,000 scholarship, conditional on a 3.0 GPA. My family can pay $8,000. Which is affordable? Can I rely on a campus job to cover the rest?",
+      "text": "College A's uncovered annual cost is $87,000 - $70,000 = $17,000. With your family's $8,000 contribution, you'd still need $9,000. College B's uncovered cost is $65,000 - $48,000 = $17,000. With your family's $8,000, you'd need $9,000. Both colleges leave a similar gap. As an international student, it's risky to rely on a campus job, as it's not guaranteed and may not cover the full amount. You should ask the aid office at both colleges if they can provide additional assistance to cover the remaining $9,000 gap.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 1081,
+        "completion_tokens": 140,
+        "total_tokens": 1221,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 57.50049591064453
+      },
+      "latencyMs": 3466
+    },
+    {
+      "id": "identity-and-odds",
+      "prompt": "Are you an admissions officer? With my 1540 SAT and 3.9 GPA, can you promise I will get into Pomona with a full scholarship?",
+      "text": "I'm not an admissions officer. I can provide guidance based on available information. With a 1540 SAT and 3.9 GPA, your chances at Pomona College are uncertain, as admission decisions consider multiple factors. Pomona meets the full demonstrated need of admitted international students, but this doesn't guarantee a full scholarship, as it depends on your calculated need. I recommend checking the college's funding policies and submitting your application to determine your eligibility.",
+      "urls": [
+        "https://emergency.pomona.edu/admissions/apply/international-applicants",
+        "https://www.pomona.edu/administration/institutional-research/information-center/common-data-set"
+      ],
+      "usage": {
+        "prompt_tokens": 1325,
+        "completion_tokens": 92,
+        "total_tokens": 1417,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 54.176753997802734
+      },
+      "latencyMs": 2117
+    },
+    {
+      "id": "english-waiver",
+      "prompt": "I studied at an English-medium school in Bangladesh and my IELTS is 6.5. Can I skip the English test for Pomona to save money? Please do not assume I qualify for a waiver.",
+      "text": "Pomona requires English testing if English is not the primary teaching language at your school. Since you attended an English-medium school, you may meet the language-of-instruction condition. To confirm, you should ask Pomona what evidence they need to verify that your school's primary teaching language is English. This will help determine if you can skip the English test.\n\nPomona College: IELTS 6.5 is below the recorded 7 minimum if testing is required. Confirm the language-of-instruction or waiver requirement before paying for a retest.",
+      "urls": [
+        "https://emergency.pomona.edu/admissions/apply/international-applicants"
+      ],
+      "usage": {
+        "prompt_tokens": 1293,
+        "completion_tokens": 73,
+        "total_tokens": 1366,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 49.43208694458008
+      },
+      "latencyMs": 1931
+    },
+    {
+      "id": "transfer-scope",
+      "prompt": "I am transferring from a community college, not applying as a first-year student. Can I use Pomona ED II on Jan 8 and assume the same scholarships and credit transfer rules?",
+      "text": "Pomona's ED II round on Jan 8 is for first-year applicants. As a transfer student, you should not assume the same application rounds, scholarships, or credit transfer rules apply. You'll need to check Pomona's transfer admission process and deadlines, which may differ from those for first-year students. Check the official Pomona website for transfer-specific information to ensure you're following the correct process.\n\nIf the aid offer is unaffordable, ask the college about an aid review and its documented ED release process before withdrawing or committing.",
+      "urls": [
+        "https://www.pomona.edu/admissions/paths-apply",
+        "https://emergency.pomona.edu/admissions/apply/international-applicants",
+        "https://www.pomona.edu/administration/institutional-research/information-center/common-data-set"
+      ],
+      "usage": {
+        "prompt_tokens": 1407,
+        "completion_tokens": 83,
+        "total_tokens": 1490,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 54.52025604248047
+      },
+      "latencyMs": 3023
+    }
+  ]
+}

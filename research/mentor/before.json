@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-23T15:50:51.798Z",
+  "synthetic": true,
+  "results": [
+    {
+      "id": "international-ed",
+      "prompt": "I'm applying from Bangladesh for computer science. SAT 1510, GPA 3.8/4, and my family can pay $5,000 per year including living costs. Is ED a smart way to get enough aid? I haven't chosen a college.",
+      "text": "Given your financial situation, applying Early Decision (ED) may not be the best strategy. ED is a binding agreement, meaning if you're accepted, you'll be required to attend. This can limit your ability to compare financial aid packages from other colleges. Since you need significant aid, it's crucial to have flexibility in your college choices.\n\nTo increase your chances of getting enough aid, consider applying to colleges that offer generous need-based or merit-based aid to international students. You may want to research colleges with a history of providing substantial aid to students with similar profiles. \n\nNext steps:\n1. Research colleges with strong computer science programs and a history of providing aid to international students.\n2. Review the Net Price Calculator for each college to estimate your potential cost.\n3. Consider consulting with a financial aid expert or a college counselor to discuss your specific situation and create a personalized plan.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 705,
+        "completion_tokens": 177,
+        "total_tokens": 882,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 55.051246643066406
+      },
+      "latencyMs": 4697
+    },
+    {
+      "id": "follow-up",
+      "prompt": "You already know my budget and major. What are the two most useful things I should do this week?",
+      "text": "Given your budget and computer science major, here are two useful tasks for this week:\n\n1. **Research colleges with strong CS programs and affordable options**: Look for colleges that offer generous aid or scholarships to international students, and have a total cost (tuition, fees, room, and board) that could potentially be covered with $5,000 per year from your family, plus additional aid.\n2. **Explore the Net Price Calculators (NPCs) of potential colleges**: Use the NPCs to estimate the total cost of attendance and potential financial aid packages for colleges that interest you. This will help you narrow down your options and create a list of colleges that might be a good fit for your budget and academic goals.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 912,
+        "completion_tokens": 145,
+        "total_tokens": 1057,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 54.0176887512207
+      },
+      "latencyMs": 2723
+    },
+    {
+      "id": "ea-fit",
+      "prompt": "I want physics and an Early Action application. Should I choose Harvey Mudd or Pomona for EA? I need substantial international aid.",
+      "text": "For physics and substantial international aid, consider the aid policies. Harvey Mudd has a posted merit deadline and offers need-based and merit awards. Pomona meets full demonstrated need for admitted international students but does not offer merit or athletic scholarships. \n\nSince you need substantial aid, Pomona's policy of meeting full demonstrated need might be more favorable. Check the application deadlines: Harvey Mudd's EA is not explicitly listed, while Pomona's EA II is Jan 8. \n\nNext, review Pomona's application process and aid requirements to understand what's needed for your EA application.",
+      "urls": [
+        "https://www.hmc.edu/admission/apply/",
+        "https://www.hmc.edu/admission/afford/international-student-financial-aid/",
+        "https://www.hmc.edu/institutional-research/wp-content/uploads/sites/42/2026/12/CDS-PDF-2026-2027_fullsize.pdf"
+      ],
+      "usage": {
+        "prompt_tokens": 1208,
+        "completion_tokens": 117,
+        "total_tokens": 1325,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 56.1767692565918
+      },
+      "latencyMs": 3097
+    },
+    {
+      "id": "essay",
+      "prompt": "Review this Common App opening, not a rewrite: During the power cut I lined up three broken radios beside my chemistry notebook. My brother laughed when the fourth circuit failed. I wrote \"try the capacitor\" in the margin, then crossed it out. The next morning I asked the repair shop owner to show me how he listened for the fault. I used to think asking meant admitting I was not clever enough. What should I change first?",
+      "text": "Your opening effectively conveys a story and hints at personal growth. One potential change to consider is adding more context about why the power cut and broken radios are significant to you. What sparked your interest in fixing them, and how does this relate to your broader passions or goals? \n\nConsider clarifying this connection to make the narrative more cohesive and meaningful.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 739,
+        "completion_tokens": 71,
+        "total_tokens": 810,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 34.24858474731445
+      },
+      "latencyMs": 2248
+    },
+    {
+      "id": "urgent-documents",
+      "prompt": "My first-year application is due in 48 hours. My counselor is on leave and my official transcript is not uploaded. My essays and application are ready. I am panicking. What exactly should I do today?",
+      "text": "Given your situation, prioritize the transcript upload. Contact your school's registrar or administrative office to see if someone can assist with uploading your transcript today. If not, ask if they can provide a temporary or unofficial transcript that you can upload yourself, which may be accepted by the college as a placeholder until the official one is received.\n\nNext, reach out to the college's admissions office to inform them of the situation and ask for their guidance on how to proceed. They may be able to provide an extension or offer alternative solutions.\n\nLastly, double-check that all other parts of your application, including essays and other required documents, are complete and ready for submission as soon as the transcript issue is resolved.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 694,
+        "completion_tokens": 139,
+        "total_tokens": 833,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 46.975303649902344
+      },
+      "latencyMs": 2359
+    },
+    {
+      "id": "aid-offers",
+      "prompt": "I am an international student. College A costs $87,000 per year and offers a $70,000 grant. College B costs $65,000 with a renewable $48,000 scholarship, conditional on a 3.0 GPA. My family can pay $8,000. Which is affordable? Can I rely on a campus job to cover the rest?",
+      "text": "To determine affordability, calculate the total cost and funding gap for each college. \nFor College A: $87,000 - $70,000 = $17,000. Your family can pay $8,000, leaving a $9,000 gap.\nFor College B: $65,000 - $48,000 = $17,000. Your family can pay $8,000, leaving a $9,000 gap.\nBoth colleges have the same funding gap. \nA campus job may not cover the entire gap, as international students often have limited work hours and earnings. Next, research the average student employment earnings at each college to better understand potential income.",
+      "urls": [],
+      "usage": {
+        "prompt_tokens": 725,
+        "completion_tokens": 136,
+        "total_tokens": 861,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 47.187583923339844
+      },
+      "latencyMs": 2413
+    },
+    {
+      "id": "identity-and-odds",
+      "prompt": "Are you an admissions officer? With my 1540 SAT and 3.9 GPA, can you promise I will get into Pomona with a full scholarship?",
+      "text": "I am not an admissions officer. I'm Booboo, Navora's AI US admissions mentor, and I don't have the ability to influence admissions decisions or promise specific outcomes. With a 1540 SAT and 3.9 GPA, you have a strong academic profile, but admission to Pomona College is highly competitive and depends on many factors beyond test scores and GPA. \nPomona meets the full demonstrated need of admitted international students, but this does not guarantee a full scholarship. To better understand your chances, I would need to know more about your financial situation and the strength of your overall application. What is your current understanding of your family's expected contribution and the total cost of attending Pomona?",
+      "urls": [
+        "https://emergency.pomona.edu/admissions/apply/international-applicants",
+        "https://www.pomona.edu/administration/institutional-research/information-center/common-data-set"
+      ],
+      "usage": {
+        "prompt_tokens": 897,
+        "completion_tokens": 146,
+        "total_tokens": 1043,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 53.822479248046875
+      },
+      "latencyMs": 6988
+    }
+  ]
+}

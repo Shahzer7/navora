@@ -1,11 +1,13 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 const root=new URL(existsSync(new URL('../colleges.json',import.meta.url))?'../':'../dist/',import.meta.url);
+const {programs}=await import(new URL('majors.mjs',root));
 const {policies}=await import(new URL('university-policies.mjs',root));
 const lac=JSON.parse(await readFile(new URL('colleges.json',root),'utf8'));
 const universities=JSON.parse(await readFile(new URL('universities.json',root),'utf8'));
 const records=lac.colleges.map(c=>({
  name:c.college,type:'liberal arts college',cycle:c.target_entry_term,checked:c.checked_date,
+ programs:programs[c.id]?{...programs[c.id],coverage:'Transcribed entries, not proof of a complete current catalog. Unlisted majors are unverified, not absent.'}:undefined,academic:{sat:c.cds.sat,gpa:c.cds.gpa},
  verification:c.verification_status,cycle_evidence:c.cycle_evidence,notes:c.notes,
  dates:{'ED I':c.ed_i,'ED II':c.ed_ii,'EA I':c.ea_i,'EA II':c.ea_ii,RD:c.regular_or_other,source:c.deadline_source},
  funding:{summary:c.international_funding,source:c.international_aid_source},

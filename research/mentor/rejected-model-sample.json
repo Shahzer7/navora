@@ -1,0 +1,38 @@
+[
+  {
+    "id": "international-ed",
+    "prompt": "I'm applying from Bangladesh for computer science. SAT 1510, GPA 3.8/4, and my family can pay $5,000 per year including living costs. Is ED a smart way to get enough aid? I haven't chosen a college.",
+    "text": "Early Decision can be a good route if you find a school whose **need‑aware ED policy** reliably meets the full demonstrated need of admitted students and whose typical aid package would leave you with a net cost at or below your $5,000 per‑year budget. Because ED is binding, you must be willing to enroll even if the final aid package falls short, so you need solid evidence that the school can cover the gap before you commit.\n\n**What to check**\n\n| Item | Why it matters | How to verify |\n|------|----------------|---------------|\n| **Need‑aware vs. need‑blind ED** | Need‑aware schools consider your financial situation when deciding; they may admit you only if they can meet your need. | Look at each school’s admissions FAQ or contact the admissions office and ask: “Do you practice need‑aware Early Decision, and do you guarantee that admitted students will receive a financial‑aid package that meets their demonstrated need?” |\n| **Typical aid package for international students** | International aid is often limited; many schools give only merit scholarships, which may not cover tuition + living costs. | Use the school’s net‑price calculator (if it includes international students) or ask the financial‑aid office: “What is the average total aid (scholarships + grants) awarded to admitted international students in Computer Science?” |\n| **Total cost of attendance (COA) vs. your $5k budget** | COA includes tuition, fees, housing, meals, books, health insurance, and personal expenses. | Request the most recent COA PDF for first‑year international students; subtract any confirmed scholarships to see the remaining gap. |\n\n**Next concrete step**\n\nSend a single, concise email to the financial‑aid office of any school you’re seriously considering (e.g., a mid‑tier U.S. university with a strong CS program). Use this template:\n\n```\nSubject: International student aid for Early Decision applicant – CS major\n\nDear [Aid Officer’s Name],\n\nI am a Bangladeshi applicant (SAT 1510, GPA 3.8) planning to apply Early Decision for Computer Science. My family can contribute $5,000 per year toward total cost of attendance. Could you please confirm:\n\n1. Whether your ED program is need‑aware and if admitted students receive aid that meets their demonstrated need.\n2. The typical amount of merit‑based and need‑based aid awarded to international CS freshmen.\n\nThank you for your help.\n\nBest,\n[Your Name]\n```\n\nIf the reply indicates that the school can reliably meet your $5k budget, ED becomes a viable strategy; otherwise, focus on regular‑decision schools where you can compare multiple aid offers before committing.",
+    "urls": [],
+    "usage": {
+      "prompt_tokens": 1072,
+      "completion_tokens": 615,
+      "total_tokens": 1687,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 76.04069519042969
+    },
+    "model": "@cf/openai/gpt-oss-120b",
+    "latencyMs": 11740
+  },
+  {
+    "id": "english-waiver",
+    "prompt": "I studied at an English-medium school in Bangladesh and my IELTS is 6.5. Can I skip the English test for Pomona to save money? Please do not assume I qualify for a waiver.",
+    "text": "No. Pomona’s international‑applicant page lists a minimum IELTS score of 7, and it states that testing is required unless English is **not** the primary language of instruction at your school. Because you attended an English‑medium school, the waiver condition doesn’t apply, and your current 6.5 is below the required threshold. You’ll need to submit a qualifying English‑proficiency result.\n\n**Next steps**\n1. Register for an IELTS (or another test Pomona accepts, such as TOEFL iBT ≥ 100 or Duolingo ≥ 130) and aim to meet the minimum score before the application deadline.  \n2. If you can’t retake the test in time, contact Pomona’s admissions office to confirm whether any alternative evidence (e.g., a strong English‑language coursework record) can be considered, but plan on submitting a qualifying test score.",
+    "urls": [
+      "https://emergency.pomona.edu/admissions/apply/international-applicants"
+    ],
+    "usage": {
+      "prompt_tokens": 1196,
+      "completion_tokens": 417,
+      "total_tokens": 1613,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 66.48613739013672
+    },
+    "model": "@cf/openai/gpt-oss-120b",
+    "latencyMs": 5040
+  }
+]

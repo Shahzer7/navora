@@ -17,11 +17,11 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
    logout(){notify(null)},async read(){return {name:'Private name',major:'Physics',year:'2027'}},
    watch(user,fn){fn({},false);return ()=>{}},async save(){}
   }}`}));
-  let status=200,calls=0,payload,hold=false,finish;
+  let status=200,calls=0,payload,hold=false,finish,shared=false;
   await page.route(target,async r=>{
    calls++;assert.equal(r.request().headers().authorization,'Bearer test-only-id-token');
    payload=r.request().postDataJSON();
-   assert.doesNotMatch(JSON.stringify(payload),/private@example|Private name|Physics|2027|test-only-id-token/);
+   assert.doesNotMatch(JSON.stringify(payload),/private@example|Private name|test-only-id-token/);if(!shared)assert.doesNotMatch(JSON.stringify(payload),/Physics|2027/);
    if(hold)await new Promise(resolve=>finish=resolve);
    await r.fulfill({status,contentType:'application/json',body:JSON.stringify(status===200?{text:'Keep the radio detail. <script>window.unsafe=true</script>',urls:['https://www.pomona.edu/admissions/paths-apply','javascript:alert(1)']}:{error:'Internal secret must never appear'})}).catch(()=>{});
   });
@@ -39,8 +39,13 @@ const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{s
   await page.getByText(/Keep the radio detail/).waitFor();assert.equal(calls,1);assert.equal(payload.consent,true);
   assert.equal(await page.evaluate(()=>window.unsafe),undefined,'Model text cannot execute markup');
   assert.equal(await page.getAttribute('#booboo-log a','href'),'https://www.pomona.edu/admissions/paths-apply');
-  await ask('What about the ending?');await page.waitForFunction(()=>!document.querySelector('#booboo-form button').disabled);
-  assert.equal(payload.messages.length,3);assert.match(payload.messages[0].content,/repaired a radio/);assert.equal(payload.messages[1].role,'assistant');
+  await ask('What about the ending?');await page.waitForFunction(()=>!document.querySelector('#booboo-form button[type=submit]').disabled);
+  assert.equal(payload.messages.length,3);assert.match(payload.messages[0].content,/repaired a radio/);assert.equal(payload.messages[1].role,'assistant');assert.doesNotMatch(payload.messages[1].content,/Admissions · pomona.edu/,'Source labels are not adviser conversation text');
+  const beforeSharing=calls;await page.click('#booboo-preferences');
+  assert.equal(calls,beforeSharing,'Adding preferences only edits the draft');
+  const draft=await page.inputValue('#booboo-input');assert.match(draft,/Physics/);assert.match(draft,/2027/);assert.doesNotMatch(draft,/Private name|private@example/);
+  shared=true;await page.press('#booboo-input','Enter');await page.waitForFunction(()=>!document.querySelector('#booboo-form button[type=submit]').disabled);
+  assert.match(payload.messages.at(-1).content,/Physics/);
   status=429;await ask('One more question');await page.getByText(/Booboo is busy/).waitFor();
   assert.doesNotMatch(await page.innerText('#booboo-log'),/Internal secret/);
   status=503;await ask('Can you help now?');await page.getByText(/free daily allowance is used up/).waitFor();

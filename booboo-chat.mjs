@@ -4,7 +4,7 @@ import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=3';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
 import {universityReply} from './universities.mjs?v=14';
-const send=form.querySelector('button');
+const send=form.querySelector('button[type=submit]');
 let context,memory={},generation=0,model,loading,cloudRequest;
 function prepare(){
  if(!loading){
@@ -48,8 +48,24 @@ $('history').onclick=()=>{
  });
  toggleHistory(panel.hidden);
 };
+function preferenceLines(){
+ const ctx=context(),lines=[];
+ if(ctx.major)lines.push('Intended major: '+ctx.major);
+ if(ctx.year)lines.push('Entry year: '+ctx.year);
+ for(const [key,label] of [['sat','SAT total'],['gpa','GPA (4.0 scale)'],['need','Annual aid needed, USD (not family budget)'],['ielts','IELTS'],['det','Duolingo']])if(Number.isFinite(ctx.profile?.[key]))lines.push(label+': '+ctx.profile[key]);
+ return lines;
+}
+$('preferences').onclick=()=>{
+ const lines=preferenceLines();if(!lines.length)return;
+ const block='My study preferences:\n'+lines.join('\n');
+ if(input.value.includes(block)){input.focus();return}
+ const draft=block+'\n\n'+(input.value.trim()||'Help me plan my next steps.');
+ if(draft.length>input.maxLength){input.setCustomValidity('Shorten the draft before adding preferences.');input.reportValidity();input.setCustomValidity('');return}
+ input.value=draft;input.focus();input.setSelectionRange(draft.length,draft.length);
+};
 function welcome(){
  const {name,major,year,saved,ready}=context();
+ $('preferences').hidden=!preferenceLines().length;
  $('greeting').textContent=(name?'Hi '+name.trim().split(/\s+/)[0]+'! ':'Hi! ')+
   (major?'Working on '+major+(year?' for '+year:'')+'?':
    ready&&saved.size?'Let’s look at your shortlist.':'What’s on your mind?');
@@ -74,7 +90,7 @@ input.onkeydown=e=>{
 };
 function bubble(text,question=false,urls=[]){
  const p=document.createElement('p');
- p.textContent=text;
+ p.textContent=text;p.dataset.chatText=text;
  if(question)p.className='question';
  appendSources(p,urls);
  log.append(p);
@@ -88,7 +104,7 @@ function appendSources(p,urls){
    const link=new URL(url),path=link.pathname;
    if(link.protocol!=='https:')continue;
    const label=/common.data.set|cds/i.test(path)?'Common Data Set':/scholarship|financial.aid|afford/i.test(path)?'Funding':/english|language/i.test(path)?'English policy':/international/i.test(path)?'International applicants':/admission|apply/i.test(path)?'Admissions':link.hostname.replace(/^www\./,'');
-   a.textContent=label+' ↗';
+   a.textContent=(label===link.hostname.replace(/^www\./,'')?label:label+' · '+link.hostname.replace(/^www\./,''))+' ↗';
    a.title=link.hostname;
   }catch{continue}
   a.href=url;a.target='_blank';a.rel='noopener noreferrer';
@@ -143,13 +159,13 @@ form.onsubmit=async e=>{
    const timeout=setTimeout(()=>controller.abort(),40000);
    try{
     // Only explicitly opted-in conversation text, never profile/tracker/notes.
-    const history=[...log.children].filter(p=>p!==pending&&!p.dataset.chatError).map(p=>({role:p.classList.contains('question')?'user':'assistant',content:p.textContent.slice(0,8000)}));
+    const history=[...log.children].filter(p=>p!==pending&&!p.dataset.chatError).map(p=>({role:p.classList.contains('question')?'user':'assistant',content:(p.dataset.chatText||p.textContent).slice(0,8000)}));
     // Directory answers can have several bubbles; coalesce them into one turn.
     const turns=[];for(const m of history){const last=turns.at(-1);if(last?.role===m.role)last.content=(last.content+'\n'+m.content).slice(-8000);else turns.push({...m})}
-    let messages=turns.slice(-7);while(messages[0]?.role!=='user')messages.shift();
+    let messages=turns.slice(-11);while(messages[0]?.role!=='user')messages.shift();
     while(messages.length>1&&messages.reduce((sum,m)=>sum+m.content.length,0)>12000)messages.splice(0,2);
     const {text,urls}=await cloudReply(messages,controller.signal);
-    if(version===generation){pending.textContent=text;appendSources(pending,urls)}
+    if(version===generation){pending.textContent=text;pending.dataset.chatText=text;appendSources(pending,urls)}
    }catch(error){
     if(version===generation){pending.dataset.chatError='true';pending.textContent=controller.signal.aborted?'Reply stopped. Send your message again when you’re ready.':error.message;}
    }finally{

@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import {generateKeyPair,exportJWK,createLocalJWKSet,SignJWT} from 'jose';
-import worker,{handle,verifyUser,model,system} from './worker.mjs';
+import worker,{handle,verifyUser,model,system,formatReply} from './worker.mjs';
 import {referenceFor,referenceUrls} from './knowledge.mjs';
+import evaluation from './eval/worker.mjs';
 const pomona=referenceFor([{role:'user',content:'Pomona scholarships and aid'}]);
 assert.match(pomona,/Pomona College/);assert.match(pomona,/no merit/i);assert.match(pomona,/source_located/);assert.match(pomona,/"average":null/);
 assert.ok(referenceUrls(pomona).every(url=>url.startsWith('https://')));assert.ok(referenceUrls(pomona).length>0);
@@ -13,7 +14,28 @@ assert.equal(referenceFor([{role:'user',content:'Can you suggest colleges in Pen
 
 assert.match(system,/experienced undergraduate admissions manager/);
 assert.match(system,/Never claim to be human/);
-assert.match(system,/submission, financial-aid and decision-release dates/);
+assert.match(system,/application, aid and decision-release dates/);
+const roundReference=referenceFor([{role:'user',content:'Pomona EA physics'}]);
+const roundRecord=JSON.parse(roundReference);
+assert.deepEqual(roundRecord.dates.rounds.filter(r=>r.round.startsWith('EA')).map(r=>r.status),['not_offered','not_offered']);
+assert.equal(roundRecord.dates.rounds.find(r=>r.round.startsWith('ED II')).application_deadline,'Jan 8');
+assert.ok(JSON.parse(referenceFor([{role:'user',content:'Harvey Mudd physics major'}])).programs.majors.includes('Physics'));
+assert.match(roundRecord.programs.coverage,/Unlisted majors are unverified/);
+const compared=referenceUrls(referenceFor([{role:'user',content:'Harvey Mudd or Pomona EA and aid?'}]));
+assert.ok(compared.some(url=>new URL(url).hostname.endsWith('hmc.edu')));
+assert.ok(compared.some(url=>new URL(url).hostname.endsWith('pomona.edu')));
+const unknownRounds=JSON.parse(referenceFor([{role:'user',content:'Oakland City University application deadline'}]));
+assert.ok(unknownRounds.dates.rounds.every(r=>r.status==='unverified'));
+
+const edQuestion=[{role:'user',content:'Is ED wise when I need aid?'}];
+assert.doesNotMatch(formatReply('You must attend regardless of the aid offered. Compare total costs.',edQuestion),/must attend regardless/i);
+assert.match(formatReply('Compare total costs.',edQuestion),/documented ED release process/);
+assert.match(formatReply('Compare costs.',[{role:'user',content:'Undergraduate ED2 applicant with a low budget.'}]),/ED release process/);
+assert.doesNotMatch(formatReply('Use transfer instructions.',[{role:'user',content:'Transfer student: can I use ED II?'}]),/ED release process/);
+assert.match(formatReply('Both have a gap.',[{role:'user',content:'One offer is conditional on a 3.0 GPA.'}]),/3.0 GPA renewal condition/);
+assert.equal(formatReply('**One real detail.**',[{role:'user',content:'Review my essay.'}]),'One real detail.');
+const englishRecord=referenceFor([{role:'user',content:'Pomona IELTS is 6.5 and waiver?'}]);
+assert.match(formatReply('Confirm the language of instruction.',[{role:'user',content:'Can I skip testing?'}],englishRecord),/IELTS 6.5 is below the recorded 7 minimum if testing is required/);
 const origin='https://shahzer7.github.io';
 const {publicKey,privateKey}=await generateKeyPair('RS256');
 const keySet=createLocalJWKSet({keys:[{...await exportJWK(publicKey),kid:'test',alg:'RS256'}]});
@@ -45,4 +67,14 @@ const preflight=await handle(new Request('https://booboo.example/chat',{method:'
 assert.equal(preflight.status,204);assert.equal(preflight.headers.get('Access-Control-Allow-Origin'),origin);
 assert.equal((await handle(new Request('https://booboo.example/chat',{headers:{Origin:origin}}),env,verify)).status,405);
 assert.equal((await handle(new Request('https://booboo.example/unknown',{headers:{Origin:origin}}),env,verify)).status,404);
+const eleven={consent:true,messages:Array.from({length:11},(_,i)=>({role:i%2?'assistant':'user',content:'Synthetic turn '+i}))};
+assert.equal((await handle(request(eleven),env,verify)).status,200);
+assert.equal(received.temperature,0.2);assert.equal(received.messages.length,12);
+assert.equal((await handle(request({...eleven,messages:[...eleven.messages,{role:'assistant',content:'Turn 12'},{role:'user',content:'Turn 13'}]}),env,verify)).status,400);
 console.log('Passed: Firebase JWT claims, consent, strict request limits, origin/auth rejection, throttles, free-quota failure, no error leakage and no paid fallback. Inference was mocked; live Cloudflare activation/capacity remains untested.');
+
+let evaluationCalls=0;const evaluationEnv={AI:{run:async()=>{evaluationCalls++;return {response:'Synthetic response.'}}}};
+assert.equal((await evaluation.fetch(new Request('https://public.example/',{method:'POST',body:JSON.stringify(body)}),evaluationEnv)).status,403);
+assert.equal(evaluationCalls,0,'Public-host evaluation requests cannot call the model');
+assert.equal((await evaluation.fetch(new Request('http://127.0.0.1/',{method:'POST',body:JSON.stringify(body)}),evaluationEnv)).status,200);
+assert.equal(evaluationCalls,1);
