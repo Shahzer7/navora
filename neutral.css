@@ -112,3 +112,45 @@ input::placeholder,textarea::placeholder{color:var(--muted)}
 #college-dialog .round-table tbody tr:nth-child(odd){background:transparent}
 #college-dialog .applicant-guide summary{color:var(--ink)}
 .toolbar button:hover,.profile-jumps button:hover{filter:none}
+/* Quiet lavender and sky accents, with one consistent form system. */
+:root{--accent-lavender:#eee9fa;--accent-sky:#e9f4fb}
+.directory .filters,.directory .filters:focus-within,.uni-tools{background:linear-gradient(115deg,#fffefaee,#f4effacc 45%,#edf7fccc);box-shadow:inset 0 1px 0 white,0 6px 20px #56718b0c}
+.masthead nav a{position:relative;border-radius:7px}
+.masthead nav a[aria-current]{background:linear-gradient(110deg,#eee9fa80,#e9f4fb80);box-shadow:none}
+.masthead nav a::after{content:'';display:block;position:absolute;left:12px;right:12px;bottom:0;height:2px;background:#61718e;transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+.masthead nav a[aria-current]::after{transform:scaleX(1)}
+.masthead nav a[href='#colleges'] .motif,.masthead nav a[href='#data'] .motif,.filters .toolbar button:nth-child(2) .tool-icon{color:#357392}
+.masthead nav a[href='#deadlines'] .motif,.masthead nav a[href='#shortlist'] .motif,.filters .toolbar button:first-child .tool-icon{color:#796493}
+.filters .toolbar button[aria-expanded=true]{background:linear-gradient(110deg,var(--accent-lavender),var(--accent-sky));box-shadow:0 2px 6px #5262820b}
+.filters .personal input[type=number],.finder input,.finder select{border:1px solid #d3d9e2;border-radius:8px;background:white;color:var(--ink);min-height:46px;padding:10px 12px}
+.filters .personal button{border-radius:8px;background:var(--ink);color:white;min-height:44px}
+.filters .personal button[type=reset]{color:var(--text);background:#fff;border:1px solid var(--line)}
+.fit-explanation{grid-column:1/-1;font-size:13px;color:var(--muted)}
+.fit-explanation summary{min-height:36px;padding:7px 0;cursor:pointer}
+.personal .fit-note{font-size:13px;color:var(--muted)}
+.personal .strict{display:flex;gap:9px;align-items:center;min-height:44px}
+.personal .strict input{width:18px;height:18px;flex:none}
+#account-launch,#account #google-login{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+#account-launch img,#google-login img{flex:none;object-fit:contain;background:white;border-radius:50%;padding:1px}
+#account .dialog-top{background:linear-gradient(110deg,#f4f0fa,#edf7fc);border-color:var(--line)}
+#account #google-login{padding:10px 16px;box-shadow:0 2px 5px #29313b08}
+#booboo form>div{border-color:#d3dae4;border-radius:12px}
+#booboo .reply-pending{width:fit-content;padding:10px 14px;border:1px solid #e0e2ec;border-radius:10px;background:linear-gradient(105deg,#f0edf8,#e8f3fa,#f0edf8);background-size:200% 100%;color:var(--muted)}
+#booboo::backdrop,#account::backdrop{background:#242c3c40}
+.empty-universities{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;margin-left:8px;text-decoration:none;border:1px solid var(--line);border-radius:7px;background:white}
+footer{border-color:var(--line);padding-bottom:85px}
+footer .footer-name{font-style:normal;color:var(--ink)}
+footer p,.developer-credit{color:var(--muted);line-height:1.7}
+#booboo-pet{position:fixed;bottom:46px;left:20px;z-index:11;width:76px;height:76px;padding:0;border:0;background:none;filter:drop-shadow(0 3px 3px #29313b18);cursor:pointer;transform-origin:center bottom}
+#booboo-pet img{display:block;pointer-events:none}
+#booboo-pet[hidden]{display:none}
+#cat-toggle{position:fixed;left:16px;bottom:max(10px,env(safe-area-inset-bottom));z-index:12;min-height:36px;padding:6px 12px;border:1px solid #d4dce6;border-radius:18px;background:#fffffff2;backdrop-filter:blur(10px);color:var(--muted);font:12px 'Navora Text',sans-serif}
+body:has(dialog[open]) :is(#booboo-pet,#cat-toggle){visibility:hidden}
+@media(max-width:720px){.filters .personal form{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.personal label:has([name=need]),.personal .strict,.personal .fit-note,.fit-explanation{grid-column:1/-1}.personal form>label:not(.strict){font-size:13px}.empty-universities{margin:8px 0 0 8px}footer .developer-credit{display:block;margin-top:10px}#booboo-pet{width:64px;height:64px}#booboo-pet img{width:64px;height:64px}}
+@media(prefers-reduced-motion:no-preference){#booboo .reply-pending{animation:reply-shimmer 1.4s linear infinite}#booboo-pet{animation:cat-stroll 32s ease-in-out infinite}#booboo-pet:is(:hover,:focus-visible){animation-play-state:paused}.filters>[id]:not([hidden]){animation:unfold .2s ease-out}.toolbar button,.save-button,#account-launch{transition:background-color .18s,box-shadow .18s}.toolbar button:hover,#account-launch:hover{box-shadow:0 3px 10px #53708c14}@keyframes reply-shimmer{to{background-position:-200% 0}}@keyframes cat-stroll{0%,8%,100%{transform:translate(0,0) scaleX(1)}38%,45%{transform:translate(calc(100vw - 190px),-24px) scaleX(1)}48%,52%{transform:translate(calc(100vw - 190px),-24px) scaleX(-1)}88%,94%{transform:translate(0,0) scaleX(-1)}}}
+#account #google-login[hidden]{display:none}
+#booboo-pet{bottom:70px}
+#booboo-pet:hover{filter:drop-shadow(0 4px 5px #29313b25)}
+.personal .fit-explanation summary{color:var(--berry)}
+@media(max-width:540px){.masthead nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}.masthead nav a{flex-direction:column;justify-content:center;gap:4px;min-height:56px;font-size:clamp(10px,2.8vw,12px);padding:6px 2px}.masthead nav .motif{display:inline-block;width:17px;height:17px}.masthead nav a[href='#shortlist']{display:grid;grid-template-columns:auto auto;grid-template-rows:18px auto;gap:2px;justify-content:center}.masthead nav a[href='#shortlist'] .motif{grid-column:1/-1;justify-self:center}.masthead nav #saved-count{position:static;grid-column:2;grid-row:2;min-width:15px;line-height:16px;font-size:9px}.masthead nav a::after{left:7px;right:7px}}
+#cat-toggle[hidden]{display:none}

@@ -1,5 +1,5 @@
-import {universityTrackedCount} from './university-tracker.mjs?v=4';
-import {observeAccount} from './account.mjs?v=sync2';
+import {universityTrackedCount} from './university-tracker.mjs?v=5';
+import {observeAccount} from './account.mjs?v=sync3';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
 import {applicationTasks,evidence,englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=atelier1';
@@ -230,7 +230,7 @@ function render(){
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   let result='';
-  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Use Track beside a college to plan deadlines and keep notes.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button></div>`;
+  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Track a college or university to plan dates and keep notes.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button>${current==='shortlist'&&!saved.size?'<a class="empty-universities" href="#universities">Browse universities</a>':''}</div>`;
   else if(current==='shortlist') {
     const completed=matches.filter(c=>['Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined'].includes(applications[c.id]?.stage)).length;
     const now=new Date();
@@ -543,6 +543,7 @@ for(const button of controls)button.onclick=()=>{
   }
 };
 $('apply-filters').onclick=()=>{
+ if(!$('profile-panel').hidden){if(!personal.reportValidity())return;personal.requestSubmit()}
  for(const control of controls){control.setAttribute('aria-expanded','false');$(control.getAttribute('aria-controls')).hidden=true}
  $('directory-title').focus({preventScroll:true});$('directory-title').scrollIntoView({block:'start'});
 };
@@ -607,7 +608,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=16');
+  const {openChat}=await import('./booboo-chat.mjs?v=17');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

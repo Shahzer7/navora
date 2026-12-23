@@ -24,6 +24,7 @@ async function loadProfile(next){
  form.hidden=true;
  byId('account-email').textContent=next?.email||'';
  launch.textContent=next?'Account':'Sign in';
+ if(!next){const mark=document.createElement('img');mark.src='google-mark.svg';mark.alt='';mark.width=18;mark.height=18;launch.prepend(mark)}
  google.hidden=!!next;
  byId('login-copy').hidden=!!next;
  logout.hidden=!next;

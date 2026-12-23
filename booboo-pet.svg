@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Booboo, a black and white cat with golden eyes">
+<view id="face" viewBox="20 0 86 78"/>
+<style>.tail{transform-origin:88px 94px;animation:tail 2.8s ease-in-out infinite}.eyes{transform-origin:65px 43px;animation:blink 6s infinite}.paw{animation:step .8s ease-in-out infinite alternate}.back{animation-delay:-.8s}@keyframes tail{50%{transform:rotate(-12deg)}}@keyframes blink{0%,91%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.12)}}@keyframes step{to{transform:translateY(-2px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<ellipse cx="65" cy="120" rx="41" ry="4" fill="#434e60" opacity=".12"/>
+<path class="tail" d="M87 99c31 2 34-16 27-27-3-5-8-3-7 2 5 13-1 16-18 14" fill="#262b34" stroke="#262b34" stroke-width="3" stroke-linecap="round"/>
+<path d="M43 60c-12 13-17 35-9 51 5 9 47 9 54 1 8-13 2-39-12-50z" fill="#292e37" stroke="#20252d" stroke-width="2"/>
+<path d="M56 62c-12 17-15 32-10 47 8 6 18 5 24-1 4-16 1-32-6-46" fill="#fffdf6"/>
+<g class="paw back"><path d="M33 102c-9 14-4 18 7 18h9l-1-11" fill="#fffdf6" stroke="#292e37" stroke-width="2"/><path d="M38 114v5m5-5v5" stroke="#cbd0d5" stroke-width="1.3"/></g>
+<g class="paw"><path d="M68 101c-6 12-5 19 6 19h13c5-1 2-8-3-10" fill="#fffdf6" stroke="#292e37" stroke-width="2"/><path d="M75 114v5m6-5v5" stroke="#cbd0d5" stroke-width="1.3"/></g>
+<path d="M31 32 29 7q1-4 5-1l18 13q13-6 26 0L98 7q4-2 4 3l-4 26c11 33-9 44-34 44S18 65 31 32" fill="#292e37" stroke="#20252d" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="m34 14 2 19 12-10zM95 15 81 24l12 9z" fill="#cba6ac"/>
+<path d="M64 20c-5 9-3 17-10 27-5 7-15 8-16 14 8 15 43 17 52 0-1-8-17-6-20-17-4-9-2-16-6-24" fill="#fffdf6"/>
+<g class="eyes"><path d="M33 42q10-12 21 0-8 13-19 4zM74 42q11-12 21 0l-2 4q-12 8-19-4" fill="#b49a3c" stroke="#151c24" stroke-width="2"/><ellipse cx="45" cy="42" rx="2.5" ry="7" fill="#1b2527"/><ellipse cx="84" cy="42" rx="2.5" ry="7" fill="#1b2527"/><circle cx="47" cy="39" r="1.5" fill="#fff"/><circle cx="86" cy="39" r="1.5" fill="#fff"/></g>
+<path d="M59 56q5-3 10 0l-5 5z" fill="#cd969d"/><path d="M64 61v4m0-1q-5 6-10 1m10-1q5 6 10 1" fill="none" stroke="#745c61" stroke-width="1.4" stroke-linecap="round"/>
+<path d="m46 58-23-3m23 8-24 3m61-8 24-3m-24 8 24 3" fill="none" stroke="#bdc5cc" stroke-width="1.3" stroke-linecap="round"/>
+</svg>

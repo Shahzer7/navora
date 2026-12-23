@@ -1,4 +1,4 @@
-import {observeAccount} from './account.mjs?v=sync2';
+import {observeAccount} from './account.mjs?v=sync3';
 import {loadUniversities,deadlines,english,policy,extra,marks} from './universities.mjs?v=12';
 import {applicationStages,applicationRounds,applicationTasks,cleanApplications} from './catalog.mjs?v=atelier1';
 const key='navora-university-applications',container=document.getElementById('university-tracker');
@@ -23,10 +23,10 @@ function refreshButtons(){
 function draw(){
  refreshButtons();
  const visible=location.hash==='#shortlist';
- container.hidden=!visible;
+ container.hidden=!visible||(ready&&!Object.keys(plans).length&&!(current&&Object.keys(guest).length)&&!message);
  document.body.classList.toggle('tracker-mode',visible);
  document.body.classList.toggle('has-university-plans',Object.keys(plans).length>0);
- if(!visible)return;
+ if(container.hidden){container.replaceChildren();return}
  const active=document.activeElement;
  const draft=container.contains(active)&&active.dataset.uniTrack==='notes'?{id:active.dataset.uniId,text:active.value,start:active.selectionStart,end:active.selectionEnd}:null;
  container.replaceChildren();

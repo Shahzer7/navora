@@ -1,4 +1,4 @@
-import {universityTrackerAdvice} from './university-tracker.mjs?v=4';
+import {universityTrackerAdvice} from './university-tracker.mjs?v=5';
 import {answer} from './booboo.mjs?v=5';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
@@ -88,8 +88,13 @@ function bubble(text,question=false,urls=[]){
  log.append(p);
  return p;
 }
+function preparing(){const p=bubble('Preparing a reply…');p.className='reply-pending';p.setAttribute('role','status');return p}
+async function pauseForReply(text,version){
+ if(text.length<650)return version===generation;
+ const pending=preparing();await new Promise(resolve=>setTimeout(resolve,280));pending.remove();return version===generation;
+}
 async function advice(q,ctx,version){
- const pending=bubble('…');
+ const pending=preparing();
  try{
   pending.scrollIntoView({block:'nearest'});
   const instance=await prepare();
@@ -102,14 +107,17 @@ async function advice(q,ctx,version){
    if(version!==generation)return;
    const pane=log.parentElement;
    const follow=pane.scrollHeight-pane.scrollTop-pane.clientHeight<45;
+   pending.classList.remove('reply-pending');pending.removeAttribute('role');
    reply+=chunk;
    pending.textContent=reply.split(/[`{]|\b(?:review_focus|entryYear|trackedCount)\b/i)[0].replace(/^(?:sure|absolutely|of course|alright|great question)[!,.:\s]+/i,'')
     .replace(/^#{1,6}\s+|\*\*|__/gm,'').replace(/^\s*[*-]\s+/gm,'• ').trimStart();
    if(follow)pane.scrollTop=pane.scrollHeight;
   }
+  pending.classList.remove('reply-pending');pending.removeAttribute('role');
   if(!pending.textContent.trim())pending.textContent='Could you send the passage you’d like me to focus on?';
  }catch{
   if(version!==generation)return;
+  pending.classList.remove('reply-pending');pending.removeAttribute('role');
   pending.textContent='On-device AI is unavailable. Try asking for a college deadline, scholarship or essay prompt.';
   model?.destroy();model=null;loading=null;
  }
@@ -148,7 +156,7 @@ form.onsubmit=async e=>{
   const universityPlans=universityTrackerAdvice(q);
   const uni=universityPlans.length||/^(hi|hello|hey|thanks|what should i do next\??)$/i.test(q)?null:await universityReply(q,memory).catch(()=>null);
   if(version!==generation)return;
-  if(uni){memory.ids=[];bubble(uni.text,false,uni.urls);mine.scrollIntoView({block:'start'});return}
+  if(uni){if(!await pauseForReply(uni.text,version))return;memory.ids=[];bubble(uni.text,false,uni.urls);mine.scrollIntoView({block:'start'});return}
   const collegeCards=answer(q,ctx,memory);
   const cards=[...(universityPlans.length&&ctx.ready&&!ctx.saved.size?collegeCards.filter(c=>!c.text.startsWith('Choose Track on a college first')):collegeCards),...universityPlans];
 
@@ -156,14 +164,14 @@ form.onsubmit=async e=>{
   const writing=creative&&!cards.some(c=>c.urls.length);
   const useCoach=(!cards.length||writing)&&await available()&&! /\b(visa|immigration|sevis|deadline|admissions odds|cost|scholarship|financial aid)\b/i.test(q);
   if(version!==generation)return;
-  if(!useCoach)for(const c of cards)bubble(c.text,false,c.urls);
+  if(!useCoach){if(!await pauseForReply(cards.map(c=>c.text).join(''),version))return;for(const c of cards)bubble(c.text,false,c.urls)}
   mine.scrollIntoView({block:'start'});
   if(useCoach)await advice(q,{...ctx,major:memory.major||ctx.major},version);
   else if(!cards.length){
    const first=ctx.ready&&ctx.colleges.find(c=>ctx.saved.has(c.rank));
    bubble(first?'Want to start with '+first.college+'? We can check the deadline, work through documents or look at funding.':'What’s the sticking point right now? We can narrow your list, work on an essay or check a deadline together.');
   }
- }catch{bubble('I couldn’t check that information. Please try the directory or the college’s admissions page.')}
+ }catch{if(version===generation)bubble('I couldn’t check that information. Please try the directory or the college’s admissions page.')}
  finally{
   if(version===generation){
    $('history').disabled=false;send.disabled=false;if(dialog.open)input.focus({preventScroll:true});

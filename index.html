@@ -16,14 +16,14 @@
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=live2">
-  <script type="module" src="app.mjs?v=booboo16"></script>
+  <script type="module" src="app.mjs?v=booboo17"></script>
 <link rel="stylesheet" href="logos-0.css?v=clear2"><link rel="stylesheet" href="account.css?v=sync1">
 
-<link rel="modulepreload" href="booboo-chat.mjs?v=16">
+<link rel="modulepreload" href="booboo-chat.mjs?v=17">
 <link rel="modulepreload" href="booboo.mjs?v=5">
 <link rel="stylesheet" href="booboo.css?v=8">
 <script type="module" src="universities.mjs?v=12"></script>
-<link rel="stylesheet" href="neutral.css?v=2">
+<link rel="stylesheet" href="neutral.css?v=3">
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -35,7 +35,7 @@
       <a href="#funding">Funding</a><a href="#data">SAT &amp; aid</a>
       <a href="#shortlist">Tracker <span id="saved-count"></span></a>
     </nav>
-    <button id="account-launch" type="button" hidden>Sign in</button>
+    <button id="account-launch" type="button" hidden><img src="google-mark.svg" width="18" height="18" alt="">Sign in</button>
   </header>
   <main>
     <div id="school-types" role="group" aria-label="Directory">
@@ -112,8 +112,8 @@
 <label>SAT total<input type="number" name="sat" min="400" max="1600" step="10" placeholder="400–1600"></label>
 <label>GPA on a 4.0 scale<input type="number" name="gpa" min="0" max="4" step="0.01" placeholder="0–4.00"></label>
 <label>Annual aid needed ($)<input type="number" name="need" min="0" max="1000000" placeholder="e.g. 45000"></label>
-<p>English comparisons use explicit numeric minimums only. Check waivers and section requirements. Historical figures go back to 2019. Compare with enrolled students’ SAT middle 50% and mean reported GPA, and average aid for nonresident recipients. GPA scales vary. These figures cannot predict admission or awards.</p>
-<label class="strict"><input name="strict" type="checkbox"> Only show colleges with data meeting every entered benchmark (SAT ≥ 25th percentile, GPA ≥ average, average aid ≥ target, English scores ≥ minimums).</label>
+<p class="fit-note">Historical comparisons, not admission or aid predictions.</p><details class="fit-explanation"><summary>How comparisons work</summary><p>English comparisons use explicit numeric minimums only. Check waivers and section requirements. Historical figures go back to 2019. Compare with enrolled students’ SAT middle 50% and mean reported GPA, and average aid for nonresident recipients. GPA scales vary. These figures cannot predict admission or awards.</p><p>Strict matching requires every entered benchmark: SAT at or above the 25th percentile, GPA at or above the mean, aid average at or above your target, and English scores at or above explicit minimums.</p></details>
+<label class="strict"><input name="strict" type="checkbox"> Require every entered benchmark</label>
 <button type="submit">Compare</button><button type="reset">Clear profile</button>
 </form><p id="match-count" role="status"></p></div><button id="apply-filters" type="button">Show results</button></aside>
       <div class="results-column">
@@ -138,8 +138,8 @@ Two columns</button>
   <dialog id="account" aria-labelledby="account-title">
     <div class="dialog-top"><h2 id="account-title">Sign in to Navora</h2><button type="button" id="account-close" data-close>Close</button></div>
     <div class="account-body">
-      <p id="login-copy">New to Navora? Continuing with Google creates your account using your name and email.</p>
-      <button type="button" id="google-login">Continue with Google</button>
+      <p id="login-copy">Sign in or create an account with your Google name and email.</p>
+      <button type="button" id="google-login"><img src="google-mark.svg" width="20" height="20" alt="">Continue with Google</button>
       <p id="account-email"></p>
       <form id="student-profile" hidden>
         <label>Preferred name<input name="name" maxlength="60" autocomplete="given-name" required></label>
@@ -153,17 +153,17 @@ Two columns</button>
       <p role="status" id="account-status"></p>
       <button type="button" id="retry-profile" hidden>Try again</button>
       <button type="button" id="logout" hidden>Sign out</button>
-      <p class="account-note">Signed-in plans and notes sync through Firebase. Guest entries are separate and visible to anyone using this browser.</p>
+      <p class="account-note">Your account syncs plans and notes. Guest plans stay in this browser. <a href="privacy.html">Privacy</a></p>
     </div>
   </dialog>
   <dialog id="college-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span id="dialog-rank"></span><button id="close-dialog" type="button" aria-label="Close college details">Close</button></div><div id="college-content"></div></dialog>
   <p id="storage-notice" class="storage-notice" role="status" hidden></p>
   <noscript><p class="no-script">This directory uses JavaScript for filters. <a href="directory.html">Read all 200 colleges, deadlines and funding details</a> to read the underlying information.</p></noscript>
   <button id="ask-booboo" type="button" aria-haspopup="dialog" aria-controls="booboo" hidden>
-    <img class="boo-cat" src="booboo-cat.svg?v=2" width="34" height="34" alt="">Ask Booboo
+    <img class="boo-cat" src="booboo-pet.svg#face" width="34" height="34" alt="">Ask Booboo
   </button>
   <dialog id="booboo" aria-labelledby="booboo-title">
-    <header><img class="boo-cat" src="booboo-cat.svg?v=2" width="34" height="34" alt=""><h2 id="booboo-title">Booboo</h2><button type="button" id="booboo-history" aria-expanded="false">History</button><button type="button" aria-label="Close Booboo" id="booboo-close">×</button></header>
+    <header><img class="boo-cat" src="booboo-pet.svg#face" width="34" height="34" alt=""><h2 id="booboo-title">Booboo</h2><button type="button" id="booboo-history" aria-expanded="false">History</button><button type="button" aria-label="Close Booboo" id="booboo-close">×</button></header>
     <section>
       <div id="booboo-threads" hidden></div><p id="booboo-greeting"></p>
       <div id="booboo-starters"><button>What should I do next?</button><button>Find colleges for my major</button><button>Pomona scholarships</button><button>Help with my essay</button></div>
@@ -175,4 +175,5 @@ Two columns</button>
       <small>Chat stays in this tab. Check dates with each college.</small>
     </form>
   </dialog>
+<button id="booboo-pet" type="button" hidden aria-label="Chat with Booboo"><img src="booboo-pet.svg" width="76" height="76" alt="" draggable="false"></button><button id="cat-toggle" type="button" hidden aria-pressed="true">Hide cat</button><script type="module" src="cat.mjs?v=1"></script>
 </body></html>

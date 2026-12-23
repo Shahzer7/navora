@@ -37,6 +37,8 @@ jobs:
         run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node browser-check.cjs
       - name: Check university tracker isolation and recovery
         run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node university-tracker-check.cjs
+      - name: Check companion, forms and reply presentation
+        run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node polish-browser-check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
