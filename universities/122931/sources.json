@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://www.scu.edu/academics/undergraduate-programs/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Science and Engineering",
+      "Computer Engineering",
+      "Electrical Engineering",
+      "Data Science",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Mechanical Engineering",
+      "Psychology",
+      "Political Science",
+      "English",
+      "Communication"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selections from Santa Clara's official undergraduate programs page."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.scu.edu/academics/undergraduate-programs/"
+    ],
     [
       "University",
       "https://www.scu.edu/"

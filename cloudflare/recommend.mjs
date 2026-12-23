@@ -21,6 +21,15 @@ export function needPolicy(r){
 const stateCode=value=>Object.keys(states).find(code=>norm(code)===norm(value||'')||norm(states[code])===norm(value||''));
 const roundColumns={'EA':['EA I','EA II'],'EA I':['EA I'],'EA II':['EA II'],'ED':['ED I','ED II'],'ED I':['ED I'],'ED II':['ED II'],'RD':['RD','RD / rolling'],'REA':['REA']};
 const recordedRound=value=>typeof value==='string'&&value.trim()&&!/—|not listed|not verified|unverified/i.test(value);
+function profileFrom(messages){
+ const text=messages.filter(m=>m.role==='user').map(m=>m.content||'').join(' ');
+ const sat=text.match(/\bSAT\s*(?:score|is|of|:)?\s*(\d{3,4})\b/i)?.[1];
+ const gpa=text.match(/\bGPA\s*(?:of|is|=|:)?\s*(\d(?:\.\d{1,2})?)\b/i)?.[1];
+ const budget=text.match(/(?:budget|pay|afford|contribute|family contribution)[^$\d]{0,35}\$\s?([\d,]{3,7})\s*(?:per year|annually|\/year)?/i)?.[1];
+ const year=text.match(/\b(?:enter|starting|admission|apply|enroll)[^\d]{0,20}(20\d{2})\b/i)?.[1];
+ const international=/\binternational student|outside the (?:US|USA)|from [A-Z][a-z]+,? (?:applicant|student)/i.test(text);
+ return {sat:sat?Number(sat):null,gpa:gpa?Number(gpa):null,annual_budget:budget?Number(budget.replace(/,/g,'')):null,entry_year:year?Number(year):null,international};
+}
 export function discover(messages){
  const users=messages.filter(m=>m.role==='user'),latest=users.at(-1)?.content||'';
  if(/(?:review|revise|edit|feedback|suggest).{0,35}(?:essay|draft|paragraph)|(?:essay|draft).{0,30}(?:review|reflection|rewrite)|which.{0,20}sentence/i.test(latest))return null;
@@ -56,7 +65,8 @@ export function discover(messages){
  const prior=/which of (?:those|these)|which of them/i.test(latest)?namedRecords([...messages].reverse().find(m=>m.role==='assistant')?.content||'').map(r=>r.name):null;
  const explicit=namedRecords(latest).filter(r=>!excluded.includes(r.name)).map(r=>r.name);
  const scope=prior|| (explicit.length?explicit:null);
- const criteria={major:major||null,round,states:locationStates,unrecognized_location:unknownLocation,institution_control:control,need_based_aid_requested:needBased,aid_sensitive:aidSensitive,university_only:universityOnly,liberal_arts_only:lacOnly,excluded,explicit_choices:explicit,prior_suggestions_only:prior};
+ const profile=profileFrom(messages);
+ const criteria={major:major||null,round,states:locationStates,unrecognized_location:unknownLocation,institution_control:control,need_based_aid_requested:needBased,aid_sensitive:aidSensitive,university_only:universityOnly,liberal_arts_only:lacOnly,excluded,explicit_choices:explicit,prior_suggestions_only:prior,profile};
  const result={criteria,candidates:[],status:'no_recorded_match',scope:'Search of transcribed directory records, not every US institution. Missing data is not evidence a program is absent.',limits:'No award, net price, admission odds or personal eligibility has been established. Other constraints are not matched unless shown explicitly in criteria.'};
  if(unknownLocation){result.status='location_not_identified';return result}
  if(!major){result.status='major_not_identified';return result}
@@ -92,5 +102,7 @@ export function discoveryReply(search){
   const dates=round?' Recorded '+round+': '+roundColumns[round].filter(k=>recordedRound(r.dates[k])).map(k=>k+' '+r.dates[k]).join('; ')+(r.cycle?' (target '+r.cycle+')':'')+'.':'';
   return r.name+' — '+program+' appears in its transcribed program list.'+(r.programs.checked?' Program source checked '+r.programs.checked+'.':'')+dates+(r.location?' Location: '+r.location.city+', '+r.location.state+'.':'')+' Funding record: '+(r.funding?.summary||'Unverified')+(r.funding?.summary?.endsWith('.')?'':'.');
  });
- return {text:blocks.join('\n\n')+'\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested. Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.'};
+ const p=search.criteria.profile||{};
+ const noted=[p.sat&&`SAT ${p.sat}`,p.gpa&&`GPA ${p.gpa}`,p.annual_budget&&`annual budget $${p.annual_budget.toLocaleString()}`,p.entry_year&&`entry year ${p.entry_year}`,p.international&&'international applicant'].filter(Boolean);
+ return {text:blocks.join('\n\n')+'\n\nThese are directory leads, not admission predictions. Matched against recorded program, round, state and institution-type constraints where requested.'+(noted.length?' Student context noted: '+noted.join(', ')+'. It is context for your planning, not an admission predictor.':'')+' Individual awards, net costs, eligibility and current-cycle availability remain unverified. Unmentioned preferences were not assumed.'};
 }

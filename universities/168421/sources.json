@@ -7,9 +7,33 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "Competitive academic merit awards are available. Check the separate IB diploma scholarship criteria.",
+  "programs": {
+    "source": "https://www.wpi.edu/academics/undergraduate",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Data Science",
+      "Electrical and Computer Engineering",
+      "Mechanical Engineering",
+      "Robotics Engineering",
+      "Biomedical Engineering",
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Aerospace Engineering",
+      "Mathematical Sciences",
+      "Physics",
+      "Economics"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate degree areas named by WPI's official academics page; catalog should be checked for the complete list."
+  },
   "averageAid": "2023–2024 CDS H6 · $22,876 average institutional aid across 339 aided nonresident undergraduates.",
   "english": "Recommended • TOEFL 4.5 (legacy 90 with 20 per section), IELTS 7 with no band below 6.5, or DET 125.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.wpi.edu/academics/undergraduate"
+    ],
     [
       "University",
       "https://www.wpi.edu/"

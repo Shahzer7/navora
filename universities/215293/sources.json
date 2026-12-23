@@ -7,9 +7,34 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://www.academics.pitt.edu/programs",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Data Science",
+      "Information Science",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Mechanical Engineering",
+      "Psychology",
+      "Political Science",
+      "English"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate program titles from Pitt's official academic programs directory."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.academics.pitt.edu/programs"
+    ],
     [
       "University",
       "https://www.pitt.edu/"

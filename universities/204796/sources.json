@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://undergrad.osu.edu/majors-and-academics/majors",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Data Analytics",
+      "Electrical and Computer Engineering",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Mechanical Engineering",
+      "Psychology",
+      "Political Science",
+      "English",
+      "History",
+      "Neuroscience"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected major titles from Ohio State's official undergraduate majors directory."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://undergrad.osu.edu/majors-and-academics/majors"
+    ],
     [
       "University",
       "https://www.osu.edu/"

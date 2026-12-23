@@ -7,9 +7,31 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://catalog.caltech.edu/current/areas-of-study-and-research/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Applied Physics",
+      "Applied and Computational Mathematics",
+      "Computer Science",
+      "Electrical Engineering",
+      "Engineering and Applied Science",
+      "Materials Science",
+      "Mechanical Engineering",
+      "Physics",
+      "Chemistry",
+      "Biology"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Caltech catalog area-of-study selections; options and degree requirements can differ by year."
+  },
   "averageAid": null,
   "english": "DET, IELTS or TOEFL unless English is your native language or the primary teaching language at secondary school.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://catalog.caltech.edu/current/areas-of-study-and-research/"
+    ],
     [
       "University",
       "https://www.caltech.edu/"

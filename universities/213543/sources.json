@@ -7,9 +7,34 @@
   "timing": null,
   "internationalAdmission": "Fall 2025 · 4.21% (176 of 4,182, international address at application)",
   "funding": "International aid is limited. Merit consideration is automatic, with awards ranging from $5,000 to full tuition.",
+  "programs": {
+    "source": "https://catalog.lehigh.edu/programsandmajors/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Data Science",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Psychology",
+      "Political Science",
+      "English"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate majors from Lehigh's official catalog; graduate majors were excluded."
+  },
   "averageAid": null,
   "english": "TOEFL and IELTS are preferred. If unavailable, Lehigh considers the TOEFL iBT Home Edition and Duolingo.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://catalog.lehigh.edu/programsandmajors/"
+    ],
     [
       "University",
       "https://www.lehigh.edu/"

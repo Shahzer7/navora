@@ -38,3 +38,6 @@ Filter panel uses lavender/blush backlighting, translucent borders, inset highli
 
 ## Stronger glass and phone layout
 More defined inner/outer glass edges, lavender/blush backlighting, 18px blur and increased saturation on filters. Grouped fields use full-width dropdowns, 16px input text and a full-width reset button on phones. Small-screen navigation uses four equal columns. Decorative orbits shrink below 350px to remain within the page. Motion uses short eased transitions with reduced-motion fallbacks.
+# Reference synthesis
+
+Navora uses the linked design repositories as a small, coherent vocabulary rather than importing every library at once: Taste/Impeccable for editorial hierarchy and restraint; UI UX Pro Max and Awesome Design MD for accessible states and responsive spacing; React Bits/Magic UI for restrained motion; shadcn-style controls for predictable focus and keyboard behavior; Tailark/Website Designs for responsive composition; and Design Resources for Developers for asset/licensing hygiene. The implementation stays dependency-free so the directory remains fast on GitHub Pages. Every visual effect has a reduced-motion/transparency fallback, and the filter panel is the primary glass surface instead of making the whole page noisy.

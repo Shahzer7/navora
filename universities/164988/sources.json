@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "International first-year applicants can compete for merit scholarships based on academic achievement.",
+  "programs": {
+    "source": "https://www.bu.edu/academics/degree-programs/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Engineering",
+      "Computer Science",
+      "Computer Science and Economics",
+      "Data Science",
+      "Electrical Engineering",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Biomedical Engineering",
+      "Mechanical Engineering",
+      "Psychology",
+      "International Relations",
+      "Neuroscience"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate degree titles from Boston University's official degree-program directory; graduate and degree-completion entries were excluded."
+  },
   "averageAid": null,
   "english": "IELTS 7 meets the English requirement. Competitive results include TOEFL 5 (legacy 90–100 with 20 per section) or DET 125–135.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.bu.edu/academics/degree-programs/"
+    ],
     [
       "University",
       "https://www.bu.edu/"

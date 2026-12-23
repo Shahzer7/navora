@@ -7,9 +7,36 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://catalogue.uci.edu/undergraduatedegrees/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Science and Engineering",
+      "Computer Engineering",
+      "Data Science",
+      "Software Engineering",
+      "Informatics",
+      "Mathematics",
+      "Economics",
+      "Biology",
+      "Chemistry",
+      "Physics",
+      "Mechanical Engineering",
+      "Psychology",
+      "Political Science",
+      "English"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selections from the UCI official undergraduate degrees catalog; school-specific requirements still apply."
+  },
   "averageAid": null,
   "english": "UC baseline for applicants with non-English schooling and under three years of English instruction. TOEFL 4.5 (previous scale 80), IELTS 6.5 or Duolingo 115. Other routes exist. Check campus expectations.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://catalogue.uci.edu/undergraduatedegrees/"
+    ],
     [
       "University",
       "https://www.uci.edu/"

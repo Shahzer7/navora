@@ -7,9 +7,35 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://www.washington.edu/students/gencat/degree_programs.html",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Electrical Engineering",
+      "Informatics",
+      "Data Science",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Mechanical Engineering",
+      "Psychology",
+      "Political Science",
+      "English"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected degree titles from the University of Washington's official degree-program catalog."
+  },
   "averageAid": null,
   "english": null,
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.washington.edu/students/gencat/degree_programs.html"
+    ],
     [
       "University",
       "https://www.washington.edu/"

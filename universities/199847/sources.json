@@ -7,9 +7,36 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": "International applicants can compete for merit awards. Prepare documentation of your financial support.",
+  "programs": {
+    "source": "https://admissions.wfu.edu/academics/majors-minors/",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Economics",
+      "English",
+      "History",
+      "Mathematics",
+      "Physics",
+      "Psychology",
+      "Chemistry",
+      "Neuroscience",
+      "Biology",
+      "Finance",
+      "Statistics",
+      "Political Science",
+      "Sociology",
+      "Spanish"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selections from Wake Forest's official undergraduate majors and minors page; only major-level titles are used."
+  },
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://admissions.wfu.edu/academics/majors-minors/"
+    ],
     [
       "University",
       "https://www.wfu.edu/"

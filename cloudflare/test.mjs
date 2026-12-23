@@ -173,3 +173,7 @@ assert.equal(discover([{role:'user',content:'Recommend Northwestern University f
 assert.equal(discover([{role:'user',content:'Recommend private universities in Texas for Mechanical Engineering and international need-based aid.'}]).candidates[0]?.name,'Rice University');
 assert.equal(discover([{role:'user',content:'Recommend universities in Illinois for Computer Science and international need-based aid.'}]).candidates[0]?.name,'Northwestern University');
 assert.ok(catalogs['227757'].majors.includes('Chemical Engineering'));assert.ok(!catalogs['227757'].majors.includes('Chemical and Biomolecular Engineering'),'Rice department name is not substituted for its bachelor major title');
+const profileMatch=discover([{role:'user',content:'Recommend public universities in California for computer science. I have SAT 1420, GPA 3.8, and an annual budget of $12,000 as an international student entering 2027.'}]);
+assert.deepEqual(profileMatch.criteria.profile,{sat:1420,gpa:3.8,annual_budget:12000,entry_year:2027,international:true});
+assert.match(discoveryReply(profileMatch).text,/Student context noted: SAT 1420, GPA 3.8, annual budget \$12,000, entry year 2027, international applicant/);
+assert.doesNotMatch(discoveryReply(profileMatch).text,/safety|likely|competitive odds/i,'Profile context must not become an admission prediction');

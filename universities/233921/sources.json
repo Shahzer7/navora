@@ -7,9 +7,36 @@
   "timing": null,
   "internationalAdmission": null,
   "funding": null,
+  "programs": {
+    "source": "https://www.vt.edu/academics/majors.html",
+    "checked": "2026-12-23",
+    "majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Computational and Systems Neuroscience",
+      "Data Analytics",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Economics",
+      "Mathematics",
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Psychology",
+      "Political Science",
+      "English"
+    ],
+    "coverage": "Verified selections, not a complete catalog. Unlisted programs remain unverified.",
+    "note": "Selected undergraduate major titles from Virginia Tech's official majors page."
+  },
   "averageAid": null,
   "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
   "sources": [
+    [
+      "Undergraduate program selections",
+      "https://www.vt.edu/academics/majors.html"
+    ],
     [
       "University",
       "https://www.vt.edu/"
