@@ -1,0 +1,8 @@
+# Local credentials must never become public Pages assets.
+.env
+.env.*
+.dev.vars*
+*.key
+*.pem
+*-firebase-adminsdk-*.json
+.DS_Store

@@ -3,6 +3,7 @@ const byId=id=>document.getElementById(id);
 const launch=byId('account-launch'), dialog=byId('account'), form=byId('student-profile');
 const message=byId('account-status'), google=byId('google-login'), logout=byId('logout');
 let service,user;
+export async function getChatToken(){return user?.emailVerified?user.getIdToken():null}
 const observers=new Set();
 export function observeAccount(callback){
  observers.add(callback);

@@ -1,5 +1,5 @@
-import {universityTrackedCount} from './university-tracker.mjs?v=5';
-import {observeAccount} from './account.mjs?v=sync3';
+import {universityTrackedCount} from './university-tracker.mjs?v=6';
+import {observeAccount} from './account.mjs?v=sync4';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
 import {applicationTasks,evidence,englishTests, offered, selectColleges, validateCatalog, fundingGap, aidMismatch, cleanApplications, applicationStages, applicationRounds} from './catalog.mjs?v=atelier1';
@@ -613,7 +613,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=18');
+  const {openChat}=await import('./booboo-chat.mjs?v=19');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

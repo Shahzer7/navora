@@ -1,4 +1,4 @@
-import {observeAccount} from './account.mjs?v=sync3';
+import {observeAccount} from './account.mjs?v=sync4';
 import {loadUniversities,deadlines,english,policy,extra,marks} from './universities.mjs?v=12';
 import {applicationStages,applicationRounds,applicationTasks,cleanApplications} from './catalog.mjs?v=atelier1';
 const key='navora-university-applications',container=document.getElementById('university-tracker');

@@ -1,0 +1,14 @@
+{
+  "name": "navora-booboo",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-23",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {"enabled": false},
+  "ai": {"binding": "AI"},
+  "vars": {"ENABLED": "true"},
+  "ratelimits": [
+    {"name": "USER_LIMIT", "namespace_id": "807121", "simple": {"limit": 6, "period": 60}},
+    {"name": "SITE_LIMIT", "namespace_id": "807122", "simple": {"limit": 20, "period": 60}}
+  ]
+}

@@ -1,0 +1,52 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const {spawn}=require('node:child_process');
+const server=spawn('python3',['-m','http.server','8768','--bind','127.0.0.1'],{stdio:'ignore'});
+(async()=>{
+ let browser;
+ try{
+  browser=await chromium.launch();
+  const page=await browser.newPage({viewport:{width:390,height:844}});
+  const errors=[];page.on('pageerror',error=>errors.push(error.message));
+  const target='https://navora-booboo.test.workers.dev/chat';
+  await page.route('**/booboo-cloud-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:`export const endpoint=${JSON.stringify(target)}`}));
+  await page.route('**/firebase-config.mjs*',r=>r.fulfill({contentType:'text/javascript',body:'export const firebaseConfig={};'}));
+  await page.route('**/firebase-account.mjs*',r=>r.fulfill({contentType:'text/javascript',body:`export function connect(){let notify;return {
+   observe(fn){notify=fn;fn(null)},
+   login(){notify({uid:'mock-student',emailVerified:true,email:'private@example.invalid',displayName:'Private name',getIdToken:async()=>'test-only-id-token'})},
+   logout(){notify(null)},async read(){return {name:'Private name',major:'Physics',year:'2027'}},
+   watch(user,fn){fn({},false);return ()=>{}},async save(){}
+  }}`}));
+  let status=200,calls=0,payload,hold=false,finish;
+  await page.route(target,async r=>{
+   calls++;assert.equal(r.request().headers().authorization,'Bearer test-only-id-token');
+   payload=r.request().postDataJSON();
+   assert.doesNotMatch(JSON.stringify(payload),/private@example|Private name|Physics|2027|test-only-id-token/);
+   if(hold)await new Promise(resolve=>finish=resolve);
+   await r.fulfill({status,contentType:'application/json',body:JSON.stringify(status===200?{text:'Keep the radio detail. <script>window.unsafe=true</script>'}:{error:'Internal secret must never appear'})}).catch(()=>{});
+  });
+  await page.goto('http://127.0.0.1:8768/');await page.locator('.college-card').first().waitFor();
+  await page.click('#ask-booboo');await page.locator('#booboo[open]').waitFor();assert.ok(await page.locator('#booboo-cloud-label').isVisible());
+  assert.equal(await page.isChecked('#booboo-cloud'),false);
+  const ask=async text=>{await page.fill('#booboo textarea',text);await page.press('#booboo textarea','Enter')};
+  await page.check('#booboo-cloud');await ask('I am stuck on my essay.');
+  await page.getByText('Sign in with Google to use cloud AI.').waitFor();assert.equal(calls,0);
+  await page.click('#booboo-close');await page.click('#account-launch');await page.click('#google-login');await page.locator('#student-profile').waitFor();await page.click('#account-close');
+  await page.click('#ask-booboo');assert.equal(await page.isChecked('#booboo-cloud'),false,'Identity changes clear cloud consent');
+  await page.check('#booboo-cloud');await ask('I repaired a radio. How should I start?');
+  await page.getByText(/Keep the radio detail/).waitFor();assert.equal(calls,1);assert.equal(payload.consent,true);
+  assert.equal(await page.evaluate(()=>window.unsafe),undefined,'Model text cannot execute markup');
+  await ask('What about the ending?');await page.waitForFunction(()=>!document.querySelector('#booboo-form button').disabled);
+  assert.equal(payload.messages.length,3);assert.match(payload.messages[0].content,/repaired a radio/);assert.equal(payload.messages[1].role,'assistant');
+  status=429;await ask('One more question');await page.getByText(/Booboo is busy/).waitFor();
+  assert.doesNotMatch(await page.innerText('#booboo-log'),/Internal secret/);
+  status=503;await ask('Can you help now?');await page.getByText(/free allowance is used up/).waitFor();
+  assert.ok(await page.locator('#booboo').evaluate(e=>e.scrollWidth<=e.clientWidth));
+  await page.setViewportSize({width:1440,height:900});assert.ok(await page.locator('#booboo').evaluate(e=>e.scrollWidth<=e.clientWidth));
+  status=200;hold=true;await ask('A pending question');await page.waitForFunction(()=>!!document.querySelector('.reply-pending'));
+  await page.click('#booboo-close');await page.click('#account-launch');await page.click('#logout');
+  assert.equal(await page.innerText('#booboo-log'),'');assert.equal(await page.isChecked('#booboo-cloud'),false);finish?.();
+  assert.deepEqual(errors,[]);
+  console.log('Passed cloud chat opt-in, sign-in, isolated payload, conversation continuity, safe text, quota errors, desktop/mobile bounds and cancellation on identity change. Network/model mocked; no live capacity claim.');
+ }finally{await browser?.close();server.kill()}
+})().catch(error=>{console.error(error);process.exitCode=1});

@@ -1,10 +1,17 @@
-import {universityTrackerAdvice} from './university-tracker.mjs?v=5';
+import {universityTrackerAdvice} from './university-tracker.mjs?v=6';
 import {answer} from './booboo.mjs?v=5';
+import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=1';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
 import {universityReply} from './universities.mjs?v=12';
 const send=form.querySelector('button');
-let context,memory={},generation=0,model,loading;
+let context,memory={},generation=0,model,loading,cloudRequest;
+const cloud=$('cloud');
+$('cloud-label').hidden=!cloudEnabled;
+cloud.onchange=()=>{
+ if(!cloud.checked)cloudRequest?.abort();
+ $('privacy').textContent=cloud.checked?'Recent chat is sent to Cloudflare. AI can be wrong; check official sources.':'Chat stays in this tab. Check dates with each college.';
+};
 function prepare(){
  if(!loading){
   const version=generation;
@@ -55,6 +62,7 @@ function welcome(){
 }
 function reset(){
  generation++;
+ cloudRequest?.abort();cloud.checked=false;cloud.onchange();
  model?.destroy();model=null;loading=null;
  memory={};log.replaceChildren();form.reset();$('history').disabled=false;send.disabled=false;
  $('starters').hidden=false;
@@ -63,6 +71,7 @@ function reset(){
 document.addEventListener('navora-identity',()=>{threads.length=0;panel.replaceChildren();toggleHistory(false);reset();dialog.close()});
 
 $('close').onclick=()=>dialog.close();
+dialog.addEventListener('close',()=>cloudRequest?.abort());
 $('starters').onclick=e=>{
  if(e.target.matches('button')){input.value=e.target.textContent;form.requestSubmit()}
 };
@@ -131,6 +140,26 @@ form.onsubmit=async e=>{
  const mine=bubble(q,true);
  try{
   const ctx=context();
+  if(cloudEnabled&&cloud.checked){
+   const pending=preparing(),controller=new AbortController();cloudRequest=controller;
+   const timeout=setTimeout(()=>controller.abort(),40000);
+   try{
+    // Only explicitly opted-in conversation text, never profile/tracker/notes.
+    const history=[...log.children].filter(p=>p!==pending).map(p=>({role:p.classList.contains('question')?'user':'assistant',content:p.textContent.slice(0,8000)}));
+    // Directory answers can have several bubbles; coalesce them into one turn.
+    const turns=[];for(const m of history){const last=turns.at(-1);if(last?.role===m.role)last.content=(last.content+'\n'+m.content).slice(-8000);else turns.push({...m})}
+    let messages=turns.slice(-7);while(messages[0]?.role!=='user')messages.shift();
+    while(messages.length>1&&messages.reduce((sum,m)=>sum+m.content.length,0)>12000)messages.splice(0,2);
+    const text=await cloudReply(messages,controller.signal);
+    if(version===generation)pending.textContent=text;
+   }catch(error){
+    if(version===generation)pending.textContent=controller.signal.aborted?'Cloud reply stopped. Send your message again when you’re ready.':error.message;
+   }finally{
+    clearTimeout(timeout);pending.classList.remove('reply-pending');pending.removeAttribute('role');
+    if(cloudRequest===controller)cloudRequest=null;
+   }
+   return;
+  }
   const request=/\b(review|check|critique|feedback|edit|read|proofread)\b/i.test(q)&&/\b(essay|draft|personal statement|supplement)\b/i.test(q);
   const long=q.split(/\s+/).length>=20;
   if(request&&!long&&!q.includes('\n')){
