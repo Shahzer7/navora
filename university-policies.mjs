@@ -727,8 +727,41 @@ export const policies={
     "english": "Common App lists these options for international applicants whose primary language is not English • Duolingo, IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
   },
   "127060": {
-    "sources": [],
-    "english": "Common App lists these options for international applicants whose primary language is not English • IELTS, TOEFL. Confirm minimum scores and waivers with admissions."
+    "sources": [
+      [
+        "International requirements and calendar",
+        "https://www.du.edu/admission-aid/undergraduate/international-applicants"
+      ],
+      [
+        "English proficiency",
+        "https://www.du.edu/admission-aid/undergraduate/international-applicants/english-proficiency-requirements"
+      ],
+      [
+        "International funding",
+        "https://www.du.edu/admission-aid/undergraduate/international-applicants/tuition"
+      ],
+      [
+        "CDS C1",
+        "https://www.du.edu/sites/default/files/2026-05/DU_Common_Data_Set_2025_2026_v2.pdf#page=8"
+      ],
+      [
+        "CDS H6",
+        "https://www.du.edu/sites/default/files/2026-05/DU_Common_Data_Set_2025_2026_v2.pdf#page=27"
+      ]
+    ],
+    "english": "TOEFL iBT: 4 overall and each section for tests on/after Jan 21, 2026; earlier tests 80 overall/18 each section. IELTS 6.5, each band at least 5.5. DET 115 overall; Literacy/Comprehension at least 105 and Conversation/Production at least 115. Single-test scores only, valid two years. Possible exemptions: final three school years in English, SAT EBRW 600, ACT English 25 or qualifying transfer coursework; exemptions are not guaranteed.",
+    "dates": [
+      "Nov 1",
+      "Jan 15",
+      "Nov 1",
+      "",
+      "",
+      "Jan 15"
+    ],
+    "note": "International first-years must submit the application and supplemental documents by the round deadline. The international page does not specify the entry year; confirm before applying.",
+    "funding": "International applicants receive automatic merit scholarship consideration. DU does not offer need-based aid to international students. Music awards require an audition.",
+    "aid": "2025–2026 CDS H6 (estimated aid year): $51,838 average institutional aid across 160 aided nonresident undergraduates. Recipient average, not a promised award.",
+    "rate": "Fall 2025 · 62.79% (616 of 981, international address at application; CDS C1). This is an address-based cohort, not citizenship."
   },
   "214069": {
     "sources": [],
@@ -1191,5 +1224,146 @@ export const policies={
     ],
     "english": "TOEFL iBT 4.5 (legacy 79), IELTS 6.5, DET 110, PTE 60 or LanguageCert Academic 70. Review the listed waiver categories.",
     "funding": "First-year applicants receive automatic consideration for most merit awards. Selected scholarships require supplemental applications and have additional eligibility conditions."
+  },
+  "100751": {
+    "english": "TOEFL iBT 4.5 for tests on/after Jan 21, 2026 (earlier scale 79), IELTS 6.0, DET 110 or PTE 54. Alternatives include SAT EBRW 550, ACT English 22 and specified IB/A/AS English results. Some scores trigger first-year English support courses. Review the published exemption categories separately from admission minimums.",
+    "funding": "For 2027, automatic international freshman merit awards range from $6,000 to $28,000 yearly for qualifying single-date SAT/ACT scores and a 3.5+ GPA. Presidential Elite uses 4.0+ GPA and ACT 36 or SAT 1600, with tuition and additional benefits. Automatic awards use the undergraduate admission application; some competitive awards require additional steps. Check term-specific deadlines.",
+    "sources": [
+      [
+        "Undergraduate English policy",
+        "https://admissions.ua.edu/international/english-language-proficiency/"
+      ],
+      [
+        "2027 international freshman scholarships",
+        "https://afford.ua.edu/scholarships/oos-international-freshman/"
+      ],
+      [
+        "Scholarship application steps",
+        "https://afford.ua.edu/scholarships/how-to-apply-for-scholarships/"
+      ]
+    ]
+  },
+  "130943": {
+    "note": "International direct first-year priority deadline Jan 15; nursing Dec 1; Honors Nov 1; School of Music priority Dec 1. Decisions roll, with regular/Honors decisions by mid-March. Dates on the international page are undated; confirm your entry year.",
+    "english": "Direct-entry minimums: TOEFL iBT 4 for tests on/after Jan 21, 2026 (earlier scale 79), IELTS 6.5 or DET 110. Other routes include SAT English 550, ACT English 24 and specified school qualifications. Conditional English pathways have different thresholds; minimum scores do not guarantee direct entry.",
+    "funding": "International first-year scholarship consideration is automatic; published awards are $10,000–$15,000 per year, subject to availability. Distinguished Scholars awards may cover tuition and room/board, renewable with a 3.0 GPA. International students are not eligible for need-based aid.",
+    "sources": [
+      [
+        "International requirements and calendar",
+        "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/international-admissions/"
+      ],
+      [
+        "International funding",
+        "https://www.udel.edu/apply/undergraduate-admissions/financing-your-degree/international-students/"
+      ]
+    ]
+  },
+  "153658": {
+    "english": "TOEFL iBT new scale 4.0 overall/3.5 each section (legacy 80 overall/17 each), IELTS 6.5 overall/6.0 each or TOEFL Essentials 9. SAT Reading/Writing 540 and ACT English 21 are also listed routes. Lower subscores can require ESL coursework or placement evaluation. DET is not listed on this undergraduate page; confirm acceptance and any minimum directly. Citizenship, schooling and other qualification-based alternatives are listed.",
+    "sources": [
+      [
+        "Undergraduate English requirements",
+        "https://admissions.uiowa.edu/english-proficiency-requirements"
+      ],
+      [
+        "International first-year requirements",
+        "https://admissions.uiowa.edu/international-first-year-admission-requirements"
+      ]
+    ]
+  },
+  "155317": {
+    "english": "Full proficiency (no Applied English Center coursework): TOEFL each section at least 4.5 (legacy each at least 18), IELTS each band at least 6.5, or DET each individual subscore at least 120. Admission proficiency with possible AEC coursework has lower thresholds: TOEFL each at least 2.5, IELTS each at least 3.0 or DET each individual subscore at least 55. MyBest and IELTS One Skill Retake are not accepted. Other full-proficiency credentials and qualifying English-schooling exemptions are listed; scores must meet validity rules.",
+    "funding": "KU lists renewable GPA-based international freshman merit scholarships. Eligibility and renewal depend on GPA and full-time enrollment. The international scholarship page gives an undated May 1 deadline, while general admissions publishes cycle-specific dates; confirm the applicable deadline before relying on it.",
+    "sources": [
+      [
+        "Undergraduate English proficiency",
+        "https://world.ku.edu/english-proficiency"
+      ],
+      [
+        "English proficiency policy",
+        "https://services.ku.edu/TDClient/818/Portal/KB/Article/21154/English-Proficiency-for-International-Undergraduate-Admission"
+      ],
+      [
+        "International scholarships",
+        "https://world.ku.edu/scholarships"
+      ],
+      [
+        "Current scholarship calendar",
+        "https://admissions.ku.edu/afford/scholarships"
+      ]
+    ]
+  },
+  "181464": {
+    "dates": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "May 1, 2027"
+    ],
+    "note": "Fall 2027 international priority Nov 1; final May 1. Full English proficiency due July 15 for fall. The priority date is not labeled Early Action. Required: secondary transcript, diploma/certificate and English scores. I-20 documentation includes financial support, bank statement, passport page and international address form.",
+    "english": "General full admission: TOEFL 4 overall/4 each section (legacy 79 overall/18 each), IELTS 6.5 overall/6.0 each or DET 110 overall/105 each. Architecture and Education/Human Sciences list DET 120; Engineering and Journalism have additional score requirements. Waivers include US high-school graduation or 30 transferable US college credits. Conditional Intensive English admission is available.",
+    "funding": "Global Laureate Scholarship: $15,000 per academic year toward international tuition, up to four years; amount assumes 15 credits per semester and is prorated below that. All international admits are reviewed. Fall applicants must be admitted and pay the enrollment deposit by May 1. Renewal requires a 3.0 cumulative GPA and 24 academic-year credits.",
+    "sources": [
+      [
+        "International requirements and dates",
+        "https://admissions.unl.edu/apply/admission-requirements/international/"
+      ],
+      [
+        "Global Laureate Scholarship",
+        "https://admissions.unl.edu/cost/scholarships/global-laureate-scholarship/"
+      ]
+    ]
+  },
+  "207971": {
+    "english": "Published minimums: TOEFL iBT/Home Edition 3.5 (legacy 61), IELTS 5.5, PTE Academic 48 with no subscore below 44. DET is accepted on the international applicant checklist, but this proficiency page gives no DET minimum; confirm with admissions. Alternatives include specified English programs, US high-school graduation or 30 US college credits. A medium-of-instruction letter alone is not accepted.",
+    "funding": "International undergraduate merit scholarships are considered at admission without a separate application and last up to eight semesters. The FAQ lists $4,000–$15,000, but its cost example is dated 2024–2025; confirm the current award range. CSS Profile is not accepted.",
+    "sources": [
+      [
+        "English proficiency",
+        "https://utulsa.edu/admissions/apply/international-students/evidence-of-english-proficiency/"
+      ],
+      [
+        "International application checklist",
+        "https://utulsa.edu/admissions/apply/international-students/"
+      ],
+      [
+        "International scholarships and FAQ",
+        "https://utulsa.edu/admissions/apply/international-students/faq-international-admission/"
+      ]
+    ]
+  },
+  "231174": {
+    "dates": [
+      "Nov 1, 2026",
+      "Jan 15, 2027",
+      "Nov 1, 2026",
+      "",
+      "",
+      "Jan 15, 2027"
+    ],
+    "note": "Fall 2027: ED I decision Nov 20, 2026; ED II Feb 4, 2027; EA typically late December; RD calendar says typically early March (introductory copy says late February). Completion dates: Nov 13 for early rounds and Jan 29 for ED II/RD. Confirm RD timing in your portal.",
+    "english": "Minimums: TOEFL iBT 4.5/6 or 80/120, IELTS 6.5, DET 110. SAT EBRW 550 or ACT English 22 are also listed routes. Send official results; TOEFL MyBest is not accepted. Ask admissions about waivers. TOEFL 80–89 (or 4.5 on the new scale) leads to first-semester ESOL enrollment.",
+    "funding": "International first-years are automatically considered for merit scholarships up to $30,000 annually. Presidential Scholarship renewal requires at least 12 credits per semester and a 3.0 cumulative GPA.",
+    "aid": "2024–2025 CDS H6 (final aid year selected in H1 of the posted 2025–2026 report): $39,655 average institutional aid across 119 aided nonresident undergraduates. Recipient average, not a promised award.",
+    "sources": [
+      [
+        "International requirements",
+        "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students"
+      ],
+      [
+        "Application calendar",
+        "https://www.uvm.edu/admissions/undergraduate/application-deadlines"
+      ],
+      [
+        "International merit scholarships",
+        "https://www.uvm.edu/studentfinancialservices/scholarships-prospective-out-state-resident-and-international-students"
+      ],
+      [
+        "CDS H6",
+        "https://www.uvm.edu/d10-files/documents/2026-06/CDS_2025-2026_C.pdf#page=27"
+      ]
+    ]
   }
 };

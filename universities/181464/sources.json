@@ -3,12 +3,12 @@
   "name": "University of Nebraska-Lincoln",
   "state": "NE",
   "mascot": null,
-  "application": "RD / rolling Rolling",
-  "timing": null,
+  "application": "RD / rolling May 1, 2027",
+  "timing": "Fall 2027 international priority Nov 1; final May 1. Full English proficiency due July 15 for fall. The priority date is not labeled Early Action. Required: secondary transcript, diploma/certificate and English scores. I-20 documentation includes financial support, bank statement, passport page and international address form.",
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "Global Laureate Scholarship: $15,000 per academic year toward international tuition, up to four years; amount assumes 15 credits per semester and is prorated below that. All international admits are reviewed. Fall applicants must be admitted and pay the enrollment deposit by May 1. Renewal requires a 3.0 cumulative GPA and 24 academic-year credits.",
   "averageAid": null,
-  "english": null,
+  "english": "General full admission: TOEFL 4 overall/4 each section (legacy 79 overall/18 each), IELTS 6.5 overall/6.0 each or DET 110 overall/105 each. Architecture and Education/Human Sciences list DET 120; Engineering and Journalism have additional score requirements. Waivers include US high-school graduation or 30 transferable US college credits. Conditional Intensive English admission is available.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?181464"
+    ],
+    [
+      "International requirements and dates",
+      "https://admissions.unl.edu/apply/admission-requirements/international/"
+    ],
+    [
+      "Global Laureate Scholarship",
+      "https://admissions.unl.edu/cost/scholarships/global-laureate-scholarship/"
     ],
     [
       "Common App",

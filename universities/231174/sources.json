@@ -3,12 +3,12 @@
   "name": "University of Vermont",
   "state": "VT",
   "mascot": null,
-  "application": "ED I 11/1/2026 · ED II 1/15/2027 · EA I 11/1/2026 · RD / rolling 01/15/2027",
-  "timing": null,
+  "application": "ED I Nov 1, 2026 · ED II Jan 15, 2027 · EA I Nov 1, 2026 · RD / rolling Jan 15, 2027",
+  "timing": "Fall 2027: ED I decision Nov 20, 2026; ED II Feb 4, 2027; EA typically late December; RD calendar says typically early March (introductory copy says late February). Completion dates: Nov 13 for early rounds and Jan 29 for ED II/RD. Confirm RD timing in your portal.",
   "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": null,
+  "funding": "International first-years are automatically considered for merit scholarships up to $30,000 annually. Presidential Scholarship renewal requires at least 12 credits per semester and a 3.0 cumulative GPA.",
+  "averageAid": "2024–2025 CDS H6 (final aid year selected in H1 of the posted 2025–2026 report): $39,655 average institutional aid across 119 aided nonresident undergraduates. Recipient average, not a promised award.",
+  "english": "Minimums: TOEFL iBT 4.5/6 or 80/120, IELTS 6.5, DET 110. SAT EBRW 550 or ACT English 22 are also listed routes. Send official results; TOEFL MyBest is not accepted. Ask admissions about waivers. TOEFL 80–89 (or 4.5 on the new scale) leads to first-semester ESOL enrollment.",
   "sources": [
     [
       "University",
@@ -17,6 +17,22 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?231174"
+    ],
+    [
+      "International requirements",
+      "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students"
+    ],
+    [
+      "Application calendar",
+      "https://www.uvm.edu/admissions/undergraduate/application-deadlines"
+    ],
+    [
+      "International merit scholarships",
+      "https://www.uvm.edu/studentfinancialservices/scholarships-prospective-out-state-resident-and-international-students"
+    ],
+    [
+      "CDS H6",
+      "https://www.uvm.edu/d10-files/documents/2026-06/CDS_2025-2026_C.pdf#page=27"
     ],
     [
       "Common App",

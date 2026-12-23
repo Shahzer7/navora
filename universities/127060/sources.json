@@ -3,12 +3,12 @@
   "name": "University of Denver",
   "state": "CO",
   "mascot": null,
-  "application": "ED I 11/01/2026 · ED II 1/15/2027 · EA I 11/1/2026 · RD / rolling 01/15/2027",
-  "timing": null,
-  "internationalAdmission": null,
-  "funding": null,
-  "averageAid": null,
-  "english": "Common App lists these options for international applicants whose primary language is not English • IELTS, TOEFL. Confirm minimum scores and waivers with admissions.",
+  "application": "ED I Nov 1 · ED II Jan 15 · EA I Nov 1 · RD / rolling Jan 15",
+  "timing": "International first-years must submit the application and supplemental documents by the round deadline. The international page does not specify the entry year; confirm before applying.",
+  "internationalAdmission": "Fall 2025 · 62.79% (616 of 981, international address at application; CDS C1). This is an address-based cohort, not citizenship.",
+  "funding": "International applicants receive automatic merit scholarship consideration. DU does not offer need-based aid to international students. Music awards require an audition.",
+  "averageAid": "2025–2026 CDS H6 (estimated aid year): $51,838 average institutional aid across 160 aided nonresident undergraduates. Recipient average, not a promised award.",
+  "english": "TOEFL iBT: 4 overall and each section for tests on/after Jan 21, 2026; earlier tests 80 overall/18 each section. IELTS 6.5, each band at least 5.5. DET 115 overall; Literacy/Comprehension at least 105 and Conversation/Production at least 115. Single-test scores only, valid two years. Possible exemptions: final three school years in English, SAT EBRW 600, ACT English 25 or qualifying transfer coursework; exemptions are not guaranteed.",
   "sources": [
     [
       "University",
@@ -17,6 +17,26 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?127060"
+    ],
+    [
+      "International requirements and calendar",
+      "https://www.du.edu/admission-aid/undergraduate/international-applicants"
+    ],
+    [
+      "English proficiency",
+      "https://www.du.edu/admission-aid/undergraduate/international-applicants/english-proficiency-requirements"
+    ],
+    [
+      "International funding",
+      "https://www.du.edu/admission-aid/undergraduate/international-applicants/tuition"
+    ],
+    [
+      "CDS C1",
+      "https://www.du.edu/sites/default/files/2026-05/DU_Common_Data_Set_2025_2026_v2.pdf#page=8"
+    ],
+    [
+      "CDS H6",
+      "https://www.du.edu/sites/default/files/2026-05/DU_Common_Data_Set_2025_2026_v2.pdf#page=27"
     ],
     [
       "Common App",

@@ -6,9 +6,9 @@
   "application": "RD / rolling Rolling",
   "timing": null,
   "internationalAdmission": null,
-  "funding": null,
+  "funding": "KU lists renewable GPA-based international freshman merit scholarships. Eligibility and renewal depend on GPA and full-time enrollment. The international scholarship page gives an undated May 1 deadline, while general admissions publishes cycle-specific dates; confirm the applicable deadline before relying on it.",
   "averageAid": null,
-  "english": null,
+  "english": "Full proficiency (no Applied English Center coursework): TOEFL each section at least 4.5 (legacy each at least 18), IELTS each band at least 6.5, or DET each individual subscore at least 120. Admission proficiency with possible AEC coursework has lower thresholds: TOEFL each at least 2.5, IELTS each at least 3.0 or DET each individual subscore at least 55. MyBest and IELTS One Skill Retake are not accepted. Other full-proficiency credentials and qualifying English-schooling exemptions are listed; scores must meet validity rules.",
   "sources": [
     [
       "University",
@@ -17,6 +17,22 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?155317"
+    ],
+    [
+      "Undergraduate English proficiency",
+      "https://world.ku.edu/english-proficiency"
+    ],
+    [
+      "English proficiency policy",
+      "https://services.ku.edu/TDClient/818/Portal/KB/Article/21154/English-Proficiency-for-International-Undergraduate-Admission"
+    ],
+    [
+      "International scholarships",
+      "https://world.ku.edu/scholarships"
+    ],
+    [
+      "Current scholarship calendar",
+      "https://admissions.ku.edu/afford/scholarships"
     ],
     [
       "Common App",

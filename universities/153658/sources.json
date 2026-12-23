@@ -8,7 +8,7 @@
   "internationalAdmission": null,
   "funding": null,
   "averageAid": null,
-  "english": null,
+  "english": "TOEFL iBT new scale 4.0 overall/3.5 each section (legacy 80 overall/17 each), IELTS 6.5 overall/6.0 each or TOEFL Essentials 9. SAT Reading/Writing 540 and ACT English 21 are also listed routes. Lower subscores can require ESL coursework or placement evaluation. DET is not listed on this undergraduate page; confirm acceptance and any minimum directly. Citizenship, schooling and other qualification-based alternatives are listed.",
   "sources": [
     [
       "University",
@@ -17,6 +17,14 @@
     [
       "College Scorecard",
       "https://collegescorecard.ed.gov/school/?153658"
+    ],
+    [
+      "Undergraduate English requirements",
+      "https://admissions.uiowa.edu/english-proficiency-requirements"
+    ],
+    [
+      "International first-year requirements",
+      "https://admissions.uiowa.edu/international-first-year-admission-requirements"
     ],
     [
       "Common App",
