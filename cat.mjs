@@ -14,7 +14,7 @@ const nudge=document.getElementById('booboo-nudge');
 const seenKey='navora-booboo-intro-seen';
 function dismissNudge(){nudge.hidden=true;try{sessionStorage.setItem(seenKey,'1')}catch{}}
 document.getElementById('booboo-nudge-dismiss').onclick=dismissNudge;
-for(const id of ['ask-booboo','perch-booboo','booboo-nudge-open'])document.getElementById(id).addEventListener('click',dismissNudge);
+for(const id of ['ask-booboo','perch-booboo','booboo-nudge-open','mentor-help'])document.getElementById(id).addEventListener('click',dismissNudge);
 setTimeout(()=>{
  try{if(sessionStorage.getItem(seenKey))return}catch{}
  if(scrollY>100||document.querySelector('dialog[open],input:focus,textarea:focus,select:focus')||document.getElementById('ask-booboo').hidden)return;

@@ -1,4 +1,4 @@
-import {policies} from './university-policies.mjs?v=8';
+import {policies} from './university-policies.mjs?v=9';
 const extra=u=>policies[u.UNITID]||{};
 const fields='01 Agriculture|03 Natural resources|04 Architecture|05 Area and gender studies|09 Communication|10 Communications technology|11 Computer science and information|12 Culinary and personal services|13 Education|14 Engineering|15 Engineering technologies|16 Languages|19 Family sciences|22 Legal studies|23 English|24 Liberal studies|25 Library science|26 Biology|27 Mathematics|29 Military technology|30 Interdisciplinary studies|31 Recreation and fitness|38 Philosophy and religion|39 Theology|40 Physical sciences|41 Science technologies|42 Psychology|43 Security and justice|44 Public services|45 Social sciences|46 Construction|47 Repair|48 Production|49 Transportation|50 Arts|51 Health|52 Business|54 History'.split('|');
 const aliases={'Massachusetts Institute of Technology':'mit','University of California-Los Angeles':'ucla','University of California-Berkeley':'uc berkeley','New York University':'nyu','California Institute of Technology':'caltech','Columbia University in the City of New York':'columbia','University of Pennsylvania':'upenn'};
@@ -10,7 +10,7 @@ const money=v=>v==='NA'?'Unreported':'$'+Number(v).toLocaleString('en-US');
 const sat=(u,k)=>[25,50,75].map(i=>u['SAT'+k+i]==='NA'?'—':u['SAT'+k+i]).join(' / ');
 const site=u=>'https://'+u.INSTURL.replace(/^https?:\/\//,'');
 const grid=u=>'https://content.commonapp.org/Files/ReqGrid.pdf#page='+u.page;
-const marks=new Set('100751 100858 102049 104179 106397 107044 110097 110404 110565 110583 110644 110662 110680 110705 110714 111948 117946 120883 121150 122409 122436 122931 123961 126614 126775 126818 127060 129020 129242 130253 130794 130943 131159 131469 131496 131520 132842 132903 133951 134097 134130 135726 136172 137351 139658 139755 139959 140447 143358 145637 145725 145813 146719 147767 151351 152080 152600 153269 153603 153658 154235 155317 155399 156286 157085 159391 160755 162928 163268 163286 164988 166027 166513 166683 167358 167783 167899 168148 168421 168740 169716 170976 171100 171128 173160 174914 175005 176080 178396 179159 179867 181002 181464 182670 183044 184782 185828 186131 186380 186584 186867 186876 188429 190044 190415 191241 194824 195003 195030 195720 195809 196079 196097 196103 196413 197708 198419 199139 199193 199218 201645 201885 202480 204024 204796 206622 207500 207971 208822 209542 209551 209612 210739 211440 212054 212106 213543 214777 215293 216366 216764 217156 217484 217882 218663 219709 219976 221759 221999 223232 227757 227863 228246 228723 228778 228787 228875 229115 230038 231174 231624 232423 233921 234076 236595 236948 239105 240444 243744 243780 445188'.split(' '));
+const marks=new Set('186131 166027 215062 130794 198419 147767 166683 217156 152080 227757 182670 190150 144050 190415 234076 211440 131496 110635 139755 168148 162928 170976 110662 216597 179867 221999 134130 243744 199120 139658 167358 199847 123961 168421 164924 110404 240444 164988 228778 139959 186867 163286 231624 193900 217882 201645 122931 160755 197708 204796 110653 145637 110680 233921 134097 215293 110644 228875 235316 214777 129242 236948 213543 174066 199193 228723 243780 186380 110705 135726 129020 195030 181002 111948 228246 131469 223232 126775 100858 196079 198516 204024 166629 231174 122436 165015 191241 230038 196413 202480 171100 194824 151351 132842 232423 239105 228787 179159 117946 218663 130226 121150 130943 122409 212054 137351 132903 102049 133951 167783 196097 183044 130253 153603 178396 165334 212106 131283 153658 110671 201885 131159 221971 207500 221759 126614 195720 127060 169716 174914 110714 100751 131520 143358 120883 214069 196088 216339 217484 140447 185828 146719 173160 190044 196103 157085 199218 155399 219709 216366 168740 156286 206622 145725 107044 212601 104179 188429 106397 219976 167899 209551 153269 236595 209612 186584 195003 110583 155317 176017 171128 229115 152099 154235 210739 207388 181464 184782 207971 195809 166513 176080 208822 136172 110097 186876 199139 159391 163268 152600 110565 216764 193654 445188 126818 209542 238616 145813 175005 227863'.split(' '));
 const mit=u=>u.UNITID==='166683';
 const uc=u=>u.INSTNM.startsWith('University of California-');
 const dates=u=>extra(u).dates|| (mit(u)?['','','Nov 1','','','Jan 4']:uc(u)?['','','','','','Nov 30, 2026']:u.grid);
@@ -104,10 +104,12 @@ function draw(){
   if(marks.has(u.UNITID)){
    const img=new Image();img.alt='';img.loading='lazy';
    img.onload=()=>{img.style.maxWidth=img.style.maxHeight=Math.min(40,img.naturalWidth)+'px';mark.firstChild?.nodeType===3&&mark.firstChild.remove()};
+   img.onerror=()=>img.remove();
    mark.append(img);img.src='marks/'+u.UNITID+'.webp';
   }
   const title=add('strong',u.INSTNM,head);
   add('small',u.CITY+', '+u.STABBR+' · '+(u.CONTROL==='1'?'Public':'Private'),title);
+  if(extra(u).admissions_status)add('small',extra(u).admissions_status,title).className='status-note';
   add('span',round?rounds[round]+' '+dates(u)[round]:pct(u.C150_4)+' graduated',head);
   const tracking=add('button','Track university');
   tracking.type='button';tracking.dataset.university=u.UNITID;tracking.dataset.name=u.INSTNM;tracking.setAttribute('aria-label','Track '+u.INSTNM);

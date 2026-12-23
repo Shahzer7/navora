@@ -47,6 +47,8 @@ jobs:
         run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node polish-browser-check.cjs
       - name: Check signed-in chat and account isolation (mock provider)
         run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node cloud-browser-check.cjs
+      - name: Check funding navigation and logo coverage
+        run: NODE_PATH="$RUNNER_TEMP/navora-browser/node_modules" node ui-repairs-check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

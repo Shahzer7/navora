@@ -1,0 +1,287 @@
+{
+  "checked": "2026-12-23",
+  "scope": "29 previously missing university identity assets. Institution icons, seals and athletics marks identify schools; they do not imply affiliation. Images retain source proportions. Small raster originals are not described as HD.",
+  "marks": [
+    {
+      "id": "215062",
+      "name": "University of Pennsylvania",
+      "source": "https://www.upenn.edu/themes/custom/penn_global/assets/img/simplified-shield.ico",
+      "website": "https://www.upenn.edu/",
+      "width": 229,
+      "height": 256,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "190150",
+      "name": "Columbia University in the City of New York",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Coat_of_Arms_of_Columbia_University.svg",
+      "website": "https://www.columbia.edu/",
+      "width": 197,
+      "height": 256,
+      "vector_source": true,
+      "checked": "2026-12-23",
+      "note": "Institutional seal from public Wikimedia reference; used solely to identify the institution."
+    },
+    {
+      "id": "144050",
+      "name": "University of Chicago",
+      "source": "https://upload.wikimedia.org/wikipedia/en/7/79/University_of_Chicago_shield.svg",
+      "website": "https://www.uchicago.edu/",
+      "width": 202,
+      "height": 256,
+      "vector_source": true,
+      "checked": "2026-12-23",
+      "note": "Institutional seal from public Wikimedia reference; used solely to identify the institution."
+    },
+    {
+      "id": "110635",
+      "name": "University of California-Berkeley",
+      "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.berkeley.edu&size=256",
+      "website": "https://www.berkeley.edu/",
+      "width": 256,
+      "height": 256,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "216597",
+      "name": "Villanova University",
+      "source": "https://upload.wikimedia.org/wikipedia/en/d/da/Villanova_University_seal.svg",
+      "website": "https://www.villanova.edu/",
+      "width": 256,
+      "height": 256,
+      "vector_source": true,
+      "checked": "2026-12-23",
+      "note": "Institutional seal from public Wikimedia reference; used solely to identify the institution."
+    },
+    {
+      "id": "199120",
+      "name": "University of North Carolina at Chapel Hill",
+      "source": "https://www.unc.edu/wp-content/themes/unc/assets/images/favicon/apple-touch-icon.png?v=jwLzlQrBRl",
+      "website": "https://www.unc.edu/",
+      "width": 180,
+      "height": 180,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "199847",
+      "name": "Wake Forest University",
+      "source": "https://prod.wp.cdn.aws.wfu.edu/wfu-gutenberg-quarantheme/assets/images/apple-touch-icon.png",
+      "website": "https://www.wfu.edu/",
+      "width": 180,
+      "height": 180,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "164924",
+      "name": "Boston College",
+      "source": "https://www.bc.edu/etc/designs/bc-web/favicon-apple-touch.ico",
+      "website": "https://www.bc.edu/",
+      "width": 152,
+      "height": 152,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "193900",
+      "name": "New York University",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/16/New_York_University_Seal.svg",
+      "website": "https://www.nyu.edu/",
+      "width": 253,
+      "height": 256,
+      "vector_source": true,
+      "checked": "2026-12-23",
+      "note": "Institutional seal from public Wikimedia reference; used solely to identify the institution."
+    },
+    {
+      "id": "110653",
+      "name": "University of California-Irvine",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_University_of_California_Irvine.svg",
+      "website": "https://www.uci.edu/",
+      "width": 256,
+      "height": 256,
+      "vector_source": true,
+      "checked": "2026-12-23",
+      "note": "Institutional seal from public Wikimedia reference; used solely to identify the institution."
+    },
+    {
+      "id": "235316",
+      "name": "Gonzaga University",
+      "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.gonzaga.edu&size=256",
+      "website": "https://www.gonzaga.edu/",
+      "width": 180,
+      "height": 180,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "174066",
+      "name": "University of Minnesota-Twin Cities",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Seal_of_the_University_of_Minnesota.svg",
+      "website": "https://twin-cities.umn.edu/",
+      "width": 255,
+      "height": 256,
+      "vector_source": true,
+      "checked": "2026-12-23",
+      "note": "Institutional seal from public Wikimedia reference; used solely to identify the institution."
+    },
+    {
+      "id": "198516",
+      "name": "Elon University",
+      "source": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.elon.edu&size=256",
+      "website": "https://www.elon.edu/",
+      "width": 180,
+      "height": 180,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "166629",
+      "name": "University of Massachusetts-Amherst",
+      "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.umass.edu&size=256",
+      "website": "https://www.umass.edu/",
+      "width": 180,
+      "height": 180,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "165015",
+      "name": "Brandeis University",
+      "source": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.brandeis.edu&size=256",
+      "website": "https://www.brandeis.edu/",
+      "width": 196,
+      "height": 196,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "130226",
+      "name": "Quinnipiac University",
+      "source": "https://www.qu.edu/assets/images/favicon.png",
+      "website": "https://www.qu.edu/",
+      "width": 150,
+      "height": 148,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "165334",
+      "name": "Clark University",
+      "source": "https://cdn.clarku.edu/wp-content/uploads/2023/10/clarku_logo.png",
+      "website": "https://www.clarku.edu/",
+      "width": 91,
+      "height": 90,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "131283",
+      "name": "The Catholic University of America",
+      "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.catholic.edu&size=256",
+      "website": "https://www.catholic.edu/",
+      "width": 180,
+      "height": 180,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "110671",
+      "name": "University of California-Riverside",
+      "source": "https://www.ucr.edu/profiles/custom/ucr_umbrella_profile/themes/custom/ucr_umbrella_theme/favicon.ico",
+      "website": "https://www.ucr.edu/",
+      "width": 16,
+      "height": 16,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "221971",
+      "name": "Union University",
+      "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.uu.edu&size=256",
+      "website": "https://www.uu.edu/",
+      "width": 192,
+      "height": 192,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "214069",
+      "name": "Misericordia University",
+      "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://misericordia.edu&size=128",
+      "website": "https://www.misericordia.edu/",
+      "width": 16,
+      "height": 16,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "196088",
+      "name": "University at Buffalo",
+      "source": "https://www.buffalo.edu/favicon.ico",
+      "website": "https://www.buffalo.edu/",
+      "width": 32,
+      "height": 32,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "216339",
+      "name": "Temple University",
+      "source": "https://www.temple.edu/modules/custom/tu_layout/images/brand/favicon.ico",
+      "website": "https://www.temple.edu/",
+      "width": 16,
+      "height": 16,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "212601",
+      "name": "Gannon University",
+      "website": "https://www.gannon.edu/",
+      "source": "https://gannonsports.com/images/logos/site/site.png",
+      "width": 200,
+      "height": 200,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "176017",
+      "name": "University of Mississippi",
+      "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://olemiss.edu&size=128",
+      "website": "https://www.olemiss.edu/",
+      "width": 48,
+      "height": 48,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "152099",
+      "name": "Oakland City University",
+      "website": "https://www.oak.edu/",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/oaklandcity.sidearmsports.com/documents/2020/8/28/Student_Athlete_Handbook_2020_working_copy.pdf#page=4",
+      "width": 256,
+      "height": 207,
+      "checked": "2026-12-23",
+      "note": "Athletics mark extracted from the institution’s published handbook."
+    },
+    {
+      "id": "207388",
+      "name": "Oklahoma State University-Main Campus",
+      "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.okstate.edu&size=256",
+      "website": "https://www.okstate.edu/",
+      "width": 152,
+      "height": 152,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "193654",
+      "name": "The New School",
+      "source": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://newschool.edu&size=128",
+      "website": "https://www.newschool.edu/",
+      "width": 32,
+      "height": 32,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "238616",
+      "name": "Concordia University-Wisconsin",
+      "source": "https://www.cuw.edu/_files/images/favicon.ico",
+      "website": "https://www.cuw.edu/",
+      "width": 16,
+      "height": 16,
+      "vector_source": false,
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -227,6 +227,8 @@ for(let i=0;i<8;i++){
  }
 }
 console.log('Passed: logo batches, search aliases, sorting, source evidence, English comparisons and checklist validation.');
+const combinedLogos=await readFile(new URL(directory+'logos.css',import.meta.url),'utf8');
+assert.equal(combinedLogos,(await Promise.all(Array.from({length:8},(_,i)=>readFile(new URL(directory+'logos-'+i+'.css',import.meta.url),'utf8')))).join(''),'Combined logo stylesheet must include every batch');
 for(const c of colleges){
  const profilePage=await readFile(new URL(directory+'colleges/'+c.id+'/index.html',import.meta.url),'utf8');
  assert.ok(profilePage.includes('?college='+c.id+'"'));
@@ -349,7 +351,8 @@ try{
 }finally{globalThis.fetch=originalFetch}
 for(const u of universities){
  const id=u.UNITID;
- if(universityModule.marks.has(id))assert.ok(readUniversityFile(new URL(directory+'marks/'+id+'.webp',import.meta.url)).length);
+ assert.ok(universityModule.marks.has(id),'University logo missing from the asset index: '+u.INSTNM);
+ assert.ok(readUniversityFile(new URL(directory+'marks/'+id+'.webp',import.meta.url)).length);
 }
 for(const c of colleges)assert.ok(readUniversityFile(new URL(directory+'marks/'+c.id+'.webp',import.meta.url)).length);
 console.log('Passed Booboo follow-ups, unknown data handling and campus icon checks.');

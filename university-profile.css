@@ -1,6 +1,7 @@
 @font-face{font-family:Navora;src:url(navora-body.ttf)}
 @font-face{font-family:Tulip;src:url(navora-editorial.ttf)}
 body{margin:0;color:#404852;background:#fafaf8;min-height:100vh;font:16px/1.6 Navora,sans-serif}
+header>img{object-fit:contain}
 main{max-width:740px;margin:auto;padding:36px 6vw 80px;overflow-wrap:anywhere}
 header,article{margin-top:28px;padding:24px;background:#ffffffc9;border-radius:12px;border:1px solid #dedfe2}
 h1,h2{font:clamp(28px,5vw,42px)/1.12 Tulip,Georgia,serif}

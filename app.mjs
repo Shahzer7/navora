@@ -1,4 +1,4 @@
-import {universityTrackedCount} from './university-tracker.mjs?v=6';
+import {universityTrackedCount} from './university-tracker.mjs?v=7';
 import {observeAccount} from './account.mjs?v=sync4';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
@@ -54,15 +54,6 @@ function writing(c){
 }
 
 const comparing=new Set();
-const loadedMarks=new Set([0]);
-function loadMarks(c){
- const batch=Math.floor((c.rank-1)/25);
- if(loadedMarks.has(batch))return;
- const link=document.createElement('link');
- link.rel='stylesheet';link.href='logos-'+batch+'.css?v=clear2';
- link.onerror=()=>loadedMarks.delete(batch);
- document.head.append(link);loadedMarks.add(batch);
-}
 function activeFilters(){
  const chips=[];
  for(const id of ['round','merit','rank','city','major','region','aidFloor','review','cds-only','complete']){
@@ -87,7 +78,8 @@ function persistSaved(ranks=saved){
 }
 
 function notice(message){$('storage-notice').textContent=message;$('storage-notice').hidden=false;}
-function view(){const key=location.hash.slice(1);return ['deadlines','funding','data','shortlist'].includes(key)?key:'colleges';}
+let lastDirectoryView='colleges';
+function view(){const key=location.hash.slice(1);if(key==='budget')return lastDirectoryView;return lastDirectoryView=['deadlines','funding','data','shortlist'].includes(key)?key:'colleges';}
 function filters(){return {order:$('order').value,query:$('search').value,round:$('round').value,merit:$('merit').value,rank:$('rank').value,city:$('city').value,major:$('major').value,region:$('region').value,aidFloor:$('aidFloor').value,review:$('review').checked,complete:$('complete').checked,cds:$('cds-only').checked,shortlist:view()==='shortlist'};}
 function restoreFilters(){
   $('subject-search').value='';$('subject-search').oninput?.();
@@ -206,7 +198,7 @@ function render(){
   ].join(' ');
   page=Math.min(page,pages);
   const shown=matches.slice((page-1)*25,page*25);
-  shown.forEach(loadMarks);activeFilters();
+  activeFilters();
   const titles={
     colleges:'Liberal arts <em>colleges</em>',
     deadlines:'Application <em>deadlines</em>',
@@ -442,7 +434,6 @@ $('college-dialog').addEventListener('close',()=>{
 });
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
-  loadMarks(c);
   document.title=c.college+' · Navora';
   const permalink=new URL('colleges/'+c.id+'/',location.href);
   const metrics=evidence(c);
@@ -502,7 +493,10 @@ ${sourceLink(c.deadline_source,'Admissions requirements ↗')} ${Object.entries(
     form.querySelector('output').textContent='After grants: '+usd(net)+' per year · Remaining gap: '+usd(Math.max(0,net-family.valueAsNumber));
   };
   $('family-cost').oninput=event=>event.currentTarget.querySelector('output').textContent='';
-  $('open-budget').onclick=()=>{$('college-dialog').close();$('annual-cost').focus();};
+  $('open-budget').onclick=event=>{
+   event.preventDefault();$('college-dialog').close();location.hash='budget';
+   requestAnimationFrame(()=>{$('budget').scrollIntoView({block:'start',behavior:'instant'});$('annual-cost').focus({preventScroll:true})});
+  };
   if(open){if(!$('college-dialog').open)$('college-dialog').showModal();$('college-dialog').scrollTop=0;}
 }
 document.addEventListener('click',event=>{
@@ -560,8 +554,8 @@ $('previous').addEventListener('click',()=>{page--;render();$('directory-title')
 $('next').addEventListener('click',()=>{page++;render();$('directory-title').scrollIntoView({block:'start'});});
 $('close-dialog').addEventListener('click',()=>$('college-dialog').close());
 $('college-dialog').addEventListener('click',event=>{if(event.target===$('college-dialog')){const b=event.target.getBoundingClientRect();if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom)event.target.close();}});
-window.addEventListener('hashchange',()=>{page=1;render();});
-window.addEventListener('popstate',()=>{restoreFilters();page=1;render();restoreCollege();});
+window.addEventListener('hashchange',()=>{if(location.hash==='#budget')return;page=1;render();});
+window.addEventListener('popstate',()=>{if(location.hash==='#budget')return;restoreFilters();page=1;render();restoreCollege();});
 async function load(){
   try {const response=await fetch('colleges.json?v=catalog8');if(!response.ok)throw new Error('Directory unavailable');const data=await response.json();colleges=validateCatalog(data);if(storedIds){saved=new Set(colleges.filter(c=>storedIds.includes(c.id)).map(c=>c.rank));storedIds=null;}applications=cleanApplications(applications,new Set(colleges.map(c=>c.id)));
   for(const [id,values] of [['major',Object.values(programs).flatMap(p=>p.majors)],['region',colleges.map(c=>c.location?.state).filter(Boolean)]]){
@@ -604,7 +598,7 @@ load();
 // Native, once-only entrances; content stays visible if observation is unavailable.
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
  const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}},{threshold:.08});
- document.querySelectorAll('.section-rule,.filters,.guide').forEach(element=>{element.classList.add('reveal-pending');observer.observe(element);});
+ document.querySelectorAll('.section-rule,.filters,.guide:not(#budget)').forEach(element=>{element.classList.add('reveal-pending');observer.observe(element);});
 }
 
 document.querySelectorAll('.path-card').forEach(link=>link.addEventListener('click',()=>requestAnimationFrame(()=>$('directory').scrollIntoView({block:'start'}))));
@@ -616,7 +610,7 @@ ask.hidden=false;
 $('perch-booboo').hidden=false;
 const openBooboo=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=21');
+  const {openChat}=await import('./booboo-chat.mjs?v=22');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';
@@ -625,6 +619,6 @@ const openBooboo=async()=>{
  }catch{notice('Booboo could not load. Check your connection and try again.')}
 };
 
-for(const id of ['ask-booboo','perch-booboo','booboo-nudge-open'])$(id).onclick=openBooboo;
+for(const id of ['ask-booboo','perch-booboo','booboo-nudge-open','mentor-help'])$(id).onclick=openBooboo;
 
 document.addEventListener('navora-university-tracker',()=>{$('saved-count').textContent=(saved.size+universityTrackedCount())||'';});

@@ -68,6 +68,10 @@ main .introduction .edition,.college-grid .college-location,.college-grid .card-
 #college-content .facts,#college-content .detail-section{background:var(--surface);border-color:var(--line)}
 #college-content .facts dd,.detail-section>summary,.detail-section[open]>summary,.tracker-summary strong{color:var(--ink)}
 #budget .guide,.budget-form,.budget-result{border-color:var(--line);background:white;color:var(--text)}
+#budget .budget-form{background:transparent}
+#budget{scroll-margin-top:20px}
+#budget-result{background:var(--accent-lavender);color:var(--text)}
+.masthead nav #mentor-help{min-height:44px;padding:8px 12px;border:1px solid #d5c6e8;border-radius:9px;background:#eee7f8;color:var(--berry);font:500 12px 'Navora Text',sans-serif;cursor:pointer;white-space:nowrap}
 @media(max-width:720px){main .introduction{padding-block:22px}.brand-tulip{width:30px;height:30px}#school-types{gap:22px;margin-top:20px}#school-types a{font-size:13px}.college-grid .college-card .card-dates{background:#f0f1f2}.college-grid .college-card .card-dates>div+div{border-color:#dcdee2}.college-grid .college-card{padding-block:22px}.uni-tools{grid-template-columns:1fr 1fr}.uni-tools>input{grid-column:1/-1}.uni-extra{grid-template-columns:1fr 1fr}.uni-extra select{font-size:16px}#uni{margin-top:24px}#uni-list strong{font-size:20px}}
 @media(prefers-reduced-transparency:reduce){.directory .filters,.directory .filters:focus-within,.uni-tools{background:#f1f2f3;backdrop-filter:none;-webkit-backdrop-filter:none}}
 @media(prefers-reduced-motion:no-preference){.save-button,.toolbar button,#school-types a,#uni-list details{transition:background-color .16s ease,border-color .16s ease}}
@@ -186,3 +190,4 @@ body:has(.booboo-dock){padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 @media(prefers-reduced-motion:no-preference){#booboo-nudge:not([hidden]){animation:nudge-in .28s ease-out}@keyframes nudge-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
 
 @media(max-width:720px){#profile-panel:not([hidden]) #my-profile button[type=submit]{display:none}#my-profile button[type=reset]{grid-column:1/-1}}
+@media(max-width:540px){.masthead nav{grid-template-columns:repeat(6,minmax(0,1fr))}.masthead nav #mentor-help{font-size:10px;white-space:normal;padding:4px;line-height:1.3}}

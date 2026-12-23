@@ -1,9 +1,9 @@
-import {universityTrackerAdvice} from './university-tracker.mjs?v=6';
+import {universityTrackerAdvice} from './university-tracker.mjs?v=7';
 import {answer} from './booboo.mjs?v=5';
 import {cloudEnabled,cloudReply} from './booboo-cloud.mjs?v=3';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-import {universityReply} from './universities.mjs?v=12';
+import {universityReply} from './universities.mjs?v=13';
 const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading,cloudRequest;
 function prepare(){

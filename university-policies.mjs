@@ -167,16 +167,21 @@ export const policies={
       "",
       "",
       "",
-      "Jun 1"
+      ""
     ],
-    "note": "Fall international deadline.",
+    "note": "Undergraduate operations were suspended for 2026–27. HLC lists voluntary resignation of accreditation effective June 30, 2027. Fall 2027 admissions and deadlines are unverified; confirm institutional status before applying.",
     "sources": [
       [
-        "Application calendar",
-        "https://www.oak.edu/admissions/international-students/"
+        "HLC accreditation statement",
+        "https://www.hlcommission.org/institution/1767/"
+      ],
+      [
+        "Undergraduate suspension notice",
+        "https://iecc.edu/iecc/iecc-support-students-impacted-oakland-city-university-undergraduate-program-suspension"
       ]
     ],
-    "english": "TOEFL iBT 70 (legacy scale) or IELTS 6.0."
+    "english": "Previously listed TOEFL iBT 70 (legacy scale) or IELTS 6.0. Current admissions and testing requirements unverified.",
+    "admissions_status": "Confirm undergraduate admissions status"
   },
   "199139": {
     "dates": [
