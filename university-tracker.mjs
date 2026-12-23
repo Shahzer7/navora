@@ -1,5 +1,5 @@
 import {observeAccount} from './account.mjs?v=sync2';
-import {loadUniversities,deadlines,english,policy,extra,marks} from './universities.mjs?v=10';
+import {loadUniversities,deadlines,english,policy,extra,marks} from './universities.mjs?v=11';
 import {applicationStages,applicationRounds,applicationTasks,cleanApplications} from './catalog.mjs?v=atelier1';
 const key='navora-university-applications',container=document.getElementById('university-tracker');
 let schools=[],ids=new Set(),guest={},plans={},current=null,ready=false,message='';

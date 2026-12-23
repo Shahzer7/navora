@@ -20,9 +20,14 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   assert.equal(await page.locator('#uni-list summary').count(),25);
   await page.click('#uni-more');
   assert.equal(await page.locator('#uni-list summary').count(),50);
+  assert.equal(await page.locator('#uni-advanced').getAttribute('open'),null);
+  await page.locator('#uni-advanced summary').click();
   await page.selectOption('#uni-evidence','aid');
   assert.ok((await page.locator('#uni-list summary').count())>0);
   assert.match(page.url(),/u-evidence=aid/);
+  await page.reload();await page.waitForSelector('#uni-list summary');
+  assert.equal(await page.locator('#uni-advanced').evaluate(el=>el.open),true,'Applied filters remain visible after reload');
+  assert.equal(await page.inputValue('#uni-evidence'),'aid');
   await page.selectOption('#uni-evidence','');
   await page.fill('#uni-search','MIT');
   assert.equal(await page.locator('#uni-list summary').count(),1);
@@ -173,10 +178,14 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
     await Promise.all(e.getAnimations().filter(a=>a instanceof CSSTransition).map(a=>a.finished));
     return getComputedStyle(e)[k];
   },prop);
-  const berry='rgb(162, 29, 104)';
-  assert.equal(await colorOf('.masthead nav a[aria-current]'),berry);
-  assert.equal(await colorOf('.budget-form button','backgroundColor'),berry);
-  assert.equal(await colorOf('body','backgroundColor'),'rgb(255, 250, 252)');
+  const contrast=(a,b)=>{
+   const luminance=color=>color.match(/\d+/g).slice(0,3).map(Number).map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+   const [x,y]=[luminance(a),luminance(b)].sort((x,y)=>y-x);return (x+.05)/(y+.05);
+  };
+  const pageBackground=await colorOf('body','backgroundColor');
+  assert.ok(contrast(await colorOf('.masthead nav a[aria-current]'),pageBackground)>=4.5,'Navigation text contrast');
+  assert.ok(contrast(await colorOf('.budget-form button'),await colorOf('.budget-form button','backgroundColor'))>=4.5,'Action text contrast');
+  assert.equal(await colorOf('body','backgroundImage'),'none','Quiet reading background');
   for(const width of [390,320]){
    await page.setViewportSize({width,height:844});
    for(const path of ['#funding','#deadlines','#data','directory.html']){
@@ -205,7 +214,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
    await page.locator('#filter-toggle').click();
    assert.ok(await page.locator('#round').isVisible());
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Expanded filters overflow');
-   assert.equal(await colorOf('#filter-toggle'),berry);
+   assert.ok(contrast(await colorOf('#filter-toggle'),pageBackground)>=4.5,'Filter text contrast');
    assert.ok(await page.locator('.college-card .save-button').first().evaluate(e=>e.offsetHeight>=44));
    await page.locator('#filter-toggle').click();
    await page.locator('[data-college="2"]').click();

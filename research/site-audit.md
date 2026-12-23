@@ -46,3 +46,11 @@ The university browser suite checks guest persistence, coexistence with college 
 Booboo can summarize tracked university progress, unchecked tasks and personal dates. Private application notes are excluded. Tracker questions take precedence over a previously discussed university. This is directory-based planning; it does not turn the browser assistant into a hosted frontier model. REA and special rounds currently use the other-round/notes workflow. The browser form warns before leaving with unsaved university notes or failed/pending cloud writes.
 
 Funding recommendations now evaluate individual policy sentences. A separate restriction on need-based aid no longer hides a verified merit opportunity. Explicit no-aid and currently-enrolled-only policies remain excluded.
+
+## Neutral interface refinement
+
+Changed the shared visual direction to warm white, charcoal and muted slate, with lavender confined to small brand and selection details. Removed botanical backdrops, pink gradients and oversized pill treatments. The filter toolbar retains a restrained translucent surface. A shared neutral stylesheet also applies to all 400 standalone institution profiles; privacy and state pages use the same neutral base.
+
+University search now keeps search, round and sorting visible while secondary filters live in a native More filters disclosure. Active filters are counted, and URL-restored filters reopen the disclosure. Mobile layouts retain readable deadlines and accessible targets. The mobile Booboo launcher is a compact cat button with its accessible text name retained; chat text remains 12px.
+
+Visual references reviewed: [Dribbble Web UI](https://dribbble.com/tags/web-ui) and [Damir Sokolovsky’s Unslop](https://github.com/heydamir/unslop). This pass uses original CSS rather than copying a reference template. Browser verification now checks navigation/action text contrast instead of enforcing the old magenta palette.

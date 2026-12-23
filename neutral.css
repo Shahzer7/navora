@@ -1,0 +1,95 @@
+/* Shared reading surfaces; lavender is reserved for selection and brand details. */
+:root{--ink:#252c35;--text:#404852;--muted:#65707c;--berry:#505b78;--lavender:#e8e7f0;--ivory:#fafaf8;--surface:#f0f1f2;--line:#dedfe2;--ochre:#805c26;color:var(--text);background:var(--ivory)}
+body{color:var(--text);background:var(--ivory);accent-color:var(--berry)}
+a{color:var(--berry)}
+h1,h2,h3{color:var(--ink)}
+.masthead{border-color:var(--line)}
+.brand-logo{filter:grayscale(1)}
+.brand-tulip{width:36px;height:36px;object-fit:contain}
+.masthead nav a{color:var(--muted)}
+.masthead nav a[aria-current]{color:var(--ink)}
+.masthead nav a[aria-current]::after{background:var(--ink)}
+#account-launch{background:var(--ink);border-radius:8px}
+main .introduction{background:none;padding-block:30px}
+main .introduction h1{font-size:clamp(34px,3.5vw,50px);letter-spacing:-.035em}
+main .introduction h1 em,#uni h1 em{font-style:normal;color:var(--ink)}
+main .introduction .edition,.college-grid .college-location,.college-grid .card-dates dt,.tracker-fields label,.tracker-notes{color:var(--muted)}
+#school-types{margin:24px 0 0;padding:0;gap:24px;background:none;backdrop-filter:none;border:0;border-bottom:1px solid var(--line);border-radius:0}
+#school-types a{padding:0 0 12px;min-height:44px;border-radius:0;color:var(--muted);font-weight:500}
+#school-types a[aria-pressed=true]{color:var(--ink);background:none;box-shadow:inset 0 -2px var(--ink)}
+.directory .filters,.directory .filters:focus-within,.uni-tools{background:linear-gradient(115deg,#ffffffed,#f1f2f3c9);border:1px solid #d9dce1;border-radius:12px;box-shadow:inset 0 1px 0 white,0 3px 12px #222b3606;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.filters::before{border-color:#ffffff88;border-radius:9px}
+.filters .toolbar button,.filters .toolbar #filter-toggle{color:var(--text);border-radius:7px}
+.toolbar button:is(:hover,[aria-expanded=true]),.toolbar #filter-toggle:is(:hover,[aria-expanded=true]){background:#e9eaf0;color:var(--ink)}
+.filters .filter-field label,.filters .checkbox,.filters .motif{color:var(--text)}
+.filters .filter-field select,.introduction #search,.uni-tools input,.uni-tools select,.tracker-fields select,.tracker-fields input,#student-profile input{color:var(--ink);background-color:white;border-color:#d3d7dd;border-radius:8px;box-shadow:none}
+.filter-search kbd{background:#f4f5f6;border-color:var(--line);color:var(--muted)}
+.filters #filter-fields,.filters .finder,.filters .personal{border-color:var(--line)}
+.finder,.match-table,.research-note,.tracker-summary,.detail-section,.guide{background:var(--surface);border-color:var(--line);box-shadow:none;color:var(--text)}
+.guide::after{display:none}
+#results .column-head{background:#29313b;color:white;border-radius:8px 8px 0 0}
+.college-grid article.college-card{border-color:var(--line)}
+.college-grid .college-card:is(:hover,:focus-within){background:#f0f1f3}
+.college-grid article.college-card:focus-within{box-shadow:inset 2px 0 var(--berry)}
+.college-card .college-title,.college-card .card-dates dd,.college-card .card-merit,.card-bottom a{color:var(--ink)}
+.college-card .rank,.card-dates dt,.college-card .college-location,.review-label,.research-note,.round-off{color:var(--muted)}
+.college-grid .college-card .card-dates>div.chosen{background:#e9eaf0}
+.save-button,.pagination button,.empty button{border-color:#cdd2d9;color:var(--text);border-radius:7px;background:white}
+.save-button.saved{background:var(--ink);color:white;border-color:var(--ink)}
+.tracker-card,#university-tracker .tracker-card{background:white;border-color:var(--line);border-radius:12px;box-shadow:none}
+.tracker-fields select,.tracker-fields input,.tracker-notes textarea,#university-tracker textarea{border-color:#d3d7dd;color:var(--ink);border-radius:8px}
+.picker label,.tracker-summary{background:var(--surface);border-color:var(--line);color:var(--text)}
+#university-tracker button,#uni-list>details>button,#uni-more,#uni-retry{background:white;border-color:#cdd2d9;border-radius:7px;color:var(--ink)}
+#university-tracker fieldset,#university-tracker details{border-color:var(--line)}
+#uni{max-width:1120px;margin:28px auto 60px}
+#uni h1{font-size:clamp(34px,3.5vw,50px)}
+#uni p,#uni small,#uni-count,#uni>details{color:var(--muted)}
+#uni-list details{border-color:var(--line);border-radius:10px;background:white;margin:8px 0}
+#uni-list details[open]{box-shadow:0 3px 12px #222b3606}
+#uni-list b{background:var(--surface);color:var(--muted);border-radius:8px}
+#uni-list h3{color:var(--ink);border-color:var(--line)}
+#uni-list p{color:var(--text);max-width:80ch}
+#uni .uni-calendar,#uni-empty{background:var(--surface);border-color:var(--line);border-radius:8px}
+#uni .uni-calendar dt{color:var(--muted)}
+.uni-tools{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));padding:12px;gap:10px}
+.uni-tools .uni-advanced{grid-column:1/-1;border:0;border-top:1px solid var(--line);padding:0;background:none;border-radius:0}
+#uni .uni-advanced summary{font:500 14px 'Navora Text',sans-serif;min-height:44px;padding:12px 0;color:var(--text)}
+.uni-extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:10px}
+.uni-extra select{margin:0;font:inherit;font-size:14px;min-width:0;min-height:44px;padding:10px 28px 10px 12px}
+#uni-reset{grid-column:1/-1;justify-self:end;border:0;min-height:44px;padding:8px;background:none}
+#booboo{background:#fff;border-color:var(--line);border-radius:16px;box-shadow:0 16px 60px #222b3624}
+#booboo header{background:#f1f2f4;border-bottom:1px solid var(--line)}
+#booboo .question{background:#eef0f4;border-radius:12px 12px 3px 12px}
+#booboo #booboo-starters button{border-color:var(--line);border-radius:8px;color:var(--text)}
+#booboo #booboo-starters button:hover{background:var(--surface)}
+#ask-booboo:not([hidden]){background:#29313bf2;border-color:#ffffff88;box-shadow:0 4px 14px #222b3620}
+#ask-booboo:hover{background:#3b4657}
+#account{background:white;border-color:var(--line);box-shadow:0 16px 60px #222b3624}
+#account .account-note,#account #account-status{color:var(--muted)}
+#college-dialog{background:var(--ivory);border-color:var(--line)}
+#college-content .facts,#college-content .detail-section{background:var(--surface);border-color:var(--line)}
+#college-content .facts dd,.detail-section>summary,.detail-section[open]>summary,.tracker-summary strong{color:var(--ink)}
+#budget .guide,.budget-form,.budget-result{border-color:var(--line);background:white;color:var(--text)}
+@media(max-width:720px){main .introduction{padding-block:22px}.brand-tulip{width:30px;height:30px}#school-types{gap:22px;margin-top:20px}#school-types a{font-size:13px}.college-grid .college-card .card-dates{background:#f0f1f2}.college-grid .college-card .card-dates>div+div{border-color:#dcdee2}.college-grid .college-card{padding-block:22px}.uni-tools{grid-template-columns:1fr 1fr}.uni-tools>input{grid-column:1/-1}.uni-extra{grid-template-columns:1fr 1fr}.uni-extra select{font-size:16px}#uni{margin-top:24px}#uni-list strong{font-size:20px}}
+@media(prefers-reduced-transparency:reduce){.directory .filters,.directory .filters:focus-within,.uni-tools{background:#f1f2f3;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-reduced-motion:no-preference){.save-button,.toolbar button,#school-types a,#uni-list details{transition:background-color .16s ease,border-color .16s ease}}
+.profile-page{color:var(--text);background:var(--ivory)}
+.profile-page main{max-width:860px}
+.profile-page header,.profile-page article{background:white;border-color:var(--line);border-radius:12px}
+.profile-page h2,.profile-page h3,.profile-page nav,.profile-page footer{border-color:var(--line)}
+.profile-page h1>span:first-child,.profile-page .status,.profile-page footer,.profile-page dt{color:var(--muted)}
+.profile-page dl{background:var(--surface);border-color:var(--line);border-radius:10px}
+.profile-page dl div+div{border-color:var(--line)}
+.profile-page nav a:last-child{background:var(--ink);color:white;border-radius:7px}
+.profile-page .section-links a,.profile-page summary{color:var(--berry)}
+.profile-page :focus-visible{outline-color:var(--berry)}
+.results-heading h2,#college-content h2,#college-content h3{color:var(--ink)}
+#spread,.view-options,#view-kicker,.round-key{color:var(--muted)}
+input::placeholder,textarea::placeholder{color:var(--muted)}
+#uni{max-width:none;margin-inline:0}
+.uni-tools input,.uni-tools select{margin:0}
+.uni-tools>.uni-secondary{grid-column:1/-1;position:relative;border:0;border-top:1px solid var(--line);background:none;border-radius:0;padding:0}
+.uni-tools .uni-advanced{border:0}
+#uni .uni-advanced summary{padding-right:120px}
+.uni-secondary #uni-reset{position:absolute;right:0;top:0;margin:0}
+@media(max-width:540px){#ask-booboo:not([hidden]){font-size:0;width:48px;height:48px;padding:6px;justify-content:center;gap:0;right:16px}#ask-booboo .boo-cat{width:34px;height:34px}}

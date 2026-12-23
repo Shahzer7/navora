@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Compare 200 US universities and 200 liberal arts colleges, application deadlines and international student funding. Find official sources and build your college shortlist.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#DAC2FF">
+  <meta name="theme-color" content="#FAFAF8">
   <link rel="canonical" href="https://shahzer7.github.io/navora/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Navora | Universities, colleges, deadlines and funding">
@@ -16,13 +16,14 @@
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=live2">
-  <script type="module" src="app.mjs?v=booboo14"></script>
+  <script type="module" src="app.mjs?v=booboo15"></script>
 <link rel="stylesheet" href="logos-0.css?v=clear2"><link rel="stylesheet" href="account.css?v=sync1">
 
-<link rel="modulepreload" href="booboo-chat.mjs?v=14">
+<link rel="modulepreload" href="booboo-chat.mjs?v=15">
 <link rel="modulepreload" href="booboo.mjs?v=5">
 <link rel="stylesheet" href="booboo.css?v=8">
-<script type="module" src="universities.mjs?v=10"></script>
+<script type="module" src="universities.mjs?v=11"></script>
+<link rel="stylesheet" href="neutral.css?v=1">
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -51,12 +52,13 @@
        <input type="search" id="uni-search" aria-label="Search universities" placeholder="University, city, state or field">
        <select id="uni-round" aria-label="University round"><option value="">All rounds</option><option value="0">ED I</option><option value="1">ED II</option><option value="2">EA I</option><option value="3">EA II</option><option value="4">REA</option><option value="5">RD / rolling</option></select>
        <select id="uni-sort" aria-label="Sort universities"><option value="">Graduation rate</option><option value="price">Lowest tuition</option></select>
+       <div class="uni-secondary"><details class="uni-advanced" id="uni-advanced"><summary id="uni-advanced-summary">More filters</summary><div class="uni-extra">
        <select id="uni-state" aria-label="State"><option value="">All states</option></select>
        <select id="uni-field" aria-label="Degree field"><option value="">All fields</option></select>
        <select id="uni-type" aria-label="Institution type"><option value="">Public &amp; private</option><option value="1">Public</option><option value="2">Private</option></select>
        <select id="uni-limit" aria-label="Navora rank"><option value="200">Top 200</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="100">Top 100</option></select>
        <select id="uni-cap" aria-label="Out-of-state tuition and fees"><option value="">Any tuition</option><option value="25000">Up to $25,000</option><option value="40000">Up to $40,000</option><option value="60000">Up to $60,000</option></select>
-       <select id="uni-evidence" aria-label="Verified information"><option value="">Any evidence</option><option value="aid">Has CDS aid average</option><option value="english">Has English policy</option><option value="rate">Has international admission rate</option></select><button id="uni-reset">Reset filters</button>
+       <select id="uni-evidence" aria-label="Verified information"><option value="">Any evidence</option><option value="aid">Has CDS aid average</option><option value="english">Has English policy</option><option value="rate">Has international admission rate</option></select></div></details><button id="uni-reset">Reset filters</button></div>
       </div>
       <p id="uni-count" role="status">Loading universities…</p>
       <button id="uni-retry" hidden>Try again</button><p id="uni-empty" hidden>No universities match. Adjust a filter or choose Reset filters.</p><div id="uni-list"></div><button id="uni-more" hidden>Show more</button>

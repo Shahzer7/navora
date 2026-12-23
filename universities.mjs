@@ -79,6 +79,8 @@ export async function universityReply(q,memory){
  return {text:u.INSTNM+'\n'+info,urls:[...urls,site(u)]};
 }
 function draw(){
+ const activeFilters=['uni-state','uni-field','uni-type','uni-cap','uni-evidence'].filter(id=>$(id).value).length+Number($('uni-limit').value!=='200');
+ $('uni-advanced-summary').textContent='More filters'+(activeFilters?' ('+activeFilters+')':'');
  const q=searchText($('uni-search').value),round=$('uni-round').value;
  const results=list.filter((u,i)=>
   (!$('uni-evidence').value||($('uni-evidence').value==='aid'?!!extra(u).aid:$('uni-evidence').value==='english'?!!english(u)&&!english(u).startsWith('Common App'):!!extra(u).rate))&&i<+$('uni-limit').value&&
@@ -160,6 +162,7 @@ async function route(){
    for(const f of fields)$('uni-field').add(new Option(f.slice(3),f.slice(0,2)));
   }
   for(const id of filterIds){const el=$(id),v=new URL(location.href).searchParams.get('u-'+id.slice(4));if(v!==null){if(el.tagName!=='SELECT'||[...el.options].some(o=>o.value===v))el.value=v.slice(0,150)}}
+  $('uni-advanced').open=['uni-state','uni-field','uni-type','uni-cap','uni-evidence'].some(id=>$(id).value)||$('uni-limit').value!=='200';
   draw()}catch{$('uni-count').textContent='Couldn’t load universities. Try again.';$('uni-retry').hidden=false}
 }
 export {marks,deadlines,english,policy,site,grid,degrees,extra,sat,money,pct,fundingEligible};
@@ -169,5 +172,5 @@ $('uni-more').onclick=()=>{visibleLimit+=25;draw()};
 $('uni-retry').onclick=route;
 window.addEventListener('hashchange',route);
 route();
-$('uni-reset').onclick=()=>{for(const e of document.querySelectorAll('.uni-tools select'))e.selectedIndex=0;$('uni-search').value='';visibleLimit=25;shareFilters();if(list)draw()};
+$('uni-reset').onclick=()=>{for(const e of document.querySelectorAll('.uni-tools select'))e.selectedIndex=0;$('uni-search').value='';$('uni-advanced').open=false;visibleLimit=25;shareFilters();if(list)draw()};
 }
