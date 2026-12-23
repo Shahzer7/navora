@@ -7,7 +7,7 @@ body{background:#fafbfc;color:var(--ink)}
 #school-types a{padding:10px 18px;border-radius:9px;text-decoration:none;min-height:44px;border:0;box-shadow:none}
 #school-types a[aria-current]{background:#fff;color:#45385f;box-shadow:0 2px 5px #28354c12}
 .introduction h1{letter-spacing:-.035em;line-height:1.08}
-.uni-tools,.directory .filters,.directory .filters:focus-within{border:1px solid #dce0ea;background:linear-gradient(120deg,#ffffffed,#f1ecfbdc 55%,#edf7fbe3);box-shadow:inset 0 1px #fff,0 8px 30px #36446308;backdrop-filter:blur(20px)}
+.uni-tools,.directory .filters,.directory .filters:focus-within{border:1px solid #dce0ea;background:linear-gradient(120deg,#ffffffed,#f1ecfbdc 55%,#edf7fbe3);box-shadow:inset 0 1px #fff,0 8px 30px #36446308;backdrop-filter:blur(18px)}
 .uni-tools input,.uni-tools select,.filters select,.filter-search input{min-height:46px;border:1px solid #d4dae5;background-color:#ffffffed;border-radius:10px}
 :is(input,select,button,a,summary):focus-visible{outline:3px solid #8474b6;outline-offset:3px}
 #uni-list>*,.college-grid .college-card{border-color:#e0e4eb;transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease}
