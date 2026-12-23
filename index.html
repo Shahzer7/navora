@@ -24,13 +24,15 @@
 <link rel="stylesheet" href="booboo.css?v=13">
 <script type="module" src="universities.mjs?v=17"></script>
 <link rel="stylesheet" href="neutral.css?v=10">
-<link rel="stylesheet" href="design-polish.css?v=1">
+<link rel="stylesheet" href="design-polish.css?v=2">
+<script type="module" src="design-interactions.mjs?v=1"></script>
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
   <header class="masthead">
     <div class="brand-home"><div class="cat-perch" aria-label="Booboo’s resting spot"><button id="perch-booboo" type="button" aria-haspopup="dialog" aria-controls="booboo" hidden><span id="booboo-pet" hidden><img src="booboo-sleeping.webp" width="96" height="64" alt="" draggable="false"></span>Ask Booboo</button><button id="cat-toggle" type="button" hidden aria-pressed="true">Hide cat</button></div><a class="wordmark" href="#colleges"><span class="brand-lockup"><img class="brand-tulip" src="navora-tulip-3d.png" width="48" height="48" alt=""><img class="brand-logo" src="navora-wordmark.svg" width="160" height="46" alt="Navora"></span></a></div>
-    <nav aria-label="Main navigation">
+    <button id="navigation-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+    <nav id="main-navigation" aria-label="Main navigation">
       <a href="#colleges" aria-current="page">Explore</a>
       <a href="#deadlines">Deadlines</a>
       <a href="#funding">Funding</a><a href="#data">SAT &amp; aid</a>
@@ -51,9 +53,9 @@
        <p><a href="https://content.commonapp.org/Files/ReqGrid.pdf">Common App</a> · December 4, 2026. First-year dates (month/day/year), fees and selected requirements matched for 177 schools. Confirm program exceptions. Funding and SAT &amp; aid tabs cover liberal arts colleges. Track universities alongside them in Tracker.</p>
       </details>
       <div class="uni-tools">
-       <input type="search" id="uni-search" aria-label="Search universities" placeholder="University, city or field">
-       <select id="uni-round" aria-label="University round"><option value="">All rounds</option><option value="0">ED I</option><option value="1">ED II</option><option value="2">EA I</option><option value="3">EA II</option><option value="4">REA</option><option value="5">RD / rolling</option></select>
-       <select id="uni-sort" aria-label="Sort universities"><option value="">Graduation rate</option><option value="price">Lowest tuition</option></select>
+       <label class="uni-control uni-search-control" for="uni-search">Search universities<input type="search" id="uni-search" aria-label="Search universities" placeholder="Name, major or city"></label>
+       <label class="uni-control" for="uni-round">Application round<select id="uni-round" aria-label="University round"><option value="">All rounds</option><option value="0">ED I</option><option value="1">ED II</option><option value="2">EA I</option><option value="3">EA II</option><option value="4">REA</option><option value="5">RD / rolling</option></select></label>
+       <label class="uni-control" for="uni-sort">Sort by<select id="uni-sort" aria-label="Sort universities"><option value="">Graduation rate</option><option value="price">Lowest tuition</option></select></label>
        <div class="uni-secondary"><details class="uni-advanced" id="uni-advanced"><summary id="uni-advanced-summary">More filters</summary><div class="uni-extra">
        <select id="uni-state" aria-label="State"><option value="">All states</option></select>
        <select id="uni-field" aria-label="Degree field"><option value="">All fields</option></select>

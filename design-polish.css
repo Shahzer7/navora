@@ -6,7 +6,7 @@ body{background:#fafbfc;color:var(--ink)}
 #school-types{display:flex;gap:6px;width:fit-content;max-width:100%;padding:5px;background:#edf0f5;border:1px solid #e0e4ec;border-radius:14px}
 #school-types a{padding:10px 18px;border-radius:9px;text-decoration:none;min-height:44px;border:0;box-shadow:none}
 #school-types a[aria-current]{background:#fff;color:#45385f;box-shadow:0 2px 5px #28354c12}
-.introduction h1{letter-spacing:-.045em;line-height:1.08}
+.introduction h1{letter-spacing:-.035em;line-height:1.08}
 .uni-tools,.directory .filters,.directory .filters:focus-within{border:1px solid #dce0ea;background:linear-gradient(120deg,#ffffffed,#f1ecfbdc 55%,#edf7fbe3);box-shadow:inset 0 1px #fff,0 8px 30px #36446308;backdrop-filter:blur(20px)}
 .uni-tools input,.uni-tools select,.filters select,.filter-search input{min-height:46px;border:1px solid #d4dae5;background-color:#ffffffed;border-radius:10px}
 :is(input,select,button,a,summary):focus-visible{outline:3px solid #8474b6;outline-offset:3px}
@@ -16,6 +16,58 @@ body{background:#fafbfc;color:var(--ink)}
 #booboo>header{background:#eee7fa;border-bottom:1px solid #dcd1ef}
 #booboo-log{line-height:1.7}
 #booboo-history{border:1px solid #cfc3e2;border-radius:8px;padding:7px 11px;background:#ffffff80}
-@media(prefers-reduced-motion:no-preference){main>section:not([hidden]){animation:navora-arrive .28s ease-out}@keyframes navora-arrive{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:none}}.booboo-dock button{transition:box-shadow .2s ease,transform .2s ease}.booboo-dock button:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:no-preference){.booboo-dock button{transition:box-shadow .2s ease,transform .2s ease}.booboo-dock button:hover{transform:translateY(-2px)}#uni-list details[open]>:not(summary){animation:detail-arrive .18s ease-out}@keyframes detail-arrive{from{opacity:.4;transform:translateY(-3px)}to{opacity:1;transform:none}}}
 @media(max-width:720px){#school-types{width:100%}#school-types a{flex:1;text-align:center;padding:10px 8px}.uni-tools{padding:12px;gap:10px}.uni-tools input,.uni-tools select,.filters select{font-size:16px}.masthead{border-radius:16px}.introduction h1{font-size:clamp(36px,9vw,56px)}}
 @media(prefers-reduced-transparency:reduce){.uni-tools,.directory .filters,.directory .filters:focus-within{background:#f4f2f8;backdrop-filter:none}}
+
+/* Shared component vocabulary for directory, tracker, account and reading pages. */
+:root{--navora-panel:#fff;--navora-selection:#ece6f6;--navora-sky:#edf5fb;--navora-focus:#65538c;--navora-space:8px;--navora-duration:180ms}
+::selection{color:#292333;background:#e1d6f1}
+input,textarea{caret-color:var(--navora-focus)}
+.uni-tools .uni-control{display:grid;align-content:start;gap:7px;font-size:12px;font-weight:600;color:#485366;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.uni-control input,.uni-control select{width:100%;font-weight:400}
+.uni-tools{align-items:end;padding:18px;gap:14px}
+#uni h1{margin-bottom:18px;letter-spacing:-.035em;color:var(--ink)}
+#uni>details{margin-bottom:28px;max-width:75ch;font-size:14px}
+#uni>details summary{min-height:44px;display:list-item;padding-block:10px;color:var(--muted)}
+#uni-count{font-size:13px;color:#535f70;margin-block:18px 12px;font-variant-numeric:tabular-nums}
+#uni-list details[open]{background:#fff;border-color:#c9c2d8}
+#uni-list details[open]>summary{background:#f7f5fa;border-radius:11px 11px 0 0}
+#uni-list details>h3{font:600 16px/1.4 'Navora Text',Navora,sans-serif;color:var(--ink);margin-top:28px}
+#uni-list details>p{max-width:75ch;font-size:14px;line-height:1.7}
+#uni-list details>a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;font-size:13px}
+.uni-calendar{font-variant-numeric:tabular-nums;background:#f3f5f8;border-radius:10px}
+#uni-list summary strong{color:var(--ink)}
+#uni-list summary small{color:#626b78}
+#uni-list summary b{flex-shrink:0;background:#fff}
+#uni-more,#uni-retry,#uni-reset,.save-button,.uni-track,#account-panel button{min-height:44px}
+.tracker-fields input,.tracker-fields select,.tracker-fields textarea,#my-profile input,#my-profile select{border-radius:var(--radius-control);border-color:#ccd3df}
+.tracker-fields label,#my-profile label{line-height:1.5}
+dialog{max-height:calc(100dvh - 32px);overscroll-behavior:contain}
+dialog::backdrop{background:#20273766;backdrop-filter:blur(4px)}
+#booboo-log a{overflow-wrap:anywhere}
+#booboo-history-panel button{min-height:44px}
+body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
+.profile-page main{max-width:940px;padding-block:32px 80px}
+.profile-page header,.profile-page article{background:#fff;border-color:var(--line);border-radius:14px;box-shadow:none}
+.profile-page h1{color:var(--ink);letter-spacing:-.03em;line-height:1.15}
+.profile-page h2{color:var(--ink);font-size:25px;line-height:1.3;scroll-margin-top:24px}
+.profile-page p{max-width:75ch}
+.profile-page .section-links{gap:6px;padding-block:12px;border-block:1px solid var(--line)}
+.profile-page .section-links a{padding:7px 11px;min-height:44px;border-radius:8px;background:#f1f3f7;color:#4e4269;text-decoration:none}
+.profile-page .section-links a:hover{background:var(--navora-selection)}
+.profile-page .section-links a{background:transparent;text-decoration:underline;text-underline-offset:4px;padding:4px 8px;font-size:13px;line-height:1.4}
+.profile-page dl{background:#f1f3f8;border-radius:12px;gap:8px}
+.profile-page dt{color:#586477}
+.profile-page a{color:#574779}
+@media(max-width:720px){.uni-search-control{grid-column:1/-1}.uni-tools{padding:14px;gap:12px}#uni>details{margin-bottom:18px}.profile-page main{padding:24px 16px 72px}.profile-page header,.profile-page article{padding:18px}.profile-page .section-links{gap:6px}.profile-page .section-links a{font-size:13px}#uni-list details>p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#uni-list details[open]>:not(summary),.booboo-dock button{animation:none;transition:none}}
+#navigation-toggle{display:inline-flex;flex:0 0 auto;width:auto;align-items:center;justify-content:center;gap:7px;min-height:44px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 12px;font:500 13px 'Navora Text',sans-serif}
+#navigation-toggle[hidden],#main-navigation[hidden]{display:none}
+@media(max-width:720px){.masthead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-bottom:14px}.masthead .brand-home{margin-right:auto}.masthead #navigation-toggle{order:2}.masthead #account-launch{order:1;margin:0}.masthead #main-navigation{order:3;width:100%;padding-top:8px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.masthead #main-navigation[hidden]{display:none}.masthead #main-navigation a,.masthead #main-navigation button{justify-content:center;min-width:0;margin:0;font-size:12px}#school-types{margin-top:20px}.uni-extra .uni-control{min-width:0}}
+@media(max-width:380px){.masthead .brand-lockup .brand-logo{width:110px}.masthead #account-launch{padding:9px;font-size:12px}.masthead #navigation-toggle{padding:8px;font-size:12px}}
+@media(max-width:720px){.masthead:has(#account-launch:not([hidden])){display:flex;gap:10px}.masthead .brand-home{flex:1 1 125px;min-width:115px}.masthead .brand-lockup .brand-logo{width:110px}.masthead .brand-tulip{width:28px;height:28px}.masthead #account-launch{grid-column:auto}.masthead #navigation-toggle{align-self:flex-end;margin-bottom:0}.masthead #main-navigation{flex-basis:100%}}
+@media(max-width:720px){header.masthead:has(#account-launch:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}header.masthead .brand-home{grid-column:1;grid-row:1/3;width:auto;min-width:0;margin:0}header.masthead #account-launch{grid-column:2;grid-row:1;align-self:end}header.masthead #navigation-toggle{grid-column:2;grid-row:2;justify-self:stretch;width:auto}header.masthead #main-navigation{grid-column:1/-1;grid-row:3}}
+.college-grid article.college-card:focus-within{box-shadow:none;outline:2px solid var(--navora-focus);outline-offset:2px}
+#view-kicker{display:none}
+@media(prefers-reduced-motion:no-preference){#booboo[open]{animation:mentor-open .2s ease-out}@keyframes mentor-open{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}}

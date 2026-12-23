@@ -1,5 +1,11 @@
 # Navora
 
+## Current implementation
+
+This section supersedes the historical explorations below. Navora is a research tool (Operate) with college profiles (Read). Preserve its self-hosted DM Sans/Fraunces identity, tulip and Booboo artwork. Use slate text on cool white, lavender for selection and mentor surfaces, and pale sky blue in the filter glass. Body text stays readable; data uses tabular numerals. Controls are at least 44px high. Search and filters retain native keyboard behavior. Mobile navigation collapses into an explicit Menu button with Escape support. Content remains visible without decorative animation.
+
+The reference-to-implementation record and verification scope live in [design-reference-audit.md](research/design-reference-audit.md). Shared directory and profile rules live in `design-polish.css`; navigation and extra filter labels live in `design-interactions.mjs`. No third-party component source or artwork is copied by this pass. The React libraries inform native HTML/CSS equivalents because this project uses ES modules without React.
+
 Direction selected under the user's instruction to choose a distinctive design.
 
 - Audience: international undergraduate applicants researching US liberal arts colleges.
