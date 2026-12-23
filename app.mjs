@@ -225,7 +225,7 @@ function render(){
   $('view-description').textContent=current==='data'?'SAT scores include enrolled test takers of all nationalities. Aid averages cover nonresident recipients across all years.':current==='shortlist'?(session?'Private to your account.':ready?'Guest plans are saved in this browser only.':'Connecting…'):'';
   const count=['round','merit','rank','city'].filter(id=>$(id).value).length+Number($('review').checked)+Number($('cds-only').checked)+Number($('complete').checked);
   $('filter-label').textContent=count?'Filters ('+count+')':'Filters';
-  $('apply-filters').textContent='Show '+matches.length+' '+(matches.length===1?'college':'colleges');
+  $('apply-filters').dataset.count=matches.length;resultsAction();
   $('saved-count').textContent=(saved.size+universityTrackedCount())||'';
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -533,6 +533,10 @@ $('spread').onclick=event=>{
  const button=event.currentTarget;
  button.setAttribute('aria-pressed',String(button.getAttribute('aria-pressed')!=='true'));
 };
+function resultsAction(){
+ const action=$('apply-filters'),count=Number(action.dataset.count||0);
+ action.textContent=!$('profile-panel').hidden?'Apply & show results':'Show '+count+' '+(count===1?'college':'colleges');
+}
 const controls=document.querySelectorAll('.toolbar [aria-controls]');
 for(const button of controls)button.onclick=()=>{
   const opening=button.getAttribute('aria-expanded')==='false';
@@ -541,11 +545,12 @@ for(const button of controls)button.onclick=()=>{
     control.setAttribute('aria-expanded',String(expanded));
     $(control.getAttribute('aria-controls')).hidden=!expanded;
   }
+  resultsAction();
 };
 $('apply-filters').onclick=()=>{
  if(!$('profile-panel').hidden){if(!personal.reportValidity())return;personal.requestSubmit()}
  for(const control of controls){control.setAttribute('aria-expanded','false');$(control.getAttribute('aria-controls')).hidden=true}
- $('directory-title').focus({preventScroll:true});$('directory-title').scrollIntoView({block:'start'});
+ resultsAction();$('directory-title').focus({preventScroll:true});$('directory-title').scrollIntoView({block:'start'});
 };
 $('reset').addEventListener('click',reset);
 $('show-review').addEventListener('click',()=>{$('review').checked=true;page=1;syncFilterUrl();render();$('directory-title').focus({preventScroll:true});});

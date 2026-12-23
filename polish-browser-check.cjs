@@ -10,16 +10,21 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
  await page.route('**/booboo.mjs*',r=>r.fulfill({contentType:'text/javascript',body:`export function answer(q){return [{text:q==='Long response'?'Detailed application planning. '.repeat(35):'Short answer.',urls:[]}]}`}));
  await page.emulateMedia({reducedMotion:'reduce'});
  await page.goto('http://127.0.0.1:8767/');await page.locator('.college-card').first().waitFor();
- assert.equal(await page.locator('#booboo-pet').evaluate(el=>getComputedStyle(el).animationName),'none');
+ assert.equal(await page.locator('#booboo-pet').evaluate(el=>el.getAnimations({subtree:true}).length),0,'Reduced motion stops body and tail animation');
  await page.getByRole('button',{name:'Hide cat',exact:true}).click();assert.equal(await page.locator('#booboo-pet').isVisible(),false);
  await page.reload();await page.locator('.college-card').first().waitFor();assert.equal(await page.locator('#booboo-pet').isVisible(),false);
  await page.getByRole('button',{name:'Show cat',exact:true}).click();assert.ok(await page.locator('#booboo-pet').isVisible());
  await page.emulateMedia({reducedMotion:'no-preference'});
+ const motion=await page.locator('#booboo-pet').evaluate(el=>el.getAnimations({subtree:true}).map(a=>a.animationName));
+ assert.ok(motion.includes('cat-breathe')&&motion.includes('cat-tail'),'Body and tail use separate motion');
+ await page.locator('#ask-booboo').hover();
+ assert.ok(await page.locator('#booboo-pet').evaluate(el=>el.getAnimations({subtree:true}).every(a=>a.playState==='paused')),'Hover pauses both layers');
+ await page.mouse.move(388,842);
  for(const [width,height]of [[320,760],[390,844],[844,390],[768,1024],[1024,768],[1440,900]]){
   await page.setViewportSize({width,height});
-  for(const time of [0,4000,8000,12000,16000,24000,32000]){
+  for(const time of [0,2900,3400,12580,13600,14620,15640,17000,25500]){
    const collision=await page.locator('#booboo-pet').evaluate(async(el,time)=>{
-    const animation=el.getAnimations()[0];animation.pause();animation.currentTime=time;await new Promise(requestAnimationFrame);
+    for(const animation of el.getAnimations({subtree:true})){animation.pause();animation.currentTime=time;}await new Promise(requestAnimationFrame);
     const r=el.getBoundingClientRect(),perch=el.parentElement.getBoundingClientRect();
     const overlaps=other=>{const b=other.getBoundingClientRect();return Math.min(r.right,b.right)>Math.max(r.left,b.left)&&Math.min(r.bottom,b.bottom)>Math.max(r.top,b.top)};
     return {outside:r.left<perch.left||r.right>perch.right||r.top<perch.top||r.bottom>perch.bottom||r.left<0||r.right>innerWidth||r.top<0||r.bottom>innerHeight,covered:[...document.querySelectorAll('.wordmark,#cat-toggle,.masthead nav a,#account-launch,main')].filter(overlaps).map(x=>x.id||x.className||x.tagName)};
@@ -34,6 +39,8 @@ const server=spawn('python3',['-m','http.server','8767','--bind','127.0.0.1','--
  assert.equal(await page.locator('#university-tracker').isVisible(),false,'No duplicate empty tracker');
  assert.ok(await page.getByRole('link',{name:'Browse universities',exact:true}).isVisible());
  await page.evaluate(()=>location.hash='colleges');await page.click('[aria-controls=profile-panel]');
+ assert.equal(await page.locator('#apply-filters').innerText(),'Apply & show results');
+ assert.equal(await page.locator('#my-profile [type=submit]').isVisible(),false,'One primary profile action on mobile');
  await page.fill('#my-profile [name=sat]','2000');await page.click('#apply-filters');
  assert.equal(await page.getAttribute('[aria-controls=profile-panel]','aria-expanded'),'true','Invalid profile remains editable');
  await page.fill('#my-profile [name=sat]','1500');await page.click('#apply-filters');

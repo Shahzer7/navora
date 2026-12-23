@@ -78,3 +78,9 @@ Replaced the free-roaming presentation with a generated 3D sleeping-cat illustra
 The cat now has a reserved 150×52px perch above the top-left wordmark. It drifts only 8px with alternating eased travel and a small breathing motion; there are no flips or path jumps. The chat control shares the same reserved area, so it no longer floats over directory content. Hiding the illustration leaves an Ask Booboo button. The preference, hover/focus pause, modal hiding and reduced-motion support remain. Old bottom spacing was removed and long search placeholders shortened.
 
 The companion suite samples seven positions in the animation at 320, 390, 768, 844, 1024 and 1440px widths, including landscape. It checks viewport/perch bounds and non-overlap with the logo, hide control, sign-in, navigation and main content. It also verifies that the cat scrolls out of view with the header instead of following reading content.
+
+## Larger resting companion and mobile action cleanup
+
+The perched mascot is about 20% larger (96×64px desktop; 88×60px mobile), in a larger reserved header area. Continuous lateral drifting has been removed. A slower 6.5-second breath and an occasional 17-second localized, feathered tail twitch use the existing cached illustration; no animation library or new image request is needed. Hover/focus pauses both layers and reduced motion removes them. The chat header uses the previous 2D vector illustration again; the brand perch retains the sleeping 3D artwork.
+
+The mobile profile form now has one primary Apply & show results action, with validation and the separate clear action retained. Its label distinguishes an unapplied profile from an already filtered directory count. Companion tests exercise both animations and non-overlap across nine sampled phases at six viewport sizes.
