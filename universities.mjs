@@ -1,6 +1,8 @@
 import {policies} from './university-policies.mjs?v=7';
 const extra=u=>policies[u.UNITID]||{};
 const fields='01 Agriculture|03 Natural resources|04 Architecture|05 Area and gender studies|09 Communication|10 Communications technology|11 Computer science and information|12 Culinary and personal services|13 Education|14 Engineering|15 Engineering technologies|16 Languages|19 Family sciences|22 Legal studies|23 English|24 Liberal studies|25 Library science|26 Biology|27 Mathematics|29 Military technology|30 Interdisciplinary studies|31 Recreation and fitness|38 Philosophy and religion|39 Theology|40 Physical sciences|41 Science technologies|42 Psychology|43 Security and justice|44 Public services|45 Social sciences|46 Construction|47 Repair|48 Production|49 Transportation|50 Arts|51 Health|52 Business|54 History'.split('|');
+const aliases={'Massachusetts Institute of Technology':'mit','University of California-Los Angeles':'ucla','University of California-Berkeley':'uc berkeley','New York University':'nyu','California Institute of Technology':'caltech','Columbia University in the City of New York':'columbia','University of Pennsylvania':'upenn'};
+const searchText=value=>value.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const rounds=['ED I','ED II','EA I','EA II','REA','RD / rolling'];
 const $=id=>document.getElementById(id);
 const pct=v=>(100*v).toFixed(1)+'%';
@@ -18,16 +20,28 @@ const policy=u=>[...(extra(u).sources||[]),...(mit(u)?[['MIT dates','https://mit
  uc(u)?[['UC dates','https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html'],['UC English','https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/english-language-proficiency.html']]:[])];
 const deadlines=u=>rounds.flatMap((r,i)=>dates(u)?.[i]?[(uc(u)?'UC filing deadline':r)+' '+dates(u)[i]]:[]).join(' · ')||'Confirm dates with admissions';
 const degrees=u=>fields.filter(f=>u.fields.includes(f.slice(0,2))).map(f=>f.slice(3)).join(', ');
-let list,loading;
+let list,loading,visibleLimit=25;
+const filterIds=['uni-search','uni-round','uni-sort','uni-type','uni-limit','uni-state','uni-cap','uni-field','uni-evidence'];
+const fundingEligible=u=>!!extra(u).funding&&!/does not offer|ineligible|unavailable|first.year students are ineligible|currently enrolled/i.test(extra(u).funding);
+function shareFilters(){
+ if(typeof location==='undefined')return;
+ const url=new URL(location.href);
+ for(const id of filterIds){const el=$(id);if(!el)continue;const v=el.value;
+  if(v&&!(id==='uni-limit'&&v==='200'))url.searchParams.set('u-'+id.slice(4),v);
+  else url.searchParams.delete('u-'+id.slice(4));
+ }
+ history.replaceState(null,'',url);
+}
+
 async function load(){
- if(!loading)loading=fetch('universities.json?v=2').then(r=>r.json()).catch(e=>{loading=null;throw e});
+ if(!loading)loading=fetch('universities.json?v=2').then(r=>{if(!r.ok)throw Error('University directory unavailable');return r.json()}).catch(e=>{loading=null;throw e});
  list=await loading;
  return list;
 }
 export async function universityReply(q,memory){
  const data=await load(), text=q.toLowerCase().trim();
  const query=text.replace(/[^a-z0-9]+/g,' ').trim();
- const aliases={'Massachusetts Institute of Technology':'mit','University of California-Los Angeles':'ucla','University of California-Berkeley':'uc berkeley','New York University':'nyu','California Institute of Technology':'caltech','Columbia University in the City of New York':'columbia','University of Pennsylvania':'upenn'};
+
  const matches=data.filter(u=>{
   const names=[u.INSTNM,aliases[u.INSTNM]];
   if(!/\bcollege\b/.test(query)&&!/^University of /.test(u.INSTNM))names.push(u.INSTNM.replace(/ University$/,''));
@@ -38,7 +52,7 @@ export async function universityReply(q,memory){
   const requested=query.match(/\b(ed|ea|rea|rd) ?(ii|2|i|1)?\b/);
   const round=/early action/.test(query)?2:/early decision/.test(query)?0:requested?({ed:0,ea:2,rea:4,rd:5}[requested[1]]+Number(['ii','2'].includes(requested[2]))):-1;
   if(/scholar|funding|aid/.test(query)){
-   const funded=data.filter(x=>extra(x).funding&&(!field||x.fields.includes(field.slice(0,2)))&&(round<0||dates(x)?.[round])).slice(0,3);
+   const funded=data.filter(x=>fundingEligible(x)&&(!field||x.fields.includes(field.slice(0,2)))&&(round<0||dates(x)?.[round])).slice(0,3);
    return {text:funded.length?'Here’s where I’d check funding first.\n'+funded.map(x=>x.INSTNM+' · '+extra(x).funding).join('\n'):'I couldn’t verify funding for that combination. Which requirement could you adjust?',urls:funded.map(x=>policy(x).find(([label])=>/funding|international/i.test(label))?.[1]||site(x))};
   }
   const picks=data.filter(x=>(!field||x.fields.includes(field.slice(0,2)))&&(round<0||dates(x)?.[round])).slice(0,3);
@@ -55,6 +69,7 @@ export async function universityReply(q,memory){
  /international.*(accept|admi)|(accept|admi).*international/.test(text)?mit(u)?'Class of 2030 • 122 of 6,469 international applicants admitted (1.89%).':extra(u).rate||'International admission rate unverified.':
  /funding|scholar|financial aid/.test(text)&&mit(u)?'MIT Scholarship is based on financial need. I haven’t confirmed a CDS international average.':
  /scholar|funding|financial aid|\baid\b|ielts|toefl|visa|duolingo|gpa|essay prompt/.test(text)?'I haven’t verified that policy. Check with international admissions before you apply.':
+ /english|ielts|toefl|duolingo/.test(text)?'I haven’t verified the English test policy for this university. Check international admissions for scores and waivers.':
  /sat|scores/.test(text)?'SAT 25th / median / 75th\nReading and writing '+sat(u,'VR')+'\nMath '+sat(u,'MT')+'\nThese are overall figures across citizenships.':
  /tuition|cost|fee/.test(text)?'Published out-of-state tuition and fees • '+money(u.TUITIONFEE_OUT)+(u.grid?'\nInternational application fee • '+u.grid[6]:'')+'\nCheck housing, insurance and aid separately.':
  /major|degree/.test(text)?'Recent degree fields include '+degrees(u)+'. Check the catalog for exact majors.':[deadlines(u),extra(u).note].filter(Boolean).join(' ');
@@ -64,16 +79,21 @@ export async function universityReply(q,memory){
  return {text:u.INSTNM+'\n'+info,urls:[...urls,site(u)]};
 }
 function draw(){
- const q=$('uni-search').value.toLowerCase().trim(),round=$('uni-round').value;
- const results=list.filter((u,i)=>i<+$('uni-limit').value&&
+ const q=searchText($('uni-search').value),round=$('uni-round').value;
+ const results=list.filter((u,i)=>
+  (!$('uni-evidence').value||($('uni-evidence').value==='aid'?!!extra(u).aid:$('uni-evidence').value==='english'?!!english(u)&&!english(u).startsWith('Common App'):!!extra(u).rate))&&i<+$('uni-limit').value&&
   (!$('uni-type').value||u.CONTROL===$('uni-type').value)&&
   (!$('uni-state').value||u.STABBR===$('uni-state').value)&&
   (!$('uni-field').value||u.fields.includes($('uni-field').value))&&
   (!$('uni-cap').value||+u.TUITIONFEE_OUT<=+$('uni-cap').value)&&
-  (!round||dates(u)?.[round])&&(!q||[u.INSTNM,u.CITY,u.STABBR,u.INSTURL,degrees(u)].join(' ').toLowerCase().includes(q)));
+  (!round||dates(u)?.[round])&&(!q||searchText([u.INSTNM,aliases[u.INSTNM]||'',u.CITY,u.STABBR,u.INSTURL,degrees(u)].join(' ')).includes(q)));
  if($('uni-sort').value==='price')results.sort((a,b)=>(+a.TUITIONFEE_OUT||Infinity)-(+b.TUITIONFEE_OUT||Infinity));
- $('uni-count').textContent=results.length+' of 200 universities';
- $('uni-list').replaceChildren(...results.map(u=>{
+ $('uni-count').textContent=results.length+' universities · Showing '+Math.min(results.length,visibleLimit);
+ $('uni-more').hidden=results.length<=visibleLimit;
+ $('uni-empty').hidden=!!results.length;
+ $('uni-more').textContent='Show '+Math.min(25,Math.max(0,results.length-visibleLimit))+' more';
+
+ $('uni-list').replaceChildren(...results.slice(0,visibleLimit).map(u=>{
   const row=document.createElement('details');
   const add=(tag,text,parent=row)=>{const el=document.createElement(tag);el.textContent=text;parent.append(el);return el};
   const head=add('summary','');
@@ -95,7 +115,9 @@ function draw(){
    mascot.href='https://www.ucsc.edu/about/mascot/';
   }
   add('h3','First-year application');
-  add('p',deadlines(u));
+  const calendar=add('dl','');calendar.className='uni-calendar';
+  rounds.forEach((round,i)=>{const cell=add('div','',calendar);add('dt',round,cell);add('dd',dates(u)?.[i]||'Not listed',cell)});
+
   if(extra(u).note)add('p',extra(u).note);
   if(uc(u))add('p','Fall 2027 filing opens October 1, 2026. Check for campus extensions.');
   if(mit(u))add('p','Regular Action uses MIT’s own calendar. Confirm the cycle before applying.');
@@ -129,18 +151,20 @@ async function route(){
  for(const a of $('school-types').children)a.setAttribute('aria-pressed',String((a.hash==='#universities')===active));
  if(!active)return;
  try{await load();
+ $('uni-retry').hidden=true;
   if($('uni-state').length===1){
    for(const state of [...new Set(list.map(u=>u.STABBR))].sort())$('uni-state').add(new Option(state,state));
    for(const f of fields)$('uni-field').add(new Option(f.slice(3),f.slice(0,2)));
   }
-  draw()}catch{$('uni-count').textContent='Couldn’t load universities. Reload to retry.'}
+  for(const id of filterIds){const el=$(id),v=new URL(location.href).searchParams.get('u-'+id.slice(4));if(v!==null){if(el.tagName!=='SELECT'||[...el.options].some(o=>o.value===v))el.value=v.slice(0,150)}}
+  draw()}catch{$('uni-count').textContent='Couldn’t load universities. Try again.';$('uni-retry').hidden=false}
 }
-export {marks,deadlines,english,policy,site,grid,degrees,extra,sat,money,pct};
+export {marks,deadlines,english,policy,site,grid,degrees,extra,sat,money,pct,fundingEligible};
 if(typeof document!=='undefined'){
-for(const id of ['uni-search','uni-round','uni-sort','uni-type','uni-limit','uni-state','uni-cap','uni-field'])$(id).oninput=()=>{if(list)draw()};
+for(const id of filterIds)$(id).oninput=()=>{visibleLimit=25;shareFilters();if(list)draw()};
+$('uni-more').onclick=()=>{visibleLimit+=25;draw()};
+$('uni-retry').onclick=route;
 window.addEventListener('hashchange',route);
 route();
-
-$('uni-reset').onclick=()=>{for(const e of document.querySelectorAll('.uni-tools select'))e.selectedIndex=0;$('uni-search').value='';if(list)draw()};
-
+$('uni-reset').onclick=()=>{for(const e of document.querySelectorAll('.uni-tools select'))e.selectedIndex=0;$('uni-search').value='';visibleLimit=25;shareFilters();if(list)draw()};
 }

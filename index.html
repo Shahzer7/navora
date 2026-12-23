@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Compare 200 US universities and 200 liberal arts colleges, application deadlines and international student funding. Find official sources and build your college shortlist.">
+  <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#DAC2FF">
   <link rel="canonical" href="https://shahzer7.github.io/navora/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Navora | Liberal arts colleges, deadlines and funding">
+  <meta property="og:title" content="Navora | Universities, colleges, deadlines and funding">
   <meta property="og:description" content="Compare 200 US universities and 200 liberal arts colleges, application deadlines and international funding with official sources.">
   <meta property="og:url" content="https://shahzer7.github.io/navora/">
   <title>Navora | Colleges, deadlines & international funding</title>
@@ -15,13 +16,13 @@
   <link rel="stylesheet" href="tulip.css?v=catalog8">
   <link rel="preload" href="navora-body.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=live2">
-  <script type="module" src="app.mjs?v=booboo11"></script>
+  <script type="module" src="app.mjs?v=booboo12"></script>
 <link rel="stylesheet" href="logos-0.css?v=clear2"><link rel="stylesheet" href="account.css?v=sync1">
 
-<link rel="modulepreload" href="booboo-chat.mjs?v=11">
+<link rel="modulepreload" href="booboo-chat.mjs?v=12">
 <link rel="modulepreload" href="booboo.mjs?v=5">
-<link rel="stylesheet" href="booboo.css?v=6">
-<script type="module" src="universities.mjs?v=7"></script>
+<link rel="stylesheet" href="booboo.css?v=7">
+<script type="module" src="universities.mjs?v=8"></script>
 </head>
 <body>
   <a class="skip" href="#directory">Skip to college directory</a>
@@ -55,10 +56,10 @@
        <select id="uni-type" aria-label="Institution type"><option value="">Public &amp; private</option><option value="1">Public</option><option value="2">Private</option></select>
        <select id="uni-limit" aria-label="Navora rank"><option value="200">Top 200</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="100">Top 100</option></select>
        <select id="uni-cap" aria-label="Out-of-state tuition and fees"><option value="">Any tuition</option><option value="25000">Up to $25,000</option><option value="40000">Up to $40,000</option><option value="60000">Up to $60,000</option></select>
-       <button id="uni-reset">Reset filters</button>
+       <select id="uni-evidence" aria-label="Verified information"><option value="">Any evidence</option><option value="aid">Has CDS aid average</option><option value="english">Has English policy</option><option value="rate">Has international admission rate</option></select><button id="uni-reset">Reset filters</button>
       </div>
       <p id="uni-count" role="status">Loading universities…</p>
-      <div id="uni-list"></div>
+      <button id="uni-retry" hidden>Try again</button><p id="uni-empty" hidden>No universities match. Adjust a filter or choose Reset filters.</p><div id="uni-list"></div><button id="uni-more" hidden>Show more</button>
     </section>
 
     <section class="introduction" aria-labelledby="page-title">
@@ -130,7 +131,7 @@ Two columns</button>
     <section id="budget" class="guide" aria-labelledby="budget-title"><div><h2 id="budget-title">Funding gap</h2></div><div class="guide-copy"><p>Use confirmed grants and annual costs. This estimate cannot predict admission or your college’s aid offer.</p><form id="budget-form" class="budget-form"><label>Annual total cost, USD<input id="annual-cost" type="number" min="1" step="1" required inputmode="numeric"></label><label>Annual family resources, USD<input id="family-budget" type="number" min="0" step="1" required inputmode="numeric"></label><label>Other confirmed annual funding, USD<input id="other-funding" type="number" min="0" step="1" value="0" required inputmode="numeric"></label><button type="submit">Calculate funding needed</button></form><p id="budget-result" role="status">Enter current costs and resources. Values stay in this page and are not saved.</p></div></section>
     <section id="about" class="guide" aria-labelledby="guide-title"><div><h2 id="guide-title">Before you apply</h2></div><div class="guide-copy"><details><summary>Which year do these deadlines belong to?</summary><p>This guide targets first-year fall 2027 entry. Autumn deadlines generally fall in 2026; winter and spring deadlines in 2027. A date without a year on a college page is shown as posted, not independently confirmed for this cycle. Every detail panel includes the cycle evidence and source-check date.</p></details><details><summary>What is the difference between ED, EA and RD?</summary><p>Early Decision (ED) is binding: apply only if you are ready to enroll under the college’s agreement. Early Action (EA) and Regular Decision (RD) are generally nonbinding. A second round, ED II or EA II, has a separate deadline. Application, document, financial-aid and scholarship deadlines can be different.</p></details><details><summary>Does “full demonstrated need” mean a full scholarship?</summary><p>No. Each college calculates what your family can contribute. Meeting full demonstrated need means covering the remaining calculated need through its aid package, which can include work or loans. Merit awards and need-based aid have different eligibility rules. Full tuition also differs from the full cost of attendance.</p></details><details><summary>What do SAT percentiles and average aid mean?</summary><p>CDS C9 normally reports enrolled first-year students who submitted scores, across citizenships. The 25th, 50th and 75th percentiles are not admission cutoffs or an international accepted-student distribution. CDS H6 reports institutional aid among aided nonresident undergraduates across class years. A scholarship maximum is not an average. Check the report year, aid year and caveats in each college panel.</p></details><details><summary>Which documents should I prepare?</summary><p>Common planning items include the application, school transcript and translation, school report, recommendations, English-proficiency evidence where required, college-specific financial aid forms, and financial certification for immigration. Portfolios, interviews and testing depend on the college and program. This general checklist is not a verified list for every college; each detail panel shows the transcription status and official links.</p></details><details><summary>How does my application tracker work?</summary><p>Track a college, choose your round, record your progress and set a personal due date. Sign in to sync your tracker and notes across devices. Guest entries stay in this browser until you move them from Account. Navora does not submit applications or send reminders. Personal due dates are your planning notes, separate from official deadlines.</p></details><details><summary>Where does this information come from?</summary><p>The college list follows Niche’s 2027 ranking. Admissions dates and funding summaries use college websites linked in every detail panel. The initial research snapshot was checked December 13, 2026; 38 flagged records were revisited December 15. Each college has its own source-check date. Some records need further confirmation; this is not a live admissions feed or a substitute for the college’s instructions.</p></details></div></section>
   </main>
-  <footer><a class="footer-name" href="#colleges">Navora</a><p>An independent research guide for international applicants.<span class="developer-credit">Developed by <strong>Hasan Nawaz Shahzer</strong> <span aria-hidden="true">·</span> Designed by <strong>Jannatul Ferdous Rawha</strong></span></p><a href="directory.html">Read the complete directory</a></footer>
+  <footer><a class="footer-name" href="#colleges">Navora</a><p>An independent research guide for international applicants.<span class="developer-credit">Developed by <strong>Hasan Nawaz Shahzer</strong> <span aria-hidden="true">·</span> Designed by <strong>Jannatul Ferdous Rawha</strong></span></p><a href="privacy.html">Privacy</a><a href="directory.html">Read the complete directory</a></footer>
   <dialog id="account" aria-labelledby="account-title">
     <div class="dialog-top"><h2 id="account-title">Sign in to Navora</h2><button type="button" id="account-close" data-close>Close</button></div>
     <div class="account-body">

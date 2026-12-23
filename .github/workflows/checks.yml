@@ -18,7 +18,8 @@ jobs:
       - run: node --check app.mjs
       - run: node check.mjs
       - run: node build-directory.mjs
-      - run: git diff --exit-code -- directory.html navora-200-research.csv
+      - run: node build-universities.mjs
+      - run: git diff --exit-code -- directory.html navora-200-research.csv colleges/ universities/
   browser:
     runs-on: ubuntu-latest
     steps:

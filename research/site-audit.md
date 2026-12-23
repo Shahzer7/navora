@@ -15,3 +15,24 @@ The interactive logo styles now reference individual lossless WebP files. The ei
 Common App test options identify exam types only. Missing minimums and waiver policies still need institution-specific research. International-address counts in CDS C1 are separate from citizenship. Do not derive a rate from enrollment. H6 is an institutional aid average across recipients. Dartmouth reports the recipient count and average on adjacent pages 23 and 24. International admission totals alone cannot establish the numerator there. Retain the unknown value. Duke's report headers conflict with the filename year, so further confirmation is needed before publication.
 
 Booboo uses local directory data and optional browser model support. It cannot verify a policy change in real time. Regression checks cover campus follow-ups and missing figures. They cannot guarantee free-form model responses.
+
+## Directory and counselor audit follow-up
+
+Fixed university recommendations that treated any funding note as an award opportunity. Explicit no-aid, first-year-ineligible and enrolled-student-only notes are excluded from general first-year aid suggestions. These are conservative text safeguards, not an aid eligibility assessment. An unverified English policy no longer falls through to a SAT answer when the question includes “scores.”
+
+University results initially render 25 summaries, with additional batches on request. Individual details continue to populate on activation. Filter URLs use u- parameters and retain the directory choice. Added evidence filters, English-policy distinctions, zero-result feedback, retry after failed HTTP responses, alias search and a six-round deadline calendar. Blank rounds say “Not listed” without inferring a round is unavailable.
+
+The published privacy page describes guest storage, Google authentication, Firestore, tab-only conversations, and hosting providers. No permissions or authentication rules were relaxed. Continuous integration now regenerates both university and liberal arts profiles and checks that committed outputs are current.
+
+Verification passed the main browser suite, all 400 profile checks, funding safeguards and international-admission arithmetic. Additional browser checks exercised university filter reloads, keyboard expansion, 320/390px layout, no-match/reset states and recovery after an HTTP 503 response.
+
+### Reassessment
+
+- University tracking and cross-device notes still need integration with the existing liberal arts tracker.
+- University rankings use graduation outcomes. This differs from a general academic ranking and remains labeled.
+- University majors represent historical degree fields rather than complete current major catalogs.
+- University aid, English policies, admission rates and mascots still have substantial research gaps.
+- Browser AI is optional and device-dependent. Hosted conversational inference is not configured.
+- The prior 1,000-session local test does not establish production Firebase or GitHub Pages capacity.
+
+The visual follow-up also fixed CSS overriding the hidden Show more button and off-screen liberal arts guide sections reserving blank space in university mode.

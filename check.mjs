@@ -336,7 +336,7 @@ console.log('Passed 200 university profiles, source records and state links.');
 const universityModule=await import(new URL(directory+'universities.mjs',import.meta.url));
 const originalFetch=globalThis.fetch;
 try{
- globalThis.fetch=async()=>({json:async()=>universities});
+ globalThis.fetch=async()=>({ok:true,json:async()=>universities});
  const thread={};
  const ask=async q=>(await universityModule.universityReply(q,thread))?.text||'';
  assert.match(await ask('Cornell University international acceptance rate'),/664 of 18,566/);
@@ -368,3 +368,8 @@ for(const u of universities){
  }
 }
 console.log('Passed international admission arithmetic and CDS source checks.');
+
+assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID==='211440')),false);
+assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID==='214777')),false);
+assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID==='186131')),true);
+console.log('Passed first-year international funding recommendation safeguards.');

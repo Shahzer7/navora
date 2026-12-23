@@ -78,3 +78,16 @@
  #uni-list summary::after{grid-area:1/4}
  .uni-tools>*{font-size:13px;padding:9px 4px}
 }
+
+#uni .uni-calendar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0 22px;padding:14px;background:#f5effa;border:1px solid #e4d5ed;border-radius:16px}
+#uni .uni-calendar dt{font-size:11px;color:#796183;letter-spacing:.035em}
+#uni .uni-calendar dd{margin:5px 0 0;font-size:13px;font-weight:600;overflow-wrap:anywhere}
+#uni-more,#uni-retry{min-height:44px;padding:10px 22px;border:1px solid #d6bee2;border-radius:22px;color:var(--berry);background:#fff8ff;cursor:pointer;font:inherit}
+#uni-more{display:block;margin:24px auto}
+#uni-empty{padding:26px 18px;background:#f8f1fc;border-radius:15px;text-align:center}
+#uni-list b{overflow:hidden}
+.uni-tools:focus-within{box-shadow:0 7px 24px #8b59a61a}
+#uni a:focus-visible,#uni summary:focus-visible{outline:2px solid var(--berry);outline-offset:5px;border-radius:5px}
+@media(max-width:620px){#uni .uni-calendar{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;padding:12px}#uni .uni-calendar dd{font-size:12px}.uni-tools select{min-height:44px}.uni-tools button{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){#uni-list details[open]{animation:booboo-in .18s ease-out}}
+#uni-more[hidden],#uni-retry[hidden],.uni-mode #budget,.uni-mode #about{display:none!important}
