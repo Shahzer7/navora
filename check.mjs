@@ -372,4 +372,5 @@ console.log('Passed international admission arithmetic and CDS source checks.');
 assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID==='211440')),false);
 assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID==='214777')),false);
 assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID==='186131')),true);
+for(const id of ['127060','131469','162928','167358','215062'])assert.equal(universityModule.fundingEligible(universities.find(u=>u.UNITID===id)),true,'Do not exclude an eligible aid route because a separate route is restricted: '+id);
 console.log('Passed first-year international funding recommendation safeguards.');

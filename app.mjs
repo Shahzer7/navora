@@ -1,4 +1,4 @@
-import {universityTrackedCount} from './university-tracker.mjs?v=1';
+import {universityTrackedCount} from './university-tracker.mjs?v=2';
 import {observeAccount} from './account.mjs?v=sync2';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
@@ -594,7 +594,7 @@ const ask=$('ask-booboo');
 ask.hidden=false;
 ask.onclick=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=13');
+  const {openChat}=await import('./booboo-chat.mjs?v=14');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

@@ -22,7 +22,7 @@ const deadlines=u=>rounds.flatMap((r,i)=>dates(u)?.[i]?[(uc(u)?'UC filing deadli
 const degrees=u=>fields.filter(f=>u.fields.includes(f.slice(0,2))).map(f=>f.slice(3)).join(', ');
 let list,loading,visibleLimit=25;
 const filterIds=['uni-search','uni-round','uni-sort','uni-type','uni-limit','uni-state','uni-cap','uni-field','uni-evidence'];
-const fundingEligible=u=>!!extra(u).funding&&!/does not offer|ineligible|unavailable|first.year students are ineligible|currently enrolled/i.test(extra(u).funding);
+const fundingEligible=u=>(extra(u).funding||'').split(/(?<=[.!?])\s+/).some(sentence=>/aid|scholarship|merit|grant/i.test(sentence)&&!/does not (?:offer|award)|ineligible|unavailable|currently enrolled|confirm other/i.test(sentence));
 function shareFilters(){
  if(typeof location==='undefined')return;
  const url=new URL(location.href);

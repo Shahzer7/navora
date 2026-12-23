@@ -1,8 +1,8 @@
-import {universityTrackerAdvice} from './university-tracker.mjs?v=1';
+import {universityTrackerAdvice} from './university-tracker.mjs?v=2';
 import {answer} from './booboo.mjs?v=5';
 const $=id=>document.getElementById('booboo'+(id?'-'+id:''));
 const dialog=$(),form=$('form'),input=form.querySelector('textarea'),log=$('log');
-import {universityReply} from './universities.mjs?v=9';
+import {universityReply} from './universities.mjs?v=10';
 const send=form.querySelector('button');
 let context,memory={},generation=0,model,loading;
 function prepare(){
