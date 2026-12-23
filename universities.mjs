@@ -156,7 +156,7 @@ async function route(){
  const active=location.hash==='#universities';
  document.body.classList.toggle('uni-mode',active);
  $('uni').hidden=!active;
- for(const a of $('school-types').children)a.setAttribute('aria-pressed',String((a.hash==='#universities')===active));
+ for(const a of $('school-types').children){if((a.hash==='#universities')===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
  if(!active)return;
  try{await loadUniversities();
  $('uni-retry').hidden=true;

@@ -36,7 +36,7 @@
 
 #school-types{display:flex;width:fit-content;margin:26px auto 0;background:#f1e9faab;backdrop-filter:blur(14px);padding:4px;border-radius:28px;border:1px solid #e3d3ef}
 #school-types a{display:grid;place-items:center;padding:0 clamp(10px,3vw,24px);min-height:42px;text-decoration:none;font:600 13px 'Navora Text',sans-serif;color:#583d68;border-radius:22px}
-#school-types a[aria-pressed=true]{background:white;color:var(--berry);box-shadow:0 2px 8px #5124651c}
+#school-types a[aria-current=page]{background:white;color:var(--berry);box-shadow:0 2px 8px #5124651c}
 .uni-mode main>.introduction,.uni-mode #directory{display:none!important}
 #uni{max-width:960px;margin:36px auto 64px;line-height:1.55}
 #uni h1{font:clamp(36px,6vw,66px) 'Navora Tulip',Georgia,serif;letter-spacing:-.04em;margin:0 0 12px}

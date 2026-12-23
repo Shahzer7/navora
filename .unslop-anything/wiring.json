@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "targets": [
+    "index.html",
+    "app.mjs",
+    "styles.css",
+    "neutral.css",
+    "universities.mjs",
+    "booboo.css",
+    "account.css",
+    "university-profile.css"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "index.html",
+      "file": "index.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://shahzer7.github.io/navora/",
+      "line": 9,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "navora-favicon.png?v=20261213-6",
+      "line": 15,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "tulip.css?v=catalog8",
+      "line": 16,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "navora-body.ttf",
+      "line": 17,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "styles.css?v=live2",
+      "line": 18,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "logos.css?v=complete1",
+      "line": 20,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "account.css?v=sync1",
+      "line": 20,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "booboo-chat.mjs?v=22",
+      "line": 22,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "booboo.mjs?v=5",
+      "line": 23,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "booboo.css?v=11",
+      "line": 24,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "neutral.css?v=8",
+      "line": 26,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#directory",
+      "line": 29,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#colleges",
+      "line": 31,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#colleges",
+      "line": 33,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#deadlines",
+      "line": 34,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#funding",
+      "line": 35,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#data",
+      "line": 35,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#shortlist",
+      "line": 36,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#colleges",
+      "line": 43,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#universities",
+      "line": 43,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://collegescorecard.ed.gov/data/",
+      "line": 49,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://content.commonapp.org/Files/ReqGrid.pdf",
+      "line": 50,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Shahzer7/navora/blob/main/RESEARCH-200.md",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#colleges",
+      "line": 138,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "privacy.html",
+      "line": 138,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "directory.html",
+      "line": 138,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "privacy.html",
+      "line": 157,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "directory.html",
+      "line": 162,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "privacy.html",
+      "line": 178,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "ielts",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "det",
+      "line": 112,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "sat",
+      "line": 113,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "gpa",
+      "line": 114,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "need",
+      "line": 115,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "strict",
+      "line": 117,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 146,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "country",
+      "line": 147,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "major",
+      "line": 148,
+      "file": "index.html"
+    },
+    {
+      "kind": "field",
+      "value": "year",
+      "line": 149,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "perch-booboo",
+      "line": 31,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-pet",
+      "line": 31,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "cat-toggle",
+      "line": 31,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "saved-count",
+      "line": 36,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "mentor-help",
+      "line": 37,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "account-launch",
+      "line": 39,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "school-types",
+      "line": 42,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni",
+      "line": 45,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-search",
+      "line": 53,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-round",
+      "line": 54,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-sort",
+      "line": 55,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-advanced",
+      "line": 56,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-advanced-summary",
+      "line": 56,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-state",
+      "line": 57,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-field",
+      "line": 58,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-type",
+      "line": 59,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-limit",
+      "line": 60,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-cap",
+      "line": 61,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-evidence",
+      "line": 62,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-reset",
+      "line": 62,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-count",
+      "line": 64,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-retry",
+      "line": 65,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-empty",
+      "line": 65,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-list",
+      "line": 65,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "uni-more",
+      "line": 65,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "page-title",
+      "line": 71,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "search",
+      "line": 77,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "shortcut",
+      "line": 77,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "directory",
+      "line": 82,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "filter-toggle",
+      "line": 84,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "filter-label",
+      "line": 84,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "finder-count",
+      "line": 85,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "profile-state",
+      "line": 86,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "reset",
+      "line": 87,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "filter-fields",
+      "line": 88,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "round",
+      "line": 92,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "merit",
+      "line": 96,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "rank",
+      "line": 100,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "city",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "city-coverage",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "review",
+      "line": 103,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "cds-only",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "complete",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "major-panel",
+      "line": 106,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "subject-search",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "subject-count",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "major",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "region",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "aidFloor",
+      "line": 109,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "coverage",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "profile-panel",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "my-profile",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "match-count",
+      "line": 119,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "apply-filters",
+      "line": 119,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "research-checked",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "coverage-note",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "metric-coverage",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "show-review",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "review-count",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "applied",
+      "line": 122,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "view-kicker",
+      "line": 122,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "directory-title",
+      "line": 122,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "spread",
+      "line": 123,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "order",
+      "line": 126,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "view-description",
+      "line": 127,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "sync-state",
+      "line": 128,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "results",
+      "line": 129,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "pagination",
+      "line": 130,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "range",
+      "line": 130,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "previous",
+      "line": 130,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "page-number",
+      "line": 130,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "next",
+      "line": 130,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "result-status",
+      "line": 131,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "university-tracker",
+      "line": 134,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "budget",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "budget-title",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "budget-form",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "annual-cost",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "family-budget",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "other-funding",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "budget-result",
+      "line": 135,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "about",
+      "line": 136,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "guide-title",
+      "line": 136,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "account",
+      "line": 139,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "account-title",
+      "line": 140,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "account-close",
+      "line": 140,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "login-copy",
+      "line": 142,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "google-login",
+      "line": 143,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "account-email",
+      "line": 144,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "student-profile",
+      "line": 145,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "delete-account",
+      "line": 151,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "move-guest",
+      "line": 153,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "account-status",
+      "line": 154,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "retry-profile",
+      "line": 155,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "logout",
+      "line": 156,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "college-dialog",
+      "line": 160,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "dialog-rank",
+      "line": 160,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "close-dialog",
+      "line": 160,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "college-content",
+      "line": 160,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "storage-notice",
+      "line": 161,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-nudge",
+      "line": 165,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-nudge-open",
+      "line": 165,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-nudge-dismiss",
+      "line": 165,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "ask-booboo",
+      "line": 166,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo",
+      "line": 168,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-title",
+      "line": 169,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-history",
+      "line": 169,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-close",
+      "line": 169,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-threads",
+      "line": 171,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-greeting",
+      "line": 171,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-starters",
+      "line": 172,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-log",
+      "line": 173,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-form",
+      "line": 175,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "booboo-privacy",
+      "line": 178,
+      "file": "index.html"
+    },
+    {
+      "kind": "file",
+      "value": "app.mjs",
+      "file": "app.mjs",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#universities",
+      "line": 225,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "link",
+      "value": "#budget",
+      "line": 479,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "field",
+      "value": "cost",
+      "line": 465,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "field",
+      "value": "grants",
+      "line": 466,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "field",
+      "value": "family",
+      "line": 467,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "field",
+      "value": "extra",
+      "line": 468,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "id",
+      "value": "dialog-title",
+      "line": 447,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "id",
+      "value": "family-cost",
+      "line": 465,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "id",
+      "value": "open-budget",
+      "line": 479,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "id",
+      "value": "retry",
+      "line": 593,
+      "file": "app.mjs"
+    },
+    {
+      "kind": "file",
+      "value": "styles.css",
+      "file": "styles.css",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#shortlist",
+      "line": 281,
+      "file": "styles.css"
+    },
+    {
+      "kind": "file",
+      "value": "neutral.css",
+      "file": "neutral.css",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#colleges",
+      "line": 123,
+      "file": "neutral.css"
+    },
+    {
+      "kind": "link",
+      "value": "#data",
+      "line": 123,
+      "file": "neutral.css"
+    },
+    {
+      "kind": "link",
+      "value": "#deadlines",
+      "line": 124,
+      "file": "neutral.css"
+    },
+    {
+      "kind": "link",
+      "value": "#shortlist",
+      "line": 124,
+      "file": "neutral.css"
+    },
+    {
+      "kind": "link",
+      "value": "#shortlist",
+      "line": 165,
+      "file": "neutral.css"
+    },
+    {
+      "kind": "link",
+      "value": "#shortlist",
+      "line": 165,
+      "file": "neutral.css"
+    },
+    {
+      "kind": "file",
+      "value": "universities.mjs",
+      "file": "universities.mjs",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://www.ucsc.edu/about/mascot/",
+      "line": 122,
+      "file": "universities.mjs"
+    },
+    {
+      "kind": "file",
+      "value": "booboo.css",
+      "file": "booboo.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "account.css",
+      "file": "account.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "university-profile.css",
+      "file": "university-profile.css",
+      "line": 1
+    }
+  ]
+}

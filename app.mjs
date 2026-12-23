@@ -1,4 +1,4 @@
-import {universityTrackedCount} from './university-tracker.mjs?v=7';
+import {universityTrackedCount} from './university-tracker.mjs?v=8';
 import {observeAccount} from './account.mjs?v=sync4';
 import {comparisons} from './profile.mjs?v=explore1';
 import {programs} from './majors.mjs?v=catalog8';
@@ -595,12 +595,6 @@ async function load(){
 restoreFilters();
 load();
 
-// Native, once-only entrances; content stays visible if observation is unavailable.
-if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
- const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}},{threshold:.08});
- document.querySelectorAll('.section-rule,.filters,.guide:not(#budget)').forEach(element=>{element.classList.add('reveal-pending');observer.observe(element);});
-}
-
 document.querySelectorAll('.path-card').forEach(link=>link.addEventListener('click',()=>requestAnimationFrame(()=>$('directory').scrollIntoView({block:'start'}))));
 
 $('budget-form').addEventListener('submit',event=>{event.preventDefault();try{const cost=Number($('annual-cost').value),family=Number($('family-budget').value),other=Number($('other-funding').value);const gap=fundingGap(cost,family,other);$('budget-result').textContent=`Annual gap: ${usd(gap)}. This is not an aid offer.`;}catch{$('budget-result').textContent='Enter a positive annual cost and nonnegative funding amounts.';}});
@@ -610,7 +604,7 @@ ask.hidden=false;
 $('perch-booboo').hidden=false;
 const openBooboo=async()=>{
  try{
-  const {openChat}=await import('./booboo-chat.mjs?v=22');
+  const {openChat}=await import('./booboo-chat.mjs?v=23');
   openChat(()=>{
    const fields=$('student-profile');
    const value=key=>session&&!fields.hidden?fields.elements[key].value.trim():'';

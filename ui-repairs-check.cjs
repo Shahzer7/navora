@@ -17,10 +17,17 @@ const server=spawn('python3',['-m','http.server','8770','--bind','127.0.0.1','--
  assert.equal(await page.locator('#budget-form').evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)');
  assert.equal(await page.locator('#budget').evaluate(el=>el.classList.contains('reveal-pending')),false);
  await page.fill('#annual-cost','100000');await page.fill('#family-budget','5000');await page.locator('#budget-form button').click();assert.match(await page.innerText('#budget-result'),/95,000/);
+ // Enlarged funding fields must stay inside their form, including the input's intrinsic width.
+ await page.setViewportSize({width:768,height:900});await page.evaluate(()=>document.documentElement.style.zoom='2');
+ assert.ok(await page.locator('#budget-form').evaluate(form=>{const box=form.getBoundingClientRect();return [...form.querySelectorAll('input')].every(input=>{const r=input.getBoundingClientRect();return r.left>=box.left-1&&r.right<=box.right+1})}),'Funding inputs fit at 200% CSS zoom');
+ await page.evaluate(()=>document.documentElement.style.zoom='1');
  assert.equal(await page.locator('#mentor-help').evaluate(el=>el.previousElementSibling.getAttribute('href')),'#shortlist');
  for(const width of [320,390,768,1024,1440]){await page.setViewportSize({width,height:900});const fits=await page.locator('.masthead nav').evaluate(el=>{const b=el.getBoundingClientRect();return b.left>=0&&b.right<=innerWidth&&el.scrollWidth<=el.clientWidth+1});assert.ok(fits,'Navigation fits at '+width+'px')}
  await page.click('#mentor-help');await page.locator('#booboo[open]').waitFor();assert.equal(await page.evaluate(()=>sessionStorage.getItem('navora-booboo-intro-seen')),'1');await page.click('#booboo-close');
  await page.click('#school-types a[href="#universities"]');await page.locator('#uni-list>details').first().waitFor();
+ assert.equal(await page.getAttribute('#school-types a[href="#universities"]','aria-current'),'page');
+ assert.equal(await page.getAttribute('#school-types a[href="#colleges"]','aria-current'),null);
+ assert.equal(await page.locator('#school-types [aria-pressed]').count(),0,'Directory navigation uses link semantics');
  while(await page.locator('#uni-more').isVisible())await page.click('#uni-more');
  assert.equal(await page.locator('#uni-list summary b img').count(),200,'Every university has a packaged logo');
  const loaded=await page.locator('#uni-list').evaluate(async el=>{const images=[...el.querySelectorAll('summary b img')];images.forEach(img=>img.loading='eager');return Promise.all(images.map(img=>img.decode().then(()=>img.naturalWidth>0,()=>false)))});
