@@ -71,6 +71,13 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
 .college-grid article.college-card:focus-within{box-shadow:none;outline:2px solid var(--navora-focus);outline-offset:2px}
 .college-card .college-title,.funding-row .college-title{min-height:44px;display:inline-flex;align-items:center;text-align:left}
 #view-kicker{display:none}
+/* Give long selected values room alongside the native select arrow. */
+@media(max-width:540px){
+  .uni-tools .uni-extra{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:360px){
+  .uni-tools{grid-template-columns:minmax(0,1fr)}
+}
 .profile-page :is(h1,h2,h3){text-wrap:balance}
 @media(max-width:720px){
   p.round-key,.college-grid article.college-card .college-name .rank{font-size:12px}
