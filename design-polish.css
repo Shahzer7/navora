@@ -93,3 +93,14 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
 .directory .filters,.directory .filters:focus-within,.uni-tools{box-shadow:0 6px 20px #36446308}
 .uni-control :is(input,select):focus-visible{outline-offset:2px;outline-color:var(--navora-focus)}
 @media(prefers-reduced-motion:no-preference){#booboo[open]{animation:mentor-open .2s ease-out}@keyframes mentor-open{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}}
+
+/* Keep long drafts readable in history without pushing other conversations off screen. */
+#booboo-threads button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#booboo #booboo-threads button:focus-visible{outline:2px solid #574779;outline-offset:-2px}
+#university-tracker :is(select,textarea,input[type=date]){border-color:#78818e}
+@media(max-width:480px){
+  #university-tracker .tracker-head{flex-wrap:wrap}
+  #university-tracker .tracker-head h3{min-width:0;flex:1 1 55%;overflow-wrap:anywhere}
+  .profile-page .section-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .profile-page .section-links a{box-sizing:border-box}
+}

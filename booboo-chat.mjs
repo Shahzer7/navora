@@ -45,7 +45,9 @@ $('history').onclick=()=>{
  const labels=['+ New chat',...threads.map(t=>t.messages[0]?.textContent||t.draft)];
  labels.forEach((title,i)=>{
   const b=document.createElement('button');
-  b.textContent=title;b.onclick=()=>switchThread(i-1);panel.append(b);
+  const preview=document.createElement('span');
+  preview.textContent=title;
+  b.append(preview);b.onclick=()=>switchThread(i-1);panel.append(b);
  });
  toggleHistory(panel.hidden);
 };
