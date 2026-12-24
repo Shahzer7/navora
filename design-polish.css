@@ -96,7 +96,7 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
 
 /* Keep long drafts readable in history without pushing other conversations off screen. */
 #booboo-threads button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#booboo #booboo-threads button:focus-visible{outline:2px solid #574779;outline-offset:-2px}
+#booboo #booboo-threads button:focus-visible{outline:3px solid #574779;outline-offset:2px;position:relative;z-index:1}
 #university-tracker :is(select,textarea,input[type=date]){border-color:#78818e}
 @media(max-width:480px){
   #university-tracker .tracker-head{flex-wrap:wrap}
