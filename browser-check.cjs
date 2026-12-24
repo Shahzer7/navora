@@ -62,7 +62,7 @@ const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--
   await page.waitForSelector('.college-card');
   const pomona=page.locator('[data-college="2"]');
   await page.evaluate(()=>document.fonts.ready);
-  assert.ok(await page.evaluate(()=>[...document.fonts].some(f=>f.family.includes('Navora Tulip')&&f.style==='normal'&&f.status==='loaded')));
+  assert.ok(await page.evaluate(()=>[...document.fonts].some(f=>f.family.includes('Shavora Tulip')&&f.style==='normal'&&f.status==='loaded')));
   assert.equal(await pomona.locator('xpath=ancestor::article').locator('.card-dates .round-off').count(),2);
   await page.click('#spread');
   assert.equal(await page.getAttribute('#spread','aria-pressed'),'true');

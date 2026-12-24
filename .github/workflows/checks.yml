@@ -1,4 +1,4 @@
-name: Navora source checks
+name: Shavora source checks
 on:
   push:
     branches: [main]

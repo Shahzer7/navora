@@ -1,14 +1,14 @@
-@font-face{font-family:Navora;src:url(navora-body.ttf);font-display:swap}
+@font-face{font-family:Shavora;src:url(navora-body.ttf);font-display:swap}
 *{box-sizing:border-box}
-body{margin:auto;max-width:970px;padding:0 min(5vw,60px) 40px;color:#352543;background:#fffafc;font:16px/1.6 Navora,system-ui,sans-serif;overflow-wrap:anywhere}
+body{margin:auto;max-width:970px;padding:0 min(5vw,60px) 40px;color:#352543;background:#fffafc;font:16px/1.6 Shavora,system-ui,sans-serif;overflow-wrap:anywhere}
 nav,footer,.sources{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 nav{justify-content:space-between;padding:22px 0;border-bottom:1px solid #eadff3}
 nav a:first-child{display:flex;align-items:center;gap:10px}
 nav a:last-child{background:#922060;color:white;border-radius:10px;padding:10px 16px;text-decoration:none}
 a{color:#871a59;text-underline-offset:3px}
-h1,h2,h3{font-family:'Navora Tulip',Georgia,serif;font-weight:400;line-height:1.15}
+h1,h2,h3{font-family:'Shavora Tulip',Georgia,serif;font-weight:400;line-height:1.15}
 h1{font-size:clamp(31px,5vw,52px);margin:36px 0 12px;letter-spacing:-.035em}
-h1>span:first-child{display:block;font:500 13px/1.5 Navora,system-ui;color:#82567d;margin-bottom:8px}
+h1>span:first-child{display:block;font:500 13px/1.5 Shavora,system-ui;color:#82567d;margin-bottom:8px}
 h1>span:first-child:before{content:"List position "}
 .status{margin:0 0 28px}
 p{max-width:68ch}

@@ -1,9 +1,9 @@
-# Navora verification
+# Shavora verification
 
 - PASS: Native Node checks cover all 75 records, rank/round/merit/search filters, shortlist logic, empty results, review flags and source URL validation.
 - PASS: JavaScript syntax check.
 - PASS: Browser interaction checks for search, college modal, save/remove, shortlist export, pagination, funding view and reset filters.
-- PASS: Lavender primary theme and Navora title/wordmark verified in rendered page. Custom campus SVG loads and was visually inspected.
+- PASS: Lavender primary theme and Shavora title/wordmark verified in rendered page. Custom campus SVG loads and was visually inspected.
 - PASS: Responsive page width checks at 390px and desktop; table scrolling remains contained.
 - Data limitation: Admissions source notes distinguish explicit application-cycle evidence from unversioned official pages. Dates and funding are a research snapshot, not an automated live feed.
 

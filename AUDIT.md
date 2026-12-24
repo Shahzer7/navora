@@ -1,4 +1,4 @@
-# Navora audit and repair log
+# Shavora audit and repair log
 
 Reviewed 13 December 2026. This is a review of the current source, research dataset and observed browser behavior, not a claim that every possible defect has been found. The earlier mobile/glass update was published and verified first at commit c902182163a68c81db68c63e11bfec431bf15f35.
 

@@ -1,4 +1,4 @@
-/* Navora: calm editorial typography, accessible controls and purposeful motion. */
+/* Shavora: calm editorial typography, accessible controls and purposeful motion. */
 :root{--ink:#252d39;--muted:#626b78;--line:#dce1e8;--berry:#615187;--radius-control:10px}
 body{background:#fafbfc;color:var(--ink)}
 .masthead{border-color:#e3e6ed;box-shadow:0 3px 18px #25354c06;background:#ffffffed}
@@ -33,7 +33,7 @@ input,textarea{caret-color:var(--navora-focus)}
 #uni-count{font-size:13px;color:#535f70;margin-block:18px 12px;font-variant-numeric:tabular-nums}
 #uni-list details[open]{background:#fff;border-color:#c9c2d8}
 #uni-list details[open]>summary{background:#f7f5fa;border-radius:11px 11px 0 0}
-#uni-list details>h3{font:600 16px/1.4 'Navora Text',Navora,sans-serif;color:var(--ink);margin-top:28px}
+#uni-list details>h3{font:600 16px/1.4 'Shavora Text',Shavora,sans-serif;color:var(--ink);margin-top:28px}
 #uni-list details>p{max-width:75ch;font-size:14px;line-height:1.7}
 #uni-list details>a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;font-size:13px}
 .uni-calendar{font-variant-numeric:tabular-nums;background:#f3f5f8;border-radius:10px}
@@ -66,7 +66,7 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
 .profile-page a{color:#574779}
 @media(max-width:720px){.uni-search-control{grid-column:1/-1}.uni-tools{padding:14px;gap:12px}#uni>details{margin-bottom:18px}.profile-page main{padding:24px 16px 72px}.profile-page header,.profile-page article{padding:18px}.profile-page .section-links{gap:6px}.profile-page .section-links a{font-size:13px}#uni-list details>p{font-size:14px}}
 @media(prefers-reduced-motion:reduce){#uni-list details[open]>:not(summary),.booboo-dock button{animation:none;transition:none}}
-#navigation-toggle{display:inline-flex;flex:0 0 auto;width:auto;align-items:center;justify-content:center;gap:7px;min-height:44px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 12px;font:500 13px 'Navora Text',sans-serif}
+#navigation-toggle{display:inline-flex;flex:0 0 auto;width:auto;align-items:center;justify-content:center;gap:7px;min-height:44px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 12px;font:500 13px 'Shavora Text',sans-serif}
 #navigation-toggle[hidden],#main-navigation[hidden]{display:none}
 @media(max-width:720px){.masthead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-bottom:14px}.masthead .brand-home{margin-right:auto}.masthead #navigation-toggle{order:2}.masthead #account-launch{order:1;margin:0}.masthead #main-navigation{order:3;width:100%;padding-top:8px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.masthead #main-navigation[hidden]{display:none}.masthead #main-navigation a,.masthead #main-navigation button{justify-content:center;min-width:0;margin:0;font-size:12px}#school-types{margin-top:20px}.uni-extra .uni-control{min-width:0}}
 @media(max-width:380px){.masthead .brand-lockup .brand-logo{width:110px}.masthead #account-launch{padding:9px;font-size:12px}.masthead #navigation-toggle{padding:8px;font-size:12px}}
@@ -87,7 +87,7 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
   p.round-key,.college-grid article.college-card .college-name .rank{font-size:12px}
   .college-grid article.college-card .card-dates>div{border-radius:0}
 }
-.empty h2{font:normal 22px/1.2 'Navora Tulip',Georgia,serif;margin:0 0 14px}
+.empty h2{font:normal 22px/1.2 'Shavora Tulip',Georgia,serif;margin:0 0 14px}
 .profile-page main :is(p,li){max-inline-size:54ch;text-wrap:pretty}
 #uni-list details>p,.funding-row p{max-inline-size:64ch;text-wrap:pretty}
 .directory .filters,.directory .filters:focus-within,.uni-tools{box-shadow:0 6px 20px #36446308}

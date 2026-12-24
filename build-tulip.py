@@ -1,4 +1,4 @@
-"""Build the Navora Tulip display face from the bundled Fraunces (SIL OFL).
+"""Build the Shavora Tulip display face from the bundled Fraunces (SIL OFL).
 Run with Python, fonttools and brotli. Keep Fraunces-OFL.txt alongside the CSS.
 """
 from pathlib import Path
@@ -53,9 +53,9 @@ for index,point in enumerate([(911,98),(945,169),(970,237),(1000,347),
     g.coordinates[index] = point
 g.removeHinting()
 names = font['name']
-for key,value in {1:'Navora Tulip',2:'Regular',3:'Navora Tulip Regular 1.0',
-                  4:'Navora Tulip Regular',5:'Version 1.0',6:'NavoraTulip-Regular',
-                  16:'Navora Tulip',17:'Regular'}.items():
+for key,value in {1:'Shavora Tulip',2:'Regular',3:'Shavora Tulip Regular 1.0',
+                  4:'Shavora Tulip Regular',5:'Version 1.0',6:'ShavoraTulip-Regular',
+                  16:'Shavora Tulip',17:'Regular'}.items():
     names.removeNames(nameID=key)
     names.setName(value,key,3,1,1033)
 font.flavor='woff2'
@@ -63,6 +63,6 @@ data=BytesIO()
 font.save(data)
 TTFont(BytesIO(data.getvalue()))
 encoded=b64encode(data.getvalue()).decode()
-(root/'tulip.css').write_text("/* Navora Tulip, derived from Fraunces. See Fraunces-OFL.txt */\n"
-    "@font-face{font-family:'Navora Tulip';font-display:swap;font-weight:400;"
+(root/'tulip.css').write_text("/* Shavora Tulip, derived from Fraunces. See Fraunces-OFL.txt */\n"
+    "@font-face{font-family:'Shavora Tulip';font-display:swap;font-weight:400;"
     "src:url(data:font/woff2;base64,"+encoded+") format('woff2')}\n")

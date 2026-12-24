@@ -1,6 +1,6 @@
-# Navora Google accounts
+# Shavora Google accounts
 
-Use a Firebase project dedicated to Navora. Deleting an account removes the Firebase Auth user for the entire project. Signed-in plans live under navoraProfiles/{uid}/applications/{college}. Each document represents one saved college. Account deletion removes these records before removing the Auth user. Sign out on shared devices.
+Use a Firebase project dedicated to Shavora. Deleting an account removes the Firebase Auth user for the entire project. Signed-in plans live under navoraProfiles/{uid}/applications/{college}. Each document represents one saved college. Account deletion removes these records before removing the Auth user. Sign out on shared devices.
 
 Guest plans stay in browser storage. Account → Move guest plans imports them with confirmation. Existing cloud entries are skipped. Edits sync per field when controls change (notes save after a short pause or when you leave the text box). Concurrent edits to the same field use the last committed value. Wait for saving to finish before leaving.
 

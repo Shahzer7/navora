@@ -1,4 +1,4 @@
-# Navora: December 15 review of 38 remaining colleges
+# Shavora: December 15 review of 38 remaining colleges
 
 All 38 records that remained flagged after the first review were revisited using official pages and targeted official-source searches. Three application-cycle caveats were resolved: **Furman, Transylvania and Scripps**. **35 records retain review flags**. Together with the three resolved in the first pass, six of the original 41 have current-cycle application evidence. This is not a claim that all other 59 directory records are explicitly year-confirmed.
 
@@ -68,7 +68,7 @@ Each reviewed record carries its own December 15 source-check date. The other re
 
 The following section describes the December 13 research pass and its counts **at that time**; use the December 15 section above for current outcomes.
 
-# Navora: follow-up review of 41 colleges
+# Shavora: follow-up review of 41 colleges
 
 Checked 13 December 2026 for first-year Fall 2027 entry. All 41 previously flagged records were rechecked against official sources or official indexed material. Three application-date caveats were resolved with explicit current-cycle pages (Macalester, Augustana Illinois, Westmont); 38 records retain review flags. This does not mean the other 59 records are all explicitly year-confirmed.
 

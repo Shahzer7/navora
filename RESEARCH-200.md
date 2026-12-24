@@ -1,4 +1,4 @@
-# Navora: 200-college research expansion
+# Shavora: 200-college research expansion
 
 Updated 15 December 2026. **This is a research build, not a fully verified ultimate/application-ready list.** The first 100 admission records were retained; 100 additional publisher listings were added from Niche’s 2027 pages 5–8. New listings use publisher list position, not an independently verified numeric badge. Niche’s category includes universities, service academies and a college with a closure notice; these exceptions are labelled.
 

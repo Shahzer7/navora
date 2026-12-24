@@ -1,4 +1,4 @@
-# Navora interface improvements — December 16, 2026
+# Shavora interface improvements — December 16, 2026
 
 | Priority | Drawback | Implemented change |
 | --- | --- | --- |

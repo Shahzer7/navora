@@ -1,14 +1,14 @@
-#account-launch,#account button{min-height:44px;cursor:pointer;font:600 14px 'Navora Text',sans-serif;color:var(--berry);border:none;background:none}
+#account-launch,#account button{min-height:44px;cursor:pointer;font:600 14px 'Shavora Text',sans-serif;color:var(--berry);border:none;background:none}
 #account-launch,#account button[type=submit]{padding:0 16px;border-radius:10px;color:white;background:var(--berry);white-space:nowrap}
 #account-launch[hidden],#account [hidden],#account p:empty{display:none}
 #account{width:min(440px,94vw);border-radius:18px}
-#account-title{font:400 25px 'Navora Tulip',serif;margin:0}
+#account-title{font:400 25px 'Shavora Tulip',serif;margin:0}
 .account-body{padding:16px 24px 22px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
 .account-body p{margin:0 0 14px}
 #account .account-note{font-size:13px;color:#665572;margin:14px 0 0}
 #account #google-login{width:100%;background:white;color:#282828;border:1px solid #8d8890;border-radius:8px}
 #student-profile label{display:block;margin-bottom:12px;font-size:14px}
-#student-profile input{display:block;width:100%;margin:4px 0 0;padding:10px 12px;border-radius:8px;border:1px solid #cdbddd;font:16px 'Navora Text',sans-serif;background:white;color:var(--ink)}
+#student-profile input{display:block;width:100%;margin:4px 0 0;padding:10px 12px;border-radius:8px;border:1px solid #cdbddd;font:16px 'Shavora Text',sans-serif;background:white;color:var(--ink)}
 #account #delete-account{font-size:12px;margin-left:6px;color:#805163}
 #account button:disabled{opacity:.55;cursor:wait}
 #account #account-status{margin:10px 0;color:#712050}

@@ -1,10 +1,10 @@
-#ask-booboo,#booboo button{cursor:pointer;font:600 15px 'Navora Text',sans-serif;border:none;min-height:44px;color:var(--berry);background:transparent}
-#booboo{position:fixed;inset:auto 24px 24px auto;margin:0;width:min(425px,96vw);height:min(660px,92dvh);max-height:100dvh;padding:0;border:1px solid white;border-radius:26px;background:#fffafcf7;color:var(--ink);box-shadow:0 18px 85px #36113938;overflow:hidden;text-align:left;font:16px/1.5 'Navora Text',sans-serif}
+#ask-booboo,#booboo button{cursor:pointer;font:600 15px 'Shavora Text',sans-serif;border:none;min-height:44px;color:var(--berry);background:transparent}
+#booboo{position:fixed;inset:auto 24px 24px auto;margin:0;width:min(425px,96vw);height:min(660px,92dvh);max-height:100dvh;padding:0;border:1px solid white;border-radius:26px;background:#fffafcf7;color:var(--ink);box-shadow:0 18px 85px #36113938;overflow:hidden;text-align:left;font:16px/1.5 'Shavora Text',sans-serif}
 #booboo[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 #booboo::backdrop{background:#29163940}
 #booboo header,#booboo form>div{display:flex;align-items:center;gap:10px}
 #booboo header{padding:10px 16px;background:linear-gradient(125deg,#e8d6ff,#fce1ee)}
-#booboo h2{margin:0 auto 0 0;font:24px 'Navora Tulip',Georgia,serif}
+#booboo h2{margin:0 auto 0 0;font:24px 'Shavora Tulip',Georgia,serif}
 #booboo #booboo-close{font-size:26px;width:44px}
 #booboo section{font-size:12px;line-height:1.6;overflow:auto;overscroll-behavior:contain;padding:18px;overflow-wrap:anywhere}
 #booboo p{font:inherit;margin:0 0 12px;white-space:pre-wrap;color:inherit}
@@ -35,11 +35,11 @@
 .boo-cat{border-radius:50%;object-fit:cover;flex:none}#booboo header{gap:6px;padding-inline:10px}#booboo #booboo-clear{font-size:12px}
 
 #school-types{display:flex;width:fit-content;margin:26px auto 0;background:#f1e9faab;backdrop-filter:blur(14px);padding:4px;border-radius:28px;border:1px solid #e3d3ef}
-#school-types a{display:grid;place-items:center;padding:0 clamp(10px,3vw,24px);min-height:42px;text-decoration:none;font:600 13px 'Navora Text',sans-serif;color:#583d68;border-radius:22px}
+#school-types a{display:grid;place-items:center;padding:0 clamp(10px,3vw,24px);min-height:42px;text-decoration:none;font:600 13px 'Shavora Text',sans-serif;color:#583d68;border-radius:22px}
 #school-types a[aria-current=page]{background:white;color:var(--berry);box-shadow:0 2px 8px #5124651c}
 .uni-mode main>.introduction,.uni-mode #directory{display:none!important}
 #uni{max-width:960px;margin:36px auto 64px;line-height:1.55}
-#uni h1{font:clamp(36px,6vw,66px) 'Navora Tulip',Georgia,serif;letter-spacing:-.04em;margin:0 0 12px}
+#uni h1{font:clamp(36px,6vw,66px) 'Shavora Tulip',Georgia,serif;letter-spacing:-.04em;margin:0 0 12px}
 #uni em,#uni a,#uni summary::after{color:var(--berry)}
 #uni summary{cursor:pointer;padding:10px 0}
 #uni p,#uni small,#uni-count,#uni>details{font-size:14px;color:#614f69;white-space:pre-line}
@@ -51,8 +51,8 @@
 #uni-list summary::-webkit-details-marker{display:none}
 #uni-list summary::after{content:'+';font-size:22px}
 #uni-list details[open] summary::after{content:'−'}
-#uni-list strong{font:22px 'Navora Tulip',Georgia,serif}
-#uni-list small{display:block;font:13px 'Navora Text',sans-serif;margin-top:5px}
+#uni-list strong{font:22px 'Shavora Tulip',Georgia,serif}
+#uni-list small{display:block;font:13px 'Shavora Text',sans-serif;margin-top:5px}
 #uni-list a{display:inline-block;padding:10px 16px 10px 0;font-size:14px}
 #booboo-threads button{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;background:none}
 #booboo-threads{border-bottom:1px solid var(--line);margin-bottom:14px}
@@ -71,7 +71,7 @@
 #uni-list summary{grid-template-columns:32px 46px 1fr auto 18px}
 #uni-list b{display:grid;place-items:center;width:44px;height:44px;background:#f6f0fc;color:#713d75;border-radius:12px;position:relative}
 #uni-list img{position:absolute;background:white;width:40px;height:40px;object-fit:contain}
-#uni-list h3{font:600 15px 'Navora Text',sans-serif;color:var(--berry);padding-top:16px;border-top:1px solid #f2e9fa;margin-top:18px}
+#uni-list h3{font:600 15px 'Shavora Text',sans-serif;color:var(--berry);padding-top:16px;border-top:1px solid #f2e9fa;margin-top:18px}
 #uni-list p{margin:8px 0}
 @media(max-width:620px){
  #uni-list details{padding:6px 10px}
@@ -94,9 +94,9 @@
 @media(prefers-reduced-motion:no-preference){#uni-list details[open]{animation:booboo-in .18s ease-out}}
 #uni-more[hidden],#uni-retry[hidden],.uni-mode #budget,.uni-mode #about{display:none!important}
 #university-tracker{margin:24px 0 50px}
-#university-tracker>h2{font:32px 'Navora Tulip',Georgia,serif}
+#university-tracker>h2{font:32px 'Shavora Tulip',Georgia,serif}
 #university-tracker .tracker-card{margin:16px 0;border:1px solid #dfcce8;border-radius:20px;padding:22px;background:#fffcff}
-#university-tracker h3{font:24px 'Navora Tulip',Georgia,serif;margin:0 0 14px}
+#university-tracker h3{font:24px 'Shavora Tulip',Georgia,serif;margin:0 0 14px}
 #university-tracker button{min-height:44px;border:1px solid #d5bcdf;border-radius:20px;padding:8px 18px;color:var(--berry);background:#fff6ff;cursor:pointer}
 #university-tracker textarea{display:block;width:100%;min-height:90px;border:1px solid #d5bcdf;border-radius:12px;padding:12px;background:white;color:var(--ink);font:inherit}
 #university-tracker .picker label{display:flex;align-items:center;gap:8px;min-height:40px}
@@ -123,6 +123,6 @@
 
 #booboo .booboo-identity{flex:1;min-width:0}
 #booboo .booboo-identity h2{margin:0}
-#booboo #booboo-role{display:block;font:12px/1.4 'Navora Text',sans-serif;color:var(--text)}
+#booboo #booboo-role{display:block;font:12px/1.4 'Shavora Text',sans-serif;color:var(--text)}
 #booboo #booboo-preferences{font-size:12px;text-align:left;text-decoration:underline;text-underline-offset:3px;padding:4px 0;min-height:44px}
 #booboo #booboo-preferences[hidden]{display:none}

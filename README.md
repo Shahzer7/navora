@@ -1,4 +1,4 @@
-# Navora
+# Shavora
 
 Live website: https://shahzer7.github.io/navora/
 
