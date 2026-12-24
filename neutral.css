@@ -1,5 +1,5 @@
 /* Shared reading surfaces; lavender is reserved for selection and brand details. */
-:root{--radius-control:8px;--radius-panel:12px;--radius-dialog:16px;--ink:#252c35;--text:#404852;--muted:#5e6975;--berry:#505b78;--lavender:#e8e7f0;--ivory:#fafaf8;--surface:#f0f1f2;--line:#dedfe2;--ochre:#805c26;color:var(--text);background:var(--ivory)}
+:root{--radius-control:8px;--radius-panel:12px;--radius-dialog:16px;--ink:#252c35;--text:#404852;--muted:#525d69;--berry:#505b78;--lavender:#e8e7f0;--ivory:#fafaf8;--surface:#f0f1f2;--line:#dedfe2;--ochre:#805c26;color:var(--text);background:var(--ivory)}
 body{color:var(--text);background:var(--ivory);accent-color:var(--berry)}
 a{color:var(--berry)}
 h1,h2,h3{color:var(--ink)}

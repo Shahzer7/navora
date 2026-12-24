@@ -784,7 +784,7 @@
         "note": "Bowdoin sets no qualifying minimum. Submitted scores cannot be removed.",
         "url": "https://www.bowdoin.edu/admissions/apply/international-students/",
         "checked": "2026-12-18",
-        "waiver": "English testing is optional. No waiver is needed."
+        "waiver": "You may apply without an English test or a waiver."
       }
     },
     {
@@ -1005,7 +1005,7 @@
       },
       "writing": {
         "status": "Optional academic paper",
-        "summary": "No extra essay required. You may send a paper with its assignment or prompt. Exclude lab reports.",
+        "summary": "The application does not require an extra essay. You may send a paper with its assignment or prompt. Exclude lab reports.",
         "url": "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
         "checked": "2026-12-18"
       },
@@ -1146,7 +1146,7 @@
       "ea_i": "—",
       "ea_ii": "—",
       "regular_or_other": "Jan 4",
-      "international_funding": "Need-based aid for admitted international students; full need met as determined by the college. No general merit program stated.",
+      "international_funding": "Need-based aid for admitted international students; full need met as determined by the college. The source does not list a general merit program.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "ED I Nov 15; ED II/RD Feb 1 (current extension)",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
@@ -1645,7 +1645,7 @@
         "note": "",
         "url": "https://www.wellesley.edu/admission-aid/faqs",
         "checked": "2026-12-18",
-        "waiver": "No waiver needed for admission. English exams are optional."
+        "waiver": "You may apply without an English test or a waiver."
       }
     },
     {
@@ -2458,7 +2458,7 @@
       "ea_i": "—",
       "ea_ii": "—",
       "regular_or_other": "Jan 10",
-      "international_funding": "Need-aware; meets full calculated need for admitted aid applicants. No general merit scholarships. Non-Canadian international aid applicants use BISAFA, not CSS Profile; Canadians follow separate CSS instructions.",
+      "international_funding": "Need-aware; meets full calculated need for admitted aid applicants. The college does not offer general merit scholarships. Non-Canadian international aid applicants use BISAFA, not CSS Profile; Canadians follow separate CSS instructions.",
       "international_merit_status": "Individual eligibility not verified",
       "financial_aid_deadline": "ED I Nov 15; ED II / RD Jan 10 (application timeline; follow portal checklist)",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
@@ -5038,7 +5038,7 @@
       },
       "writing": {
         "status": "None required",
-        "summary": "No additional essay required for general admission.",
+        "summary": "General admission does not require a supplement.",
         "url": "https://denison.edu/campus/admission/apply-for-admission",
         "checked": "2026-12-18"
       },
@@ -6896,7 +6896,7 @@
       "international_aid_source": "https://obu.edu/internationalstudentscholarships.php",
       "cycle_evidence": "Earlier-cycle evidence remains; details and unresolved questions are identified above",
       "verification_status": "Review — earlier-cycle evidence remains",
-      "notes": "Registrar still posts Jul 31 fall / Dec 20 spring international materials alongside older admission language. No explicit Fall 2027 deadline established. Current international scholarship page supports merit and discretionary Global Scholarships, not a guaranteed full-cost award.",
+      "notes": "Registrar still posts Jul 31 fall / Dec 20 spring international materials alongside older admission language. The Fall 2027 deadline remains unconfirmed. Current international scholarship page supports merit and discretionary Global Scholarships, not a guaranteed full-cost award.",
       "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "ouachita-baptist-university",
@@ -6904,7 +6904,7 @@
       "source_review": {
         "checked_date": "2026-12-15",
         "outcome": "prior_cycle_only",
-        "summary": "Registrar still posts Jul 31 fall / Dec 20 spring international materials alongside older admission language. No explicit Fall 2027 deadline established. Current international scholarship page supports merit and discretionary Global Scholarships, not a guaranteed full-cost award.",
+        "summary": "Registrar still posts Jul 31 fall / Dec 20 spring international materials alongside older admission language. The Fall 2027 deadline remains unconfirmed. Current international scholarship page supports merit and discretionary Global Scholarships, not a guaranteed full-cost award.",
         "sources": [
           "https://obu.edu/registrar/admissions-information.php",
           "https://obu.edu/internationalstudentscholarships.php"
@@ -7574,7 +7574,7 @@
       "ea_i": "Nov 1",
       "ea_ii": "—",
       "regular_or_other": "Feb 1",
-      "international_funding": "International applicants eligible for merit scholarships; Gordon Zeto Scholarship covers tuition, fees, insurance, housing and meals for selected recipients. No general international need-based aid.",
+      "international_funding": "International applicants eligible for merit scholarships; Gordon Zeto Scholarship covers tuition, fees, insurance, housing and meals for selected recipients. The college does not offer general need-based aid to international students.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "See official international aid checklist; date not separately transcribed",
       "scholarship_priority_or_supplement_deadline": "See individual award rules; automatic consideration where noted",
@@ -9499,7 +9499,7 @@
       "international_aid_source": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
       "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Rechecked Dec 15 ED II/EA II and the international aid page: Student Certification of Finances is required; CSS Profile and ISFAA are no longer accepted; aid filing matches admission rounds. No explicit entry-year label was found on this deadline grid.",
+      "notes": "Rechecked Dec 15 ED II/EA II and the international aid page: Student Certification of Finances is required; CSS Profile and ISFAA are no longer accepted; aid filing matches admission rounds. The deadline grid omits the entry year.",
       "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.depauw.edu/admission-aid/scholarships-aid/apply-for-aid/prospective-students/"
@@ -9509,7 +9509,7 @@
       "source_review": {
         "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Rechecked Dec 15 ED II/EA II and the international aid page: Student Certification of Finances is required; CSS Profile and ISFAA are no longer accepted; aid filing matches admission rounds. No explicit entry-year label was found on this deadline grid.",
+        "summary": "Rechecked Dec 15 ED II/EA II and the international aid page: Student Certification of Finances is required; CSS Profile and ISFAA are no longer accepted; aid filing matches admission rounds. The deadline grid omits the entry year.",
         "sources": [
           "https://www.depauw.edu/admission-aid/apply/",
           "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/"
@@ -9623,7 +9623,7 @@
       "ranking_year": 2027,
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=4",
       "target_entry_term": "Fall 2027",
-      "international_funding": "International students may receive partial merit scholarships. No international need-based or fully funded aid is offered.",
+      "international_funding": "International students may receive partial merit scholarships. The college offers neither need-based aid nor full funding to international students.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified for fall 2027; confirm with the financial aid office.",
       "scholarship_priority_or_supplement_deadline": "Dec 1 priority for admission, merit and Premier Scholarship Program. International applicants receive partial merit only; confirm eligibility for individual competitive awards.",
@@ -10597,7 +10597,7 @@
       "ranking_year": 2027,
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=4",
       "target_entry_term": "Fall 2027",
-      "international_funding": "Official international pages describe a $52,000 annual grant or combined merit/grant package. Campus residence, meal-plan, enrollment and renewal conditions apply. No full-cost funding; do not assume additional Willamette merit stacks above $52,000.",
+      "international_funding": "Official international pages describe a $52,000 annual grant or combined merit/grant package. Campus residence, meal-plan, enrollment and renewal conditions apply. The award covers part of the cost. Check with Willamette before budgeting for additional merit aid above $52,000.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Fall 2027 undergraduate page requires evidence of at least $38,000 financial support before admission review. Fall application deadline conflicts (Feb 1 vs Mar 1); confirm the correct deadline.",
       "scholarship_priority_or_supplement_deadline": "Automatic consideration with admission; no separate scholarship application. International students cannot use CSS Profile for additional Willamette aid; confirm total award and remaining cost.",
@@ -11007,7 +11007,7 @@
       "ranking_year": 2027,
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=4",
       "target_entry_term": "Fall 2027",
-      "international_funding": "International merit scholarships are posted at $28,000–$40,000 annually. No additional international need-based aid is offered.",
+      "international_funding": "International merit scholarships are posted at $28,000–$40,000 annually. The college does not offer additional need-based aid to international students.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified for fall 2027; confirm with the financial aid office.",
       "scholarship_priority_or_supplement_deadline": "General merit: first Tuesday in February or while funding remains; fine arts may require separate auditions.",
@@ -11981,7 +11981,7 @@
       "international_aid_source": "https://www.smcm.edu/student-financial-assistance/guides/",
       "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "International page retains its first-year round grid and points to separate financial assistance guidance. No explicit Fall 2027 deadline year or current international merit amount established. General campus events dated 2027 are not evidence for the admission cycle.",
+      "notes": "International page retains its first-year round grid and points to separate financial assistance guidance. The Fall 2027 deadline and current international merit amount remain unconfirmed. General campus events dated 2027 are not evidence for the admission cycle.",
       "checked_date": "2026-12-15",
       "additional_official_sources": [],
       "id": "st-mary-s-college-of-maryland",
@@ -11989,7 +11989,7 @@
       "source_review": {
         "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "International page retains its first-year round grid and points to separate financial assistance guidance. No explicit Fall 2027 deadline year or current international merit amount established. General campus events dated 2027 are not evidence for the admission cycle.",
+        "summary": "International page retains its first-year round grid and points to separate financial assistance guidance. The Fall 2027 deadline and current international merit amount remain unconfirmed. General campus events dated 2027 are not evidence for the admission cycle.",
         "sources": [
           "https://www.smcm.edu/admissions/how-to-apply/international-students/",
           "https://www.smcm.edu/student-financial-assistance/guides/"
@@ -12230,7 +12230,7 @@
       "ranking_year": 2027,
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=4",
       "target_entry_term": "Fall 2027",
-      "international_funding": "International academic scholarships are posted at $18,000–$26,000 annually for 2026–27; fall 2027 amounts are due to be updated. No full-cost funding is offered.",
+      "international_funding": "International academic scholarships are posted at $18,000–$26,000 annually for 2026–27; fall 2027 amounts are due to be updated. These awards cover part of the cost.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Not verified for fall 2027; confirm with the financial aid office.",
       "scholarship_priority_or_supplement_deadline": "Global Scholar / fellowships Jan 15; other competitive awards Dec 1. Confirm eligibility.",
@@ -12356,7 +12356,7 @@
       "international_aid_source": "https://www.austincollege.edu/admission/apply",
       "cycle_evidence": "Posted dates; entry year unconfirmed; details and unresolved questions are identified above",
       "verification_status": "Review — posted dates; entry year unconfirmed",
-      "notes": "Admission pages retain Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD with later space-dependent review. Feb 1 also governs priority for additional scholarships. No explicit Fall 2027 label or current international-specific scholarship guarantee found.",
+      "notes": "Admission pages retain Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD with later space-dependent review. Feb 1 also governs priority for additional scholarships. The source confirms neither the Fall 2027 cycle nor a current scholarship guarantee for international students.",
       "checked_date": "2026-12-15",
       "additional_official_sources": [
         "https://www.austincollege.edu/admission/scholarships"
@@ -12366,7 +12366,7 @@
       "source_review": {
         "checked_date": "2026-12-15",
         "outcome": "posted_unversioned",
-        "summary": "Admission pages retain Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD with later space-dependent review. Feb 1 also governs priority for additional scholarships. No explicit Fall 2027 label or current international-specific scholarship guarantee found.",
+        "summary": "Admission pages retain Nov 1 EA I, Feb 1 EA II and recommended Mar 1 RD with later space-dependent review. Feb 1 also governs priority for additional scholarships. The source confirms neither the Fall 2027 cycle nor a current scholarship guarantee for international students.",
         "sources": [
           "https://www.austincollege.edu/details/~board/admissions-aid/post/appropriate-deadlines",
           "https://www.austincollege.edu/admission/apply"
@@ -12465,7 +12465,7 @@
       "ranking_year": 2027,
       "ranking_source": "https://www.niche.com/colleges/search/best-liberal-arts-colleges/?page=4",
       "target_entry_term": "Fall 2027",
-      "international_funding": "International applicants receive automatic merit consideration and may apply for need-based aid. No athletic scholarships; some named awards have restricted eligibility.",
+      "international_funding": "International applicants receive automatic merit consideration and may apply for need-based aid. The college does not award athletic scholarships. Some named awards have additional eligibility requirements.",
       "international_merit_status": "Available",
       "financial_aid_deadline": "Nov 1 for ED / EA; Jan 15 for RD. Submit the required international financial assistance documents.",
       "scholarship_priority_or_supplement_deadline": "No separate date verified; check the official scholarship instructions.",
