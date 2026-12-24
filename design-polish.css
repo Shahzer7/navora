@@ -46,7 +46,11 @@ input,textarea{caret-color:var(--navora-focus)}
 dialog{max-height:calc(100dvh - 32px);overscroll-behavior:contain}
 dialog::backdrop{background:#20273766;backdrop-filter:blur(4px)}
 #booboo-log a{overflow-wrap:anywhere}
-#booboo-history-panel button{min-height:44px}
+#booboo #booboo-history{color:#392950}
+#booboo #booboo-threads button{min-height:44px;width:100%;white-space:normal;overflow-wrap:anywhere;text-align:start;line-height:1.45}
+#booboo-threads button+button{border-top:1px solid #d4c8e2;border-radius:0}
+#university-tracker .picker,.plan-card .picker{background:transparent;border:0;border-radius:0;box-shadow:none;padding-inline:0}
+#university-tracker .muted{text-wrap:pretty}
 body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
 .profile-page main{max-width:940px;padding-block:32px 80px}
 .profile-page header,.profile-page article{background:#fff;border-color:var(--line);border-radius:14px;box-shadow:none}
@@ -84,7 +88,8 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
   .college-grid article.college-card .card-dates>div{border-radius:0}
 }
 .empty h2{font:normal 22px/1.2 'Navora Tulip',Georgia,serif;margin:0 0 14px}
-.profile-page main :is(p,li),#uni-list details>p,.funding-row p{max-inline-size:64ch;text-wrap:pretty}
+.profile-page main :is(p,li){max-inline-size:54ch;text-wrap:pretty}
+#uni-list details>p,.funding-row p{max-inline-size:64ch;text-wrap:pretty}
 .directory .filters,.directory .filters:focus-within,.uni-tools{box-shadow:0 6px 20px #36446308}
 .uni-control :is(input,select):focus-visible{outline-offset:2px;outline-color:var(--navora-focus)}
 @media(prefers-reduced-motion:no-preference){#booboo[open]{animation:mentor-open .2s ease-out}@keyframes mentor-open{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}}

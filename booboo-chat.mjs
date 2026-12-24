@@ -21,6 +21,7 @@ async function available(){
  try{return await globalThis.LanguageModel?.availability()==='available'}catch{return false}
 }
 const threads=[],panel=$('threads');
+$('history').setAttribute('aria-controls',panel.id);
 function toggleHistory(open){
  panel.hidden=!open;
  $('history').setAttribute('aria-expanded',String(open));
@@ -28,7 +29,7 @@ function toggleHistory(open){
 }
 function switchThread(index){
  const chosen=index<0?null:threads.splice(index,1)[0];
- if(log.children.length)threads.unshift({messages:[...log.children],memory,draft:input.value});
+ if(log.children.length||input.value.trim())threads.unshift({messages:[...log.children],memory,draft:input.value});
  threads.length=Math.min(threads.length,20);
  reset();welcome();
  if(chosen){
@@ -41,7 +42,7 @@ function switchThread(index){
 }
 $('history').onclick=()=>{
  panel.replaceChildren();
- const labels=['+ New chat',...threads.map(t=>t.messages[0].textContent.slice(0,75))];
+ const labels=['+ New chat',...threads.map(t=>t.messages[0]?.textContent||t.draft)];
  labels.forEach((title,i)=>{
   const b=document.createElement('button');
   b.textContent=title;b.onclick=()=>switchThread(i-1);panel.append(b);
