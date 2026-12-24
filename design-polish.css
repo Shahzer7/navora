@@ -71,5 +71,8 @@ body.profile-page{background:#fafbfc;color:#384454;line-height:1.7}
 .college-grid article.college-card:focus-within{box-shadow:none;outline:2px solid var(--navora-focus);outline-offset:2px}
 .college-card .college-title,.funding-row .college-title{min-height:44px;display:inline-flex;align-items:center;text-align:left}
 #view-kicker{display:none}
+.empty h2{font:normal 22px/1.2 'Navora Tulip',Georgia,serif;margin:0 0 14px}
+.profile-page main :is(p,li),#uni-list details>p,.funding-row p{max-inline-size:64ch;text-wrap:pretty}
+.directory .filters,.directory .filters:focus-within,.uni-tools{box-shadow:0 6px 20px #36446308}
 .uni-control :is(input,select):focus-visible{outline-offset:2px;outline-color:var(--navora-focus)}
 @media(prefers-reduced-motion:no-preference){#booboo[open]{animation:mentor-open .2s ease-out}@keyframes mentor-open{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}}

@@ -222,7 +222,8 @@ function render(){
   $('order').closest('label').title='Missing values appear last. Aid is historical and covers aided nonresident undergraduates.';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   let result='';
-  if(!matches.length) result=`<div class="empty"><h3>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</h3><p>${current==='shortlist'&&!saved.size?'Track a college or university to plan dates and keep notes.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button>${current==='shortlist'&&!saved.size?'<a class="empty-universities" href="#universities">Browse universities</a>':''}</div>`;
+  const emptyHeading=current==='shortlist'?'h2':'h3';
+  if(!matches.length) result=`<div class="empty"><${emptyHeading}>${current==='shortlist'&&!saved.size?'No tracked applications yet':'No colleges match these filters.'}</${emptyHeading}><p>${current==='shortlist'&&!saved.size?'Track a college or university to plan dates and keep notes.':'Try another keyword or reset your filters.'}</p><button data-empty-reset type="button">${current==='shortlist'&&!saved.size?'Browse colleges':'Reset filters'}</button>${current==='shortlist'&&!saved.size?'<a class="empty-universities" href="#universities">Browse universities</a>':''}</div>`;
   else if(current==='shortlist') {
     const completed=matches.filter(c=>['Submitted','Awaiting decision','Accepted','Waitlisted','Deferred','Declined'].includes(applications[c.id]?.stage)).length;
     const now=new Date();
