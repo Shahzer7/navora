@@ -182,7 +182,7 @@ export function answer(question,ctx,memory){
  }
  if(!names.length&&/\b(brainstorm|feedback|review my|improve my|essay ideas|help with my essay)\b/.test(q))return [card(guides.essay)];
  if(!names.length&&/\b(at|about) [a-z]+/.test(q)&&!/(about|for) (its|their|the|my|me|international|financial|scholarships|aid|ed|ea|rd|ielts|sat|english|deadlines|essays|duolingo|toefl|documents|gpa)\b/.test(q)){
-  return [card('I couldn’t identify that college. Please use its full name from the Navora directory.')];
+  return [card('I couldn’t identify that college. Please use its full name from the Shavora directory.')];
  }
  const prior=ctx.colleges.filter(c=>memory.ids?.includes(c.id));
  const targets=names.length?names:detail.length&&!/\b(college|university)\b/.test(q)?prior:[];

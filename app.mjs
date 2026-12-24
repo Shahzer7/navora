@@ -435,7 +435,7 @@ $('college-dialog').addEventListener('close',()=>{
 });
 function showCollege(rank,open=true){
   const c=colleges.find(c=>c.rank===rank);if(!c)return;
-  document.title=c.college+' · Navora';
+  document.title=c.college+' · Shavora';
   const permalink=new URL('colleges/'+c.id+'/',location.href);
   const metrics=evidence(c);
   const facts=metrics.filter(m=>m.known).map(m=>{

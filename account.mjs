@@ -16,7 +16,7 @@ function busy(value){
 }
 function failure(error){
  const cancelled=['auth/popup-closed-by-user','auth/cancelled-popup-request'].includes(error.code);
- message.textContent=cancelled?'Sign-in canceled.':error.code==='auth/popup-blocked'?'Allow pop-ups for Navora and try again.':'Unable to complete this request. Check your connection and try again.';
+ message.textContent=cancelled?'Sign-in canceled.':error.code==='auth/popup-blocked'?'Allow pop-ups for Shavora and try again.':'Unable to complete this request. Check your connection and try again.';
 }
 async function loadProfile(next){
  if(user!==next)for(const callback of observers)callback(next,service);
@@ -30,7 +30,7 @@ async function loadProfile(next){
  byId('login-copy').hidden=!!next;
  logout.hidden=!next;
  byId('retry-profile').hidden=true;
- byId('account-title').textContent=next?'Your profile':'Sign in to Navora';
+ byId('account-title').textContent=next?'Your profile':'Sign in to Shavora';
  message.textContent='';
  if(!next){busy(false);return}
  busy(true);
